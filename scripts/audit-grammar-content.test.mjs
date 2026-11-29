@@ -66,7 +66,7 @@ test("reviewed high-depth pages remain in their canonical content modules", () =
 
 test("canonical catalog contains each topic ID exactly once", () => {
   const source = fs.readFileSync("src/content/catalog.ts", "utf8");
-  const ids = [...source.matchAll(/^\\s*\\["([^"]+)",\\s*"[^"]+",\\s*"[^"]+",/gm)]
+  const ids = [...source.matchAll(/^\s*\["([^"]+)",\s*"[^"]+",\s*"[^"]+",/gm)]
     .map((match) => match[1]);
   const counts = new Map();
   for (const id of ids) counts.set(id, (counts.get(id) ?? 0) + 1);
