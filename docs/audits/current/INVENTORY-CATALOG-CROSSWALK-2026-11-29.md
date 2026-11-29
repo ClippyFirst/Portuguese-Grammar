@@ -250,3 +250,39 @@ This pass inspected the handwritten pronoun page, the clitic overview, the relat
 - 11 remain partial pending targeted body-level verification.
 - The most important open issues are the lhe vs o/a contrast, reciprocal vs reflexive interpretation, the distinct mechanisms of subject/object omission, emphatic tonic forms, independent possessive-pronoun uses, negative pronouns, o que/free relatives, and discourse-level antecedent resolution.
 - The audit does not treat a related link, a matching slug, or a short mention as evidence of closure.
+
+
+## 7. Inventory section F — Clitics (units 141–160)
+
+This pass inspected the clitic overview and the catalog's dedicated clitic modules. The overview contains a substantial paradigm table, direct/indirect/reflexive functions, tonic-vs-clitic contrast, allomorphy, and explicit PT-BR/PT-PT discussion. The dedicated placement and construction pages provide separate owners for the major placement environments.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 141 | clitic inventory | clitic-pronouns | mapped — dedicated | Overview explicitly lists me, te, se, o/a/os/as, lhe/lhes, nos and vos and provides a person/function paradigm. Verify regional and archaic forms are clearly scoped. |
+| 142 | clitic vs tonic pronoun | clitic-pronouns, prepositional-pronouns | mapped — dedicated/embedded | Overview explicitly contrasts me with mim, gives prepositional forms and examples, and explains emphatic doubling. Verify special cases with infinitives and governed prepositions. |
+| 143 | clitic position overview | clitic-placement | mapped — dedicated | Dedicated placement page introduces próclise, ênclise and mesóclise; verify the complete decision hierarchy and exceptions. |
+| 144 | proclisis | proclisis, clitic-placement | mapped — dedicated | Dedicated catalog identity exists; verify all triggers, clause boundaries and variation in spoken vs written standards. |
+| 145 | enclisis | enclisis, clitic-placement | mapped — dedicated | Dedicated identity exists; overview gives PT-PT affirmative main-clause pattern. Verify finite, infinitival and imperative environments separately. |
+| 146 | mesoclisis | mesoclisis, clitic-placement | mapped — dedicated | Dedicated identity exists; verify future/conditional formation, trigger blocking and current register restrictions. |
+| 147 | proclisis triggers | proclisis, clitic-placement | mapped — embedded candidate | Dedicated proclisis topic is the likely owner; verify negative, interrogative, relative, subordinating and focus/quantifier triggers with counterexamples. |
+| 148 | negation and clitic placement | proclisis, clitic-placement | mapped — embedded candidate | The placement system and proclisis topic are plausible owners; verify negative words and scope, including clause-initial and non-initial negation. |
+| 149 | interrogatives and clitic placement | proclisis, clitic-placement | mapped — embedded candidate | Likely covered by proclisis triggers; verify direct/indirect questions and interrogative phrases rather than assuming all question forms behave identically. |
+| 150 | subordinators and clitic placement | proclisis, clitic-placement | mapped — embedded candidate | Likely covered by trigger hierarchy; verify complementizers, adverbial subordinators and clause-initial conjunctions individually. |
+| 151 | relative clauses and clitic placement | proclisis, clitic-placement, relative-que | partial | Relative clauses plausibly trigger proclisis, but exact interaction with restrictive/non-restrictive clauses and preposition + relative forms needs section-level confirmation. |
+| 152 | imperative and clitics | clitics-imperative | mapped — dedicated | Dedicated imperative page exists; verify affirmative vs negative imperative, person paradigms and PT-BR/PT-PT differences. |
+| 153 | infinitive and clitics | clitics-infinitive | mapped — dedicated | Dedicated infinitive page exists; verify personal/impersonal infinitive, preposition + infinitive and variation in clitic attachment. |
+| 154 | gerund and clitics | clitics-gerund | mapped — dedicated | Dedicated gerund page exists; verify enclisis/proclisis patterns, compound progressives and regional/register constraints. |
+| 155 | clitic combinations | clitic-combinations | mapped — dedicated | Dedicated combinations page exists; verify allowed and blocked combinations with examples for each person/number. |
+| 156 | clitic ordering | clitic-combinations | mapped — embedded candidate | Combination page is the likely owner; verify ordering rules and whether the page distinguishes formal normative ordering from colloquial alternatives. |
+| 157 | fused clitic forms | clitic-combinations | mapped — embedded candidate | Combination page is the likely owner; verify contractions/allomorphs such as lho/lha/lhos/lhas and spelling/phonological conditioning. |
+| 158 | clitic placement in PT-BR | clitics-br-pt | mapped — dedicated | Dedicated regional comparison exists; overview explicitly notes broad colloquial proclisis and reduced third-person clitic use in PT-BR. Verify formal written BR norm separately. |
+| 159 | clitic placement in PT-PT | clitics-br-pt, clitic-placement, enclisis | mapped — embedded candidate | Overview explicitly states enclisis as the default in affirmative main clauses without triggers in written PT-PT; verify the full standard placement rules and colloquial variation. |
+| 160 | clitic placement and register | clitics-br-pt, clitic-placement | partial | Regional/register contrast is explicit at overview level, but register distinctions within each national variety and the written/spoken continuum need a dedicated evidence pass. |
+
+### Section F interim result
+
+- 20 inventory units reviewed against the clitic overview and catalog identities.
+- 17 have dedicated or plausible embedded owners.
+- 3 remain partial pending targeted body-level verification.
+- The most important remaining checks are relative-clause triggers, exact trigger subtypes, the full fused-clitic paradigm, and register variation within PT-BR and PT-PT.
+- The presence of separate catalog IDs for proclisis, enclisis and mesoclisis is useful structural coverage, but does not by itself certify all their environments or exceptions.
