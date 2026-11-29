@@ -62,3 +62,26 @@ test("reviewed high-depth pages remain in their canonical content modules", () =
     }
   }
 });
+
+
+test("canonical catalog contains each topic ID exactly once", () => {
+  const source = fs.readFileSync("src/content/catalog.ts", "utf8");
+  const ids = [...source.matchAll(/^\\s*\\["([^"]+)",\\s*"[^"]+",\\s*"[^"]+",/gm)]
+    .map((match) => match[1]);
+  const counts = new Map();
+  for (const id of ids) counts.set(id, (counts.get(id) ?? 0) + 1);
+  const duplicates = [...counts]
+    .filter(([, count]) => count > 1)
+    .map(([id]) => id)
+    .sort();
+
+  assert.deepEqual(duplicates, []);
+});
+
+test("audit:content runs strict identity audit before rich content audit", () => {
+  const packageJson = JSON.parse(fs.readFileSync("package.json", "utf8"));
+  assert.equal(
+    packageJson.scripts["audit:content"],
+    "node scripts/content-audit.mjs && node scripts/audit-grammar-content.mjs",
+  );
+});
