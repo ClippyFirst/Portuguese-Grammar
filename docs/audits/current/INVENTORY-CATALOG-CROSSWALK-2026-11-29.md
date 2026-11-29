@@ -170,3 +170,36 @@ The authoritative inventory remains docs/CANONICAL-GRAMMAR-INVENTORY.md. Do not 
 - 10 remain partial pending article-body checks.
 - Most important open distinctions: anaphoric vs cataphoric reference, article use after prepositions, fixed expressions, demonstrative discourse reference, negative/distributive determiner scope, and the distinct functions of mesmo vs próprio.
 - No final missing declaration is made from catalog titles alone.
+
+
+## 5. Inventory section D — Adjectives and degree (units 89–109)
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 89 | adjective gender | adjective-agreement | mapped — dedicated/embedded | Dedicated agreement topic exists; verify adjective gender morphology and invariant forms. |
+| 90 | adjective number | adjective-agreement | mapped — embedded candidate | Verify plural formation and agreement across attributive and predicative positions. |
+| 91 | adjective agreement | adjective-agreement | mapped — dedicated | Dedicated agreement topic exists; check multiple modifiers, coordination and complex NP heads. |
+| 92 | attributive adjectives | attributive-adjectives | mapped — dedicated | Dedicated topic exists; verify position, agreement and restrictive/non-restrictive readings. |
+| 93 | predicative adjectives | predicative-adjectives | mapped — dedicated | Dedicated topic exists; verify subject/object predicative complements and copular vs resultative patterns. |
+| 94 | adjective position | adjective-position | mapped — dedicated | Dedicated topic exists; verify pre-/postnominal patterns and neutral vs marked order. |
+| 95 | semantic effects of adjective position | adjective-meaning | mapped — dedicated | Dedicated meaning-by-position topic exists; verify lexical pairs and context-sensitive interpretation. |
+| 96 | adjective coordination | adjective-coordination | mapped — dedicated | Dedicated topic exists; verify agreement, ordering and coordination with unlike adjective classes. |
+| 97 | adjective government | adjective-government | mapped — dedicated | Dedicated lexical-grammar topic exists; verify adjective-selected complements and preposition choice. |
+| 98 | adjective + preposition | adjective-government | mapped — embedded candidate | Verify the article distinguishes complement selection from free PP modification and lists key patterns. |
+| 99 | comparative equality | comparatives | mapped — embedded candidate | Verify tão…como/tanto…quanto and agreement/ellipsis patterns. |
+| 100 | comparative superiority | comparatives | mapped — embedded candidate | Verify mais…do que/que and irregular forms. |
+| 101 | comparative inferiority | comparatives | mapped — embedded candidate | Verify menos…do que/que and scope/ellipsis patterns. |
+| 102 | irregular comparatives | irregular-adjectives, comparatives | partial | Check whether melhor/pior/maior/menor and analytic alternatives are explicitly treated as comparative forms. |
+| 103 | relative superlative | superlatives | mapped — dedicated | Dedicated relative superlative topic exists; verify article + mais/menos + adjective + de structure. |
+| 104 | absolute superlative | absolute-superlative | mapped — dedicated | Dedicated absolute superlative topic exists; verify synthetic and analytic forms. |
+| 105 | -íssimo | absolute-superlative | mapped — embedded candidate | Verify suffix formation, spelling/stem changes, register and restrictions. |
+| 106 | analytic degree | comparatives, superlatives, adjective-intensification | partial | Candidate homes exist; verify systematic coverage of analytic intensifiers and degree constructions beyond comparison. |
+| 107 | adjective intensification | adjective-intensification | mapped — dedicated | Dedicated intensification topic exists; verify intensifier classes and register. |
+| 108 | compound adjectives | compound-adjectives | mapped — dedicated | Dedicated topic exists; verify formation, agreement and orthography. |
+| 109 | adjective substantivisation | adjective-substantivisation | mapped — dedicated | Dedicated topic exists; verify article/determiner, number and lexicalized vs productive uses. |
+
+### Section D interim result
+
+- 21 units mapped to dedicated or candidate embedded owners.
+- 2 units remain partial pending a precise section-level check: irregular comparatives (102) and analytic degree (106).
+- This is a structural map, not proof that all examples, PT-BR/PT-PT differences and Ukrainian contrasts satisfy the inventory closure rule.
