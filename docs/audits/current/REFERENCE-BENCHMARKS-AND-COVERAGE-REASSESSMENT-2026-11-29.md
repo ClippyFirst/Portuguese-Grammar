@@ -26,10 +26,10 @@ Use a descriptive, multilingual benchmark rather than treating one learner sylla
 - `docs/CANONICAL-GRAMMAR-INVENTORY.md` defines 889 canonical coverage units and explicitly says this is an ontology, not a target of 889 separate URLs.
 - The inventory requires each unit to have a defensible disposition; merely mentioning a concept in another article does not close it. Fallback does not count as reviewed coverage.
 - The live `src/content/catalog.ts` contains 356 row entries but only 352 unique IDs. Four IDs occur twice: `null-direct-objects`, `null-oblique-objects`, `null-possessors`, and `vp-ellipsis`. These duplicates need reconciliation against their metadata and content ownership; do not assume they are harmless.
-- The live tree contains 87 files under `src/content/pages/`. A module count is not a count of canonical units or verified topics.
-- `src/content/generated-pages.ts` supplies generated coverage for topics without dedicated content. Generated fallback must not be counted as linguistically reviewed content.
+- The latest exact-main Reference QA log reports 83 page modules and 352 unique page IDs. A module count is not a count of canonical inventory units or verified topics.
+- `src/content/generated-pages.ts` remains available as a fallback provider, but the latest exact-main audit reports `dedicated=345`, `generated-special=0`, `generated-generic=0`, `regional=7` across 352 effective catalog entries. Thus the current catalog has dedicated page providers for all 352 unique IDs; this is structural coverage, not claim-level verification. Generated fallback must never be counted as linguistically reviewed content.
 - `docs/MASTER-GRAMMAR-AUDIT.md` identifies remaining scope risks including vocative, numerals, prosody/intonation, punctuation/discourse syntax, reported speech, subordinate clause subtypes and word formation. Re-check each against the 889-unit inventory and live content before treating it as still missing.
-- Current Reference QA passed on exact main SHA `a0ddc6db8580aa93e8d14bcf1154d23d3788013b` (run 42074818903). The Pages deployment workflow failed at `Configure GitHub Pages` after the static build and route verification steps succeeded; this is a Pages configuration blocker, not a grammar-content failure.
+- Current Reference QA passed on exact main SHA `a0ddc6db8580aa93e8d14bcf1154d23d3788013b` (run 42074818903). The run log reports 83 modules, 352 page IDs, 352 effective catalog entries and 352 unique category/slug paths; its coverage model is `dedicated=345 generated-special=0 generated-generic=0 regional=7`. The Pages deployment workflow failed at `Configure GitHub Pages` after the static build and route verification steps succeeded; this is a Pages configuration blocker, not a grammar-content failure.
 - No open pull requests were returned in the live repository check on 2026-11-29.
 
 ## 3. Required audit distinctions
@@ -90,3 +90,19 @@ This is not just a count discrepancy:
 Therefore the successful Reference QA run on the baseline SHA does not prove this invariant. Before editing, determine the intended single category and metadata for each ID, inspect all module definitions and related-topic references, then remove the redundant rows or assign distinct canonical IDs only if the concepts are genuinely different. Wire the strict duplicate check into the actual QA command and verify that the test fails on the current duplicate state and passes after the repair.
 
 **Disposition:** confirmed structural defect; canonical ownership decision and code repair pending. No source content or catalog row was changed in this checkpoint.
+
+
+## 8. Exact-main CI evidence — refine the fallback assessment
+
+The full log for Reference QA run [42074818903](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/42074818903) was inspected. On exact baseline SHA `a0ddc6db8580aa93e8d14bcf1154d23d3788013b`, the audit printed:
+
+```text
+Coverage model: dedicated=345 generated-special=0 generated-generic=0 regional=7
+Grammar content audit passed: 83 modules, 352 pages, 352 catalog entries, 352 unique category/slug paths.
+```
+
+This corrects the dated September audit's broad description of fallback use: the generated fallback layer exists, but the current effective catalog entries are not being served by generic fallback according to this run. The 889-unit ontology still requires an explicit unit-to-page/section crosswalk; 352 dedicated page IDs do not prove that all 889 units are substantively explained.
+
+The same QA run did not execute `scripts/content-audit.mjs`; `package.json` wires `audit:content` only to `scripts/audit-grammar-content.mjs`. The former contains a hard duplicate-ID assertion. The latter converts catalog rows to a `Map`, which collapses duplicate IDs and reports 352 catalog entries. Thus the green run is compatible with the duplicate-ID defect and does not validate catalog uniqueness.
+
+**Revised disposition:** dedicated structural page-provider coverage is stronger than the older audit implied; the 889-unit crosswalk and claim-level quality remain open, and the four duplicate catalog IDs remain a confirmed QA blind spot.
