@@ -49,9 +49,9 @@ This document is an incremental crosswalk. It records only units inspected in de
 ### Section A interim result
 
 - 25 units inspected at inventory/title/module level.
-- 7 are mapped with a visible dedicated or embedded owner.
-- 15 have plausible homes but need deeper section-level checks.
-- 3 are partial with no clearly sufficient owner yet (units 2, 3 and 8 are the clearest examples).
+- 10 are mapped with a visible dedicated or embedded owner.
+- 15 are partial and have candidate homes requiring deeper section-level checks.
+- Within those 15 partial units, units 2, 3 and 8 are the clearest cases where no sufficiently explicit owner has yet been demonstrated.
 - **No unit is declared finally missing in this first pass.** The catalog title search is not a substitute for reading every relevant page body.
 
 The fundamentals module contains five catalog topics, but only three directly cover parts of the foundations inventory. The long tail of phrase/clause architecture is distributed among syntax, valency, determiners and morphology. This is not necessarily wrong; it means the 889-unit crosswalk must cite exact sections, not just catalog IDs.
