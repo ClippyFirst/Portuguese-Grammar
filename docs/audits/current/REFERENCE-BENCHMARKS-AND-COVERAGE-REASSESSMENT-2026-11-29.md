@@ -173,3 +173,6 @@ The two newly added regression assertions were evaluated against the pre-fix bas
 The incremental [INVENTORY-CATALOG-CROSSWALK-2026-11-29.md](./INVENTORY-CATALOG-CROSSWALK-2026-11-29.md) now maps inventory sections A (units 1–25) and B (26–48) to candidate catalog IDs/pages. It explicitly separates dedicated, embedded and partial mappings and does not declare unverified topics missing. The first 48 units show why 352 catalog pages cannot be compared numerically with 889 inventory units: multiple inventory requirements are modules within broader pages, while some phrase-level and nominal distinctions remain only partially evidenced.
 
 Next batches are C (articles/determiners/reference, 49–88) and D (adjectives/degree, 89–109), followed by the remaining inventory in order.
+
+
+The crosswalk has since expanded through section C: units 1–88 (foundations, nouns, articles, determiners and reference) now have incremental dispositions in the same document. The counts are provisional structural mappings; the next pass must verify exact article sections and content closure.
