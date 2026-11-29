@@ -116,3 +116,57 @@ The authoritative inventory remains docs/CANONICAL-GRAMMAR-INVENTORY.md. Do not 
 - 10 remain partial pending exact section-level review.
 - The most visible potential depth gaps are loanword/proper-name gender, singularia/pluralia tantum, collective nouns, and multi-noun phrase structure. These are **not yet declared missing** because the relevant article bodies and generated/special page providers still need full inspection.
 
+
+
+## 4. Inventory section C — Articles, determiners and reference (units 49–88)
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 49 | definite articles | articles-definite | mapped — dedicated | Dedicated article topic exists; verify forms, contraction and reference uses. |
+| 50 | indefinite articles | articles-indefinite | mapped — dedicated | Dedicated article topic exists; verify countability, specificity and discourse introduction. |
+| 51 | zero article | zero-article | mapped — dedicated | Dedicated topic exists; verify environments and contrast with omission. |
+| 52 | article omission | article-omission | mapped — dedicated | Dedicated topic exists; ensure it is not treated as a synonym for zero article in every context. |
+| 53 | definiteness | specificity, scope-and-reference, articles-definite | mapped — embedded candidate | Verify definiteness as a semantic/discourse category, not only a form of article. |
+| 54 | specificity | specificity, scope-and-reference | mapped — dedicated/embedded | Dedicated specificity identity exists; check specific vs non-specific readings and interaction with article choice. |
+| 55 | generic reference | generic-reference-articles, articles-definite, articles-indefinite | mapped — dedicated/embedded | Dedicated generic-reference article exists; verify kind-level vs characterizing genericity. |
+| 56 | anaphoric reference | scope-and-reference, discourse-reference, cohesion-reference | partial | Candidate semantic/discourse homes exist; verify article-specific anaphoric uses and antecedent constraints. |
+| 57 | cataphoric reference | scope-and-reference, discourse-reference | partial | No dedicated article ID found; verify whether cataphoric article use is explicitly explained or merely implied. |
+| 58 | article with proper names | articles-proper-names | mapped — dedicated | Dedicated topic exists; check personal/place-name differences and regional article use. |
+| 59 | article with personal names | articles-proper-names, articles-regional | mapped — embedded candidate | Verify person-name use by region/register, especially PT-BR/PT-PT. |
+| 60 | article with place names | articles-geography | mapped — dedicated | Dedicated geography topic exists; verify lexicalized and regional patterns. |
+| 61 | article with countries and regions | articles-geography, articles-regional | mapped — embedded candidate | Verify country/region inventories and variation without overgeneralizing from a short list. |
+| 62 | article with professions and roles | articles-professions-roles | mapped — dedicated | Dedicated topic exists; verify predicative/identificational contexts and article omission. |
+| 63 | article with abstract nouns | articles-abstract-nouns | mapped — dedicated | Dedicated topic exists; verify countability, genericity and context-driven article choice. |
+| 64 | article with mass nouns | articles-mass-nouns | mapped — dedicated | Dedicated topic exists; verify mass/count coercion and quantifier interaction. |
+| 65 | article after prepositions | prepositions-overview, articles-definite, article-omission | partial | No dedicated identity found. Check contractions (do/da, no/na, pelo/pela), preposition + article combinations and omission environments. |
+| 66 | article in fixed expressions | articles-definite, articles-indefinite, article-omission | partial | Candidate owners exist; verify idioms, institutional names and frozen prepositional expressions. |
+| 67 | demonstratives | demonstratives | mapped — dedicated | Dedicated demonstrative topic exists; verify determinative vs pronominal use. |
+| 68 | demonstrative reference in space | demonstratives | mapped — embedded candidate | Verify distance/person-centered deixis and PT-BR/PT-PT differences. |
+| 69 | demonstrative reference in discourse | demonstratives, discourse-reference | partial | Verify anaphoric/cataphoric discourse deixis and neutral/marked register. |
+| 70 | possessives | possessives | mapped — dedicated | Dedicated possessive topic exists; verify forms, ambiguity and agreement. |
+| 71 | possessive + article | articles-possessives | mapped — dedicated | Dedicated article-plus-possessive topic exists; verify regional optionality and contrasts with determiner systems. |
+| 72 | indefinite determiners | determiners-overview, indefinites | mapped — embedded candidate | Verify determiners vs pronouns and forms such as algum, certo, qualquer, outro. |
+| 73 | negative determiners | determiners-overview, quantifiers-overview, indefinites | partial | Verify nenhum and negative scope/position; distinguish determiner from negative pronoun/adverb. |
+| 74 | universal determiners | quantifiers-overview | mapped — embedded candidate | Verify todo/todos, cada and distributive/generic readings. |
+| 75 | distributive determiners | quantifiers-overview | partial | Verify distributive vs collective readings and the grammar of cada/ambos. |
+| 76 | quantifiers | quantifiers-overview, scope-and-reference | mapped — dedicated | Dedicated quantification overview exists; check quantifier classes and scope. |
+| 77 | todo | quantifiers-overview | mapped — embedded candidate | Verify agreement, article presence/absence and universal vs distributive readings. |
+| 78 | cada | quantifiers-overview | mapped — embedded candidate | Verify singular agreement and distributive interpretation. |
+| 79 | algum | quantifiers-overview, indefinites | mapped — embedded candidate | Verify polarity-sensitive and postnominal readings where relevant. |
+| 80 | nenhum | quantifiers-overview, indefinites, negative determiners | mapped — embedded candidate | Verify determiner/pronoun status and interaction with clause negation. |
+| 81 | qualquer | quantifiers-overview, indefinites | mapped — embedded candidate | Verify free-choice vs non-specific readings and singular/plural restrictions. |
+| 82 | ambos | quantifiers-overview | partial | Verify formal/register distribution and whether both members are explicitly covered. |
+| 83 | outro | indefinites, quantifiers-overview | mapped — embedded candidate | Verify determiner/pronoun uses and agreement. |
+| 84 | mesmo | demonstratives, possessives, quantifiers-overview | partial | Highly polyfunctional; verify intensifier, identity, anaphoric and determiner uses are separated. |
+| 85 | próprio | possessives, quantifiers-overview | partial | Verify emphatic/reflexive identity uses and agreement; avoid collapsing with mesmo. |
+| 86 | determiner scope | scope-and-reference | mapped — dedicated | Dedicated scope/reference topic exists; inspect scope interactions with negation, quantification and specificity. |
+| 87 | determiner agreement | determiners-agreement | mapped — dedicated | Dedicated agreement topic exists; verify agreement across articles, demonstratives, possessives and quantifiers. |
+| 88 | determiner stacking and incompatibility | determiner-stacking | mapped — dedicated | Dedicated stacking topic exists; verify order, incompatibility and examples across PT-BR/PT-PT. |
+
+### Section C interim result
+
+- 40 units inspected against the catalog and category structure.
+- 28 have dedicated or plausible embedded owners.
+- 12 remain partial pending article-body checks.
+- Most important open distinctions: anaphoric vs cataphoric reference, article use after prepositions, fixed expressions, demonstrative discourse reference, negative/distributive determiner scope, and the distinct functions of mesmo vs próprio.
+- No final missing declaration is made from catalog titles alone.
