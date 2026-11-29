@@ -179,3 +179,19 @@ The crosswalk has since expanded through section C: units 1–88 (foundations, n
 
 
 The crosswalk has since expanded through section D: units 1–109 (foundations, nouns, articles/determiners/reference, adjectives/degree) now have incremental dispositions. The most visible remaining partial areas in this first 109-unit slice are phrase/constituent architecture, morphology terminology, anaphoric/cataphoric reference, some determiner scope distinctions, irregular comparative forms and analytic degree. These are audit questions, not final gap declarations.
+
+
+### Crosswalk progress update — sections A–E (units 1–140)
+
+The incremental crosswalk now covers:
+- A. Foundations and grammatical architecture: 1–25
+- B. Nouns and nominal morphology: 26–48
+- C. Articles, determiners and reference: 49–88
+- D. Adjectives and degree: 89–109
+- E. Pronouns and pronominal reference: 110–140
+
+Across these five sections, **92 units have a dedicated or plausible embedded candidate owner and 48 remain partial** pending exact section-level verification. These are structural audit dispositions, not 92 certified closures: candidate mappings still require evidence for explanations, forms, constraints, examples, Ukrainian contrast, variation/register and review status.
+
+The pronoun pass found a particularly important distinction: a dedicated pronoun page can establish a topic's owner without closing related subtopics. For example, the inventory separately requires lhe vs o/a, reciprocal pronouns, subject vs object omission, emphatic forms, negative pronouns, o que and free relatives, and discourse-level pronoun reference. These remain partial until the relevant page bodies are checked directly.
+
+**Next sequence:** continue with section F (clitics, 141–160), then G (numerals and quantitative expressions, 161–182), in inventory order. Do not convert partial rows to missing or closed solely from catalog titles or related links.
