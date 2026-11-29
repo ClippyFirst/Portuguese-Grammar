@@ -106,3 +106,25 @@ This corrects the dated September audit's broad description of fallback use: the
 The same QA run did not execute `scripts/content-audit.mjs`; `package.json` wires `audit:content` only to `scripts/audit-grammar-content.mjs`. The former contains a hard duplicate-ID assertion. The latter converts catalog rows to a `Map`, which collapses duplicate IDs and reports 352 catalog entries. Thus the green run is compatible with the duplicate-ID defect and does not validate catalog uniqueness.
 
 **Revised disposition:** dedicated structural page-provider coverage is stronger than the older audit implied; the 889-unit crosswalk and claim-level quality remain open, and the four duplicate catalog IDs remain a confirmed QA blind spot.
+
+
+## 9. Canonical ontology-to-content crosswalk is still required
+
+The live documentation tree contains the 889-unit `docs/CANONICAL-GRAMMAR-INVENTORY.md`, the catalog and content audits, and historical master/harmonization audits. I did not find a current dedicated matrix that assigns **each numbered inventory unit** to a canonical catalog ID and then to its owning page/section. The inventory itself says that each unit needs a disposition and that a mere mention does not close it.
+
+This is the central remaining coverage task. The current audit's 352 unique catalog IDs and 352 effective page providers cannot be compared numerically with 889 ontology units as if they were the same grain. Build a crosswalk with at least:
+
+| Field | Purpose |
+|---|---|
+| Inventory unit number and exact label | Stable source requirement |
+| Catalog ID | Current canonical learner-facing identity |
+| Owning page/module | Exact content location |
+| Coverage mode | Dedicated / embedded / fallback / catalog-only / duplicate / out-of-scope |
+| Evidence in content | Section or example that actually explains the unit |
+| Review state | Draft / reviewed / source-verified / unresolved |
+| Variety/register scope | PT-PT, PT-BR, African/national varieties, spoken/written and register |
+| Next action | Keep / deepen / merge / split / add / research |
+
+Do not force one-to-one mapping: several ontology units may share a canonical article, but every unit needs an explicit and defensible home. Conversely, one broad article must not be credited with every related unit unless it explains them.
+
+**Disposition:** confirmed documentation/mapping gap; 889-unit crosswalk not yet constructed.
