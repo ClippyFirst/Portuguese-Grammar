@@ -67,3 +67,26 @@ Do not call the repository grammar-complete until all 889 inventory units have a
 - [Content verification standard](../CONTENT-VERIFICATION.md)
 - [Master grammar audit](../MASTER-GRAMMAR-AUDIT.md)
 - [Undermind Portuguese coverage research](https://app.undermind.ai/projects/951aec74-4da2-43cd-969c-7dea9b415062?path=%2FPortuguese%20grammar%20reference%20coverage%20for%20Ukrainian%20learners)
+
+
+## 7. Detailed finding — duplicate canonical catalog IDs
+
+The 356-row `ROWS` block in `src/content/catalog.ts` contains 352 unique IDs. The following four IDs each occur twice:
+
+| ID | First row | Second row | Conflict |
+|---|---:|---:|---|
+| `null-direct-objects` | line 18, category `syntax` | line 382, category `pronouns` | category ownership differs |
+| `null-oblique-objects` | line 19, category `syntax` | line 383, category `syntax` | duplicate identity and metadata |
+| `null-possessors` | line 20, category `syntax` | line 384, category `syntax` | duplicate identity and metadata |
+| `vp-ellipsis` | line 21, category `syntax` | line 385, category `discourse` | category ownership differs |
+
+This is not just a count discrepancy:
+- `TOPIC_BY_ID = new Map(CATALOG.map(...))` silently retains only the last row for a repeated key.
+- The canonical page loader iterates `TOPIC_BY_ID.values()`, so the earlier metadata row is not an independent canonical topic.
+- The later `null-direct-objects` row changes the category from `syntax` to `pronouns`; the later `vp-ellipsis` row changes it from `syntax` to `discourse`.
+- `scripts/content-audit.mjs` contains an explicit duplicate-ID assertion, but `package.json` wires `npm run audit:content` to `scripts/audit-grammar-content.mjs`, not to `content-audit.mjs`.
+- `audit-grammar-content.mjs` stores catalog rows in a `Map`, overwriting duplicate IDs. It may report warnings for page metadata, but it does not fail specifically on duplicate catalog IDs.
+
+Therefore the successful Reference QA run on the baseline SHA does not prove this invariant. Before editing, determine the intended single category and metadata for each ID, inspect all module definitions and related-topic references, then remove the redundant rows or assign distinct canonical IDs only if the concepts are genuinely different. Wire the strict duplicate check into the actual QA command and verify that the test fails on the current duplicate state and passes after the repair.
+
+**Disposition:** confirmed structural defect; canonical ownership decision and code repair pending. No source content or catalog row was changed in this checkpoint.
