@@ -79,3 +79,40 @@ The duplicate repair does not change the number of unique coverage units; it pre
 ## 5. Source of truth and rule
 
 The authoritative inventory remains docs/CANONICAL-GRAMMAR-INVENTORY.md. Do not change its 889-unit scope to make the mapping look complete. If a topic is split, merged or moved, preserve the inventory identity and update the crosswalk with evidence. A unit is closed only under the repository's own closure rule: explicit explanation, relevant forms/meaning/constraints, Ukrainian contrast where pedagogically relevant, examples, variation/register scope, links, evidence metadata for high-risk claims and reviewed status.
+
+
+## 3. Inventory section B — Nouns and nominal morphology (units 26–48)
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 26 | noun gender | noun-gender | mapped — dedicated | Dedicated topic exists. Verify gender assignment patterns, exceptions, lexical gender and PT-BR/PT-PT variation. |
+| 27 | grammatical gender vs natural sex | common-epicene, professions-gender, noun-gender | partial | The catalog has common/epicene and professions topics; verify explicit distinction between grammatical gender, natural sex and referent gender. |
+| 28 | gender of professions and personal nouns | professions-gender, common-epicene | mapped — dedicated/embedded | Dedicated professions topic exists; verify current inclusive/feminine forms and sociolinguistic/register variation. |
+| 29 | gender of borrowed nouns | noun-gender, gender-vs-ukrainian | partial | Plausible owner is noun-gender; no separate catalog identity. Check loanword adaptation and gender assignment rules/examples. |
+| 30 | gender of proper names | noun-gender, articles-proper-names | partial | Article with proper names is not equivalent to grammatical gender of proper names. Verify personal/place-name gender and agreement. |
+| 31 | Portuguese gender vs Ukrainian gender | gender-vs-ukrainian | mapped — dedicated | Dedicated contrastive topic exists; verify high-frequency false equivalences and lexical examples. |
+| 32 | noun number | noun-number | mapped — dedicated | Dedicated page in nouns.ts; inspected intro distinguishes noun form, NP agreement and verb agreement. |
+| 33 | regular plural formation | plural-formation | mapped — dedicated | Dedicated topic exists; verify rule coverage by final segment and orthographic pattern. |
+| 34 | plural in -s | plural-formation | mapped — embedded candidate | Likely a core subsection of regular plural formation; exact section still to be checked. |
+| 35 | plural after consonants | plural-formation, irregular-plurals | mapped — embedded candidate | Noun-number article explicitly names forms such as papel → papéis and animal → animais; verify consonant-final subclasses. |
+| 36 | plural in -ão | ao-plurals | mapped — dedicated | Dedicated catalog identity exists; verify -ão plural subclasses and lexical exceptions. |
+| 37 | irregular plural formation | irregular-plurals | mapped — dedicated | Dedicated page exists; its intro distinguishes irregular patterns, invariant forms and lexicalized cases. |
+| 38 | stem alternations in plural | irregular-plurals, ao-plurals | partial | Plausible owners exist; verify whether stem alternations are explicitly separated from suffix changes and spelling. |
+| 39 | invariant nouns | noun-number, irregular-plurals | partial | Noun-number intro explicitly mentions invariant forms; verify examples and the distinction between invariant spelling and invariant pronunciation. |
+| 40 | singularia tantum | noun-number, articles-mass-nouns | partial | No dedicated catalog identity found. Check whether the noun-number article distinguishes lexical singular-only nouns from mass nouns. |
+| 41 | pluralia tantum | noun-number, irregular-plurals | partial | No dedicated catalog identity found. Verify whether plural-only nouns and pluralia tantum are explained with agreement. |
+| 42 | count/mass nouns | articles-mass-nouns, articles-abstract-nouns, noun-number | mapped — dedicated/embedded | Dedicated mass-noun article exists; verify count/mass alternations and their interaction with articles and quantifiers. |
+| 43 | collective nouns | noun-classes, noun-number | partial | No exact catalog title found in the first pass. Verify collective noun meaning and singular/plural agreement. |
+| 44 | abstract nouns | articles-abstract-nouns, noun-classes | mapped — dedicated/embedded | Dedicated article with abstract nouns exists; verify nominal semantics vs grammatical abstract-noun classification. |
+| 45 | proper vs common nouns | noun-classes, articles-proper-names | partial | Article usage with proper names exists; verify that the noun-class distinction itself is explicit. |
+| 46 | compound nouns | compound-nouns | mapped — dedicated | Dedicated page exists; inspected intro distinguishes compound structures and plural formation by component type. |
+| 47 | nominal inflection and agreement | gender-number-person, noun-number, adjective-agreement, determiner agreement | mapped — embedded candidate | Multiple dedicated topics cover gender/number and agreement; verify full NP agreement across article, determiner, noun, adjective and pronoun. |
+| 48 | noun phrases with multiple nouns | compound-nouns, articles, possessives, noun complements | partial | Compound nouns are not the same as multi-head or multi-noun phrases. Verify coordination, apposition, noun complements and stacked nominal groups. |
+
+### Section B interim result
+
+- 23 units inspected against catalog titles and the available noun module source.
+- 11 have dedicated or plausible embedded owners.
+- 12 remain partial pending exact section-level review.
+- The most visible potential depth gaps are loanword/proper-name gender, singularia/pluralia tantum, collective nouns, and multi-noun phrase structure. These are **not yet declared missing** because the relevant article bodies and generated/special page providers still need full inspection.
+
