@@ -166,7 +166,7 @@ The authoritative inventory remains docs/CANONICAL-GRAMMAR-INVENTORY.md. Do not 
 ### Section C interim result
 
 - 40 units inspected against the catalog and category structure.
-- 28 have dedicated or plausible embedded owners.
-- 12 remain partial pending article-body checks.
+- 30 have dedicated or plausible embedded owners.
+- 10 remain partial pending article-body checks.
 - Most important open distinctions: anaphoric vs cataphoric reference, article use after prepositions, fixed expressions, demonstrative discourse reference, negative/distributive determiner scope, and the distinct functions of mesmo vs próprio.
 - No final missing declaration is made from catalog titles alone.
