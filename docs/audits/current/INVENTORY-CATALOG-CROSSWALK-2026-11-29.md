@@ -112,7 +112,7 @@ The authoritative inventory remains docs/CANONICAL-GRAMMAR-INVENTORY.md. Do not 
 ### Section B interim result
 
 - 23 units inspected against catalog titles and the available noun module source.
-- 11 have dedicated or plausible embedded owners.
-- 12 remain partial pending exact section-level review.
+- 13 have dedicated or plausible embedded owners.
+- 10 remain partial pending exact section-level review.
 - The most visible potential depth gaps are loanword/proper-name gender, singularia/pluralia tantum, collective nouns, and multi-noun phrase structure. These are **not yet declared missing** because the relevant article bodies and generated/special page providers still need full inspection.
 
