@@ -161,4 +161,8 @@ Fresh GitHub source reads after the changes report:
 
 The two newly added regression assertions were evaluated against the pre-fix baseline and both failed as expected: the duplicate list was the four IDs above, and the old `audit:content` command omitted the strict checker. After the fix, the same assertions evaluate to the expected 352/352 unique state and exact command string.
 
-**CI status:** Reference QA passed on the pre-fix test-only commit `ed81a3929a40b3b95e461571891f816d6acb5543`, which is expected because that workflow did not run `npm test` and the old `audit:content` command did not invoke the strict checker. The post-fix Reference QA and Validate Static workflows were queued at the time of this update; do not treat source-level verification as a substitute for their final results. Track PR #14 for the completed runs.
+**CI status (verified 2026-11-29):** the post-fix head commit `0d42dd0e82f64ee6bcb1df4edd4b44d72cb3abf6` passed both workflows:
+- [Reference QA #46314883481](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/46314883481) — success; `npm run audit:content` completed and reported 352 catalog topics, 352/352 effective coverage, 345 dedicated pages + 7 regional pages, and 352 unique category/slug paths.
+- [Validate static site #46314883470](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/46314883470) — success; typecheck, lint, `npm test`, build, sitemap generation and static artifact verification all passed. The new duplicate-ID and QA-wiring regression tests passed. The full test output reports 204 tests passed, 0 failed.
+- Earlier static-validation failures on the first fix attempts were due to the regression test's malformed regular expression; the matcher was corrected and the final workflow above passed.
+- GitHub PR [#14](https://github.com/ClippyFirst/Portuguese-Grammar/pull/14) remains **draft** and unmerged.
