@@ -1,0 +1,69 @@
+# Reference benchmarks and coverage reassessment — 2026-11-29
+
+**Repository:** `ClippyFirst/Portuguese-Grammar`  
+**Baseline branch:** `main`  
+**Baseline commit:** `a0ddc6db8580aa93e8d14bcf1154d23d3788013b`  
+**Audit work branch:** `audit/coverage-benchmark-2026-11-29`  
+**Status:** initial evidence register and reassessment checkpoint; **not** a completion certificate.
+
+## 1. Governing reference framework
+
+Use a descriptive, multilingual benchmark rather than treating one learner syllabus as an exhaustive grammar:
+
+- **Referencial Camões PLE**: https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple-2 — six-level pedagogical reference, useful for learner-facing grammatical, linguistic and pragmatic coverage. It is an open, selected and non-exhaustive inventory, not a complete reference grammar.
+- **Gramática do Português** (Fundação Calouste Gulbenkian), Volumes I–III:
+  - https://gulbenkian.pt/publications/gramatica-do-portugues-vol-i/
+  - https://gulbenkian.pt/publications/gramatica-do-portugues-vol-ii/
+  - https://gulbenkian.pt/publications/gramatica-do-portugues-vol-iii/
+  Use its descriptive coverage and treatment of European, Brazilian, Angolan and Mozambican varieties.
+- **The Syntax of Portuguese** (Cambridge University Press) and **The Handbook of Portuguese Linguistics** for advanced syntax, null arguments, ellipsis, information structure and variation.
+- **Modern Brazilian Portuguese Grammar: A Practical Guide** for learner-facing cross-checks, not as a universal authority for all Portuguese varieties.
+- Repository's Undermind research workspace: https://app.undermind.ai/projects/951aec74-4da2-43cd-969c-7dea9b415062?path=%2FPortuguese%20grammar%20reference%20coverage%20for%20Ukrainian%20learners
+- Ukrainian-L1 pedagogy research notes: https://app.undermind.ai/projects/951aec74-4da2-43cd-969c-7dea9b415062?path=%2FGrammar%20reference%20pedagogy%20for%20Ukrainian%20L1%20learners
+
+## 2. Existing repository evidence
+
+- `docs/CANONICAL-GRAMMAR-INVENTORY.md` defines 889 canonical coverage units and explicitly says this is an ontology, not a target of 889 separate URLs.
+- The inventory requires each unit to have a defensible disposition; merely mentioning a concept in another article does not close it. Fallback does not count as reviewed coverage.
+- The live `src/content/catalog.ts` contains 356 row entries but only 352 unique IDs. Four IDs occur twice: `null-direct-objects`, `null-oblique-objects`, `null-possessors`, and `vp-ellipsis`. These duplicates need reconciliation against their metadata and content ownership; do not assume they are harmless.
+- The live tree contains 87 files under `src/content/pages/`. A module count is not a count of canonical units or verified topics.
+- `src/content/generated-pages.ts` supplies generated coverage for topics without dedicated content. Generated fallback must not be counted as linguistically reviewed content.
+- `docs/MASTER-GRAMMAR-AUDIT.md` identifies remaining scope risks including vocative, numerals, prosody/intonation, punctuation/discourse syntax, reported speech, subordinate clause subtypes and word formation. Re-check each against the 889-unit inventory and live content before treating it as still missing.
+- Current Reference QA passed on exact main SHA `a0ddc6db8580aa93e8d14bcf1154d23d3788013b` (run 42074818903). The Pages deployment workflow failed at `Configure GitHub Pages` after the static build and route verification steps succeeded; this is a Pages configuration blocker, not a grammar-content failure.
+- No open pull requests were returned in the live repository check on 2026-11-29.
+
+## 3. Required audit distinctions
+
+For every inventory unit, record:
+1. canonical catalog identity and owning article/module;
+2. disposition: `dedicated`, `embedded`, `fallback-only`, `catalog-only`, `duplicate`, `out-of-scope`, or `needs-research`;
+3. explicit evidence in the article (not a keyword mention);
+4. reviewed examples, forms, exceptions and Ukrainian translations;
+5. PT-PT / PT-BR / African variety / other scope, register and medium;
+6. source locators for high-risk claims.
+
+Do not treat a generated page, catalog entry, passing static audit or number of modules as proof of linguistic coverage.
+
+## 4. First-pass priorities
+
+1. Reconcile all 889 inventory units with the 356 catalog rows and current modules; expose hidden subtopics and avoid one-page-per-unit inflation.
+2. Resolve the four duplicate catalog IDs, preserving any legitimate variety-/register-specific distinction through explicit typed metadata or separate canonical identities.
+3. Audit the generated-vs-specialized content boundary and report the number of units that are dedicated, embedded, fallback-only, catalog-only or reviewed.
+4. Prioritize personal infinitive, clitic placement, null subjects/objects, articles and determiners, subjunctive/future subjunctive, tense/aspect, preposition government, `se`, PT-PT/PT-BR progressive constructions and address forms.
+5. Close numerals, vocative/interjections/exclamatives, prosody/intonation, punctuation, reported speech, subordinate-clause subtypes and word formation only where the live inventory-to-content crosswalk confirms a real gap.
+6. Treat Ukrainian learner-error claims as evidence-sensitive; distinguish documented errors from transfer hypotheses.
+
+## 5. Completion rule
+
+Do not call the repository grammar-complete until all 889 inventory units have a documented disposition, duplicates are reconciled, fallback-only/catalog-only units are visible, high-risk claims and examples have source review, variety/register boundaries are accurate, and technical QA is separate from linguistic verification.
+
+## 6. Audit references
+
+- [Referencial Camões PLE](https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple-2)
+- [Gramática do Português — Vol. I](https://gulbenkian.pt/publications/gramatica-do-portugues-vol-i/)
+- [Gramática do Português — Vol. II](https://gulbenkian.pt/publications/gramatica-do-portugues-vol-ii/)
+- [Gramática do Português — Vol. III](https://gulbenkian.pt/publications/gramatica-do-portugues-vol-iii/)
+- [Canonical grammar inventory](../CANONICAL-GRAMMAR-INVENTORY.md)
+- [Content verification standard](../CONTENT-VERIFICATION.md)
+- [Master grammar audit](../MASTER-GRAMMAR-AUDIT.md)
+- [Undermind Portuguese coverage research](https://app.undermind.ai/projects/951aec74-4da2-43cd-969c-7dea9b415062?path=%2FPortuguese%20grammar%20reference%20coverage%20for%20Ukrainian%20learners)
