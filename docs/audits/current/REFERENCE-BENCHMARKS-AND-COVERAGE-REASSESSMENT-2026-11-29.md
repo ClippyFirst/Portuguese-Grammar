@@ -166,3 +166,10 @@ The two newly added regression assertions were evaluated against the pre-fix bas
 - [Validate static site #46314883470](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/46314883470) — success; typecheck, lint, `npm test`, build, sitemap generation and static artifact verification all passed. The new duplicate-ID and QA-wiring regression tests passed. The full test output reports 204 tests passed, 0 failed.
 - Earlier static-validation failures on the first fix attempts were due to the regression test's malformed regular expression; the matcher was corrected and the final workflow above passed.
 - GitHub PR [#14](https://github.com/ClippyFirst/Portuguese-Grammar/pull/14) remains **draft** and unmerged.
+
+
+## 11. 889-unit inventory crosswalk started
+
+The incremental [INVENTORY-CATALOG-CROSSWALK-2026-11-29.md](./INVENTORY-CATALOG-CROSSWALK-2026-11-29.md) now maps inventory sections A (units 1–25) and B (26–48) to candidate catalog IDs/pages. It explicitly separates dedicated, embedded and partial mappings and does not declare unverified topics missing. The first 48 units show why 352 catalog pages cannot be compared numerically with 889 inventory units: multiple inventory requirements are modules within broader pages, while some phrase-level and nominal distinctions remain only partially evidenced.
+
+Next batches are C (articles/determiners/reference, 49–88) and D (adjectives/degree, 89–109), followed by the remaining inventory in order.
