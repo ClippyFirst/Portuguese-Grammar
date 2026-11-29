@@ -176,3 +176,6 @@ Next batches are C (articles/determiners/reference, 49–88) and D (adjectives/d
 
 
 The crosswalk has since expanded through section C: units 1–88 (foundations, nouns, articles, determiners and reference) now have incremental dispositions in the same document. The counts are provisional structural mappings; the next pass must verify exact article sections and content closure.
+
+
+The crosswalk has since expanded through section D: units 1–109 (foundations, nouns, articles/determiners/reference, adjectives/degree) now have incremental dispositions. The most visible remaining partial areas in this first 109-unit slice are phrase/constituent architecture, morphology terminology, anaphoric/cataphoric reference, some determiner scope distinctions, irregular comparative forms and analytic degree. These are audit questions, not final gap declarations.
