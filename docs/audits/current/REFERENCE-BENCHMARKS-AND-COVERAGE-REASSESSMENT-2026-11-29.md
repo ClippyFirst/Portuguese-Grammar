@@ -195,3 +195,10 @@ Across these five sections, **92 units have a dedicated or plausible embedded ca
 The pronoun pass found a particularly important distinction: a dedicated pronoun page can establish a topic's owner without closing related subtopics. For example, the inventory separately requires lhe vs o/a, reciprocal pronouns, subject vs object omission, emphatic forms, negative pronouns, o que and free relatives, and discourse-level pronoun reference. These remain partial until the relevant page bodies are checked directly.
 
 **Next sequence:** continue with section F (clitics, 141–160), then G (numerals and quantitative expressions, 161–182), in inventory order. Do not convert partial rows to missing or closed solely from catalog titles or related links.
+
+
+### Crosswalk progress update — section F (units 141–160)
+
+The clitic pass extends the incremental crosswalk through unit 160. Across sections A–F (units 1–160), the current structural dispositions are **109 dedicated/plausible embedded candidate owners and 51 partial units**. The new section identifies dedicated owners for the clitic inventory, placement, proclisis/enclisis/mesoclisis, imperative, infinitive, gerund, combinations and PT-BR/PT-PT comparison. Partial items remain around relative-clause triggers, full trigger taxonomy, fused-clitic details and register within each variety. These figures remain provisional mappings, not claim-level closure counts.
+
+**Next sequence:** section G, numerals and quantitative expressions (units 161–182).
