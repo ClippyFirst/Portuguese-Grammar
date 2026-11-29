@@ -203,3 +203,50 @@ The authoritative inventory remains docs/CANONICAL-GRAMMAR-INVENTORY.md. Do not 
 - 21 units mapped to dedicated or candidate embedded owners.
 - 2 units remain partial pending a precise section-level check: irregular comparatives (102) and analytic degree (106).
 - This is a structural map, not proof that all examples, PT-BR/PT-PT differences and Ukrainian contrasts satisfy the inventory closure rule.
+
+
+## 6. Inventory section E — Pronouns and pronominal reference (units 110–140)
+
+This pass inspected the handwritten pronoun page, the clitic overview, the relative-pronoun material, and the relevant catalog identities. The rows below distinguish a topic's candidate owner from evidence that the topic is fully closed. In particular, a catalog row or a related-link target is not itself proof of coverage.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 110 | personal subject pronouns | personal-pronouns, subject-pronouns | mapped — dedicated/embedded | The personal-pronoun page establishes person/number and subject/object distinction; subject-pronouns explicitly covers the paradigm and omission. Verify complete paradigm tables and region/register notes. |
+| 111 | object pronouns overview | object-pronouns, clitic-pronouns | mapped — dedicated | The object-pronouns page distinguishes direct and indirect functions and points to clitic grammar; clitic overview explains clitic vs tonic forms. |
+| 112 | direct-object pronouns | direct-object, clitic-pronouns | mapped — dedicated | Dedicated direct-object page plus detailed clitic overview. Verify all forms and allomorphy, including lo/la and no/na forms, across relevant registers. |
+| 113 | indirect-object pronouns | indirect-object, clitic-pronouns | mapped — dedicated | Dedicated indirect-object page explains verbal government and lhe; verify the range of verbs and variation in spoken PT-BR. |
+| 114 | o/a/os/as | direct-object, clitic-pronouns | mapped — embedded candidate | Clitic overview explicitly identifies o/a/os/as as direct-object forms; verify paradigm, phonological allomorphy and placement examples in the dedicated page. |
+| 115 | lhe/lhes | indirect-object, clitic-pronouns | mapped — embedded candidate | Clitic overview identifies lhe/lhes as indirect-object forms; verify number, formal/colloquial distribution and verb-government restrictions. |
+| 116 | lhe vs o/a | indirect-object, direct-object, clitic-pronouns | partial | The contrast is explained in the introductory pronoun material, but there is no distinct catalog identity for the contrast. Verify examples across standard and colloquial PT-BR, including lheísmo and non-standard object strategies, before closure. |
+| 117 | prepositional pronouns | prepositional-pronouns, prep-pronoun-contr | mapped — dedicated | Dedicated page explicitly covers mim, ti, ele/ela, nós and comigo/contigo forms; verify exceptions and infinitival complements. |
+| 118 | reflexive pronouns | reflexive-pronouns, se-reflexive | mapped — dedicated/embedded | The reflexive page distinguishes reflexive se from reciprocal, impersonal, passive and lexicalized uses; verify full person paradigm and clitic placement. |
+| 119 | reciprocal pronouns | se-reciprocal, reflexive-pronouns | partial | A separate se-reciprocal catalog identity exists, but the handwritten pronoun overview only briefly names reciprocal interpretation. Inspect the dedicated se-reciprocal body for reciprocal vs reflexive readings, plural constraints and alternatives. |
+| 120 | pronoun omission | null-subject, null-direct-objects, null-oblique-objects | partial | Subject omission and null-object topics exist, but they are structurally distinct. Verify subject vs object omission, recoverability, discourse constraints and PT-BR/PT-PT differences. |
+| 121 | emphatic pronouns | prepositional-pronouns, personal-pronouns | partial | Tonic forms after prepositions and contrastive subject pronouns are present, but a unified account of emphatic/contrastive pronoun forms is not yet established. |
+| 122 | demonstrative pronouns | demonstratives | mapped — dedicated | Dedicated demonstratives page covers este/esse/aquele and deixis/discourse reference; verify the determiner vs independent-pronoun distinction and inflected forms. |
+| 123 | possessive pronouns | possessives | mapped — embedded candidate | Possessives page covers forms and agreement, but its emphasis is possessive determiners. Verify independent/pronominal uses and article behaviour before closing this unit. |
+| 124 | indefinite pronouns | indefinites | mapped — dedicated | Dedicated page covers forms such as alguém, ninguém, tudo and nada; verify agreement, polarity and pronoun/determiner distinctions. |
+| 125 | negative pronouns | indefinites, negation-ninguem | partial | The indefinite page includes ninguém and the catalog has a dedicated negation topic, but negative pronoun paradigms and negative concord need explicit inspection. |
+| 126 | interrogative pronouns | interrogative-pronouns | mapped — dedicated | Dedicated page covers quem, o que, qual and quanto; verify preposition placement, inflection and distinction from interrogative determiners/adverbs. |
+| 127 | relative pronouns | relative-pronouns, relative-que, relative-quem, relative-o-qual, relative-cujo, relative-onde | mapped — dedicated | Overview plus separate pages for key forms; inspect each target for antecedent constraints, syntactic role, preposition stranding/retention and register. |
+| 128 | que | relative-que | mapped — dedicated | Dedicated page distinguishes relative que from other que functions; verify restrictive/non-restrictive and prepositional environments. |
+| 129 | quem | relative-quem | mapped — dedicated | Dedicated page explicitly describes human antecedents, prepositional use and free-relative use; verify distributional edge cases. |
+| 130 | qual | relative-o-qual | mapped — embedded candidate | Dedicated o qual page covers the inflected series; verify when bare qual is possible and how it differs from que. |
+| 131 | o qual / a qual | relative-o-qual | mapped — dedicated | Dedicated page exists for the inflected forms; verify agreement with antecedent and formal/register distribution. |
+| 132 | cujo | relative-cujo | mapped — dedicated | Dedicated page exists; verify agreement with possessed noun, prohibition of article after cujo and prepositional forms. |
+| 133 | onde | relative-onde | mapped — dedicated | Dedicated page exists; verify locative antecedent restrictions and alternatives with em que/no qual. |
+| 134 | o que | relative-que, advanced-relatives | partial | The relative-que and advanced-relative topics are plausible homes, but the exact free/nominal relative construction o que needs explicit section-level confirmation. |
+| 135 | free relative constructions | relative-quem, advanced-relatives, relative-que | partial | The relative-quem page explicitly includes quem quiser; verify free relatives with quem, o que, quanto and where applicable quem/o que forms without antecedent. |
+| 136 | a gente | nos-a-gente | mapped — dedicated | Dedicated page explains a gente as a third-person singular agreement construction with plural reference, especially in PT-BR. Verify register and subject/object behaviour. |
+| 137 | nós vs a gente | nos-a-gente | mapped — embedded candidate | The same page explicitly contrasts nós and a gente; verify pragmatic, regional and agreement differences rather than treating them as freely interchangeable. |
+| 138 | tu, você, vocês, vós | tu-voce, voces-vos, forms-of-address, tu-voce-regional | mapped — dedicated/embedded | Dedicated pages cover tu/você and vocês/vós, address forms and regional variation. Verify full agreement paradigms and clitic combinations by variety. |
+| 139 | pronoun reference and ambiguity | reference-overview, cohesion-reference, scope-and-reference | partial | General reference and cohesion topics exist, but pronoun antecedent ambiguity, competing antecedents and resolution strategies need direct verification. |
+| 140 | pronouns in discourse | cohesion-reference, discourse-overview, discourse-markers | partial | Discourse cohesion is a plausible owner; verify anaphora, deixis, topic continuity, reference tracking and pronoun choice in connected text. |
+
+### Section E interim result
+
+- 31 inventory units reviewed against the handwritten pronoun material and relevant catalog entries.
+- 20 have dedicated or plausible embedded owners.
+- 11 remain partial pending targeted body-level verification.
+- The most important open issues are the lhe vs o/a contrast, reciprocal vs reflexive interpretation, the distinct mechanisms of subject/object omission, emphatic tonic forms, independent possessive-pronoun uses, negative pronouns, o que/free relatives, and discourse-level antecedent resolution.
+- The audit does not treat a related link, a matching slug, or a short mention as evidence of closure.
