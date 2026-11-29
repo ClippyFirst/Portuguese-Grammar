@@ -128,3 +128,37 @@ This is the central remaining coverage task. The current audit's 352 unique cata
 Do not force one-to-one mapping: several ontology units may share a canonical article, but every unit needs an explicit and defensible home. Conversely, one broad article must not be credited with every related unit unless it explains them.
 
 **Disposition:** confirmed documentation/mapping gap; 889-unit crosswalk not yet constructed.
+
+
+## 10. Duplicate catalog ID repair — implemented on audit branch
+
+The four repeated rows were reconciled against the owning definitions in `src/content/pages/core-production-3.ts`:
+
+| Canonical ID | Correct owner category | Why |
+|---|---|---|
+| `null-direct-objects` | `pronouns` | The dedicated page explicitly declares `category: "pronouns"`; the earlier catalog row incorrectly classified it as `syntax`. |
+| `null-oblique-objects` | `syntax` | Both the dedicated page and canonical category agree on `syntax`. |
+| `null-possessors` | `syntax` | The dedicated page and canonical category agree on `syntax`. |
+| `vp-ellipsis` | `discourse` | The dedicated page explicitly declares `category: "discourse"`; the earlier catalog row incorrectly classified it as `syntax`. |
+
+The catalog now contains one row per ID. The surviving rows retain the dedicated page's category, slug, titles and summary. Non-conflicting aliases and valid related-topic references from both former rows were consolidated; the obsolete/incorrect category variants were removed. No page body or grammar explanation was changed.
+
+### Regression checks and QA wiring
+
+- Added tests in `scripts/audit-grammar-content.test.mjs` for unique catalog IDs and the actual `audit:content` command contract.
+- Updated `package.json` so `audit:content` runs `scripts/content-audit.mjs` (strict duplicate-ID check) before `scripts/audit-grammar-content.mjs` (richer page/content audit), joined with `&&`.
+- All existing build/QA scripts already call `audit:content`, so the stricter check now gates those same entry points.
+
+### Source-level verification on the audit branch
+
+Fresh GitHub source reads after the changes report:
+- catalog rows: **352**;
+- unique catalog IDs: **352**;
+- duplicate IDs: **0**;
+- categories: **37**;
+- `audit:content`: `node scripts/content-audit.mjs && node scripts/audit-grammar-content.mjs`;
+- owning page categories match all four surviving catalog categories.
+
+The two newly added regression assertions were evaluated against the pre-fix baseline and both failed as expected: the duplicate list was the four IDs above, and the old `audit:content` command omitted the strict checker. After the fix, the same assertions evaluate to the expected 352/352 unique state and exact command string.
+
+**CI status:** Reference QA passed on the pre-fix test-only commit `ed81a3929a40b3b95e461571891f816d6acb5543`, which is expected because that workflow did not run `npm test` and the old `audit:content` command did not invoke the strict checker. The post-fix Reference QA and Validate Static workflows were queued at the time of this update; do not treat source-level verification as a substitute for their final results. Track PR #14 for the completed runs.
