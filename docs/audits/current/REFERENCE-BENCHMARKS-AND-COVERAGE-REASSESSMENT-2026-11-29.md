@@ -633,3 +633,22 @@ The Portuguese crosswalk now covers sentence types, polarity and illocutionary f
 Most advanced distinctions remain unresolved. Focused pages for exclamatives, rhetorical questions, imperative softening, sentence type vs speech act/intonation/punctuation, illocutionary force and grammaticalisation are draft-status; the minimal-answer page is review-status. Catalog candidates for question tags, biased polar questions, echo questions and some marked sentence types were not matched to a reviewed page body in the inspected modules.
 
 Cumulative Portuguese structural crosswalk progress: units 1–853, with **601 dedicated/plausible embedded candidate owners and 252 partial units**. These are structural dispositions only. Next is section AJ, advanced discourse and information-structure constructions (units 854–889).
+
+
+## 41. Inventory crosswalk update — section AJ (units 854–863)
+
+Section AJ adds phrase-internal and discourse structures. One unit (ellipsis types) has a plausible embedded published owner; nine remain partial. Existing adjective/adverb position, noun formation, information-structure and direct-speech pages do not constitute full phrase-structure, apposition, adjective-complement or free-indirect-discourse coverage.
+
+Cumulative Portuguese structural progress: units 1–863, with **602 dedicated/plausible embedded candidate owners and 261 partial units**. These are structural dispositions only.
+
+## 42. Inventory crosswalk update — section AK (units 864–875)
+
+Section AK adds prepositional locutions and marked syntactic/rhetorical patterns. The published compound-prepositions page is a dedicated owner for unit 864, with stable frames, complement patterns and examples. Unit 865 remains partial because the page does not provide a systematic account of lexicalisation/compositionality and syntactic status. The remaining rhetorical figures (pleonasm, hyperbaton/anastrophe, prolepsis, anacoluthon, syllepsis, asyndeton, polysyndeton and syntactic anaphora) are not closed by adjacent word-order, agreement or cohesion material.
+
+Cumulative Portuguese structural progress: units 1–875, with **603 dedicated/plausible embedded candidate owners and 272 partial units**. These are structural dispositions only.
+
+## 43. Inventory crosswalk update — section AL (units 876–889)
+
+Section AL completes the 889-unit structural pass. Only the published discourse-markers page is counted as a dedicated/plausible embedded owner in this batch. Null direct/oblique objects, null possessors, VP ellipsis, bare nominals and PT-BR topic-subject constructions remain partial or lack a confirmed page body. Emphatic affirmation, biased polar questions, definite/indefinite/expletive null subjects and secondary stress have substantive but draft-status candidate pages. Minimal answers have two candidate bodies with different editorial statuses (one review, one draft); reconcile before closure.
+
+Final cumulative structural crosswalk: **889/889 units inspected; 604 dedicated/plausible embedded candidate owners; 285 partial units**. This is a completed structural mapping pass, not full claim-level linguistic verification, editorial approval or publication readiness.
