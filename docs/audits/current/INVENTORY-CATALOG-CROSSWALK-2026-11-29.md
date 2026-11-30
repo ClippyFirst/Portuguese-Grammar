@@ -605,3 +605,47 @@ The canonical catalog contains rows for `infinitival-reduced-clauses`, `gerundia
 **Cumulative structural crosswalk progress:** sections A–M now cover units 1–340. Running totals: **234 dedicated/plausible embedded candidate owners and 106 partial units**. These totals sum to 340 inspected units and remain structural dispositions, not a quality score or claim-level closure.
 
 **Next sequence:** section N, verbal periphrases and aspectual constructions (units 341–360). Keep phase, aspect, tense and modality separate; distinguish a grammatical periphrasis from lexicalized verb + infinitive sequences.
+
+
+## Inventory section N — Verbal periphrases and aspectual constructions (units 341–360)
+
+This pass separates phase (beginning, continuation, cessation, repetition), aspectual perspective, tense and modality. The strongest coverage is the aspect overview, core periphrastic patterns, progressive constructions, recent past, repetition, future orientation and modal verbs. The principal gap is a clear account of terminative/cessative constructions, especially `deixar de`.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 341 | aspectual periphrases overview | aspect-overview; complex-predicates; other-periphrases | mapped — dedicated/embedded | Dedicated aspect overview distinguishes tense from aspect and names beginning, continuation and immediate completion; complex-predicates explains multi-verb complexes. Verify that the overview gives a usable map of the full periphrasis system. |
+| 342 | inchoative constructions | comecar-a | mapped — dedicated | The page explains começar a + infinitivo as a phase periphrasis marking the beginning of a situation. |
+| 343 | continuative constructions | aspect-overview; other-periphrases | mapped — embedded candidate | Aspect overview names continuar a; other-periphrases explains andar a and ficar a as ongoing/repeated or continued states. A focused explanation of continuar a and its contrasts remains a depth check. |
+| 344 | terminative constructions | acabar-de; comecar-a | partial | acabar de is specifically recent past (“just did”), not a general cessation construction. The catalog title mentions deixar de, but the current comecar-a page body does not explain its terminative meaning. |
+| 345 | repetitive constructions | voltar-a; other-periphrases | mapped — dedicated/embedded | Dedicated voltar a + infinitivo page explains repetition/renewal; other-periphrases adds iterative or durative readings for andar a. |
+| 346 | recent-past `acabar de` | acabar-de | mapped — dedicated | Dedicated page describes an event immediately preceding the reference point and warns against equating it with any completed past tense. |
+| 347 | `voltar a` | voltar-a | mapped — dedicated | Dedicated page covers repeated action, renewed event/state, formation and examples. |
+| 348 | `começar a` | comecar-a | mapped — dedicated | Dedicated page explicitly identifies the inchoative phase meaning and gives a basic example. |
+| 349 | `continuar a` | aspect-overview; other-periphrases | mapped — embedded candidate | The aspect overview names continuar a in its phase formula, but the dedicated comecar-a page currently explains only começar a. Confirm whether a fuller continuation treatment exists elsewhere before closure. |
+| 350 | `deixar de` | comecar-a (catalog title only) | partial | The catalog title groups começar a / continuar a / deixar de, but the selected page body does not explain deixar de. Do not count a title or alias as substantive treatment. |
+| 351 | `ir + infinitivo` | ir-infinitive | mapped — dedicated | Dedicated page covers prospective/planned future and distinguishes it from literal movement. |
+| 352 | `estar + gerund/infinitive` | estar-gerundio; estar-a-infinitive; progressive-br-pt | mapped — dedicated | Dedicated pages cover the two progressive structures and their distribution by variety. |
+| 353 | `andar a` | other-periphrases | mapped — embedded | The other-periphrases page explains andar a + infinitivo as durative or iterative and gives a PT example. |
+| 354 | `ficar a` | other-periphrases | mapped — embedded | The other-periphrases page explains ficar a + infinitivo as a continued state/action after another event. |
+| 355 | `vir a` | other-periphrases | mapped — embedded | The other-periphrases page explains vir a + infinitivo as development toward a result and gives an example. |
+| 356 | `estar para` | other-periphrases | mapped — embedded | The other-periphrases page explains estar para + infinitivo as proximity/readiness for an event, context permitting. |
+| 357 | `ter de / ter que` | ter-de; modality-overview | mapped — dedicated | Catalog metadata explicitly includes ter de and ter que and marks the latter as especially common in PT-BR; the dedicated ter-de page explains necessity/obligation. Verify the actual page body gives both forms and regional/register boundaries. |
+| 358 | `haver de` | haver-de; modality-overview | mapped — dedicated | Dedicated page covers intention, promise, expected future, obligation and inevitability, with the modal/time distinction. |
+| 359 | `poder / dever / querer` | poder-dever-querer; modality-overview | mapped — dedicated | Dedicated modal-verb and modality pages cover ability/possibility, permission, obligation/inference and desire, including querer + infinitive vs querer que + conjuntivo. |
+| 360 | phase vs tense vs aspect | aspect-overview; tense-aspect; complex-predicates | mapped — dedicated/embedded | Aspect overview contrasts temporal location with event perspective; tense-aspect distinguishes time and aspect; complex-predicates distinguishes lexical, modal and phase components. Check consistency across examples. |
+
+### Section N interim result
+
+- 20 numbered units inspected (341–360).
+- **18** have dedicated or plausible embedded candidate owners; **2** remain partial.
+- Strongest coverage: aspect overview, inchoative and repetitive constructions, recent-past `acabar de`, `ir + infinitivo`, progressive structures, `andar a`, `ficar a`, `vir a`, `estar para`, obligation/intentional periphrases and modal verbs.
+- Main partial areas: terminative/cessative constructions, especially `deixar de`, and the gap between catalog title and substantive page content for that item.
+- Units 343/349 are counted as embedded candidates because the aspect overview names continuation and the other-periphrases page gives related durative/continuative models; neither is certified closed.
+
+### Catalog/page-title discrepancy — `comecar-a`
+
+The catalog row for `comecar-a` is titled “começar a / continuar a / deixar de” and describes beginning, continuation and cessation. The selected page body in `periphrases.ts`, however, explains only `começar a + infinitivo` and gives a single inchoative example. The broader catalog label therefore overstates the current article body. This audit records the discrepancy only; no catalog or page content was changed. The next content pass should either expand the article with accurate sections on `continuar a` and `deixar de`, or narrow the title/summary and give the other constructions their own owners if the taxonomy supports that split.
+
+**Cumulative structural crosswalk progress:** sections A–N now cover units 1–360. Running totals: **252 dedicated/plausible embedded candidate owners and 108 partial units**. These totals sum to 360 inspected units and remain structural dispositions, not a quality score or claim-level closure.
+
+**Next sequence:** section O, `se` and related constructions (units 361–373). Keep reflexive, reciprocal, pronominal, passive, impersonal, middle and anticausative uses distinct; do not assume every `se` is a reflexive pronoun.
