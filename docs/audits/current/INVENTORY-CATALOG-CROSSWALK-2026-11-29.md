@@ -2327,3 +2327,42 @@ This batch checks the canonical conjunction and subordinate-clause modules again
 - Ciberdúvidas, [Conjunções e advérbios conectivos](https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/conjuncoes-correlativas-conjuncoes-subordinativas-e-adverbios-conectivos/38273) — diagnostics separating conjunctions from mobile connective adverbs and correlatives.
 - Ciberdúvidas, [Coordenadas conclusivas e subordinadas consecutivas](https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/coordenadas-explicativas-e-subordinadas-consecutivas/35035) — distinction between conclusive coordination/connectors and degree-based consecutive subordination.
 - Ciberdúvidas, [Coordenação correlativa: nem... nem...](https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/coordenacao-correlativa-nem-nem/38821) — negative additive interpretation of correlative nem... nem.
+
+
+## 13. Inventory section AH — Interjections and exclamative expressions (units 814–830)
+
+This batch inspected the interjection, exclamative, speech-act, discourse-marker and punctuation owners. It records editorial status separately from the existence of catalog rows: both the interjections article and the general exclamatives article are explicitly draft-status, as are the focused exclamative word-order and sentence-type/intonation pages. Consequently, no unit in this batch is treated as reviewed/published closure.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 814 | interjection system overview | interjections; speech-acts; pragmatics-overview | partial — draft candidate | The draft interjections page defines the category and its pragmatic autonomy, but does not yet provide a full system taxonomy or reviewed examples. |
+| 815 | primary interjections | interjections | partial — draft candidate | The draft lists ah, oh, ai, ufa, olá, ei and psiu. It does not yet give a systematic primary-interjection inventory or phonological/pragmatic contrasts. |
+| 816 | secondary interjections | interjections; speech-acts | partial | No explicit distinction between primary interjections and lexical items used interjectionally was found. |
+| 817 | interjectional locutions | interjections; discourse-markers | partial | No systematic treatment of multiword interjectional locutions or their fixedness was found. |
+| 818 | vocal reactions and written interjections | interjections | partial — draft candidate | The draft gives written examples (Ai!, Ufa!, Oh, não!), but does not systematically distinguish vocal reaction, conventional written form, prosody and punctuation. |
+| 819 | greetings and farewell formulas as interjectional expressions | interjections; speech-acts | partial — draft candidate | Olá is exemplified as a greeting; farewell formulas and their status as interjectional expressions are not covered. |
+| 820 | calls and attention-getters | interjections | partial — draft candidate | Ei and psiu are identified as attention-getters. Addressee relations, vocative combinations and register limits remain unreviewed. |
+| 821 | surprise and admiration | interjections; exclamatives | partial — draft candidates | The draft interjections page gives Oh, não!; the draft exclamatives page includes Que surpresa!. These are candidate examples, not reviewed coverage. |
+| 822 | pain, fear and relief | interjections | partial — draft candidate | Ai and ufa illustrate pain/relief, but fear and the pragmatic distinctions among reactions are absent. |
+| 823 | agreement, disagreement and hesitation | speech-acts; discourse-markers; modal-particles | partial | General speech-act and particle pages exist, but no dedicated inventory of interjectional forms or response sequences for these functions was found. |
+| 824 | discourse-management interjections | interjections; discourse-markers; modal-particles | partial | Discourse markers and pragmatic particles have separate owners, but their boundary with interjections and turn-management uses is not systematically explained. |
+| 825 | interjection + vocative | interjections; forms-of-address | partial | No explicit construction-level treatment of interjection plus vocative, punctuation and position was found. |
+| 826 | interjections vs pragmatic particles | interjections; modal-particles | partial — draft candidate | The draft definition says interjections are relatively autonomous and do not take ordinary syntactic roles, but no side-by-side diagnostic with particles is provided. |
+| 827 | interjections vs ordinary lexical items | interjections; parts-of-speech | partial — draft candidate | The draft notes that not every emotional word is an interjection, but it does not give diagnostics or conversion examples for lexical items used interjectionally. |
+| 828 | punctuation with interjections | punctuation; interjections | partial | General punctuation exists, but a dedicated account of commas, exclamation marks, sentence fragments and vocative boundaries with interjections was not found. |
+| 829 | register and regional variation of interjections | interjections; register-and-directness; regional pages | partial — draft candidate | The draft warns that forms vary by region and social context, but offers no sourced PT-BR/PT-PT/PALOP comparison or register-labelled inventory. |
+| 830 | Ukrainian-Portuguese false equivalents of interjections | interjections; false-friends | partial — draft candidate | The draft gives a broad Ukrainian contrast and warns against one-word translation, but no specific false-equivalent pairs or learner-evidence ledger is present. |
+
+### Section AH interim result
+
+- 17 inventory units inspected (814–830).
+- **0** units can currently be treated as reviewed/published structural closure; **17** remain partial.
+- The main candidate interjections page and the exclamatives page are both status: draft. Focused exclamative word-order and sentence-type/intonation pages are also draft-status. Catalog presence must not be mistaken for editorial closure.
+- The most important missing distinctions are primary vs secondary interjections; interjections vs pragmatic particles; interjections vs ordinary lexical items used interjectionally; and interjectional locutions vs discourse markers.
+- Functional coverage is thin: pain/relief, greeting and attention-getting have isolated examples, while fear, agreement/disagreement, hesitation, discourse management, vocative combinations, farewell formulas and false equivalents need explicit treatment.
+- **Cumulative structural crosswalk progress:** sections A–AH now cover units 1–830. Running totals remain **597 dedicated/plausible embedded candidate owners and 233 partial units**. These are structural dispositions, not claim-level closure.
+- **Next sequence:** section AI, sentence types, polarity and illocutionary force (units 831–853). Keep grammatical sentence type, speech act, intonation, punctuation and pragmatic force distinct.
+
+### Sources and evidence boundary
+
+This section is based on direct inspection of the interjections and exclamatives source modules and the existing speech-act, discourse-marker, pragmatic-particle and punctuation owners. The two main candidate articles are draft-status, so this is a structural/editorial gap assessment, not a claim that the examples have passed a full linguistic source review.
