@@ -2489,3 +2489,18 @@ This final batch checks the explicit closure identities added to the canonical i
 - Draft candidates for emphatic affirmation, biased polar questions, null-subject subtypes and secondary stress must remain unresolved. The minimal-answer duplicate is a content/status reconciliation item, not two independent closures.
 - Null direct/oblique objects, null possessors, VP ellipsis, bare nominals and Brazilian topic-subject constructions each have substantive dedicated draft bodies in `core-production-3.ts`; none is reviewed/published closure.
 - Cumulative structural crosswalk progress: units **1–889 of 889**, with **604 dedicated/plausible embedded candidate owners and 285 partial units**. This completes the structural pass over the bounded inventory; it does not mean all 889 units have been linguistically reviewed or closed.
+
+---
+
+## Follow-up disposition — 2026-11-30
+
+The catalog/page mismatch for `comecar-a` identified in the 889-unit crosswalk has been isolated and corrected in a separate dependent draft PR:
+
+- [PR #15 — Align começar a catalog metadata with its actual page scope](https://github.com/ClippyFirst/Portuguese-Grammar/pull/15)
+- The page body in `src/content/pages/periphrases.ts` teaches only `começar a + infinitivo`.
+- The catalog had advertised `começar a / continuar a / deixar de`, overstating the material actually present.
+- PR #15 narrows the catalog labels, summary and aliases to the construction the page teaches.
+- It changes one catalog row only; no grammar-page body, canonical ID, slug or route is changed.
+- PR #15 is stacked on PR #14 and remains draft/unmerged; runtime QA is pending on the follow-up PR.
+
+This closes the catalog/body *label mismatch* in the proposed branch, not the broader aspectual-periphrasis coverage question. The missing treatment of `continuar a` and `deixar de` remains an explicit content gap to assess separately.
