@@ -2211,3 +2211,61 @@ The regional module has a coherent pluricentric framework, focused PT-BR/PT-PT c
 **Cumulative structural crosswalk progress:** sections A–AE now cover units 1–743. Running totals: **545 dedicated/plausible embedded candidate owners and 198 partial units**. Totals sum to 743 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section AF, contrastive Ukrainian learner needs and transfer (units 744 onward). Check contrastive explanations, predictable transfer errors, learner diagnostics and evidence quality without duplicating the grammar topic itself.
+
+## Inventory section AF — Adverbs and adverbial locutions (units 744–781)
+
+The adverb cluster has a published overview, degree and position pages, and focused pages for já/ainda and sim/não. Additional deep-dive pages cover scope, sentence/epistemic/evaluative/connective adverbs and -mente; some are status=review. Time adverbs, manner adverbs and adverbial locutions have status=draft. The broad map is substantial, but noun-phrase modification and register variation remain under-specified.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 744 | adverb system overview | adverbs-overview | mapped — dedicated | Overview defines adverbs by what they modify (verb, adjective, another adverb or wider utterance) and introduces time, place, manner, degree and evaluation. |
+| 745 | adverbs vs adjectives | adverbs-overview; adjective-position | mapped — embedded | Overview distinguishes an adverb modifying an adjective (muito interessante) from an adverb modifying a verb (trabalhar muito); adjective pages supply the contrasting adjectival function. |
+| 746 | adverb formation | mente-formation; adverbs-mente; word-formation-affixes | mapped — dedicated | The -mente pages explain formation from the feminine adjective base and lexical restrictions; the affix page supplies the wider derivational context. |
+| 747 | adverbial locutions | adverbial-locutions | mapped — draft candidate | A dedicated page exists with status=draft; it defines multiword adverbial units (de manhã, à tarde, com cuidado, em silêncio) and distinguishes them from any arbitrary PP. |
+| 748 | manner adverbs | manner-adverbs; adverbs-overview | mapped — draft candidate | A dedicated manner-adverbs page exists with status=draft; the overview supplies the main manner category and examples such as bem. |
+| 749 | place adverbs | adverbs-overview; wh-questions; relative-onde; adverbial-locutions | mapped — embedded | The overview includes place adverbs; interrogative/relative pages cover onde and related locative forms; the draft locution page adds multiword place expressions. |
+| 750 | direction adverbs | wh-questions; relative-onde; adverbial-locutions | mapped — embedded | Where-to/from/through patterns are represented by aonde/de onde/por onde and spatial locutions; verify the distinction between static location and direction in a dedicated paradigm. |
+| 751 | time adverbs | time-adverbs; ja-ainda; adverbs-overview | mapped — draft candidate | A dedicated time-adverbs page exists with status=draft; já/ainda and the overview provide published examples of temporal reference and expectation. |
+| 752 | frequency adverbs | time-adverbs; adverbs-overview | mapped — draft candidate | The draft time-adverbs page classifies frequency and recurrence; published examples include sempre, nunca and já/ainda in adjacent pages. |
+| 753 | duration adverbs | time-adverbs; adverbs-overview | mapped — draft candidate | The draft time-adverbs page treats duration and temporal span; a full contrast with frequency and aspect remains a depth check. |
+| 754 | degree adverbs | adverbs-degree | mapped — dedicated | Dedicated page covers muito, pouco, bastante, tão and their modification of verbs, adjectives and adverbs. |
+| 755 | quantity adverbs | adverbs-degree; quantifiers-overview | mapped — embedded | The degree page contrasts adverbial muito with quantificational muito before nouns; quantifier overview supplies the NP-side analysis. |
+| 756 | focus adverbs | adverb-scope; adverb-position; emphasis-focus | mapped — embedded | Só, também, quase and related elements are treated as scope/focus-sensitive; information-structure pages explain contrastive focus. |
+| 757 | restriction/exclusion adverbs | adverb-scope; adverb-position; negation | mapped — embedded | Só and related restrictive elements are included in scope examples; negative/exclusive readings are cross-linked to negation. |
+| 758 | sentence adverbs | sentence-adverbs | mapped — review candidate | Dedicated high-depth page (status=review) distinguishes proposition-level evaluation, speaker stance and discourse transition from event manner. |
+| 759 | epistemic adverbs | epistemic-adverbs; sentence-adverbs; modality-overview | mapped — review candidate | Dedicated review-status page covers probably/possibly-type stance adverbs and distinguishes them from lexical manner adverbs. |
+| 760 | evaluative adverbs | sentence-adverbs; epistemic-adverbs | mapped — review candidate | Review-status sentence-adverb page explicitly covers evaluative items such as infelizmente and their scope over the proposition. |
+| 761 | connective adverbs | connective-adverbs; discourse-markers | mapped — review candidate | Review-status page distinguishes portanto/contudo/além disso as connective adverbs from coordinating conjunctions and discourse markers. |
+| 762 | interrogative adverbs | wh-questions; interrogative-pronouns | mapped — embedded | Wh-question pages cover como, quando, onde and related interrogative forms; verify their adverb vs pronoun/determiner classification. |
+| 763 | relative adverbs | relative-onde; relative-que; locative-clauses | mapped — embedded | Relative pages cover onde and related locative constructions; locative-clause draft owner extends the clause-level use. |
+| 764 | negative adverbs | nunca-jamais; negation-ninguem; double-negation | mapped — dedicated/embedded | Dedicated pages cover nunca, jamais, nem and negative indefinites, with preverbal/postverbal negative concord. |
+| 765 | adverb position | adverb-position | mapped — dedicated | Dedicated page gives a diagnostic procedure based on semantic type, scope, syntax and information focus, with time/place fronting examples. |
+| 766 | adverb scope | adverb-scope | mapped — review candidate | Dedicated review-status page distinguishes local vs clause-wide scope and gives ambiguity examples for só, também, quase and provavelmente. |
+| 767 | adverb + adjective | adverbs-degree; adverbs-overview | mapped — embedded | Dedicated degree page explicitly gives muito interessante and explains adjective modification. |
+| 768 | adverb + adverb | adverbs-overview; adverb-position | mapped — embedded | Overview explicitly states that an adverb can modify another adverb; a fuller inventory of degree + manner combinations remains a depth check. |
+| 769 | adverb + verb | adverbs-degree; adverb-position; adverbs-overview | mapped — dedicated/embedded | Pages give trabalhar muito, falar bem and adverb placement with the verb phrase. |
+| 770 | adverbial modification of the clause | sentence-adverbs; connective-adverbs | mapped — review candidate | Review-status sentence-adverb page explicitly treats proposition-wide evaluation and epistemic stance; connective-adverb page covers inter-clausal relations. |
+| 771 | adverbial modification of the noun phrase | adverbs-degree; quantifiers-overview | partial | Muito before a noun is treated as a quantifier/determiner rather than ordinary adverbial modification; no systematic account of adverb-like NP modifiers (quase, até, mesmo and their syntactic status) was established. |
+| 772 | degree modification | adverbs-degree; comparatives | mapped — dedicated/embedded | Degree page covers intensification and quantity; comparison pages supply comparative degree constructions. |
+| 773 | comparative adverbial constructions | comparatives; adverbs-degree | mapped — embedded | Comparative pages and degree-adverb page cover tão… como, mais/menos and manner/degree comparisons; a dedicated adverbial comparison paradigm remains a depth check. |
+| 774 | adverb agreement and invariability | adverbs-overview; mente-formation | mapped — embedded | Overview treats adverbs as invariable modifiers; -mente pages contrast the invariant adverb with the agreeing adjective base used in formation. |
+| 775 | adverbs ending in -mente | mente-formation; adverbs-mente | mapped — dedicated | Dedicated published and review-status pages cover the feminine base + -mente formation, spelling and lexical restrictions. |
+| 776 | semantic interpretation of -mente adverbs | adverbs-mente; sentence-adverbs | mapped — review candidate | Review-status page distinguishes manner and sentence-adverb interpretations and explains scope/context; further corpus-based contrasts remain a depth check. |
+| 777 | Portuguese vs Ukrainian adverb placement | adverb-position; adverb-scope | mapped — dedicated/embedded | Adverb-position page explicitly warns against transferring Ukrainian word order and gives a stepwise placement/scope procedure. |
+| 778 | adverbial ambiguity | adverb-scope; adverb-position | mapped — review candidate | Review-status scope page gives structural ambiguity examples where placement changes interpretation; adverb-position supplies diagnostics. |
+| 779 | fixed adverbial expressions | adverbial-locutions | mapped — draft candidate | Draft-status page treats lexicalised multiword adverbial units and warns that not every PP is an adverbial locution. |
+| 780 | discourse-pragmatic adverbs | sentence-adverbs; connective-adverbs; discourse-markers | mapped — review candidate | Review pages classify stance/evaluation and connective functions; published discourse markers supply the interactional layer. |
+| 781 | adverbial register variation | register-and-directness; adverbial-locutions | partial | Register page is general and the locution page is draft; no systematic register/variety comparison for adverbs and adverbial locutions was established. |
+
+### Section AF interim result
+
+- 38 inventory units inspected (744–781).
+- **36** have dedicated or plausible embedded candidate owners; **2** remain partial.
+- Candidate owners include **3 draft-status pages** (time adverbs, manner adverbs, adverbial locutions) and **5 review-status deep-dive pages** (scope, sentence, epistemic, connective and -mente adverbs). These are structural candidates, not publication-ready closure.
+- Strongest coverage: adverb overview, adjective/adverb distinction, -mente formation, time/manner/place/degree classes, focus/scope, sentence/epistemic/evaluative/connective functions, interrogative/relative/negative adverbs, position, modification and Ukrainian contrast.
+- Partial areas: adverbial modification of noun phrases and adverbial register variation.
+- Do not confuse NP quantifiers with adverbs modifying an NP; syntactic category and scope must be established separately.
+
+**Cumulative structural crosswalk progress:** sections A–AF now cover units 1–781. Running totals: **581 dedicated/plausible embedded candidate owners and 200 partial units**. Totals sum to 781 inspected units and remain structural dispositions, not claim-level closure. Eight candidate owners in this section are review/draft dependent.
+
+**Next sequence:** section AG, conjunctions and connective expressions (units 782–813). Distinguish conjunctions from connective adverbs, discourse markers and multiword conjunctional locutions.
