@@ -224,3 +224,12 @@ Two source-inventory anomalies were recorded without modifying the canonical inv
 - Unit 199 lists `trás` as a preposition, although the inspected content does not establish it as an independent preposition rather than an adverb or part of `por trás de`.
 
 The next inventory batch is section I, contractions and crase (unit 216 onward). The source inventory remains authoritative; do not silently renumber or rewrite it to improve mapping statistics.
+
+
+## 14. Inventory crosswalk update — section I (units 216–233)
+
+The Portuguese crosswalk now extends through contractions and crase, units 216–233. All 18 units have a dedicated or plausible embedded candidate owner in the current page modules. The contraction module covers the four obligatory preposition + definite-article paradigms, preposition + demonstrative forms and preposition + pronoun forms. The crase module separately covers the overview, obligatory environments, optional/prohibited cases and the masculine-substitution diagnostic.
+
+The article bodies show substantial Ukrainian contrast and explicit PT-PT/PT-BR treatment. Important details include the distinction between article contractions and pronoun contractions, the article-conditioned use of personal/place names, and variety-/analysis-sensitive variation after até. This is strong structural alignment, but each rule and regional claim still requires claim-level source verification.
+
+Cumulative Portuguese crosswalk progress: units 1–233, with **147 dedicated/plausible embedded candidate owners and 86 partial units**. These are structural dispositions, not verified closures. The next batch is section J, verbs and verbal morphology (units 234–265).
