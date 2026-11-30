@@ -406,3 +406,12 @@ The Portuguese crosswalk now covers semantics and interpretation, units 616–64
 Partial areas are lexical aspect classes, event structure, states/activities/accomplishments/achievements, general termination, cataphora and semantic/structural/lexical ambiguity. Catalog-only rows such as specificity, discourse-reference and semantic-ambiguity are not counted as substantive owners unless a module-backed page supplies the explanation.
 
 Cumulative structural crosswalk progress: units 1–648, with **479 candidate owners and 169 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section AB, pragmatics.
+
+
+## 34. Inventory crosswalk update — section AB (units 649–674)
+
+The Portuguese crosswalk now covers pragmatics, units 649–674. This batch has **22 dedicated/plausible module-backed owners and 4 partial units**. Strong coverage includes requests, commands, advice, invitations, permission/prohibition, politeness, directness, social distance, forms of address, pragmatic particles, contextual negation and diminutives.
+
+Partial areas are offers, agreement/disagreement, refusal and a formal account of conversational implicature. The confirmation and particle pages provide useful but selective examples, not an exhaustive inventory.
+
+Cumulative structural crosswalk progress: units 1–674, with **501 candidate owners and 173 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section AC, discourse and text.
