@@ -649,3 +649,37 @@ The catalog row for `comecar-a` is titled “começar a / continuar a / deixar d
 **Cumulative structural crosswalk progress:** sections A–N now cover units 1–360. Running totals: **252 dedicated/plausible embedded candidate owners and 108 partial units**. These totals sum to 360 inspected units and remain structural dispositions, not a quality score or claim-level closure.
 
 **Next sequence:** section O, `se` and related constructions (units 361–373). Keep reflexive, reciprocal, pronominal, passive, impersonal, middle and anticausative uses distinct; do not assume every `se` is a reflexive pronoun.
+
+
+## Inventory section O — `se` and related constructions (units 361–373)
+
+This pass distinguishes reflexive, reciprocal, pronominal, passive, impersonal, middle and anticausative uses of `se`. The repository has a coherent `se.ts` cluster with dedicated pages for the main functions, plus a focused passive-vs-impersonal comparison. The overview explicitly warns against treating every instance of `se` as a reflexive pronoun and provides structural diagnostics.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 361 | `se` overview | se-overview | mapped — dedicated | Dedicated overview separates pronominal/morphological `se` from conditional conjunction `se`, lists the principal functions and gives a diagnostic based on argument structure, agreement and paraphrase. |
+| 362 | reflexive `se` | se-reflexive | mapped — dedicated | Dedicated page covers agent=patient, clitic paradigm, PT-PT/PT-BR placement, intensification with `a si mesmo`, and contrasts with other functions. |
+| 363 | reciprocal `se` | se-reciprocal | mapped — dedicated | Dedicated page explains symmetric participant relations, plural subjects, `um ao outro`, ambiguity with reflexive readings and PT-BR `a gente se`. |
+| 364 | pronominal `se` | se-pronominal; pronominal-verbs | mapped — dedicated | Dedicated page treats lexical valency, verbs such as queixar-se/lembrar-se, preposition government, PT-BR variation and the boundary with reflexive meaning. |
+| 365 | passive `se` | se-passive | mapped — dedicated | Dedicated page identifies patient-subject, transitivity requirement, agreement, paraphrase with ser + participle, agent expression and genre/register. |
+| 366 | impersonal `se` | se-impersonal | mapped — dedicated | Dedicated page covers an unspecified agent, third-person singular, intransitive and prepositional-complement frames, instructions and the contrast with passive. |
+| 367 | middle `se` | se-middle | mapped — dedicated | Dedicated page describes spontaneous/state-change events without an agent, distinguishes reflexive/passive readings and compares event with result state. |
+| 368 | anticausative `se` | se-middle | mapped — embedded | The middle page explicitly labels the construction medial/anticausative, gives causative pairs (abrir a porta vs a porta abre-se) and explains the absence of an agent. |
+| 369 | `se` in lexicalised constructions | se-pronominal; pronominal-verbs | mapped — embedded | The pronominal page includes lexicalised and aspectual/discourse uses such as ir-se embora and pôr-se a + infinitive, alongside lexically selected se-verbs. Keep lexical valency distinct from productive middle/reflexive syntax. |
+| 370 | passive vs impersonal `se` | passive-vs-impersonal; se-passive; se-impersonal | mapped — dedicated | A focused comparison page gives the core subject/agreement distinction and links to both dedicated constructions. |
+| 371 | agreement with `se` | se-agreement | mapped — dedicated | Dedicated page explains the prescriptive passive agreement rule, impersonal singular, and attested singular variation with plural postverbal NPs, especially in PT-BR. |
+| 372 | diagnostics for `se` | se-overview; se-agreement | mapped — embedded | The overview explicitly prioritises argument structure, agreement and paraphrase; the agreement page provides a stepwise passive/impersonal diagnostic. |
+| 373 | Ukrainian false equivalents of `se` | se-overview; se-reflexive; se-pronominal; se-middle | mapped — embedded | Multiple pages explicitly contrast Portuguese functions with Ukrainian `-ся`, reflexive verbs and lexicalised pronominal verbs. The overview warns that the Ukrainian reflexive form is not a universal translation key. |
+
+### Section O interim result
+
+- 13 numbered units inspected (361–373).
+- **13** have dedicated or plausible embedded candidate owners; **0** remain structurally unmapped in this pass.
+- Strongest coverage: the seven major `se` functions, the passive/impersonal contrast, agreement diagnostics, lexicalised pronominal verbs and Ukrainian contrast.
+- Unit 368 is embedded in the middle-`se` article rather than split into a separate page; this is appropriate if the middle/anticausative distinction remains explicit in examples and diagnostics.
+- Unit 369 is embedded in the pronominal-`se` page. Verify lexicalised/aspectual cases separately from lexically selected pronominal verbs during claim-level review.
+- **No unit is certified closed by this structural pass.**
+
+**Cumulative structural crosswalk progress:** sections A–O now cover units 1–373. Running totals: **265 dedicated/plausible embedded candidate owners and 108 partial units**. These totals sum to 373 inspected units and remain structural dispositions, not a quality score or claim-level closure.
+
+**Next sequence:** section P, negation (units 374–390). Keep sentence negation, constituent negation, negative concord, negative indefinites, negative polarity, postverbal negation and pragmatic uses distinct.
