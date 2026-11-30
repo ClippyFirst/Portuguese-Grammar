@@ -383,6 +383,16 @@ export const pages: GrammarPage[] = [
         ],
       },
     ],
+    sources: [
+      {
+        label: "Infopédia — Ver (conjugação)",
+        url: "https://www.infopedia.pt/dicionarios/verbos-portugueses/VER",
+      },
+      {
+        label: "Ciberdúvidas — «Se não a vir», «se não vier», «vires» e «veres»",
+        url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/se-nao-a-vir-se-nao-vier-vires-e-veres/31363",
+      },
+    ],
   },
   {
     id: "personal-vs-impersonal",
