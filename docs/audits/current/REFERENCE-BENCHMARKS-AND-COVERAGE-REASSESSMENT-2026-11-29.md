@@ -442,3 +442,11 @@ The Portuguese crosswalk now covers variation, standards and registers, units 71
 Lexical variation by region remains partial as a structured, source-scoped inventory. Several variation owners, notably agreement edge cases, remain status: draft; regional pages are evidence-scoped overviews rather than complete grammars of every national variety.
 
 The structural crosswalk now reaches the final inventory unit **743/743**, with provisional totals of **558 candidate owners and 185 partial units**. This is not claim-level closure. Sections A–Q still require a module-backed/generated-fallback recheck before the totals can be treated as final. Next phase: audit those earlier sections, then validate claims, examples, sources, Ukrainian contrast, editorial status and QA.
+
+## 18. Inventory crosswalk update — section M (units 313–340)
+
+The Portuguese crosswalk now covers the infinitive, gerund and participle block (units 313–340): **23 dedicated/plausible embedded candidate owners and 5 partial units**. The strongest coverage is the personal/impersonal infinitive contrast, raising/control, causatives, prepositional infinitives, clitic placement, gerund formation and use, PT-BR/PT-PT progressive constructions, irregular/double participles, passive and resultative participles.
+
+The partial areas are an integrated infinitive overview, a full infinitival-clause typology, the explicit ao + infinitivo construction, gerundial clause syntax and regular participle formation. The audit explicitly avoids inferring coverage of ao + infinitivo from the general preposition page, or regular participle formation from the short general participle page.
+
+Cumulative Portuguese structural crosswalk progress: units 1–340, with **232 dedicated/plausible embedded candidate owners and 108 partial units**. These are structural dispositions only. Next is section N, voice and argument structure (units 341–368).
