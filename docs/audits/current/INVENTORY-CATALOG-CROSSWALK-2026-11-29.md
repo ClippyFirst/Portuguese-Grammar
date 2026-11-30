@@ -1882,3 +1882,56 @@ The repository has one general affix/derivation page, dedicated diminutive and a
 **Cumulative structural crosswalk progress:** sections A–X now cover units 1–549. Running totals: **412 dedicated/plausible embedded candidate owners and 137 partial units**. Totals sum to 549 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section Y, phonetics, phonology and pronunciation (units 550 onward). Separate phonetic implementation, phonological contrast, allophony, syllable/stress, prosody and regional variation.
+
+## Inventory section Y — Phonetics, phonology and pronunciation (units 550–583)
+
+The dedicated phonetics module contains five broad pages: overview, vowels, nasal vowels/diphthongs, consonants and stress. The reading-rules and regional modules add orthographic correspondences and selected regional pronunciation. This is a useful foundation, but it does not amount to a complete phonological inventory or a connected-speech/prosody curriculum.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 550 | phonetics vs phonology | phonetics-overview | mapped — dedicated | Overview explicitly distinguishes phonology as a system of contrasts from phonetics as sound realization and separates grapheme, phoneme and phonetic output. |
+| 551 | phoneme vs allophone | phonetics-overview; consonants-phonetics | partial | The overview gives the graph → phoneme → phonetic realization distinction, but no systematic phoneme/allophone diagnostics, conditioning environments or minimal-pair analysis was established. |
+| 552 | vowel system | vowels-phonetics | mapped — dedicated | Dedicated page covers the five vowel letters and the contrastive quality of stressed vowels, with regional realization notes. A full phonemic chart and distribution still need claim-level validation. |
+| 553 | open vs closed e/o | vowels-phonetics | mapped — dedicated | Dedicated page contrasts /e/–/ɛ/ and /o/–/ɔ/, links acute/circumflex spelling to vowel quality and gives lexical examples. |
+| 554 | unstressed-vowel reduction | vowels-phonetics; phonetics-overview | mapped — dedicated/embedded | Vowels page explicitly contrasts stronger PT-PT reduction with more position- and region-dependent PT-BR realization. The reduction patterns need a fuller environment-by-environment inventory. |
+| 555 | nasal vowels | nasal-vowels | mapped — dedicated | Dedicated page explains nasal resonance as part of syllable structure and gives ã/õ and V+m/n contexts, with PT-BR/PT-PT notes. |
+| 556 | nasal diphthongs | nasal-vowels | mapped — dedicated | The dedicated nasal-vowel page explicitly includes nasal diphthongs and final patterns such as -am/-em/-ão. Verify the complete inventory and phonetic variation. |
+| 557 | oral diphthongs | vowels-phonetics; reading-rules | partial | The inspected phonetics module focuses on nasal diphthongs; no systematic oral-diphthong inventory and production account was identified. |
+| 558 | triphthongs | nasal-vowels; reading-rules | partial | No systematic triphthong inventory or distinction from vowel sequences/hiatus was found in the inspected phonetics pages. |
+| 559 | semivowels/glides | vowels-phonetics; nasal-vowels | partial | Diphthong examples imply glide-like transitions, but the semivowel/glide category and its distribution are not explicitly taught as a system. |
+| 560 | consonant system | consonants-phonetics; reading-rules | partial | The consonant page focuses on r/rr, s, x and nh/lh/ch; reading rules add c/ç, g/j and b/v. This is selected coverage, not a full consonant phoneme inventory. |
+| 561 | r/rr | consonants-phonetics; reading-rules | mapped — dedicated/embedded | Dedicated consonant page explains positional r/rr patterns and warns against mapping strong r to Ukrainian rolled р; reading rules add orthographic contexts. |
+| 562 | s and positional variants | consonants-phonetics | mapped — dedicated | Dedicated page identifies positional s patterns and the PT-BR/PT-PT variation in final s and s before consonants. |
+| 563 | x | consonants-phonetics; reading-rules | mapped — dedicated/embedded | Dedicated consonant page explains that x has multiple realizations and requires lexical/positional analysis; reading rules provide grapheme contexts. |
+| 564 | lh/nh/ch | consonants-phonetics; reading-rules | mapped — dedicated | Dedicated page explains the major digraphs with examples and Ukrainian contrast. |
+| 565 | c/ç | reading-rules | mapped — embedded | Reading-rules page covers c/ç and related c/qu contexts; a phonological contrast inventory and conditioning environment remain a depth check. |
+| 566 | g/j | reading-rules | mapped — embedded | Reading-rules page covers hard/soft g and j contexts; verify full allophonic/phonemic distribution. |
+| 567 | b/v | reading-rules | mapped — embedded | Reading-rules page covers the b/v spelling contrast and warns against assuming Ukrainian letter-to-sound equivalence; production detail remains a depth check. |
+| 568 | syllable structure | phonetics-overview; stress-phonology | partial | The overview and stress page use the notion of a syllable/stressed syllable, but no systematic Portuguese syllable-structure inventory (onsets, nuclei, codas and permissible clusters) was identified. |
+| 569 | syllabification | reading-rules; stress-phonology | partial | Reading rules support decoding and stress classification, but no dedicated syllabification procedure with edge cases and consonant-cluster rules was found. |
+| 570 | stress | stress-phonology | mapped — dedicated | Dedicated page separates phonetic stress from written diacritics and gives the oxítona/paroxítona/proparoxítona classes. |
+| 571 | word stress patterns | stress-phonology; stress; diacritics | mapped — dedicated/embedded | Stress page gives the major word-stress classes; spelling pages provide the accentuation rules and diacritic patterns. |
+| 572 | prosody | stress-phonology; phonetics-overview | partial | Prosody is named and linked to stress/rhythm, but no integrated account of phrase-level prosody, prosodic phrasing and interaction with syntax was identified. |
+| 573 | intonation | information-structure; questions-yesno; phonetics-overview | partial | Syntax/discourse pages mention intonation in question and focus contexts, but no systematic contour inventory or perception/production progression was found. |
+| 574 | rhythm | phonetics-overview; stress-phonology | partial | The overview notes that rhythm differs between PT-BR and PT-PT, but there is no account of rhythmic units, timing, speech rate or rhythmic diagnostics. |
+| 575 | connected speech | phonetics-overview; clitic-placement | partial | Connected-speech processes are not treated as a system; clitic placement is syntactic and does not replace phonetic linking/assimilation instruction. |
+| 576 | reduction and deletion in connected speech | vowels-phonetics; phonetics-overview | partial | Unstressed-vowel reduction is covered in broad terms, especially by variety, but reduction/deletion across word boundaries and speech-rate/register conditioning are not systematically explained. |
+| 577 | elision | contractions; phonetics-overview | partial | Morphosyntactic contractions are covered elsewhere, but phonetic elision as a connected-speech process was not established as a distinct owner. |
+| 578 | linking phenomena where relevant | clitic-placement; contractions | partial | Clitic placement and orthographic contractions are adjacent topics, not a systematic account of liaison/linking, resyllabification or boundary effects in speech. |
+| 579 | IPA transcription | phonetics-overview; consonants-phonetics | partial | IPA symbols appear in isolated descriptions, but no IPA key, transcription conventions or learner transcription method was identified. |
+| 580 | pronunciation lookup methodology | reading-rules; phonetics-overview | partial | Reading rules provide some decoding guidance, but no method for checking dictionary audio, selecting a variety, interpreting IPA and resolving pronunciation uncertainty was found. |
+| 581 | pronunciation of unfamiliar words | reading-rules | partial | The reading-rules page covers selected grapheme patterns; it does not establish a complete strategy for unfamiliar/loan words, morphology-aware decoding and exceptions. |
+| 582 | PT-BR vs PT-PT pronunciation | phonetics-overview; vowels-phonetics; consonants-phonetics; regional | mapped — embedded | Phonetics pages explicitly compare vowel reduction, strong r and final s; regional pages add selected pronunciation variation. |
+| 583 | regional pronunciation variation | regional; phonetics-overview; consonants-phonetics | mapped — embedded | Regional pages describe selected varieties and the phonetics overview warns against a single universal realization; a systematic regional phonetic map remains a depth check. |
+
+### Section Y interim result
+
+- 34 inventory units inspected (550–583).
+- **17** have dedicated or plausible embedded candidate owners; **17** remain partial.
+- Strongest coverage: vowel quality/open vs closed e/o, broad unstressed-vowel reduction, nasal vowels/diphthongs, selected consonant contrasts (r/rr, s, x, lh/nh/ch), orthographic correspondences c/ç, g/j, b/v, lexical stress classes and selected PT-BR/PT-PT/regional differences.
+- Partial areas: phoneme/allophone diagnostics, oral diphthongs, triphthongs, glides, full consonant system, syllable structure/syllabification, phrase-level prosody, intonation, rhythm, connected speech, elision/linking, IPA transcription, lookup methodology and unfamiliar-word decoding.
+- Do not conflate grapheme-to-sound reading rules with a full phonemic/allophonic system; likewise, morphosyntactic contraction is not the same as phonetic elision or connected-speech linking.
+
+**Cumulative structural crosswalk progress:** sections A–Y now cover units 1–583. Running totals: **429 dedicated/plausible embedded candidate owners and 154 partial units**. Totals sum to 583 inspected units and remain structural dispositions, not claim-level closure.
+
+**Next sequence:** section Z, orthography and punctuation (units 584–615). Separate grapheme conventions, accentuation, punctuation marks, syntactic functions and variety-specific spelling.
