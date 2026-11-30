@@ -1611,3 +1611,53 @@ This pass separates question form from interrogative word class, word order, inv
 **Cumulative structural crosswalk progress:** sections A–Q now cover units 1–412. Running totals: **290 dedicated/plausible embedded candidate owners and 122 partial units**. Totals sum to 412 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section R, sentence structure and syntax (units 413 onward). Keep canonical SVO, null subjects, argument structure, clause types, marked word order, information structure and constituent movement distinct.
+
+## Inventory section R — Sentence structure and syntax (units 413–443)
+
+This pass separates clause skeleton and argument structure from information structure and marked constituent order. The repository has strong candidate owners across syntax, valency and discourse, but some fine-grained syntactic diagnostics are not yet explicit.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 413 | canonical SVO order | word-order | mapped — dedicated | Dedicated page defines neutral S + V + object order as a baseline, while warning that subject omission, clitics and information structure alter the surface sequence. |
+| 414 | subject placement | subject-placement; word-order | mapped — dedicated | Dedicated page explains preverbal subjects, postverbal subjects with unaccusative/presentational verbs and the difference between inversion and null subjects. |
+| 415 | object placement | word-order; direct-object; indirect-object; object-pronouns | mapped — embedded | Word-order and object-pronoun pages cover object position, clitics and the difference between full NPs and clitic objects. Verify placement of full NP objects across marked constructions. |
+| 416 | null-subject syntax | word-order; subject-placement; subject-pronouns; ellipsis | mapped — embedded | Word-order and subject-placement explicitly treat pro-drop and distinguish it from inversion; pronoun pages cover overt subject pronouns and contrastive use. |
+| 417 | predicate structure | valency-overview; verb-valency-frames; verb-complement-types | mapped — dedicated/embedded | Valency overview defines predicate-selected participants and argument frames; complement-types page distinguishes NP, PP, finite clause and infinitive complements. |
+| 418 | direct object | direct-object; verb-valency-arguments | mapped — dedicated | Dedicated direct-object page and valency argument pages cover direct-object function and realization. Check the full set of clitic, NP and clause realizations. |
+| 419 | indirect object | indirect-object; verb-ditransitive-frames; verb-clitic-frames | mapped — dedicated | Dedicated indirect-object page and ditransitive/clitic frames cover recipient/goal arguments and clitic realization. |
+| 420 | oblique complement | verb-complement-types; government-overview; verb-valency-frames | mapped — embedded | The valency and government cluster treats selected PP complements and distinguishes them from free adjuncts; check verb-class coverage and preposition selection. |
+| 421 | predicative complement | ser-estar; verb-complement-types | partial | Copular and predicative examples exist, but no systematic syntactic account of subject vs object predicative complements and their diagnostics was identified. |
+| 422 | adjuncts | argument-vs-adjunct; valency-overview | mapped — dedicated/embedded | Dedicated argument-vs-adjunct page distinguishes selected complements from freely added modifiers, with examples and Ukrainian contrast. |
+| 423 | argument vs adjunct | argument-vs-adjunct | mapped — dedicated | Dedicated page gives diagnostics based on predicate selection and the effect of omission; terminology and diagnostics should be cross-checked against the chosen reference framework. |
+| 424 | word order variation | word-order; subject-placement; topicalization; inversion | mapped — dedicated/embedded | The syntax cluster covers neutral order, subject placement, postverbal subjects, topicalization and inversion with regional/information-structural constraints. |
+| 425 | inversion | inversion; subject-placement | mapped — dedicated | Dedicated page distinguishes stylistic/genre-sensitive and constructionally licensed V–S order from a universal question rule. |
+| 426 | topicalisation | topicalization | mapped — dedicated | Dedicated page explains left-peripheral topic placement, clitic doubling and the distinction between topic and focus. |
+| 427 | left dislocation | topicalization; emphasis-focus | mapped — embedded | The topicalization page explicitly describes left dislocation and clitic resumption (A Maria, ninguém a viu); check the boundary between hanging topics and integrated topicalization. |
+| 428 | right dislocation | information-structure; emphasis-focus | partial | The information-structure pages cover topic/focus and word order, but no explicit right-dislocation construction or diagnostic account was found. |
+| 429 | cleft constructions | clefts | mapped — dedicated | Dedicated page covers é X que / é X quem patterns and explains contrastive focus. |
+| 430 | pseudo-clefts | clefts | mapped — embedded | The same page explicitly covers O que ... é ... and identifies the “what ... is ...” frame as pseudo-cleft. |
+| 431 | focus | information-structure; emphasis-focus; clefts | mapped — dedicated | Dedicated discourse and syntax pages distinguish new, contrastive and corrective focus and show cleft/emphatic strategies. |
+| 432 | emphasis | emphasis-focus; clefts | mapped — dedicated/embedded | Dedicated emphasis/focus page treats emphatic pronouns and sim/não; clefts provide syntactic emphasis patterns. |
+| 433 | information structure | information-structure | mapped — dedicated | Dedicated page distinguishes topic, rheme and focus and links them to word order, intonation, clefts and pronouns. |
+| 434 | causative constructions | causative-constructions | mapped — dedicated | Dedicated page covers fazer, mandar and deixar + NP + infinitive, semantic roles and distinctions among causative forces. |
+| 435 | raising | raising-and-control | mapped — dedicated | Dedicated page distinguishes raising predicates such as parecer from control predicates, including their argument/semantic differences. |
+| 436 | control | raising-and-control; personal-vs-impersonal | mapped — dedicated/embedded | Dedicated raising/control page explains controlled infinitive subjects and control predicates; personal-infinitive pages add explicit subject realization. |
+| 437 | complex predicates | complex-predicates; periphrases cluster | mapped — dedicated | Dedicated page covers auxiliary, modal, phase and causative components within one predicative complex and contrasts PT-BR/PT-PT progressive patterns. |
+| 438 | nominalisation | nominalization; word-formation-affixes | mapped — dedicated | Dedicated page treats nominalization as a change in syntactic organization as well as word formation, with argument structure and examples. |
+| 439 | ellipsis | ellipsis | mapped — dedicated | Dedicated discourse page covers recoverable omission, coordinated structures, null subjects and short answers. |
+| 440 | coordination | coordination | mapped — dedicated | Dedicated syntax page distinguishes coordination from subordination, gives e/mas/ou/nem examples and explains that mood selection is not mechanically determined by clause linkage. |
+| 441 | subordination | coordination; complement-clauses; subordinate-clause pages | mapped — embedded | The syntax overview distinguishes subordination, while subordinate pages cover complement, causal, purpose, conditional and other clause types. |
+| 442 | constituent tests | valency-overview; argument-vs-adjunct; verb-valency-frames | partial | Valency and argument/adjunct pages use omission and selection diagnostics, but no explicit systematic inventory of constituency tests (substitution, movement, coordination, clefting and distribution) was found. |
+| 443 | ambiguity and attachment | word-order; clefts; information-structure | partial | Related pages discuss focus and information structure, but no systematic account of structural ambiguity, attachment alternatives and diagnostic interpretation was identified. |
+
+### Section R interim result
+
+- 31 inventory units inspected (413–443).
+- **27** have dedicated or plausible embedded candidate owners; **4** remain partial.
+- Strong coverage: canonical SVO, subject placement and pro-drop, direct/indirect objects, valency and argument/adjunct distinction, word-order variation, inversion, topicalization/left dislocation, clefts/pseudo-clefts, focus, causatives, raising/control, complex predicates, nominalization, ellipsis, coordination and subordination.
+- Partial areas: predicative complements as a syntactic class, right dislocation, systematic constituency tests and ambiguity/attachment diagnostics.
+- Do not infer a complete constituent-test framework from isolated omission or movement examples; likewise, information structure does not automatically establish right-dislocation coverage.
+
+**Cumulative structural crosswalk progress:** sections A–R now cover units 1–443. Running totals: **317 dedicated/plausible embedded candidate owners and 126 partial units**. Totals sum to 443 inspected units and remain structural dispositions, not claim-level closure.
+
+**Next sequence:** section S, coordination (units 444–455). Distinguish semantic relations between conjuncts, syntactic coordination of unlike categories, agreement and punctuation.
