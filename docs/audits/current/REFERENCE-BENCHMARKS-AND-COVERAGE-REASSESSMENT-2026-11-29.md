@@ -624,3 +624,12 @@ The Portuguese crosswalk now covers interjections and exclamative expressions (u
 The remaining gaps are not simply a lack of examples. The reference still needs clear boundaries between primary and secondary interjections, interjections and pragmatic particles, and interjections and ordinary lexical items used interjectionally. Functional coverage is sparse for fear, agreement/disagreement, hesitation, discourse management, vocative combinations, farewell formulas, interjectional locutions, punctuation and Ukrainian false equivalents.
 
 Cumulative Portuguese structural crosswalk progress: units 1–830, with **597 dedicated/plausible embedded candidate owners and 233 partial units**. These are structural dispositions only. Next is section AI, sentence types, polarity and illocutionary force (units 831–853).
+
+
+## 40. Inventory crosswalk update — section AI (units 831–853)
+
+The Portuguese crosswalk now covers sentence types, polarity and illocutionary force (units 831–853): **4 dedicated/plausible embedded published owners and 19 partial units**. The strongest published coverage is the declarative baseline, yes/no and wh-interrogatives, imperative paradigms and sentence negation.
+
+Most advanced distinctions remain unresolved. Focused pages for exclamatives, rhetorical questions, imperative softening, sentence type vs speech act/intonation/punctuation, illocutionary force and grammaticalisation are draft-status; the minimal-answer page is review-status. Catalog candidates for question tags, biased polar questions, echo questions and some marked sentence types were not matched to a reviewed page body in the inspected modules.
+
+Cumulative Portuguese structural crosswalk progress: units 1–853, with **601 dedicated/plausible embedded candidate owners and 252 partial units**. These are structural dispositions only. Next is section AJ, advanced discourse and information-structure constructions (units 854–889).
