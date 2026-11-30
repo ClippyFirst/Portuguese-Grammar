@@ -1692,3 +1692,50 @@ The repository has a general coordination overview, a dedicated coordinating-con
 **Cumulative structural crosswalk progress:** sections A–S now cover units 1–455. Running totals: **329 dedicated/plausible embedded candidate owners and 126 partial units**. Totals sum to 455 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section T, subordination and clause types (units 456 onward). Map complement, relative, adverbial and non-finite clauses separately; distinguish clause function from connector form and mood selection.
+
+## Inventory section T — Subordination and clause types (units 456–482)
+
+This pass separates clause function (subject, object, predicative, relative, adverbial) from connector form and from mood selection. It also distinguishes published/review candidate owners from pages whose metadata is still status=draft. Draft pages are structurally relevant but are not editorially ready and must not be counted as coverage closure.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 456 | subordinate clauses overview | subordinating; coordination | mapped — dedicated/embedded | Dedicated subordinating-conjunctions page classifies major subordinate relations; syntax overview distinguishes coordination and subordination and explains mood selection is semantic/constructional, not connector-only. |
+| 457 | complement clauses | complement-clauses | mapped — dedicated | Dedicated page explains clauses selected by verbs, adjectives or nouns and contrasts indicative, subjunctive and infinitive. |
+| 458 | subject clauses | complement-clauses | partial | The complement-clause page covers predicate-selected complements, but a separate account of clauses functioning as grammatical subjects and their diagnostics was not established. |
+| 459 | object clauses | complement-clauses; verb-complement-types | mapped — embedded | Complement-clause and complement-type pages explicitly cover clauses filling verbal valency and give finite que-clauses and infinitives. |
+| 460 | predicative clauses | complement-clauses; ser-estar | partial | Copular and complement structures exist, but no explicit clause-level treatment of predicative complements (including their syntactic diagnostics and contrasts with subject/object clauses) was identified. |
+| 461 | relative clauses overview | relative-pronouns; relative-que; advanced-relatives | mapped — embedded | Relative-pronoun overview and focused pages cover antecedent, syntactic role and prepositional government; advanced-relatives provides wider construction coverage. |
+| 462 | restrictive relatives | relative-restrictive | mapped — dedicated | Dedicated page explains restrictive relatives as referent-identifying and contrasts them with explanatory relatives. |
+| 463 | non-restrictive relatives | relative-restrictive | mapped — embedded | The same dedicated page explicitly treats explanatory/appositive relatives and punctuation/information-structure contrasts. |
+| 464 | free relatives | relative-quem; relative-que | mapped — embedded | The relative-quem page explicitly covers quem quiser-type free relatives and distinguishes them from relatives with an overt nominal antecedent. |
+| 465 | causal clauses | causal-clauses | mapped — dedicated | Dedicated page covers causal connectors and the difference between cause and consequence, with mood and information-structure notes. |
+| 466 | concessive clauses | concessive-clauses | mapped — dedicated | Dedicated page covers embora and concessive alternatives, with subjunctive selection and contrast against apesar de + NP/infinitive. |
+| 467 | conditional clauses | conditional-clauses | mapped — dedicated | Dedicated page distinguishes open, hypothetical and counterfactual conditionals and links to future/imperfect subjunctive forms. |
+| 468 | temporal clauses | temporal-clauses | mapped — dedicated | Dedicated page covers temporal connectors and tense/mood selection, including future reference with future subjunctive. |
+| 469 | final/purpose clauses | purpose-clauses | mapped — dedicated | Dedicated page explains para + infinitive vs para que + subjunctive, with subject-control distinctions. |
+| 470 | consecutive clauses | consecutive-clauses | mapped — dedicated | Dedicated page covers result clauses, including tão/tanto + que, and distinguishes consequence from cause. |
+| 471 | comparative clauses | comparative-clauses (referenced, owner not located) | partial | The ID appears as a related-page reference from subordinate material, but no page with that ID was found in the inspected page modules. Do not count a broken related link as a live topic owner; comparative syntax may exist elsewhere but a clause-specific owner remains unverified. |
+| 472 | conformative clauses | conformative-clauses | mapped — draft candidate | A dedicated page exists in subordinate-production-4.ts, but metadata says status=draft. It covers conformity to a source, rule, agreement or manner; not publication-ready evidence. |
+| 473 | proportional clauses | proportional-clauses | mapped — draft candidate | A dedicated page exists with status=draft; it covers correlated change (à medida que; quanto mais..., mais...). Keep distinct from simple comparison and temporal succession. |
+| 474 | modal clauses | modal-clauses | mapped — draft candidate | A dedicated page exists with status=draft and defines modal clauses as manner/how constructions; it explicitly distinguishes this syntactic use from epistemic/deontic modality. |
+| 475 | locative clauses | locative-clauses | mapped — draft candidate | A dedicated page exists with status=draft; it treats where/space-domain clauses and their relation to relative onde constructions. |
+| 476 | reduced clauses overview | reduced-clauses | mapped — draft candidate | A dedicated page exists with status=draft and defines reduced clauses as dependent non-finite predications, not merely short clauses. |
+| 477 | infinitival reduced clauses | infinitival-reduced-clauses | mapped — draft candidate | A dedicated page exists with status=draft; it covers infinitival dependent predication, personal infinitive and connectors such as para, de, sem, antes de, depois de and ao. |
+| 478 | gerundial reduced clauses | gerundial-reduced-clauses | mapped — draft candidate | A dedicated page exists with status=draft; it distinguishes gerundial subordinate clauses from estar + gerund progressive constructions and describes simultaneity, manner and cause. |
+| 479 | participial reduced clauses | participial-reduced-clauses | mapped — draft candidate | A dedicated page exists with status=draft; it covers participial dependent predication and temporal/resultative relations. |
+| 480 | finite vs non-finite subordination | finite-vs-nonfinite-subordination; infinitive-vs-subjunctive | mapped — dedicated | Dedicated page compares finite and non-finite subordinate constructions, including subject realization and the personal infinitive. |
+| 481 | clause mood selection | indicative-vs-subjunctive; subjunctive-triggers; subjunctive-logic; subjunctive-not | mapped — dedicated/embedded | The mood cluster explains assertion/non-assertion, trigger logic, negative predicates and the choice between indicative, subjunctive and infinitive. |
+| 482 | subordinate-clause punctuation | subordinate-clause-punctuation; punctuation | mapped — dedicated | Dedicated page explains punctuation as a function of clause position, syntactic role and information structure; general punctuation page supplies the broader system. |
+
+### Section T interim result
+
+- 27 inventory units inspected (456–482).
+- **24** have dedicated or plausible embedded candidate owners; **3** remain partial.
+- The 24 candidates include **8 draft-status pages** (conformative, proportional, modal, locative and reduced-clause cluster). They are mapped structurally but are not publication-ready or editorial closure.
+- Partial areas: subject clauses, predicative clauses and comparative clauses (whose referenced page ID was not found).
+- A related-page reference is not proof that its target exists. The comparative-clauses reference should be repaired or the page explicitly created in a later approved implementation pass.
+- Do not collapse finite/non-finite subordination into mood selection; the personal infinitive gives Portuguese a distinct non-finite strategy.
+
+**Cumulative structural crosswalk progress:** sections A–T now cover units 1–482. Running totals: **353 dedicated/plausible embedded candidate owners and 129 partial units**. Totals sum to 482 inspected units and remain structural dispositions, not claim-level closure. Eight of the new candidate owners are draft-status pages.
+
+**Next sequence:** section U, relative constructions (units 483–494). Verify antecedent selection, preposition placement, pied-piping vs any accepted stranded-preposition patterns, relative mood and punctuation separately.
