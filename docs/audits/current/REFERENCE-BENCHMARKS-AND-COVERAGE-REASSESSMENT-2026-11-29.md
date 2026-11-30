@@ -602,3 +602,16 @@ The Portuguese crosswalk now covers adverbs and adverbial locutions (units 744�
 Partial areas are adverbial modification of noun phrases and adverbial register variation. Eight candidate owners depend on review/draft pages (time/manner/locutions and scope/sentence/epistemic/connective/-mente deep dives), so they are not publication-ready closure.
 
 Cumulative Portuguese structural crosswalk progress: units 1–781, with **582 dedicated/plausible embedded candidate owners and 199 partial units**. These are structural dispositions only. Next is section AG, conjunctions and connective expressions (units 782–813).
+
+
+## 38. Inventory crosswalk update — section AG (units 782–813)
+
+The Portuguese crosswalk now covers conjunctions and connective expressions (units 782–813): **15 dedicated/plausible embedded candidate owners and 17 partial units**. Structural owners exist for coordinating/subordinating conjunctions and the main causal, temporal, conditional, concessive, purpose, comparative and consecutive clause families.
+
+The most important unresolved issue is taxonomic: the coordinating overview groups some connective adverbs with conjunctions. Modern syntactic diagnostics distinguish fixed-position conjunctions from mobile connective adverbs such as porém, contudo, todavia, portanto and por isso. Explanatory/conclusive coordination also has competing traditional and modern analyses. Correlative patterns, asyndetic coordination, multi-member coordination, fixed locutions and conjunction-specific Ukrainian false equivalents remain partial.
+
+Four candidate owners (conformative, proportional, modal and locative clauses) and the subordinate-clause punctuation page are explicitly draft-status. They must not be counted as reviewed/published closure.
+
+Cumulative Portuguese structural crosswalk progress: units 1–813, with **597 dedicated/plausible embedded candidate owners and 216 partial units**. These are structural dispositions only, not claim-level closure. Next is section AH, interjections and exclamative expressions (units 814–830).
+
+Sources for the section-level reassessment include Ciberdúvidas on [conjunctions and connective adverbs](https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/conjuncoes-correlativas-conjuncoes-subordinativas-e-adverbios-conectivos/38273), [conclusive coordination vs consecutive subordination](https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/coordenadas-explicativas-e-subordinadas-consecutivas/35035), and [correlative nem... nem](https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/coordenacao-correlativa-nem-nem/38821).
