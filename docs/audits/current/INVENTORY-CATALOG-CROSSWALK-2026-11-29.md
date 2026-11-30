@@ -1462,3 +1462,43 @@ This pass treats the three non-finite forms as distinct morphological and syntac
 **Cumulative structural crosswalk progress:** sections A–M now cover units 1–340. Running totals: **232 dedicated/plausible embedded candidate owners and 108 partial units**. Totals sum to 340 inspected units and are not a quality score or completion certificate.
 
 **Next sequence:** section N, voice and argument structure (units 341–368). Keep eventive passive, passive se, impersonal se, resultative predicates and agent suppression analytically distinct.
+
+## Inventory section N — Verbal periphrases and aspectual constructions (units 341–360)
+
+This pass distinguishes aspectual phase from tense, lexical aspect and modality. A named construction is not automatically a complete phase-system owner: the audit checks whether the repository has inchoative, continuative, terminative and repetitive meanings, and whether individual periphrases have their own explicit explanation.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 341 | aspectual periphrases overview | tense-aspect; periphrases cluster | partial | The tense-aspect page distinguishes temporal location from event-internal aspect, and individual periphrases have separate pages. No integrated overview of the aspectual-periphrasis system was identified. Some related links refer to aspect-overview, but that ID was not found in the inspected canonical page modules; verify link integrity separately. |
+| 342 | inchoative constructions | comecar-a | mapped — dedicated | Dedicated começar a + infinitivo page explicitly marks the beginning of a situation/process and contrasts it with literal commencement of an object/event. |
+| 343 | continuative constructions | other-periphrases; estar-gerundio; estar-a-infinitive | partial | Andar a and ficar a can express ongoing or continued activity, but no systematic treatment of continuar a or a general continuative class was found. |
+| 344 | terminative constructions | acabar-de; other-periphrases | partial | Acabar de is specifically taught as recent past, not as a general terminative/aspectual operator. No explicit parar de / deixar de / terminar de system or termination diagnostics were located in the inspected periphrases module. |
+| 345 | repetitive constructions | voltar-a | mapped — dedicated | Dedicated voltar a + infinitivo page explains repetition/resumption, with examples and contrast against literal return. |
+| 346 | recent-past acabar de | acabar-de | mapped — dedicated | Dedicated page explicitly treats acabar de + infinitivo as an event just completed before the reference point and warns against equating it with a simple past tense. |
+| 347 | voltar a | voltar-a | mapped — dedicated | Dedicated page gives the repeated-action meaning, formation and examples, while distinguishing the lexical movement verb. |
+| 348 | começar a | comecar-a | mapped — dedicated | Dedicated page explains inchoative meaning and gives examples of a process beginning. |
+| 349 | continuar a | other-periphrases | partial | The other-periphrases page does not list or explain continuar a. A broader continuative function cannot substitute for the construction-specific account. |
+| 350 | deixar de | impersonal-infinitive; other-periphrases | partial | deixar de appears only in an infinitive-page list of phase verbs; no construction-specific page, meaning contrasts or examples were identified in the inspected module. |
+| 351 | ir + infinitivo | ir-infinitive | mapped — dedicated | Dedicated page explains future-oriented and planned readings and explicitly warns against confusing them with literal movement. |
+| 352 | estar + gerund/infinitive | estar-gerundio; estar-a-infinitive; progressive-br-pt | mapped — dedicated | Three pages explain the two progressive patterns and their PT-BR/PT-PT frequency contrast. They correctly avoid treating one pattern as ungrammatical in the other variety. |
+| 353 | andar a | other-periphrases | mapped — embedded | The other-periphrases page explicitly explains andar a + infinitivo as an ongoing or repeated activity, with a PT-PT example. |
+| 354 | ficar a | other-periphrases | mapped — embedded | The same page explains ficar a + infinitivo as a state/activity continuing after a preceding event. |
+| 355 | vir a | other-periphrases | mapped — embedded | The same page explains vir a + infinitivo as development toward a result, with an example. |
+| 356 | estar para | other-periphrases | mapped — embedded | The same page explains estar para + infinitivo as proximity/preparedness for an event, with an example. |
+| 357 | ter de / ter que | ter-de | partial | Dedicated ter de + infinitivo page explains necessity/obligation and contrasts dever. The corresponding ter que pattern, especially its PT-BR distribution and register, was not explicitly established in the inspected page. |
+| 358 | haver de | haver-de | mapped — dedicated | Dedicated page covers intention/promise, expected future event and modal necessity, with formation and contextual distinctions from simple future and ter de. |
+| 359 | poder / dever / querer | poder-dever-querer; impersonal-infinitive | mapped — embedded | Dedicated modal-verb page distinguishes core meanings; infinitive page explains modal + uninflected infinitive. A full aspectual/periphrastic classification of each modal reading remains a depth check. |
+| 360 | phase vs tense vs aspect | tense-aspect; acabar-de; comecar-a; voltar-a | mapped — embedded | The tense-aspect page explicitly distinguishes tense from aspect; construction pages illustrate recent-past, inchoative and repetitive readings. A full phase taxonomy remains incomplete, as reflected in units 341 and 343–350. |
+
+### Section N interim result
+
+- 20 inventory units inspected (341–360).
+- **14** have dedicated or plausible embedded candidate owners; **6** remain partial.
+- Strongest coverage: inchoative commencer, repetitive voltar a, recent-past acabar de, ir + infinitivo, the two regional progressive patterns, andar a, ficar a, vir a, estar para and haver de.
+- Partial areas: integrated aspectual-periphrasis overview, continuative class/continuar a, terminative constructions, deixar de, and the PT-BR ter que counterpart.
+- Important semantic boundary: acabar de is mapped as recent past, not automatically as terminative aspect; likewise, a page mentioning deixar de in a list does not establish a full construction account.
+- A potentially unresolved internal reference to aspect-overview was noted; it should be checked in a separate link-integrity pass rather than silently treated as an existing owner.
+
+**Cumulative structural crosswalk progress:** sections A–N now cover units 1–360. Running totals: **246 dedicated/plausible embedded candidate owners and 114 partial units**. Totals sum to 360 inspected units and are structural dispositions, not a quality score or claim-level closure.
+
+**Next sequence:** section O, se and related constructions (units 361–372). Distinguish reflexive, reciprocal, pronominal, passive, impersonal, middle and anticausative uses before assigning a shared owner.
