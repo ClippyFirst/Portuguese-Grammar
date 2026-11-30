@@ -336,3 +336,12 @@ The Portuguese crosswalk now covers subordination and clause types, units 456–
 Subject clauses, predicative clauses and free relatives remain partial. Several advanced subordinate pages are substantive handwritten module-backed drafts (conformative, proportional, modal, locative, reduced-clause families, finite/non-finite contrast and subordinate punctuation). The loader selects them by catalog ID without filtering status, but their editorial state remains draft; they are not approved content.
 
 Cumulative structural crosswalk progress: units 1–482, with **360 candidate owners and 122 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section U, relative constructions.
+
+
+## 26. Inventory crosswalk update — section U (units 483–494)
+
+The Portuguese crosswalk now covers relative constructions, units 483–494. This batch has **11 dedicated/plausible module-backed owners and 1 partial unit**. The strongest coverage is the main relative forms (que, quem, o qual, cujo, onde), o que, preposition + relative, formal pied-piping vs colloquial PT-BR preposition stranding, and restrictive/explanatory interpretation.
+
+Relative-clause mood selection remains partial: the subjunctive pages mention non-specific antecedents and future relative readings, but a full selection system across specificity, polarity, relative type and temporal context was not found. The catalog-only relative-antecedent row is a generated scaffold and is not counted as a substantive owner.
+
+Cumulative structural crosswalk progress: units 1–494, with **371 candidate owners and 123 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section V, passive, impersonal and existential constructions.
