@@ -578,3 +578,11 @@ The Portuguese crosswalk now covers discourse and text (units 675–701): **19 d
 Partial areas include paragraph-level cohesion, narrative/description/exposition/argumentation genres, academic/journalistic prose and spoken-discourse organization. Six candidate owners for direct/indirect/reported speech, deictic/pronoun shift and paraphrase depend on draft-status pages; they are not publication-ready coverage.
 
 Cumulative Portuguese structural crosswalk progress: units 1–701, with **512 dedicated/plausible embedded candidate owners and 189 partial units**. These are structural dispositions only. Next is section AD, lexical grammar (unit 702 onward).
+
+## 35. Inventory crosswalk update — section AD (units 702–718)
+
+The Portuguese crosswalk now covers lexical grammar (units 702–718): **14 dedicated/plausible embedded candidate owners and 3 partial units**. Strong coverage includes collocations, verb–noun and adjective–noun patterns, verb/adjective government, fixed prepositional frames, lexicalised constructions, support/light verbs, false friends and register/region-sensitive lexical choice.
+
+Partial areas are the broader multiword-expression taxonomy, formulaic sequences and an explicit lexical-calque framework. The audit distinguishes collocations from idioms and formulaic sequences rather than treating the former as a complete phraseology curriculum.
+
+Cumulative Portuguese structural crosswalk progress: units 1–718, with **526 dedicated/plausible embedded candidate owners and 192 partial units**. These are structural dispositions only. Next is section AE, variation, standards and registers (units 719–743).
