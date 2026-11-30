@@ -562,3 +562,11 @@ The Portuguese crosswalk now covers semantics and interpretation (units 616–64
 Partial areas include lexical aspect classes/event structure, states/activities/accomplishments/achievements, continuation/termination, evidential interpretation, cataphora and a general semantic/structural/lexical ambiguity framework. The audit does not treat examples of perfective/imperfective tense or local polysemy as evidence of a complete event-structure or ambiguity system.
 
 Cumulative Portuguese structural crosswalk progress: units 1–648, with **474 dedicated/plausible embedded candidate owners and 174 partial units**. These are structural dispositions only. Next is section AB, pragmatics (unit 649 onward).
+
+## 33. Inventory crosswalk update — section AB (units 649–674)
+
+The Portuguese crosswalk now covers pragmatics (units 649–674): **19 dedicated/plausible embedded candidate owners and 7 partial units**. Strong coverage includes speech acts, requests, commands, advice, invitations, permission/prohibition, correction, politeness, directness, social distance, forms of address, pragmatic particles, tense/mood functions, diminutives and register.
+
+Partial areas are offers, agreement/disagreement, confirmation, refusal, hedging, pragmatic uses of negation and conversational implicature. The audit does not treat a general speech-act page as proof that each interactional act has been taught with its own forms and response sequences.
+
+Cumulative Portuguese structural crosswalk progress: units 1–674, with **493 dedicated/plausible embedded candidate owners and 181 partial units**. These are structural dispositions only. Next is section AC, discourse and text (units 675–701).
