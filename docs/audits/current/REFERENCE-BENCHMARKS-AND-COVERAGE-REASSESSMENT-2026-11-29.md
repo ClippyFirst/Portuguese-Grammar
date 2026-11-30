@@ -662,3 +662,39 @@ Final cumulative structural crosswalk: **889/889 units inspected; 604 dedicated/
 
 These changes do not change article statuses or close the remaining structural/claim-level gaps. All three follow-ups are draft and unmerged; human linguistic review and route/render verification remain required.
 
+
+
+---
+
+## Live refresh — 2026-11-30, exact-head QA and dependency audit
+
+### Current PR state
+
+All seven PRs remain open, draft and unmerged. Every PR has zero submitted reviews and zero inline review threads.
+
+| PR | Base SHA | Current head SHA | Exact-HEAD workflow evidence | Dependency / disposition |
+|---|---|---|---|---|
+| [#14](https://github.com/ClippyFirst/Portuguese-Grammar/pull/14) | `main` `a0ddc6db8580aa93e8d14bcf1154d23d3788013b` | `68d0516a5d3eeb54aed2c607819597799cedacc2` | Reference QA success; Validate static site success | Audit/canonical-ID repair base |
+| [#15](https://github.com/ClippyFirst/Portuguese-Grammar/pull/15) | #14 `68d0516a5d3eeb54aed2c607819597799cedacc2` | `56efb0287c63e64bda35afbff2199e3a924a3061` | Reference QA success | Catalog title now matches the `começar a` page; `continuar a` and `deixar de` remain distinct content gaps |
+| [#16](https://github.com/ClippyFirst/Portuguese-Grammar/pull/16) | #14 `68d0516a5d3eeb54aed2c607819597799cedacc2` | `0b86c7db68b7893a0e3e9147f0fed6bb257bf563` | Reference QA success | Four draft pages refined; no publication-status change |
+| [#17](https://github.com/ClippyFirst/Portuguese-Grammar/pull/17) | #14 `68d0516a5d3eeb54aed2c607819597799cedacc2` | `ed53eca8a78a7605f68eeb53b0503ff57a8f893c` | Reference QA success | Personal-infinitive contrast corrected; no publication-status change |
+| [#18](https://github.com/ClippyFirst/Portuguese-Grammar/pull/18) | PR metadata still records `4c6e6f7866db9e446366a47033eb1eb7b50f09e7`; current #14 base is `68d0516a5d3eeb54aed2c607819597799cedacc2` | `6ddb4b16073edfe8dff85434aae929dec41eed8a` | Reference QA success | Compare against current #14 head: diverged, 1 commit ahead / 3 behind; synchronize before integration |
+| [#19](https://github.com/ClippyFirst/Portuguese-Grammar/pull/19) | PR metadata still records `4c6e6f7866db9e446366a47033eb1eb7b50f09e7`; current #14 base is `68d0516a5d3eeb54aed2c607819597799cedacc2` | `6e577ec154f9217f988be99f216bdf1f1077043a` | Reference QA success | Compare against current #14 head: diverged, 2 commits ahead / 3 behind; synchronize before integration |
+| [#20](https://github.com/ClippyFirst/Portuguese-Grammar/pull/20) | #14 `68d0516a5d3eeb54aed2c607819597799cedacc2` | `2854cb060509288a00f86299750b3e6ece6a46f5` | Reference QA success | Latest `se` overview proclisis-trigger precision pass |
+
+All seven currently report mergeable, but #18 and #19 are demonstrably behind/diverged from the current audit base. Treat them as requiring synchronization even though GitHub's mergeability flag is true. No synchronization or merge was performed. No Validate static site run was returned for PRs #15–#20 on their exact current heads; do not infer it from PR #14's run.
+
+### Structural coverage and editorial limits
+
+- The 889-unit inventory crosswalk is complete as a **structural mapping pass**: 604 dedicated/plausible embedded candidate owners and 285 partial units.
+- The catalog repair leaves 352 catalog entries with 352 unique IDs; strict duplicate-ID regression coverage is now wired into the content audit. Exact-head PR #14 QA passed both Reference QA and Validate static site.
+- The 285 partial units remain open; some candidate owners are draft or review status and cannot be counted as reviewed/published closure.
+- PRs #16–#20 are bounded content corrections/refinements. They do not close the 285 partial units, do not certify the entire corpus and do not justify raising draft pages to verified.
+- PR #15 resolves the title/body mismatch for `começar a`; it does not add substantive coverage for `continuar a` or `deixar de`.
+
+### Next audit actions
+
+1. Synchronize PRs #18 and #19 with the current #14 base, then rerun their exact-head QA and recheck the diff for unintended changes.
+2. Continue claim-level review of the highest-risk partial units, starting with clitic placement/`se`, subjunctive and null arguments/ellipsis; keep PT-PT, PT-BR and African varieties explicitly scoped.
+3. Resolve draft/review dependencies and the duplicate minimal-answer candidates before counting those units as reviewed.
+4. Keep all PRs draft and unmerged until human linguistic review, route/render checks and release gates are complete.
