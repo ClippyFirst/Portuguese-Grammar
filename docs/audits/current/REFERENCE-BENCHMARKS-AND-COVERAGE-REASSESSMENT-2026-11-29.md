@@ -345,3 +345,12 @@ The Portuguese crosswalk now covers relative constructions, units 483–494. Thi
 Relative-clause mood selection remains partial: the subjunctive pages mention non-specific antecedents and future relative readings, but a full selection system across specificity, polarity, relative type and temporal context was not found. The catalog-only relative-antecedent row is a generated scaffold and is not counted as a substantive owner.
 
 Cumulative structural crosswalk progress: units 1–494, with **371 candidate owners and 123 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section V, passive, impersonal and existential constructions.
+
+
+## 27. Inventory crosswalk update — section V (units 495–510)
+
+The Portuguese crosswalk now covers passive, impersonal and existential constructions, units 495–510. This batch has **13 dedicated/plausible module-backed owners and 3 partial units**. Strong coverage includes ser passive, passive agent, passive/impersonal se contrast and agreement, existential haver/ter, temporal fazer, general impersonal constructions and resultative estar + participle.
+
+Partial areas are por vs other agent expressions, a systematic meteorological-predicate inventory and é preciso/related impersonal necessity predicates. The existential page includes existe/existem in its scope, but its examples focus on há and colloquial Brazilian ter; full paradigms need claim-level verification.
+
+Cumulative structural crosswalk progress: units 1–510, with **384 candidate owners and 126 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section W, agreement and concordance.
