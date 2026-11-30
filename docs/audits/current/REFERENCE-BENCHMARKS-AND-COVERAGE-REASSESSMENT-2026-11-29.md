@@ -381,3 +381,12 @@ The Portuguese crosswalk now extends through the full word-formation section and
 The phonetics core has five module-backed pages: overview, vowels, nasal vowels, consonants and stress/prosody. Strong areas are phonetics-vs-phonology, open/closed e/o, nasal vowels/diphthongs, selected consonant contrasts, lexical stress and basic PT-BR/PT-PT differences. Major partial areas are allophone diagnostics, oral diphthongs/triphthongs/glides, full consonant inventory, syllable structure/syllabification, intonation, rhythm, connected speech, elision/linking, IPA and pronunciation lookup.
 
 Cumulative structural crosswalk progress: units 1–583, with **434 candidate owners and 149 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section Z, orthography and punctuation.
+
+
+## 31. Inventory crosswalk update — section Z (units 584–609)
+
+The Portuguese crosswalk now covers orthography and punctuation, units 584–609. This batch has **19 dedicated/plausible module-backed owners and 7 partial units**. Strong coverage includes alphabet/letter names, grapheme-to-sound rules, core accentuation/diacritics, distinctive accents, capitalization, punctuation overview, comma/colon and punctuation with coordination, subordination and relative clauses.
+
+Partial areas are semicolon, dash, quotation typography, parentheses/brackets, question/exclamation punctuation, ellipsis points and the interaction between punctuation and information structure. The accentuation-advanced and subordinate-clause-punctuation pages are substantive drafts, not reviewed/approved content.
+
+Cumulative structural crosswalk progress: units 1–609, with **453 candidate owners and 156 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section AA, discourse and pragmatics.
