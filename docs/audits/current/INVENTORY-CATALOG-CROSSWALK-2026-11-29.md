@@ -1770,3 +1770,38 @@ The repository has dedicated pages for the principal relative forms and a broade
 **Cumulative structural crosswalk progress:** sections A–U now cover units 1–494. Running totals: **364 dedicated/plausible embedded candidate owners and 130 partial units**. Totals sum to 494 inspected units and remain structural dispositions, not claim-level closure. The eight draft-status candidate owners from section T remain explicitly draft.
 
 **Next sequence:** section V, passive, impersonal and existential constructions (units 495 onward). Distinguish passive ser, passive se, impersonal se, impersonal haver, agent expression and existential predicates.
+
+## Inventory section V — Passive, impersonal and existential constructions (units 495–510)
+
+This pass keeps eventive passive, passive se, impersonal se, existential predicates and resultative states separate. The repository has several focused pages, but the passive-agent page is narrow and meteorological impersonal predicates remain a likely content gap.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 495 | passive with ser + particípio | ser-passive | mapped — dedicated | Dedicated page explains patient promotion, participle agreement, agent omission and ser + participle examples across number. |
+| 496 | passive agent | agent-expression; ser-passive | mapped — dedicated | Dedicated agent-expression page explains por + agent and when the agent is omitted because it is unknown or irrelevant. |
+| 497 | por vs other agent expressions | agent-expression; prep-por | partial | The dedicated page is specifically por + agent. Other agent expressions or alternative prepositional realizations are not systematically compared; do not treat the title “agent expression” as proof of a wider inventory. |
+| 498 | passive se | se-passive; passive-vs-impersonal | mapped — dedicated | Dedicated se-passive page explains patient subject, agreement, transitivity and ser + participle paraphrase. |
+| 499 | impersonal se | se-impersonal; impersonal-constructions | mapped — dedicated | Dedicated impersonal-se page explains indefinite agent, third-person singular and intransitive/prepositional environments. |
+| 500 | passive vs impersonal diagnostics | passive-vs-impersonal; se-agreement | mapped — dedicated | Dedicated contrast and agreement pages provide diagnostics using patient-subject status, transitivity, prepositional complements and verbal agreement. |
+| 501 | impersonal haver | haver; impersonal-constructions | mapped — embedded | Haver page explicitly treats existential há as invariant; impersonal-constructions page includes há + NP and contrasts it with se constructions. |
+| 502 | existential há | existential; haver | mapped — dedicated | Dedicated existential page covers há + NP and non-agreement; haver page provides forms and examples. |
+| 503 | existential ter in Brazilian usage | existential; ter-haver | mapped — dedicated/embedded | Existential page explicitly gives colloquial PT-BR Tem muita gente aqui and warns not to transfer it automatically to all written contexts. |
+| 504 | existir | existential | mapped — embedded | The existential page names há, existe and existem; verify agreement and contrast with impersonal haver in claim-level review. |
+| 505 | meteorological predicates | impersonal-constructions | partial | The general impersonal page mentions temporal/weather models with fazer, but the observed examples are há três problemas and faz dois anos. No systematic meteorological predicate inventory (chover, nevar, fazer calor/frio, estar bom/mau tempo) was identified. |
+| 506 | temporal fazer | impersonal-constructions | mapped — embedded | The impersonal-constructions page explicitly gives Faz dois anos as elapsed-time fazer and identifies temporal uses. |
+| 507 | impersonal predicates | impersonal-constructions; se-impersonal | mapped — dedicated/embedded | Dedicated impersonal-constructions page frames haver, temporal fazer and se; se-impersonal page gives additional agentless structures. |
+| 508 | é preciso and related constructions | subjunctive-triggers; impersonal-constructions | mapped — embedded | Mood-trigger material includes impersonal/evaluative predicates and é preciso que-type contexts; verify the full family of expressions and agreement/infinitive alternatives. |
+| 509 | resultative estar + particípio | estar-participle | mapped — dedicated | Dedicated page explains estar + participle as a resultative/state predicate and distinguishes it from eventive ser passive. |
+| 510 | passive vs resultative | ser-passive; estar-participle | mapped — dedicated/embedded | The passive and resultative pages explicitly contrast eventive passive with the state resulting from a prior event, using minimal examples such as foi fechada vs está fechada. |
+
+### Section V interim result
+
+- 16 inventory units inspected (495–510).
+- **14** have dedicated or plausible embedded candidate owners; **2** remain partial.
+- Strong coverage: ser passive, por-agent expression, passive/impersonal se, diagnostics, impersonal/existential haver, colloquial PT-BR existential ter, existir, temporal fazer, general impersonal predicates and resultative estar + participle.
+- Partial areas: a wider comparison of passive-agent expressions beyond por, and a systematic inventory of meteorological predicates.
+- Keep the resultative state (estar + participle) distinct from the eventive passive (ser + participle); the surface participle alone does not determine the construction.
+
+**Cumulative structural crosswalk progress:** sections A–V now cover units 1–510. Running totals: **378 dedicated/plausible embedded candidate owners and 132 partial units**. Totals sum to 510 inspected units and remain structural dispositions, not claim-level closure.
+
+**Next sequence:** section W, agreement and concordance (units 511–525). Keep nominal agreement, verbal agreement, predicative agreement, participle agreement and semantic agreement distinct.
