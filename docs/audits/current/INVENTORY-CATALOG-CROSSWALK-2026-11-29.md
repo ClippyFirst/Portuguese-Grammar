@@ -770,7 +770,7 @@ This pass separates question type, interrogative word class, constituent choice,
 
 ## Inventory section R — Sentence structure and syntax (units 413–443)
 
-This pass maps core clause structure, argument/complement roles, word order, information structure, syntactic constructions and clause linking. The strongest owners are `sentence-basics`, `word-order`, `subject-placement`, `topicalization`, `clefts`, valency pages, `causative-constructions`, `raising-and-control`, `complex-predicates), `nominalization`, `ellipsis) and `coordination).
+This pass maps core clause structure, argument/complement roles, word order, information structure, syntactic constructions and clause linking. The strongest owners are `sentence-basics`, `word-order`, `subject-placement`, `topicalization`, `clefts`, valency pages, `causative-constructions`, `raising-and-control`, `complex-predicates`, `nominalization`, `ellipsis` and `coordination`.
 
 | Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
 |---:|---|---|---|---|
@@ -790,10 +790,10 @@ This pass maps core clause structure, argument/complement roles, word order, inf
 | 426 | topicalisation | topicalization | mapped — dedicated | Dedicated page covers leftward topic placement, clitic resumption and topic vs focus. |
 | 427 | left dislocation | topicalization; information-structure | mapped — embedded | Topicalization page gives left-dislocated constituents with clitic resumption (e.g. `A Maria, ninguém a viu`) and distinguishes topic from focus. |
 | 428 | right dislocation | information-structure; discourse-overview | partial | The inspected information-structure page explains leftward topic framing and focus, but no systematic right-dislocation owner, right-edge placement diagnostics or resumptive patterns were identified. |
-| 429 | cleft constructions | clefts | mapped — dedicated | Dedicated page covers `é X que`, `é X quem), focus interpretation and contrasts with neutral clauses. |
+| 429 | cleft constructions | clefts | mapped — dedicated | Dedicated page covers `é X que`, `é X quem`, focus interpretation and contrasts with neutral clauses. |
 | 430 | pseudo-clefts | clefts | mapped — dedicated | The same page explicitly labels and exemplifies `o que ... é X` pseudo-clefts. |
 | 431 | focus | emphasis-focus; information-structure; clefts | mapped — dedicated/embedded | Dedicated pages distinguish topic, new focus and contrastive focus and show cleft and lexical emphasis strategies. |
-| 432 | emphasis | emphasis-focus; sim-nao-emphasis | mapped — dedicated/embedded | Dedicated page covers explicit subject pronouns, emphatic `sim/não), contrast and correction. |
+| 432 | emphasis | emphasis-focus; sim-nao-emphasis | mapped — dedicated/embedded | Dedicated page covers explicit subject pronouns, emphatic `sim/não`, contrast and correction. |
 | 433 | information structure | information-structure; discourse-overview | mapped — dedicated | Dedicated topic/rheme/focus page relates order, intonation, clefts and pronouns to given/new information. |
 | 434 | causative constructions | causative-constructions | mapped — dedicated | Dedicated page distinguishes causing, ordering and permitting, with argument roles and infinitival patterns. |
 | 435 | raising | raising-and-control | mapped — dedicated | Dedicated page contrasts raising with control and explains why the raised subject is not a semantic argument of the higher predicate. |
@@ -812,7 +812,7 @@ This pass maps core clause structure, argument/complement roles, word order, inf
 - **27** have dedicated or plausible embedded module-backed owners; **4** remain partial.
 - Strongest coverage: SVO and subject placement, null subjects, direct/indirect objects, valency and argument/adjunct distinction, inversion/topicalization/clefts, information structure, causative/raising/control/complex predicates, nominalisation, ellipsis and clause linking.
 - Main partial areas: predicative complements, right dislocation, constituent tests and structural attachment ambiguity.
-- The catalog contains additional rows such as `subject-object-order`, `null-and-expletive-subjects`, `brazilian-topic-subject`, `vp-ellipsis) and `semantic-ambiguity` that do not have a corresponding reviewed page module in the inspected source set. Under the loader, these fall back to `generatedPageFor`; the generic category scaffold is explicitly documented in `generated-pages.ts` as **not equivalent to a dedicated article**. They are not counted as substantive owners here.
+- The catalog contains additional rows such as `subject-object-order`, `null-and-expletive-subjects`, `brazilian-topic-subject`, `vp-ellipsis` and `semantic-ambiguity` that do not have a corresponding reviewed page module in the inspected source set. Under the loader, these fall back to `generatedPageFor`; the generic category scaffold is explicitly documented in `generated-pages.ts` as **not equivalent to a dedicated article**. They are not counted as substantive owners here.
 
 ### Methodology refinement — module-backed vs generated catalog entries
 
