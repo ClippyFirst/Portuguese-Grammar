@@ -1714,7 +1714,7 @@ This pass separates clause function (subject, object, predicative, relative, adv
 | 468 | temporal clauses | temporal-clauses | mapped — dedicated | Dedicated page covers temporal connectors and tense/mood selection, including future reference with future subjunctive. |
 | 469 | final/purpose clauses | purpose-clauses | mapped — dedicated | Dedicated page explains para + infinitive vs para que + subjunctive, with subject-control distinctions. |
 | 470 | consecutive clauses | consecutive-clauses | mapped — dedicated | Dedicated page covers result clauses, including tão/tanto + que, and distinguishes consequence from cause. |
-| 471 | comparative clauses | comparative-clauses (referenced, owner not located) | partial | The ID appears as a related-page reference from subordinate material, but no page with that ID was found in the inspected page modules. Do not count a broken related link as a live topic owner; comparative syntax may exist elsewhere but a clause-specific owner remains unverified. |
+| 471 | comparative clauses | comparative-clauses | mapped — dedicated | Dedicated page explains comparison standards, equality/inequality, elliptical subordinate clauses and correlative quanto mais/menos patterns. |
 | 472 | conformative clauses | conformative-clauses | mapped — draft candidate | A dedicated page exists in subordinate-production-4.ts, but metadata says status=draft. It covers conformity to a source, rule, agreement or manner; not publication-ready evidence. |
 | 473 | proportional clauses | proportional-clauses | mapped — draft candidate | A dedicated page exists with status=draft; it covers correlated change (à medida que; quanto mais..., mais...). Keep distinct from simple comparison and temporal succession. |
 | 474 | modal clauses | modal-clauses | mapped — draft candidate | A dedicated page exists with status=draft and defines modal clauses as manner/how constructions; it explicitly distinguishes this syntactic use from epistemic/deontic modality. |
@@ -1730,13 +1730,13 @@ This pass separates clause function (subject, object, predicative, relative, adv
 ### Section T interim result
 
 - 27 inventory units inspected (456–482).
-- **24** have dedicated or plausible embedded candidate owners; **3** remain partial.
-- The 24 candidates include **8 draft-status pages** (conformative, proportional, modal, locative and reduced-clause cluster). They are mapped structurally but are not publication-ready or editorial closure.
-- Partial areas: subject clauses, predicative clauses and comparative clauses (whose referenced page ID was not found).
-- A related-page reference is not proof that its target exists. The comparative-clauses reference should be repaired or the page explicitly created in a later approved implementation pass.
+- **25** have dedicated or plausible embedded candidate owners; **2** remain partial.
+- The 25 candidates include **8 draft-status pages** (conformative, proportional, modal, locative and reduced-clause cluster). They are mapped structurally but are not publication-ready or editorial closure.
+- Partial areas: subject clauses and predicative clauses.
+- The comparative-clauses page exists as a dedicated owner; claim-level review should still verify its treatment of correlative and elliptical comparative clauses.
 - Do not collapse finite/non-finite subordination into mood selection; the personal infinitive gives Portuguese a distinct non-finite strategy.
 
-**Cumulative structural crosswalk progress:** sections A–T now cover units 1–482. Running totals: **353 dedicated/plausible embedded candidate owners and 129 partial units**. Totals sum to 482 inspected units and remain structural dispositions, not claim-level closure. Eight of the new candidate owners are draft-status pages.
+**Cumulative structural crosswalk progress:** sections A–T now cover units 1–482. Running totals: **354 dedicated/plausible embedded candidate owners and 128 partial units**. Totals sum to 482 inspected units and remain structural dispositions, not claim-level closure. Eight of the new candidate owners are draft-status pages.
 
 **Next sequence:** section U, relative constructions (units 483–494). Verify antecedent selection, preposition placement, pied-piping vs any accepted stranded-preposition patterns, relative mood and punctuation separately.
 
@@ -1767,7 +1767,7 @@ The repository has dedicated pages for the principal relative forms and a broade
 - Partial area: a systematic relative-clause mood-selection framework across antecedent types and relative constructions.
 - PT-BR stranded-preposition patterns must be taught with register and variety labels; they are not interchangeable with formal PT-PT pied-piping.
 
-**Cumulative structural crosswalk progress:** sections A–U now cover units 1–494. Running totals: **364 dedicated/plausible embedded candidate owners and 130 partial units**. Totals sum to 494 inspected units and remain structural dispositions, not claim-level closure. The eight draft-status candidate owners from section T remain explicitly draft.
+**Cumulative structural crosswalk progress:** sections A–U now cover units 1–494. Running totals: **365 dedicated/plausible embedded candidate owners and 129 partial units**. Totals sum to 494 inspected units and remain structural dispositions, not claim-level closure. The eight draft-status candidate owners from section T remain explicitly draft.
 
 **Next sequence:** section V, passive, impersonal and existential constructions (units 495 onward). Distinguish passive ser, passive se, impersonal se, impersonal haver, agent expression and existential predicates.
 
@@ -1802,7 +1802,7 @@ This pass keeps eventive passive, passive se, impersonal se, existential predica
 - Partial areas: a wider comparison of passive-agent expressions beyond por, and a systematic inventory of meteorological predicates.
 - Keep the resultative state (estar + participle) distinct from the eventive passive (ser + participle); the surface participle alone does not determine the construction.
 
-**Cumulative structural crosswalk progress:** sections A–V now cover units 1–510. Running totals: **378 dedicated/plausible embedded candidate owners and 132 partial units**. Totals sum to 510 inspected units and remain structural dispositions, not claim-level closure.
+**Cumulative structural crosswalk progress:** sections A–V now cover units 1–510. Running totals: **379 dedicated/plausible embedded candidate owners and 131 partial units**. Totals sum to 510 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section W, agreement and concordance (units 511–525). Keep nominal agreement, verbal agreement, predicative agreement, participle agreement and semantic agreement distinct.
 
@@ -1836,7 +1836,7 @@ The agreement cluster has a general nominal-agreement page, subject–verb agree
 - Depth checks remain for the distribution of predicative adjective/participle agreement, semantic vs formal variants by register/variety, and participle agreement across all construction types.
 - Zero partial units means each unit has a plausible structural owner; it does not mean every agreement pattern has passed claim-level review.
 
-**Cumulative structural crosswalk progress:** sections A–W now cover units 1–525. Running totals: **393 dedicated/plausible embedded candidate owners and 132 partial units**. Totals sum to 525 inspected units and remain structural dispositions, not claim-level closure.
+**Cumulative structural crosswalk progress:** sections A–W now cover units 1–525. Running totals: **394 dedicated/plausible embedded candidate owners and 131 partial units**. Totals sum to 525 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section X, word formation and derivational morphology (units 526 onward). Distinguish derivation from inflection and productive affix patterns from lexicalised exceptions.
 
@@ -1879,7 +1879,7 @@ The repository has one general affix/derivation page, dedicated diminutive and a
 - Partial areas: compounding as a process, compound nouns, compound adjectives, compound verbs and neologism formation.
 - Do not treat a productive suffix list as evidence of compound formation; the morphological processes require separate coverage and diagnostics.
 
-**Cumulative structural crosswalk progress:** sections A–X now cover units 1–549. Running totals: **412 dedicated/plausible embedded candidate owners and 137 partial units**. Totals sum to 549 inspected units and remain structural dispositions, not claim-level closure.
+**Cumulative structural crosswalk progress:** sections A–X now cover units 1–549. Running totals: **413 dedicated/plausible embedded candidate owners and 136 partial units**. Totals sum to 549 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section Y, phonetics, phonology and pronunciation (units 550 onward). Separate phonetic implementation, phonological contrast, allophony, syllable/stress, prosody and regional variation.
 
@@ -1932,7 +1932,7 @@ The dedicated phonetics module contains five broad pages: overview, vowels, nasa
 - Partial areas: phoneme/allophone diagnostics, oral diphthongs, triphthongs, glides, full consonant system, syllable structure/syllabification, phrase-level prosody, intonation, rhythm, connected speech, elision/linking, IPA transcription, lookup methodology and unfamiliar-word decoding.
 - Do not conflate grapheme-to-sound reading rules with a full phonemic/allophonic system; likewise, morphosyntactic contraction is not the same as phonetic elision or connected-speech linking.
 
-**Cumulative structural crosswalk progress:** sections A–Y now cover units 1–583. Running totals: **429 dedicated/plausible embedded candidate owners and 154 partial units**. Totals sum to 583 inspected units and remain structural dispositions, not claim-level closure.
+**Cumulative structural crosswalk progress:** sections A–Y now cover units 1–583. Running totals: **430 dedicated/plausible embedded candidate owners and 153 partial units**. Totals sum to 583 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section Z, orthography and punctuation (units 584–615). Separate grapheme conventions, accentuation, punctuation marks, syntactic functions and variety-specific spelling.
 
@@ -1984,7 +1984,7 @@ The orthography cluster has focused pages for alphabet, reading rules, stress, d
 - Partial areas: quotation marks, parentheses/brackets, question/exclamation mark conventions, ellipsis points, direct-speech punctuation and word division.
 - The punctuation page is a strong syntax-oriented overview, but its title must not be read as evidence that every punctuation mark has a dedicated explanation.
 
-**Cumulative structural crosswalk progress:** sections A–Z now cover units 1–615. Running totals: **455 dedicated/plausible embedded candidate owners and 160 partial units**. Totals sum to 615 inspected units and remain structural dispositions, not claim-level closure. Two candidate owners in this section remain draft.
+**Cumulative structural crosswalk progress:** sections A–Z now cover units 1–615. Running totals: **456 dedicated/plausible embedded candidate owners and 159 partial units**. Totals sum to 615 inspected units and remain structural dispositions, not claim-level closure. Two candidate owners in this section remain draft.
 
 **Next sequence:** section AA, semantics and interpretation (units 616 onward). Keep lexical meaning, grammatical meaning, aspectual/event meaning, modality, scope, presupposition and pragmatic inference distinct.
 
@@ -2036,7 +2036,7 @@ The repository has focused pages for aspect, modality, reference, genericity, qu
 - Partial areas: lexical vs grammatical meaning, lexical aspect classes/event structure, states/activities/accomplishments/achievements, continuation/termination, evidential interpretation, cataphora and semantic/structural/lexical ambiguity.
 - Do not treat a broad aspect overview as evidence that the four lexical aspect classes are taught; likewise, local polysemy examples do not establish a general ambiguity taxonomy.
 
-**Cumulative structural crosswalk progress:** sections A–AA now cover units 1–648. Running totals: **474 dedicated/plausible embedded candidate owners and 174 partial units**. Totals sum to 648 inspected units and remain structural dispositions, not claim-level closure.
+**Cumulative structural crosswalk progress:** sections A–AA now cover units 1–648. Running totals: **475 dedicated/plausible embedded candidate owners and 173 partial units**. Totals sum to 648 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section AB, pragmatics (units 649 onward). Separate illocutionary acts, interpersonal force, politeness strategies, register, conversational sequencing and discourse markers.
 
@@ -2081,7 +2081,7 @@ The repository has a compact but useful pragmatics cluster: overview, speech act
 - Partial areas: offers, agreement/disagreement, confirmation, refusal, hedging, pragmatic uses of negation and conversational implicature.
 - Do not infer that a general speech-act page fully covers each interactional act; offers, confirmation and refusal need their own examples and response sequences.
 
-**Cumulative structural crosswalk progress:** sections A–AB now cover units 1–674. Running totals: **493 dedicated/plausible embedded candidate owners and 181 partial units**. Totals sum to 674 inspected units and remain structural dispositions, not claim-level closure.
+**Cumulative structural crosswalk progress:** sections A–AB now cover units 1–674. Running totals: **494 dedicated/plausible embedded candidate owners and 180 partial units**. Totals sum to 674 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section AC, discourse and text (units 675–701). Keep discourse cohesion, information structure, text genres, reported speech, direct quotation and paraphrase distinct.
 
@@ -2128,7 +2128,7 @@ The repository has a useful discourse cluster for information structure, cohesio
 - Partial areas: paragraph-level cohesion, narrative/description/exposition/argumentation genres, academic/journalistic prose and spoken-discourse organization.
 - Do not treat a register page as a genre curriculum; likewise, reported-speech draft pages should not be counted as published content until reviewed and promoted.
 
-**Cumulative structural crosswalk progress:** sections A–AC now cover units 1–701. Running totals: **512 dedicated/plausible embedded candidate owners and 189 partial units**. Totals sum to 701 inspected units and remain structural dispositions, not claim-level closure. Six candidate owners in this section are draft-dependent.
+**Cumulative structural crosswalk progress:** sections A–AC now cover units 1–701. Running totals: **513 dedicated/plausible embedded candidate owners and 188 partial units**. Totals sum to 701 inspected units and remain structural dispositions, not claim-level closure. Six candidate owners in this section are draft-dependent.
 
 **Next sequence:** section AD, lexical grammar (units 702 onward). Map collocations, idioms, fixed expressions, valency, lexical selection and phraseological patterns separately from general syntax.
 
@@ -2164,7 +2164,7 @@ The repository has a focused lexical-grammar cluster with a collocations overvie
 - Partial areas: the broader multiword-expression taxonomy, formulaic sequences and an explicit lexical-calque framework.
 - The audit distinguishes collocations from idioms/formulaic sequences; a collocation page is not a complete phraseology curriculum.
 
-**Cumulative structural crosswalk progress:** sections A–AD now cover units 1–718. Running totals: **526 dedicated/plausible embedded candidate owners and 192 partial units**. Totals sum to 718 inspected units and remain structural dispositions, not claim-level closure.
+**Cumulative structural crosswalk progress:** sections A–AD now cover units 1–718. Running totals: **527 dedicated/plausible embedded candidate owners and 191 partial units**. Totals sum to 718 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section AE, variation, standards and registers (units 719–743). Distinguish pluricentric standards from social/register variation and evidence-scoped regional claims.
 
@@ -2208,7 +2208,7 @@ The regional module has a coherent pluricentric framework, focused PT-BR/PT-PT c
 - Partial areas: broader social variation, systematic spoken/written comparison, comprehensive regional pronunciation, agreement variation, discourse-pragmatic variation and consistent evidence provenance for regional claims.
 - Regional pages appropriately caution against unsupported generalizations; their illustrative examples should not be promoted to unique national norms without external descriptive evidence.
 
-**Cumulative structural crosswalk progress:** sections A–AE now cover units 1–743. Running totals: **545 dedicated/plausible embedded candidate owners and 198 partial units**. Totals sum to 743 inspected units and remain structural dispositions, not claim-level closure.
+**Cumulative structural crosswalk progress:** sections A–AE now cover units 1–743. Running totals: **546 dedicated/plausible embedded candidate owners and 197 partial units**. Totals sum to 743 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section AF, contrastive Ukrainian learner needs and transfer (units 744 onward). Check contrastive explanations, predictable transfer errors, learner diagnostics and evidence quality without duplicating the grammar topic itself.
 
@@ -2266,6 +2266,6 @@ The adverb cluster has a published overview, degree and position pages, and focu
 - Partial areas: adverbial modification of noun phrases and adverbial register variation.
 - Do not confuse NP quantifiers with adverbs modifying an NP; syntactic category and scope must be established separately.
 
-**Cumulative structural crosswalk progress:** sections A–AF now cover units 1–781. Running totals: **581 dedicated/plausible embedded candidate owners and 200 partial units**. Totals sum to 781 inspected units and remain structural dispositions, not claim-level closure. Eight candidate owners in this section are review/draft dependent.
+**Cumulative structural crosswalk progress:** sections A–AF now cover units 1–781. Running totals: **582 dedicated/plausible embedded candidate owners and 199 partial units**. Totals sum to 781 inspected units and remain structural dispositions, not claim-level closure. Eight candidate owners in this section are review/draft dependent.
 
 **Next sequence:** section AG, conjunctions and connective expressions (units 782–813). Distinguish conjunctions from connective adverbs, discourse markers and multiword conjunctional locutions.
