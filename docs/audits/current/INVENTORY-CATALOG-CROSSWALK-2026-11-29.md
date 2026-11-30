@@ -1935,3 +1935,55 @@ The dedicated phonetics module contains five broad pages: overview, vowels, nasa
 **Cumulative structural crosswalk progress:** sections A–Y now cover units 1–583. Running totals: **429 dedicated/plausible embedded candidate owners and 154 partial units**. Totals sum to 583 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section Z, orthography and punctuation (units 584–615). Separate grapheme conventions, accentuation, punctuation marks, syntactic functions and variety-specific spelling.
+
+## Inventory section Z — Orthography and punctuation (units 584–615)
+
+The orthography cluster has focused pages for alphabet, reading rules, stress, diacritics, homograph accents, capitalization, punctuation and PT-BR/PT-PT spelling. Two additional high-depth pages (advanced accentuation and hyphenation) exist with status=draft. The punctuation page is more selective than its broad title suggests: it covers syntactic punctuation, but not every punctuation mark in the inventory.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 584 | Portuguese alphabet | alphabet | mapped — dedicated | Dedicated alphabet page explains Latin letters, digraphs and the distinction between letter name and sound realization. |
+| 585 | letter names | alphabet | mapped — embedded | Alphabet page explicitly treats letter names and graphemes; verify a complete name-by-name reference table. |
+| 586 | grapheme-sound correspondences | reading-rules; alphabet | mapped — dedicated | Dedicated reading-rules page explains position-conditioned c/g and other grapheme-to-sound correspondences, while warning that spelling is not a universal phonetic transcription. |
+| 587 | reading rules | reading-rules | mapped — dedicated | Dedicated page provides contextual rules for c/g, r/rr, x and other high-frequency graphemes. |
+| 588 | accentuation | stress; diacritics; accentuation-advanced | mapped — dedicated/draft | Published stress and diacritics pages explain graphic accent vs lexical stress; accentuation-advanced provides a wider draft-status treatment. |
+| 589 | oxytone/paroxytone/proparoxytone patterns | stress; stress-phonology; accentuation-advanced | mapped — dedicated/embedded | Stress pages explicitly name oxítona, paroxítona and proparoxítona; advanced accentuation expands the rules but remains draft. |
+| 590 | acute accent | diacritics; stress | mapped — dedicated | Diacritics page explains acute accent use and contrasts it with circumflex and tilde. |
+| 591 | circumflex | diacritics; vowels-phonetics | mapped — dedicated | Diacritics and vowel pages explain â/ê/ô and their relation to closed vowel quality and stress. |
+| 592 | grave accent | crase; crase-rules; diacritics | mapped — embedded | Crase pages explain the grave accent in à and the morphosyntactic contraction behind it; it is not a lexical stress mark. |
+| 593 | tilde | diacritics; nasal-vowels | mapped — dedicated/embedded | Diacritics and nasal-vowel pages explain ã/õ and nasalization, including the difference from an ordinary stress accent. |
+| 594 | cedilla | reading-rules | mapped — embedded | Reading-rules page covers c/ç and the soft-s value before a/o/u; a separate typography/usage inventory is a depth check. |
+| 595 | distinctive accents | homograph-accents; diacritics | mapped — dedicated | Dedicated page explains orthographic distinctions such as pôr vs por and warns that not every homograph pair receives a diacritic. |
+| 596 | capitalisation | capitalization | mapped — dedicated | Dedicated page covers upper/lowercase choices in sentence beginnings, proper names, geographic and institutional names, and editorial conventions. |
+| 597 | punctuation overview | punctuation | mapped — dedicated | Dedicated punctuation page frames punctuation as a syntactic, structural and partly prosodic system rather than a list of pause positions. |
+| 598 | comma | punctuation | mapped — dedicated | Punctuation page gives coordination, subordination and restrictive/explanatory relative-clause comma examples and warns against pause-only comma placement. |
+| 599 | semicolon | punctuation | mapped — embedded | The punctuation page groups semicolon with stronger internal boundaries and explains its relation to clauses that already contain commas; a full independent usage taxonomy remains a depth check. |
+| 600 | colon | punctuation | mapped — embedded | The page explains colon for explanation/introduction and gives examples; check enumeration, quotation and discourse uses in claim-level review. |
+| 601 | dash | punctuation | mapped — embedded | The punctuation page includes dash as a structural/stylistic marker; a complete distinction from hyphen and parenthetical dash remains a depth check. |
+| 602 | quotation marks | punctuation; direct-speech reference | partial | The punctuation page's table names quotation marks and links to a direct-speech source, but no substantial treatment of quote conventions, nesting, spacing or direct-quotation syntax was found in the inspected article body. |
+| 603 | parentheses and brackets | punctuation | partial | No explicit account of parentheses/brackets, their functions or spacing was found in the punctuation page. |
+| 604 | question mark and exclamation mark | questions-yesno; interjections; punctuation | partial | Question and interjection pages cover sentence types and expressive force, but the punctuation page does not teach the orthographic rules or interaction of ? and ! with quotes/parentheses. |
+| 605 | ellipsis points / reticências | punctuation; discourse-markers | partial | No explicit orthographic treatment of ellipsis points, omission, hesitation or trailing-off punctuation was found in the inspected spelling page. |
+| 606 | punctuation with coordination | punctuation; coordination; coordinating | mapped — dedicated/embedded | Punctuation page has a coordination section with comma/no-comma examples; conjunction and syntax pages supply the structural distinction. |
+| 607 | punctuation with subordination | subordinate-clause-punctuation; punctuation | mapped — dedicated | Dedicated subordinate-clause-punctuation page explains clause position, syntactic role and information structure in punctuation choices. |
+| 608 | punctuation with relative clauses | relative-restrictive; punctuation | mapped — dedicated/embedded | Relative-restrictive page explains comma-based restrictive vs explanatory interpretation; punctuation page supplies the broader rule. |
+| 609 | punctuation and information structure | punctuation; information-structure | mapped — embedded | Punctuation page explicitly connects signs to information structure; information-structure page explains topic/focus and marked order. |
+| 610 | punctuation and direct speech | punctuation; direct-speech reference | partial | The punctuation page links to an external direct-speech source, but an internal article-level account of quotation frames, colon/dash/quote conventions and speaker attribution was not identified. |
+| 611 | hyphenation | hyphenation | mapped — draft candidate | A dedicated high-depth hyphenation page exists but has status=draft; it covers hyphen use in compounds, prefixation and clitic placement after AO90. |
+| 612 | word division | hyphenation; reading-rules | partial | The draft hyphenation page treats hyphenated compounds and morpheme boundaries; a separate line-break/word-division rule set and syllabic division procedure were not established. |
+| 613 | compound spelling | hyphenation; acordo-ortografico | mapped — draft candidate | Draft hyphenation page distinguishes compounds written with/without hyphen and links this to AO90; publication status remains draft. |
+| 614 | Acordo Ortográfico | acordo-ortografico | mapped — dedicated | Dedicated page explains AO90, silent consonants, accentuation, hyphenation and the continued existence of PT-BR/PT-PT variants. |
+| 615 | PT-BR vs PT-PT spelling variants | spelling-br-pt; acordo-ortografico | mapped — dedicated | Dedicated regional spelling page gives variant pairs such as facto/fato and receção/recepção and distinguishes them from universal rules. |
+
+### Section Z interim result
+
+- 32 inventory units inspected (584–615).
+- **26** have dedicated or plausible embedded candidate owners; **6** remain partial.
+- The 26 candidates include **2 draft-status pages** (advanced accentuation and hyphenation). They are structural candidates, not publication-ready closure.
+- Strongest coverage: alphabet/letter names, grapheme-sound rules, stress and accentuation, acute/circumflex/grave/tilde/cedilla, distinctive accents, capitalization, core punctuation, coordination/subordination/relative punctuation, AO90 and regional spelling variants.
+- Partial areas: quotation marks, parentheses/brackets, question/exclamation mark conventions, ellipsis points, direct-speech punctuation and word division.
+- The punctuation page is a strong syntax-oriented overview, but its title must not be read as evidence that every punctuation mark has a dedicated explanation.
+
+**Cumulative structural crosswalk progress:** sections A–Z now cover units 1–615. Running totals: **455 dedicated/plausible embedded candidate owners and 160 partial units**. Totals sum to 615 inspected units and remain structural dispositions, not claim-level closure. Two candidate owners in this section remain draft.
+
+**Next sequence:** section AA, semantics and interpretation (units 616 onward). Keep lexical meaning, grammatical meaning, aspectual/event meaning, modality, scope, presupposition and pragmatic inference distinct.
