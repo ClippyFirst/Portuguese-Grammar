@@ -2366,3 +2366,44 @@ This batch inspected the interjection, exclamative, speech-act, discourse-marker
 ### Sources and evidence boundary
 
 This section is based on direct inspection of the interjections and exclamatives source modules and the existing speech-act, discourse-marker, pragmatic-particle and punctuation owners. The two main candidate articles are draft-status, so this is a structural/editorial gap assessment, not a claim that the examples have passed a full linguistic source review.
+
+
+## 14. Inventory section AI — Sentence types, polarity and illocutionary force (units 831–853)
+
+This batch checks sentence-type coverage against the published sentence, question, mood, negation, pragmatics and discourse pages, while treating draft-status focused articles as unresolved.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 831 | declarative sentences | sentence-basics; word-order | mapped — embedded | The basic sentence article explains neutral SVO, subject omission, polarity and the declarative baseline. A full declarative subtype taxonomy is not established. |
+| 832 | interrogative sentences | questions-yesno; wh-questions; question-word-order | mapped — dedicated/embedded | Published pages cover yes/no and wh-questions, word order and PT-BR/PT-PT patterns. They do not yet establish all interrogative subtypes. |
+| 833 | exclamative sentences | exclamatives; exclamative-word-order | partial — draft candidate | Both the general exclamatives and focused word-order pages are draft-status. The general draft distinguishes que + NP, como + predicate and subordinate que, but is not reviewed/published closure. |
+| 834 | imperative sentences | imperative-affirmative; imperative-negative; clitics-imperative | mapped — dedicated | Published affirmative/negative imperative pages and clitic combinations provide a strong owner. Check sentence-level force and regional paradigms at claim level. |
+| 835 | optative/wish constructions | optative-wish-constructions; subjunctive-overview; speech-acts | partial | No dedicated optative/wish article was found in the loaded page modules. The subjunctive and speech-act pages provide adjacent material but not a construction inventory. |
+| 836 | hortative and exhortative constructions | imperative-affirmative; speech-acts; vamos + infinitive | partial | Speech acts includes vamos + infinitive as an invitation to joint action, but there is no systematic hortative/exhortative construction family or person/number contrast. |
+| 837 | direct vs indirect directive constructions | speech-acts; politeness; imperative-softening-intensification | partial — draft candidate | Published speech-act/politeness pages compare direct imperatives with questions and conditional requests. The focused imperative-softening page is draft; a complete directive taxonomy is not demonstrated. |
+| 838 | affirmative polarity | sentence-basics; emphatic-affirmation | partial | Sentence basics provides affirmative declaratives implicitly, but no explicit polarity system or contrast with negative polarity is mapped. The emphatic-affirmation owner is not confirmed as a loaded reviewed page. |
+| 839 | negative polarity | negation-nao; double-negation; negation-ninguem | mapped — dedicated/embedded | Dedicated negation pages cover sentence negation, negative concord and negative indefinites. Check the polarity system and its interaction with questions/imperatives separately. |
+| 840 | marked declaratives | word-order; information-structure; emphatic-affirmation | partial | Topic/focus and word-order pages provide adjacent mechanisms, but no systematic taxonomy of marked declaratives and their discourse functions was demonstrated. |
+| 841 | sentence fragments and verbless clauses | ellipsis; sentence-basics | partial | The ellipsis page covers recoverable omission and some fragment examples; a distinct account of verbless clauses and their predicative structure is not established. |
+| 842 | answer fragments and elliptical responses | minimal-answers; ellipsis | partial — review candidate | A dedicated minimal-answers page exists but is status: review. Ellipsis supplies examples, but answer types and response conditions need review. |
+| 843 | question tags and confirmation questions | question-tags; biased-polar-questions; questions-yesno | partial | Catalog candidates exist, but no corresponding reviewed page body was confirmed in the loaded question modules. The published yes/no page alone does not close tags and confirmation particles. |
+| 844 | echo questions | echo-questions; wh-questions | partial | A catalog candidate exists, but no loaded canonical page body was confirmed. Distinguish echo repetition, clarification, surprise and metalinguistic echo. |
+| 845 | rhetorical questions | rhetorical-questions; speech-acts | partial — draft candidate | A dedicated rhetorical-question page exists but is draft-status. The speech-act page provides general context, not the full rhetorical-question system. |
+| 846 | exclamative word order | exclamative-word-order; exclamatives; information-structure | partial — draft candidate | The focused page is draft-status; its examples connect exclamative constructions with focus and word order, but are not reviewed closure. |
+| 847 | imperative softening and intensification | imperative-softening-intensification; politeness; speech-acts | partial — draft candidate | The general pages give directness and politeness contrasts; the dedicated construction page is draft-status and no complete particle/intonation inventory is demonstrated. |
+| 848 | sentence type vs speech act | sentence-type-vs-speech-act; speech-acts | partial — draft candidate | The focused page is draft-status. Published speech acts show that form and communicative action can differ, but no reviewed diagnostic framework is present. |
+| 849 | sentence type vs intonation | sentence-type-vs-intonation; questions-yesno; exclamatives | partial — draft candidate | The focused page is draft-status. Question and exclamative pages contain local intonational notes, not a systematic sentence-type/prosody account. |
+| 850 | sentence type vs punctuation | sentence-type-vs-punctuation; punctuation | partial — draft candidate | General punctuation exists, but the focused distinction is draft-status. A punctuation mark must not be used as the sole diagnostic for grammatical sentence type. |
+| 851 | sentence-type variation across PT-BR/PT-PT | questions-br-pt; imperative-regional; pt-br-pt-pt | partial | Published question and imperative material contains regional contrasts, but there is no consolidated comparison across all sentence types. |
+| 852 | illocutionary force and grammatical form | speech-acts; sentence-type-vs-speech-act; illocutionary-force-and-grammatical-form | partial — draft candidate | Speech acts provides core examples, but the focused form/force distinction is draft-status and the full illocutionary inventory remains open. |
+| 853 | grammaticalisation of discourse functions | grammaticalisation-of-discourse-functions; discourse-markers; modal-particles | partial — draft candidate | A substantive draft exists, but grammaticalisation claims require diachronic/specialist evidence. The published marker/particle pages describe synchronic functions, not the historical process. |
+
+### Section AI interim result
+
+- 23 inventory units inspected (831–853).
+- **4** have dedicated or plausible embedded published owners; **19** remain partial.
+- Published coverage is strongest for declarative baseline, interrogatives, imperatives and sentence negation. This does not establish a complete sentence-type taxonomy.
+- Focused owners for exclamatives, rhetorical questions, imperative softening, sentence type vs speech act/intonation/punctuation, illocutionary force and grammaticalisation are draft-status. The minimal-answer owner is review-status.
+- Catalog entries for question tags, biased polar questions, echo questions and some emphatic/marked sentence types were not matched to a reviewed page body in the inspected modules. Treat these as unresolved until the loader's actual page inventory is reconciled.
+- **Cumulative structural crosswalk progress:** sections A–AI now cover units 1–853. Running totals: **601 dedicated/plausible embedded candidate owners and 252 partial units**. These are structural dispositions, not claim-level closure.
+- **Next sequence:** section AJ, advanced discourse and information-structure constructions (units 854–889). Preserve the distinction between ellipsis, topicalisation, marked declaratives, discourse markers, prosody and speech acts.
