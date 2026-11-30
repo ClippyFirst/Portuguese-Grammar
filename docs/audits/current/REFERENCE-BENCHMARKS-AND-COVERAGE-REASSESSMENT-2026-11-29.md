@@ -570,3 +570,11 @@ The Portuguese crosswalk now covers pragmatics (units 649–674): **19 dedicated
 Partial areas are offers, agreement/disagreement, confirmation, refusal, hedging, pragmatic uses of negation and conversational implicature. The audit does not treat a general speech-act page as proof that each interactional act has been taught with its own forms and response sequences.
 
 Cumulative Portuguese structural crosswalk progress: units 1–674, with **493 dedicated/plausible embedded candidate owners and 181 partial units**. These are structural dispositions only. Next is section AC, discourse and text (units 675–701).
+
+## 34. Inventory crosswalk update — section AC (units 675–701)
+
+The Portuguese crosswalk now covers discourse and text (units 675–701): **19 dedicated/plausible embedded candidate owners and 8 partial units**. Strong published coverage includes discourse overview, topic/comment, focus, given/new information, contrastive focus, anaphoric/lexical cohesion, textual reference, ellipsis, discourse markers and sequencing.
+
+Partial areas include paragraph-level cohesion, narrative/description/exposition/argumentation genres, academic/journalistic prose and spoken-discourse organization. Six candidate owners for direct/indirect/reported speech, deictic/pronoun shift and paraphrase depend on draft-status pages; they are not publication-ready coverage.
+
+Cumulative Portuguese structural crosswalk progress: units 1–701, with **512 dedicated/plausible embedded candidate owners and 189 partial units**. These are structural dispositions only. Next is section AD, lexical grammar (unit 702 onward).
