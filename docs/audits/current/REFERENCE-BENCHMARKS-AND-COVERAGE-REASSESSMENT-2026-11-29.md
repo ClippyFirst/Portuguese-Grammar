@@ -433,3 +433,12 @@ The Portuguese crosswalk now covers lexical grammar, units 702–718. This batch
 Partial areas are lexical variation by register and region. A few collocation examples do not constitute a comprehensive collocation dictionary; the current pages provide a useful grammar-facing core.
 
 Cumulative structural crosswalk progress: units 1–718, with **534 candidate owners and 184 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section AE, variation, standards and registers.
+
+
+## 37. Inventory crosswalk update — section AE (units 719–743)
+
+The Portuguese crosswalk now covers variation, standards and registers, units 719–743. This batch has **24 dedicated/plausible module-backed owners and 1 partial unit**. Strong coverage includes pluricentric standards, PT-BR/PT-PT, Angola/Mozambique/other Lusophone overviews, address systems, clitic placement, progressive constructions, article use, pronunciation, spelling, agreement and register.
+
+Lexical variation by region remains partial as a structured, source-scoped inventory. Several variation owners, notably agreement edge cases, remain status: draft; regional pages are evidence-scoped overviews rather than complete grammars of every national variety.
+
+The structural crosswalk now reaches the final inventory unit **743/743**, with provisional totals of **558 candidate owners and 185 partial units**. This is not claim-level closure. Sections A–Q still require a module-backed/generated-fallback recheck before the totals can be treated as final. Next phase: audit those earlier sections, then validate claims, examples, sources, Ukrainian contrast, editorial status and QA.
