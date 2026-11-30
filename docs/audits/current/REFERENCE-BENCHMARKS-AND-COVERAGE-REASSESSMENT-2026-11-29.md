@@ -253,3 +253,12 @@ Cumulative Portuguese structural crosswalk progress: units 1–265, with **174 d
 The Portuguese crosswalk now covers tense and temporal interpretation, units 266–288. This batch has 16 dedicated/plausible embedded candidate owners and 7 partial units. The core present, past, future, conditional, compound tense, tense/aspect and reported-speech paradigms have canonical pages. Partial work remains for present habitual/generic readings, discourse anchoring, anteriority/simultaneity/posteriority across constructions and tense interaction with temporal adverbials.
 
 Cumulative Portuguese structural crosswalk progress: units 1–288, with **190 dedicated/plausible embedded candidate owners and 98 partial units**. The numbers describe structural mapping only, not claim-level closure. Next is section L, mood and modality (units 289–312); keep grammatical mood selection distinct from semantic modality and speech-act function.
+
+
+## 17. Inventory crosswalk update — section L (units 289–312)
+
+The Portuguese crosswalk now covers mood and modality, units 289–312. This batch has **19 dedicated/plausible embedded candidate owners and 5 partial units**. The strongest coverage is the simple and compound subjunctive paradigms, formation, assertion/non-assertion contrast, trigger logic, imperative forms and modal verbs. Partial areas are the standalone indicative overview, mood selection in relative clauses, independent subjunctive uses, systematic epistemic modality and the semantic range of volitional modality.
+
+The audit distinguishes a grammatical mood from semantic modality and from imperative speech-act force. In particular, a page about modal verbs is not by itself a complete epistemic/deontic/volitional framework. Unit 310 is a plausible embedded mapping, not a certified closure.
+
+Cumulative Portuguese structural crosswalk progress: units 1–312, with **209 dedicated/plausible embedded candidate owners and 103 partial units**. These are structural dispositions only, not claim-level closure. Next is section M, infinitive, gerund and participle (units 313–340).
