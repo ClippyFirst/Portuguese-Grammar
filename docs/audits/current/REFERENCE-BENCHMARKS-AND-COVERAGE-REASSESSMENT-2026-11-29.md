@@ -397,3 +397,12 @@ Cumulative structural crosswalk progress: units 1–609, with **453 candidate ow
 The Portuguese crosswalk now includes the final orthographic units: direct-speech punctuation, hyphenation, word division, compound spelling, Acordo Ortográfico and PT-BR/PT-PT spelling variants. This batch has **4 candidate owners and 2 partial units**. The hyphenation page is substantive handwritten content but remains status: draft. Direct-speech punctuation and word division lack a systematic module-backed treatment.
 
 Cumulative structural crosswalk progress: units 1–615, with **457 candidate owners and 158 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section AA, semantics and interpretation.
+
+
+## 33. Inventory crosswalk update — section AA (units 616–648)
+
+The Portuguese crosswalk now covers semantics and interpretation, units 616–648. This batch has **21 dedicated/plausible module-backed owners and 12 partial units**. Strong coverage includes tense/aspect, habituality and iteration, phase/resultative constructions, modality, definiteness/specificity/genericity, deixis, quantification and scope.
+
+Partial areas are lexical aspect classes, event structure, states/activities/accomplishments/achievements, general termination, cataphora and semantic/structural/lexical ambiguity. Catalog-only rows such as specificity, discourse-reference and semantic-ambiguity are not counted as substantive owners unless a module-backed page supplies the explanation.
+
+Cumulative structural crosswalk progress: units 1–648, with **478 candidate owners and 170 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section AB, pragmatics.
