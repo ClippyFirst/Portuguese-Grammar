@@ -466,3 +466,45 @@ This pass compared the inventory with the live verbs, fundamentals, valency, inf
 **Cumulative structural crosswalk progress:** sections A–J now cover units 1–265. Running totals: **174 dedicated/plausible embedded candidate owners and 91 partial units**. The two totals sum to the 265 inspected units; they are not a quality score.
 
 **Next sequence:** section K, tense and temporal interpretation (units 266–288). Keep grammatical tense, aspect, temporal reference, discourse sequencing and Ukrainian aspect contrast as separate dimensions.
+
+
+## Inventory section K — Tense and temporal interpretation (units 266–288)
+
+This pass compares the inventory with the tense, discourse, semantic-aspect and adverb modules. The repository has a clear set of canonical tense pages, including dedicated present, past, future, conditional and compound-tense owners. The remaining questions concern whether the individual present-tense readings and temporal relations are explained with enough examples and whether tense/discourse reference is integrated beyond a general overview.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 266 | present indicative | presente | mapped — dedicated | Dedicated present-indicative owner; explicitly lists current, habitual, generic and future-in-context readings. |
+| 267 | present with future meaning | presente; ir-infinitive | mapped — embedded | The present article names future-in-context use and gives a future-oriented present example; distinguish it from the separate ir + infinitive periphrasis. |
+| 268 | present with habitual meaning | presente | partial | Named in the present-page overview, but the inspected example set does not establish a systematic habitual reading, frequency/aspect interaction or contrast with progressive constructions. |
+| 269 | present with generic meaning | presente | partial | Named in the overview, but generic/habitual distinction and representative generic statements need explicit examples and diagnostics. |
+| 270 | pretérito perfeito simples | preterito-perfeito | mapped — dedicated | Dedicated page defines completed past event and warns against equating Portuguese tense with Ukrainian perfective aspect. |
+| 271 | pretérito imperfeito | preterito-imperfeito | mapped — dedicated | Dedicated page covers background, state, habit and ongoing past perspective. |
+| 272 | perfeito vs imperfeito | perfeito-vs-imperfeito | mapped — dedicated | Dedicated contrast page provides minimal contexts and warns against a mechanical perfective/imperfective translation. |
+| 273 | pretérito perfeito composto | perfeito-composto | mapped — dedicated | Dedicated page explains ter + participle with repeated/continuing situations up to the present and contrasts it with English present perfect. |
+| 274 | mais-que-perfeito simples | mais-que-perfeito | mapped — embedded | The combined page distinguishes synthetic tivera as bookish/formal from the analytic construction; verify the complete simple paradigm and register labels. |
+| 275 | mais-que-perfeito composto | mais-que-perfeito; compound-tenses | mapped — embedded | The page gives tinha + participle as the common analytic form and locates the event before another past reference point. |
+| 276 | future indicative | futuro | mapped — dedicated | Dedicated page covers future reference and modal/inferential readings, with contrast against ir + infinitive. |
+| 277 | future perfect | futuro-composto | mapped — dedicated | Dedicated page gives ter in future + participle and explains completion before a future reference point plus inferential use. |
+| 278 | conditional / futuro do pretérito | condicional | mapped — dedicated | Dedicated conditional page is the candidate owner; verify temporal, hypothetical, reported-future and epistemic readings separately. |
+| 279 | compound tenses | compound-tenses | mapped — dedicated | Dedicated page explains auxiliary + participle and warns that meaning depends on the construction, not just participle presence. |
+| 280 | tense and aspect | tense-aspect; aspect-overview | mapped — dedicated | Separate pages distinguish temporal location from event presentation (completed, ongoing, repeated); lexical-aspect classification remains a separate partial unit. |
+| 281 | tense and discourse reference | sequence-of-tenses; reported-speech; discourse-overview | partial | The sequence page and reported-speech owner are present, but a full map of reference time, speech time, event time and discourse anchoring was not demonstrated in the inspected overview. |
+| 282 | sequence of tenses | sequence-of-tenses | mapped — dedicated | Dedicated page explicitly rejects mechanical backshift and directs the reader to temporal perspective, mood and semantics. |
+| 283 | anteriority | sequence-of-tenses; mais-que-perfeito; compound tenses | partial | Anteriority is an explicit relation in the sequence-of-tenses framing, but no full cross-construction paradigm was established. |
+| 284 | simultaneity | sequence-of-tenses; imperfeito; reported-speech | partial | Candidate examples exist, but systematic simultaneous reference across main/subordinate clauses and reporting contexts needs checking. |
+| 285 | posteriority | sequence-of-tenses; condicional; futuro-composto | partial | Candidate forms exist, but the full relationship between future-in-the-past, conditional, future and subordinate tense selection is not yet mapped. |
+| 286 | tense in reported speech | reported-speech; sequence-of-tenses | mapped — dedicated | Dedicated reported-speech page covers reference-point shift and tense choice; keep it linked to sequence-of-tenses rather than duplicating the entire system. |
+| 287 | Portuguese tense vs Ukrainian aspect | tense-vs-ukrainian; perfeito-vs-imperfeito | mapped — dedicated | Dedicated contrast page explicitly rejects a one-to-one mapping between Ukrainian perfective/imperfective aspect and Portuguese tenses. |
+| 288 | tense interpretation with temporal adverbials | ja-ainda; adverb-position; adverb-scope | partial | Temporal adverbs and their scope/position are covered in adjacent pages, but a systematic tense–adverb interaction map (including já/ainda, frequency, interval and reference-time constraints) was not established. |
+
+### Section K interim result
+
+- 23 numbered units inspected (266–288).
+- 16 have dedicated or plausible embedded candidate owners; 7 remain partial.
+- The core tense paradigm is well represented. The main unresolved depth issues are the present habitual/generic readings, discourse anchoring, the three temporal relations across constructions and the interaction between tense and temporal adverbials.
+- The dedicated tense pages must not be treated as a complete temporal-interpretation system without checking the cross-page relations and examples.
+
+**Cumulative structural crosswalk progress:** sections A–K now cover units 1–288. Running totals: **190 dedicated/plausible embedded candidate owners and 98 partial units**. These totals are structural dispositions, not certified closures.
+
+**Next sequence:** section L, mood and modality (units 289–312). Keep grammatical mood selection separate from semantic modality and speech-act function.
