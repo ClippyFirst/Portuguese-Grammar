@@ -963,19 +963,19 @@ This pass separates passive voice, passive/impersonal se, impersonal predicates,
 | 505 | meteorological predicates | impersonal-constructions; complex-predicates | partial | The impersonal page mentions weather-related fazer models, and complex-predicates includes começar a chover, but no systematic inventory of meteorological predicates (chover, nevar, trovejar, etc.) or their impersonal syntax was identified. |
 | 506 | temporal fazer | impersonal-constructions | mapped — dedicated/embedded | Dedicated impersonal page explicitly gives Faz dois anos and identifies temporal fazer as impersonal. |
 | 507 | impersonal predicates | impersonal-constructions; se-impersonal; existential | mapped — embedded | The impersonal page gives the structural principle (no expressed agent/experiencer) and links haver, fazer and se; focused pages expand the constructions. |
-| 508 | é preciso and related constructions | modal-clauses; impersonal-constructions | partial | The inspected pages do not explicitly cover é preciso, é necessário and related impersonal necessity predicates with their complement types and mood selection. |
+| 508 | é preciso and related constructions | subjunctive-triggers; subjunctive-logic; impersonal-constructions | mapped — embedded | The present-subjunctive page explicitly lists é bom que, é importante que, é preciso que, é possível que and faz falta que, and contrasts these with infinitival é preciso esperar. A full inventory of complement types and register remains a depth check. |
 | 509 | resultative estar + participle | estar-participle; ser-estar; ser-estar-ficar | mapped — dedicated | Dedicated page explains estar + participle as a result state and distinguishes it from eventive ser passive. |
 | 510 | passive vs resultative | ser-passive; estar-participle | mapped — dedicated | Both pages explicitly contrast eventive passive (ser) with resultant state (estar), using minimal examples such as foi fechada vs está fechada. |
 
 ### Section V interim result
 
 - 16 numbered units inspected (495–510).
-- **13** have dedicated or plausible embedded module-backed owners; **3** remain partial.
+- **14** have dedicated or plausible embedded module-backed owners; **2** remain partial.
 - Strongest coverage: ser passive, passive agent, passive/impersonal se contrast and agreement, existential haver/ter, temporal fazer, general impersonal constructions and resultative estar + participle.
 - Main partial areas: por vs alternative agent expressions, a systematic inventory of meteorological predicates and é preciso/related necessity predicates.
 - The existential page's summary includes existe/existem, but the current examples focus on há and colloquial PT-BR ter; full agreement paradigms remain a claim-level check.
 
-**Cumulative structural crosswalk progress:** sections A–V now cover units 1–510. Running totals before the full module-backed recheck of sections A–Q: **384 dedicated/plausible candidate owners and 126 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
+**Cumulative structural crosswalk progress:** sections A–V now cover units 1–510. Running totals before the full module-backed recheck of sections A–Q: **385 dedicated/plausible candidate owners and 125 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
 
 **Next sequence:** section W, agreement and concordance (units 511–525). Separate nominal agreement, subject–verb agreement, predicative agreement, participle agreement and semantic vs grammatical agreement.
 
@@ -1010,7 +1010,7 @@ This pass distinguishes nominal agreement, subject–verb agreement, predicative
 - The expanded `agreement-edge-cases` module is substantive but marked status: draft; its content should not be treated as editorially approved until reviewed.
 - Unit 522 is counted as embedded because cardinal/ordinal pages teach form agreement; complex quantified NP edge cases still need claim-level review.
 
-**Cumulative structural crosswalk progress:** sections A–W now cover units 1–525. Running totals before the full module-backed recheck of sections A–Q: **399 dedicated/plausible candidate owners and 126 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
+**Cumulative structural crosswalk progress:** sections A–W now cover units 1–525. Running totals before the full module-backed recheck of sections A–Q: **400 dedicated/plausible candidate owners and 125 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
 
 **Next sequence:** section X, word formation and derivational morphology (units 526–545). Keep derivation separate from inflection, and distinguish productive patterns from lexicalized items.
 
@@ -1050,7 +1050,7 @@ This pass separates derivation from inflection, prefixation from suffixation, pr
 - Main partial areas: adjectivisation, systematic verbal derivation, compound adjectives, lexical compound verbs and lexicalisation as a process.
 - Keep syntactic complex predicates distinct from lexical compound verbs; keep inflection distinct from derivation.
 
-**Cumulative structural crosswalk progress:** sections A–X now cover units 1–545. Running totals before the full module-backed recheck of sections A–Q: **414 dedicated/plausible candidate owners and 131 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
+**Cumulative structural crosswalk progress:** sections A–X now cover units 1–545. Running totals before the full module-backed recheck of sections A–Q: **415 dedicated/plausible candidate owners and 130 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
 
 **Next sequence:** section Y, spelling and orthography (units 546 onward). Distinguish phonological rules, grapheme-to-phoneme correspondences, accentuation, hyphenation, capitalization and punctuation.
 
@@ -1117,7 +1117,7 @@ The repository's core pronunciation coverage is concentrated in five pages in `p
 - Main partial areas: phoneme/allophone diagnostics, oral diphthongs/triphthongs/glides, full consonant inventory, syllable structure/syllabification, prosodic phrasing, intonation contours, rhythm, connected speech, elision/linking, IPA and pronunciation lookup.
 - The spelling module's reading rules are counted only as embedded grapheme-to-sound support; they do not substitute for a phonological explanation.
 
-**Cumulative structural crosswalk progress:** sections A–Y now cover units 1–583. Running totals before the full module-backed recheck of sections A–Q: **434 dedicated/plausible candidate owners and 149 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
+**Cumulative structural crosswalk progress:** sections A–Y now cover units 1–583. Running totals before the full module-backed recheck of sections A–Q: **435 dedicated/plausible candidate owners and 148 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
 
 **Next sequence:** section Z, orthography and punctuation (units 584–609). Separate orthographic accentuation from phonological stress, and punctuation from syntax and prosody.
 
@@ -1163,7 +1163,7 @@ This pass separates alphabet/letter names, grapheme-to-sound rules, accentuation
 - Main partial areas: semicolon, dash, quotation typography, parentheses/brackets, question/exclamation punctuation, ellipsis points and punctuation-information-structure interaction.
 - The accentuation-advanced and subordinate-clause-punctuation modules are substantive drafts, not reviewed/approved pages.
 
-**Cumulative structural crosswalk progress:** sections A–Z now cover units 1–609. Running totals before the full module-backed recheck of sections A–Q: **453 dedicated/plausible candidate owners and 156 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
+**Cumulative structural crosswalk progress:** sections A–Z now cover units 1–609. Running totals before the full module-backed recheck of sections A–Q: **454 dedicated/plausible candidate owners and 155 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
 
 **Next sequence:** section AA, discourse and pragmatics (units 610 onward). Separate discourse markers, information structure, speech acts, politeness, modality, deixis, reported speech and genre-level conventions.
 
@@ -1183,7 +1183,7 @@ The canonical orthography section continues with direct-speech punctuation, hyph
 
 **Section Z cumulative result:** units 584–615: **23** dedicated/plausible module-backed owners and **9** partial units. Direct-speech punctuation and word division remain partial; hyphenation is substantive but draft.
 
-**Cumulative structural crosswalk progress:** sections A–Z now cover units 1–615. Running totals before the full module-backed recheck of sections A–Q: **457 dedicated/plausible candidate owners and 158 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
+**Cumulative structural crosswalk progress:** sections A–Z now cover units 1–615. Running totals before the full module-backed recheck of sections A–Q: **458 dedicated/plausible candidate owners and 157 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
 
 **Next sequence:** section AA, semantics and interpretation (units 616–648). Separate lexical aspect from grammatical aspect, event structure from tense, and semantic scope from structural ambiguity.
 
@@ -1236,6 +1236,6 @@ This pass separates grammatical tense/aspect and modality from lexical event str
 - Main partial areas: lexical aspect classes, event structure, states/activities/accomplishments/achievements, termination, cataphora and ambiguity taxonomy.
 - Catalog-only rows such as specificity, discourse-reference and semantic-ambiguity are not counted as substantive owners unless a module-backed page supplies the explanation.
 
-**Cumulative structural crosswalk progress:** sections A–AA now cover units 1–648. Running totals before the full module-backed recheck of sections A–Q: **478 dedicated/plausible candidate owners and 170 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
+**Cumulative structural crosswalk progress:** sections A–AA now cover units 1–648. Running totals before the full module-backed recheck of sections A–Q: **479 dedicated/plausible candidate owners and 169 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
 
 **Next sequence:** section AB, pragmatics (units 649–674). Map speech acts, politeness, indirectness, hedging, address forms, pragmatic particles and context-sensitive interpretation.
