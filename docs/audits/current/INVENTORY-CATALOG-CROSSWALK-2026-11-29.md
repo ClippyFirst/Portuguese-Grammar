@@ -1739,3 +1739,34 @@ This pass separates clause function (subject, object, predicative, relative, adv
 **Cumulative structural crosswalk progress:** sections A–T now cover units 1–482. Running totals: **353 dedicated/plausible embedded candidate owners and 129 partial units**. Totals sum to 482 inspected units and remain structural dispositions, not claim-level closure. Eight of the new candidate owners are draft-status pages.
 
 **Next sequence:** section U, relative constructions (units 483–494). Verify antecedent selection, preposition placement, pied-piping vs any accepted stranded-preposition patterns, relative mood and punctuation separately.
+
+## Inventory section U — Relative constructions (units 483–494)
+
+The repository has dedicated pages for the principal relative forms and a broader advanced-relatives synthesis. The audit checks the form, antecedent, syntactic role and prepositional frame separately; it does not assume that a page about relative que automatically covers every relative construction.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 483 | relative que | relative-que; advanced-relatives | mapped — dedicated | Dedicated page explains que as subject, direct object and prepositional relative element, with role-based examples and contrast against Ukrainian relative forms. |
+| 484 | relative quem | relative-quem; advanced-relatives | mapped — dedicated | Dedicated page covers human antecedents, preposition + quem and free-relative use without an overt antecedent. |
+| 485 | relative o qual | relative-o-qual; advanced-relatives | mapped — dedicated | Dedicated page covers gender/number agreement, disambiguation, prepositional frames and explanatory relatives; it distinguishes o qual from a merely “more formal que”. |
+| 486 | relative cujo | relative-cujo; advanced-relatives | mapped — dedicated | Dedicated page covers possessive relative forms and agreement with the following noun, including the absence of a definite article after cujo. |
+| 487 | relative onde | relative-onde; locative-clauses | mapped — dedicated/embedded | Dedicated page explains locative antecedents and contrasts onde with em que / no qual; draft locative-clause page adds non-antecedent spatial clauses. |
+| 488 | relative o que | advanced-relatives; relative-que; relative-quem | mapped — embedded | Advanced-relatives explicitly includes o que; relative-quem and future-subjunctive pages provide free-relative examples such as quem/o que/onde with future reference. Verify the full syntactic distribution of o que. |
+| 489 | preposition + relative | relative-que; relative-quem; relative-o-qual; advanced-relatives | mapped — dedicated/embedded | Focused pages give prep. + que/quem/o qual patterns and examples; the advanced synthesis reinforces that the preposition is selected by the relative-clause predicate. |
+| 490 | pied-piping and stranded-preposition alternatives | advanced-relatives; relative-que; relative-quem | mapped — embedded | Advanced-relatives explicitly contrasts formal PT preposition placement before the relative form (de que / sobre o qual) with colloquial PT-BR patterns where the preposition can occur after que. Register and variety must remain explicit; do not present all stranded patterns as neutral formal standard. |
+| 491 | restrictive vs explanatory interpretation | relative-restrictive; advanced-relatives | mapped — dedicated | Dedicated page distinguishes referent-identifying relatives from appositive/explanatory relatives and links interpretation to information structure. |
+| 492 | relative-clause punctuation | relative-restrictive; punctuation | mapped — dedicated/embedded | Relative-restrictive page treats commas as a structural signal; general punctuation page supplies the wider syntactic system. |
+| 493 | antecedent selection | relative-que; relative-quem; relative-o-qual; relative-cujo; relative-onde | mapped — embedded | The focused pages differentiate human, locative, possessive and ambiguous antecedents; o qual is explicitly used to disambiguate multiple possible antecedents. |
+| 494 | relative-clause mood | futuro-subjuntivo; subjunctive-triggers; advanced-relatives | partial | Future subjunctive page mentions free relatives with future reference, and trigger logic covers non-specific/search contexts, but a systematic account of mood selection across restrictive/non-restrictive, specific/non-specific and free relatives was not established. |
+
+### Section U interim result
+
+- 12 inventory units inspected (483–494).
+- **11** have dedicated or plausible embedded candidate owners; **1** remains partial.
+- Strong coverage: que, quem, o qual, cujo, onde, preposition + relative, formal pied-piping vs colloquial stranded-preposition alternatives, restrictive/explanatory interpretation, punctuation and antecedent diagnostics.
+- Partial area: a systematic relative-clause mood-selection framework across antecedent types and relative constructions.
+- PT-BR stranded-preposition patterns must be taught with register and variety labels; they are not interchangeable with formal PT-PT pied-piping.
+
+**Cumulative structural crosswalk progress:** sections A–U now cover units 1–494. Running totals: **364 dedicated/plausible embedded candidate owners and 130 partial units**. Totals sum to 494 inspected units and remain structural dispositions, not claim-level closure. The eight draft-status candidate owners from section T remain explicitly draft.
+
+**Next sequence:** section V, passive, impersonal and existential constructions (units 495 onward). Distinguish passive ser, passive se, impersonal se, impersonal haver, agent expression and existential predicates.
