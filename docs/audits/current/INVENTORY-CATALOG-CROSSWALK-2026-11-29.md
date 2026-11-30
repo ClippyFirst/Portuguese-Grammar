@@ -2167,3 +2167,47 @@ The repository has a focused lexical-grammar cluster with a collocations overvie
 **Cumulative structural crosswalk progress:** sections A–AD now cover units 1–718. Running totals: **526 dedicated/plausible embedded candidate owners and 192 partial units**. Totals sum to 718 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section AE, variation, standards and registers (units 719–743). Distinguish pluricentric standards from social/register variation and evidence-scoped regional claims.
+
+## Inventory section AE — Variation, standards and registers (units 719–743)
+
+The regional module has a coherent pluricentric framework, focused PT-BR/PT-PT comparison and individual pages for Angola, Mozambique and other Lusophone varieties. It also gives regional address and sentence-type variation. The main limitation is that coverage of social, spoken/written, phonetic, agreement and discourse variation is selective; regional examples must remain evidence-scoped.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 719 | pluricentric Portuguese | pluricentric | mapped — dedicated | Dedicated page defines multiple centres of norm/use and explicitly rejects treating another variety as incorrect merely because it differs from PT-BR or PT-PT. |
+| 720 | European Portuguese | pt-br-pt-pt; pluricentric | mapped — dedicated/embedded | Dedicated comparison page provides PT-PT patterns for progressive, clitics, address, existential haver and article use; regional pages add context. |
+| 721 | Brazilian Portuguese | pt-br-pt-pt; pluricentric | mapped — dedicated/embedded | Dedicated comparison page provides PT-BR patterns and warns that colloquial and formal usage must not be conflated. |
+| 722 | Angolan Portuguese | angola; pluricentric | mapped — dedicated | Dedicated page distinguishes historical written-standard orientation from spoken variation and cautions against treating Angola as “PT-PT in Africa”. |
+| 723 | Mozambican Portuguese | mozambique; pluricentric | mapped — dedicated | Dedicated page describes written-standard orientation, spoken variation and contact context while warning against unsupported contact explanations. |
+| 724 | other Lusophone varieties | other-lusophone; pluricentric | mapped — dedicated | Dedicated page covers Cape Verde, Guinea-Bissau, São Tomé and Príncipe, and Timor-Leste, distinguishing local Portuguese from creole languages. |
+| 725 | standard language vs descriptive variation | pluricentric; pt-br-pt-pt | mapped — dedicated/embedded | Pluricentric page distinguishes standard norms from descriptive usage and explicitly says regional variants are not errors in another norm. |
+| 726 | grammaticality vs normative status | pluricentric; pt-br-pt-pt; register-and-directness | mapped — embedded | Regional pages distinguish a form's grammaticality from whether it belongs to a selected standard/register; frequency and register are also named separately. |
+| 727 | frequency vs grammaticality | pt-br-pt-pt; progressive-br-pt; clitics-br-pt | mapped — embedded | Regional comparison repeatedly frames differences as frequency/tendency, not mutual prohibition (e.g. progressive and clitic placement). Verify claims with variety-specific sources where categorical. |
+| 728 | regional variation | pluricentric; pt-br-pt-pt; angola; mozambique; other-lusophone | mapped — dedicated | Regional overview and focused country pages establish a multi-centre map and explicitly avoid a single “African Portuguese” generalization. |
+| 729 | social variation | tu-voce-regional; forms-of-address; politeness | partial | Address pages connect form choice to region, generation, relationship and situation, but no broader sociolinguistic map of age, class, ethnicity, urban/rural and community variation was established. |
+| 730 | register variation | register-and-directness; politeness; pluricentric | mapped — dedicated/embedded | Dedicated register/directness page contrasts neutral, conversational and formal formulations; regional pages warn that register conventions vary across varieties. |
+| 731 | spoken vs written variation | angola; mozambique; pt-br-pt-pt; register-and-directness | partial | Country pages distinguish written-standard orientation from spoken usage, but there is no systematic spoken-vs-written comparison across the major grammatical domains and varieties. |
+| 732 | formal vs informal variation | register-and-directness; politeness; forms-of-address | mapped — dedicated | Dedicated pages give formal/neutral alternatives and address forms, with context and variety labels. |
+| 733 | address-system variation | tu-voce-regional; forms-of-address; politeness | mapped — dedicated | Focused pages cover tu/você/o senhor/a senhora, regional distributions and social meaning, including mixed tu + 3sg in parts of Brazil. |
+| 734 | clitic-placement variation | clitics-br-pt; clitic-placement; pluricentric | mapped — dedicated | Dedicated comparison page distinguishes PT-PT enclisis from widespread spoken PT-BR proclisis while preserving formal PT-BR enclisis and construction-specific triggers. |
+| 735 | progressive-construction variation | progressive-br-pt; estar-gerundio; estar-a-infinitive | mapped — dedicated | Dedicated pages compare estar + gerúndio and estar a + infinitivo by frequency and variety, without calling either construction ungrammatical in the other variety. |
+| 736 | article variation | articles-regional; articles-definite; pt-br-pt-pt | mapped — embedded | Regional article page and PT-BR/PT-PT comparison cover article use with possessives and proper names; verify country/region boundaries and genre. |
+| 737 | pronunciation variation | phonetics-overview; vowels-phonetics; consonants-phonetics; regional | partial | Selected vowel reduction, r and final-s patterns are covered, but no systematic regional phonetic map with conditioning, register and social distribution was established. |
+| 738 | lexical variation | regional; false-friends; collocations-overview | mapped — embedded | Regional pages and lexical pages give selected lexical differences and warn that false friends/collocations can vary by variety; no complete lexical atlas is expected. |
+| 739 | spelling variation | spelling-br-pt; acordo-ortografico | mapped — dedicated | Dedicated page gives PT-BR/PT-PT spelling pairs and explains AO90; spelling differences are not treated as a simple phonetic rule. |
+| 740 | variation in agreement | agreement-sv; agreement-special; agreement-edge-cases; se-agreement | partial | Agreement pages include formal/notional and passive/impersonal variants, but a systematic variety-by-variety account of agreement variation across all relevant constructions was not established. |
+| 741 | variation in syntax | sentence-type-variation-pt-br-pt-pt; word-order; clitics-br-pt; progressive-br-pt | mapped — embedded | Dedicated sentence-type page and focused syntax pages compare questions, word order, clitics and progressive constructions across PT-BR/PT-PT. |
+| 742 | variation in discourse/pragmatics | pragmatics-overview; politeness; register-and-directness; discourse-markers | partial | Pragmatic and register pages acknowledge regional conventions, but no systematic discourse-pragmatic variation map across countries, communities and genres was identified. |
+| 743 | evidence-scoped regional notes | pluricentric; angola; mozambique; other-lusophone | partial | Pages explicitly caution against unsupported generalization and label some examples as illustrative, but a consistent claim-by-claim evidence citation/provenance system for regional assertions was not established. |
+
+### Section AE interim result
+
+- 25 inventory units inspected (719–743).
+- **19** have dedicated or plausible embedded candidate owners; **6** remain partial.
+- Strongest coverage: pluricentric framework, PT-BR/PT-PT, Angola, Mozambique, other Lusophone varieties, normative vs descriptive distinctions, frequency, register, address, clitic placement, progressive constructions, article use, spelling and syntactic variation.
+- Partial areas: broader social variation, systematic spoken/written comparison, comprehensive regional pronunciation, agreement variation, discourse-pragmatic variation and consistent evidence provenance for regional claims.
+- Regional pages appropriately caution against unsupported generalizations; their illustrative examples should not be promoted to unique national norms without external descriptive evidence.
+
+**Cumulative structural crosswalk progress:** sections A–AE now cover units 1–743. Running totals: **545 dedicated/plausible embedded candidate owners and 198 partial units**. Totals sum to 743 inspected units and remain structural dispositions, not claim-level closure.
+
+**Next sequence:** section AF, contrastive Ukrainian learner needs and transfer (units 744 onward). Check contrastive explanations, predictable transfer errors, learner diagnostics and evidence quality without duplicating the grammar topic itself.
