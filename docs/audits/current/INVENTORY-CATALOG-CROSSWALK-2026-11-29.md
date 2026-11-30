@@ -2407,3 +2407,85 @@ This batch checks sentence-type coverage against the published sentence, questio
 - Catalog entries for question tags, biased polar questions, echo questions and some emphatic/marked sentence types were not matched to a reviewed page body in the inspected modules. Treat these as unresolved until the loader's actual page inventory is reconciled.
 - **Cumulative structural crosswalk progress:** sections A–AI now cover units 1–853. Running totals: **601 dedicated/plausible embedded candidate owners and 252 partial units**. These are structural dispositions, not claim-level closure.
 - **Next sequence:** section AJ, advanced discourse and information-structure constructions (units 854–889). Preserve the distinction between ellipsis, topicalisation, marked declaratives, discourse markers, prosody and speech acts.
+
+
+## 15. Inventory section AJ — Additional constituent and discourse structures (units 854–863)
+
+This batch distinguishes phrase-internal structure from clause-level syntax and discourse organisation. Existing examples or a related page are not treated as full coverage unless the relevant constituent/function is explicitly explained.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 854 | adjectival phrase structure | adjective agreement; adjective position; absolute-superlative | partial | Published adjective pages cover agreement, position and selected degree forms, but no phrase-level account of adjective heads, complements, modifiers and internal ordering was found. |
+| 855 | adverbial phrase structure | adverbs-overview; adverb-position; degree-adverbs | partial | Adverb pages cover classes, scope and position, but do not establish a general internal structure for AdvP, including degree modifiers and complements. |
+| 856 | complement of the noun | nominalization; noun compounds; noun complements (no dedicated owner confirmed) | partial | Nominalisation and noun formation are adjacent; a systematic account of complements selected by nouns, including prepositional and clausal complements, was not confirmed. |
+| 857 | modifier of the noun | adjective-position; adjective-agreement; articles | partial | Adjectival modifiers and determiner use are covered in separate contexts; the wider range of attributive modifiers and their attachment/order is not consolidated. |
+| 858 | apposition | cohesion-reference; noun phrase material | partial | Textual reference and noun phrases provide adjacent material, but no dedicated treatment of restrictive/non-restrictive apposition, punctuation and agreement was found. |
+| 859 | complement of the adjective | adjective pages; prepositional phrases (no dedicated owner confirmed) | partial | No systematic account of adjective-selected complements (e.g. adjective + preposition/infinitive/clause) was matched to a reviewed page body. |
+| 860 | coordination of phrases vs coordination of clauses | coordinating; coordination | partial | Published coordination material primarily explains conjunctions and clause coordination; phrase-level coordination and the diagnostic contrast with clause coordination remain unproven. |
+| 861 | ellipsis types and zeugma | ellipsis | mapped — plausible embedded | The published ellipsis page gives recoverable omission across subject, coordination, answer-fragment and comparative contexts. It does not yet provide a full taxonomy or explain zeugma as a distinct constructional/rhetorical pattern. |
+| 862 | free indirect discourse | direct-speech; discourse-overview (adjacent only) | partial | No dedicated owner or systematic contrast between direct, indirect and free indirect discourse was found. Narrative viewpoint, tense/deixis and voice remain unaddressed. |
+| 863 | denotative words and particles | modal-particles; discourse-markers | partial | Pragmatic particles and discourse markers are covered, but this is not equivalent to a taxonomy of denotative words/particles. Keep lexical, grammatical and discourse functions distinct. |
+
+### Section AJ interim result
+
+- 10 inventory units inspected (854–863).
+- **1** has a plausible embedded published owner (ellipsis); **9** remain partial.
+- Phrase-internal syntax is not closed by separate pages on adjective position, adverb position or noun formation. Those are related subtopics, not a complete phrase-structure account.
+- Free indirect discourse has no confirmed owner. Do not infer coverage from the direct-speech page.
+- Cumulative structural crosswalk progress: units 1–863, with **602 dedicated/plausible embedded candidate owners and 261 partial units**. These are structural dispositions, not claim-level linguistic closure.
+
+## 16. Inventory section AK — Advanced syntax, constructional style and sentence-level rhetoric (units 864–875)
+
+This batch separates lexicalised prepositional frames from syntactic analysis and treats rhetorical figures as marked patterns rather than as ordinary grammatical rules.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 864 | prepositional locutions | compound-prepositions | mapped — dedicated | The published locuções prepositivas page gives stable frames (por causa de, de acordo com, apesar de, em vez de, a fim de, perto de), complements, contractions and common errors. |
+| 865 | semantic and syntactic status of prepositional locutions | compound-prepositions; subordinating | partial | The locution page explains function and complement frames, but does not systematically distinguish semantic compositionality, lexicalisation, syntactic headedness and borderline cases. |
+| 866 | rhetorical/syntactic construction devices overview | word-order; information-structure; discourse pages | partial | Several marked constructions appear locally, but no overview classifies syntactic/rhetorical devices or separates productive grammar from stylistic figures. |
+| 867 | pleonasm and pleonastic constructions | emphasis-focus; pronoun pages (adjacent only) | partial | Emphasis and clitic patterns are covered separately; no account distinguishes grammatical redundancy, obligatory doubling, discourse reinforcement and stylistic pleonasm. |
+| 868 | hyperbaton and anastrophe | word-order; information-structure | partial | Marked word order is covered in functional terms, but no dedicated account of hyperbaton/anastrophe, register, literary effect or constraints was found. |
+| 869 | prolepsis as syntactic fronting | topicalization; information-structure | partial | Topic-fronting is covered, but prolepsis as a specific construction and its relation to left dislocation, hanging topics and resumption are not established. |
+| 870 | anacoluthon | discourse-overview; sentence fragments (adjacent only) | partial | No dedicated treatment of syntactic break/restart, its discourse conditions or the distinction from ordinary ellipsis and fragments was found. |
+| 871 | syntactic/semantic agreement (syllepsis) | agreement; noun/adjective agreement | partial | Canonical agreement pages cover regular grammatical concord; semantic agreement and syllepsis as marked/non-canonical patterns are not demonstrated. |
+| 872 | asyndeton as a marked coordination pattern | coordination; ellipsis | partial | Ordinary coordination is covered, but omission of overt coordinators as a marked rhetorical pattern is not isolated or contrasted with parataxis. |
+| 873 | polysyndeton as a marked coordination pattern | coordination; coordinating | partial | Coordinating conjunctions are covered, but deliberate repeated conjunctions and their stylistic/discourse effects are not treated systematically. |
+| 874 | syntactic anaphora as a discourse-structuring repetition | cohesion-reference; discourse-overview | partial | Published cohesion material mentions anaphora and repetition, but does not explain syntactic parallelism/repetition as a construction with discourse functions. |
+| 875 | distinction between grammatical construction and stylistic figure | word-order; information-structure | partial | No explicit diagnostic framework separates ordinary grammatical constructions, marked syntax, rhetorical figures and literary licence. |
+
+### Section AK interim result
+
+- 12 inventory units inspected (864–875).
+- **1** has a dedicated published owner (prepositional locutions); **11** remain partial.
+- The locution page is a strong owner for unit 864, but not by itself for the theoretical/diagnostic unit 865.
+- Marked word order, emphasis and cohesion are adjacent evidence only; they must not be inflated into coverage of named rhetorical constructions.
+- Cumulative structural crosswalk progress: units 1–875, with **603 dedicated/plausible embedded candidate owners and 272 partial units**. These are structural dispositions, not claim-level linguistic closure.
+
+## 17. Inventory section AL — Additional syntax, reference and variation structures (units 876–889)
+
+This final batch checks the explicit closure identities added to the canonical inventory. Catalog rows are not counted as coverage unless a page body can be matched; draft/review status remains an editorial blocker.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 876 | null direct objects | null-direct-objects; valency and object-pronoun pages | partial — owner not confirmed | The inventory/catalog identity exists, but no matching page body was confirmed in the inspected pronoun/valency modules. Ordinary object omission and clitic substitution must not be treated as equivalent without diagnostics. |
+| 877 | null oblique objects | null-oblique-objects; verb-government pages | partial — owner not confirmed | No matching page body was confirmed. The distinction between an omitted prepositional argument, an optional adjunct and a recoverable discourse referent remains open. |
+| 878 | null possessors | null-possessors; possessives; nominalisation | partial — owner not confirmed | Possessive forms and articles are covered, but a dedicated account of contextually recoverable null possessors was not found. |
+| 879 | verbal phrase ellipsis (VP ellipsis) | vp-ellipsis; ellipsis | partial | The general ellipsis page has relevant examples, but does not isolate VP ellipsis, its licensing environments or its distinction from gapping and other predicate omissions. |
+| 880 | emphatic affirmation | emphatic-affirmation | partial — draft candidate | A substantive page exists but is status: draft. It distinguishes lexical, syntactic and discourse reinforcement; it is not reviewed/published closure. |
+| 881 | biased polar questions | biased-polar-questions | partial — draft candidate | A substantive page exists but is status: draft. It correctly treats expected answers as pragmatic/contextual rather than as a separate polarity form, but needs review. |
+| 882 | minimal answers to yes/no questions | minimal-answers; minimal-yes-no-answers | partial — review/draft candidates | Two candidate bodies exist with different IDs and statuses: minimal-answers is review-status; minimal-yes-no-answers is draft-status. Reconcile duplication and review the polarity/negative-question diagnostics before closure. |
+| 883 | bare nominals and determinerless noun phrases | bare-nominals; zero-article; generic-reference-articles | partial | Article pages cover zero article and generic reference, but the broader bare-NP system and its count/mass, predicate and argument contexts are not demonstrated as a single account. |
+| 884 | Brazilian Portuguese topic-subject constructions | brazilian-topic-subject; information-structure; topicalization | partial — owner not confirmed | Information structure and topicalisation are adjacent, but a matching dedicated topic-subject page body was not confirmed in the inspected modules. Preserve the PT-BR-specific constructional distinction. |
+| 885 | definite null subjects | definite-null-subjects | partial — draft candidate | A substantive page exists but is status: draft. It distinguishes recoverable referential subjects from indefinite and expletive null subjects; it is not reviewed/published closure. |
+| 886 | indefinite null subjects | indefinite-null-subjects | partial — draft candidate | A substantive page exists but is status: draft. The distinction from definite referents and subjectless impersonal constructions needs specialist review. |
+| 887 | expletive null subjects | expletive-null-subjects | partial — draft candidate | A substantive page exists but is status: draft. Weather, existential and impersonal examples need construction-specific diagnostics; do not conflate all subjectless clauses. |
+| 888 | secondary stress | secondary-stress | partial — draft candidate | A substantive page exists but is status: draft. It correctly separates phonetic secondary stress from written accent marks, but needs phonetic-source review and stronger evidence/examples. |
+| 889 | discourse markers and discourse-marker functions | discourse-markers | mapped — dedicated/embedded | The published page gives core markers (então, afinal, aliás, enfim), multiple discourse functions and a warning against one-to-one translation. It is a strong introductory owner, though not an exhaustive functional/register inventory. |
+
+### Section AL interim result
+
+- 14 inventory units inspected (876–889).
+- **1** has a dedicated/plausible embedded published owner (discourse markers); **13** remain partial.
+- Draft candidates for emphatic affirmation, biased polar questions, null-subject subtypes and secondary stress must remain unresolved. The minimal-answer duplicate is a content/status reconciliation item, not two independent closures.
+- Three null-object/possessor identities and Brazilian topic-subject constructions have catalog identities but no matching page body confirmed in the inspected modules.
+- Cumulative structural crosswalk progress: units **1–889 of 889**, with **604 dedicated/plausible embedded candidate owners and 285 partial units**. This completes the structural pass over the bounded inventory; it does not mean all 889 units have been linguistically reviewed or closed.
