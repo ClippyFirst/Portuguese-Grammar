@@ -450,3 +450,11 @@ The Portuguese crosswalk now covers the infinitive, gerund and participle block 
 The partial areas are an integrated infinitive overview, a full infinitival-clause typology, the explicit ao + infinitivo construction, gerundial clause syntax and regular participle formation. The audit explicitly avoids inferring coverage of ao + infinitivo from the general preposition page, or regular participle formation from the short general participle page.
 
 Cumulative Portuguese structural crosswalk progress: units 1–340, with **232 dedicated/plausible embedded candidate owners and 108 partial units**. These are structural dispositions only. Next is section N, voice and argument structure (units 341–368).
+
+## 19. Inventory crosswalk update — section N (units 341–360)
+
+The Portuguese crosswalk now covers verbal periphrases and aspectual constructions (units 341–360): **14 dedicated/plausible embedded candidate owners and 6 partial units**. Dedicated or embedded coverage is strongest for começar a, voltar a, acabar de (recent past), ir + infinitivo, the PT-BR/PT-PT progressive patterns, andar a, ficar a, vir a, estar para and haver de.
+
+Partial areas include an integrated aspectual-periphrasis overview, continuative constructions (especially continuar a), terminative constructions (including deixar de), and the PT-BR ter que counterpart. The audit explicitly keeps acabar de's recent-past meaning separate from a general terminative aspect category. It also flags a possibly unresolved related-page reference to aspect-overview for a separate link-integrity check.
+
+Cumulative Portuguese structural crosswalk progress: units 1–360, with **246 dedicated/plausible embedded candidate owners and 114 partial units**. These are structural dispositions only. Next is section O, se and related constructions (units 361–372).
