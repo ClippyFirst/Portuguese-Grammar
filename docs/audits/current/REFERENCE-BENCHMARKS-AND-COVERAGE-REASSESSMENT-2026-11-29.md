@@ -458,3 +458,11 @@ The Portuguese crosswalk now covers verbal periphrases and aspectual constructio
 Partial areas include an integrated aspectual-periphrasis overview, continuative constructions (especially continuar a), terminative constructions (including deixar de), and the PT-BR ter que counterpart. The audit explicitly keeps acabar de's recent-past meaning separate from a general terminative aspect category. It also flags a possibly unresolved related-page reference to aspect-overview for a separate link-integrity check.
 
 Cumulative Portuguese structural crosswalk progress: units 1–360, with **246 dedicated/plausible embedded candidate owners and 114 partial units**. These are structural dispositions only. Next is section O, se and related constructions (units 361–372).
+
+## 20. Inventory crosswalk update — section O (units 361–373)
+
+The Portuguese crosswalk now covers se and related constructions (units 361–373): **12 dedicated/plausible embedded candidate owners and 1 partial unit**. Dedicated pages cover reflexive, reciprocal, pronominal, passive, impersonal and middle se, as well as passive/impersonal agreement. The overview and focused pages also cover diagnostics and Ukrainian false-equivalent traps.
+
+The only partial area is the semantic separation of middle and anticausative se: the existing page groups the labels and gives causative alternations, but does not fully establish whether the inventory intends distinct semantic classes. Conditional conjunction se is explicitly distinguished from the clitic system.
+
+Cumulative Portuguese structural crosswalk progress: units 1–373, with **258 dedicated/plausible embedded candidate owners and 115 partial units**. These are structural dispositions only. Next is section P, negation (unit 374 onward).
