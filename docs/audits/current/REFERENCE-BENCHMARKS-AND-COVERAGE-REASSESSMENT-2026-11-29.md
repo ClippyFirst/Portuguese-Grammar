@@ -327,3 +327,12 @@ The Portuguese crosswalk now covers coordination, units 444–455. This batch ha
 Partial areas are coordinated adjective structures and a systematic punctuation account for coordination. The coordinating page also explicitly warns that a coordinating conjunction does not mechanically determine subjunctive mood; preserve this distinction in later clause/mood mapping.
 
 Cumulative structural crosswalk progress: units 1–455, with **336 candidate owners and 119 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section T, subordination and clause types.
+
+
+## 25. Inventory crosswalk update — section T (units 456–482)
+
+The Portuguese crosswalk now covers subordination and clause types, units 456–482. This batch has **24 dedicated/plausible module-backed owners and 3 partial units**. Strong coverage includes complement, causal, concessive, conditional, temporal, purpose, consecutive and comparative clauses; restrictive/explanatory relatives; and reduced infinitival, gerundial and participial clauses.
+
+Subject clauses, predicative clauses and free relatives remain partial. Several advanced subordinate pages are substantive handwritten module-backed drafts (conformative, proportional, modal, locative, reduced-clause families, finite/non-finite contrast and subordinate punctuation). The loader selects them by catalog ID without filtering status, but their editorial state remains draft; they are not approved content.
+
+Cumulative structural crosswalk progress: units 1–482, with **360 candidate owners and 122 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section U, relative constructions.
