@@ -286,3 +286,41 @@ This pass inspected the clitic overview and the catalog's dedicated clitic modul
 - 3 remain partial pending targeted body-level verification.
 - The most important remaining checks are relative-clause triggers, exact trigger subtypes, the full fused-clitic paradigm, and register variation within PT-BR and PT-PT.
 - The presence of separate catalog IDs for proclisis, enclisis and mesoclisis is useful structural coverage, but does not by itself certify all their environments or exceptions.
+
+
+
+## Inventory section G — Numerals and quantitative expressions (units 161–182)
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 161 | cardinal numbers | `cardinals` | mapped — dedicated | The article gives cardinal forms, gender agreement for `um/uma` and `dois/duas`, hundreds, compounds, examples and Ukrainian contrast. Check complete spelling/reading conventions and less common variants. |
+| 162 | ordinal numbers | `ordinals` | mapped — dedicated | Dedicated article explains ordinal forms, gender/number agreement, compounds, abbreviations and date usage. Check higher ordinals and formal document conventions. |
+| 163 | multiplicative numerals | `cardinals`, `quantifiers-overview` | partial | No dedicated multiplicative inventory was found in the inspected module; verify `dobro`, `triplo`, `duplo`, `vezes` and adjectival/adverbial constructions. |
+| 164 | fractional numerals | `cardinals`, `quantifiers-overview` | partial | The current cardinal article does not establish a fractional paradigm. Check `meio/metade`, denominators, agreement and fractional readings of ordinal forms. |
+| 165 | collective numerals | `cardinals`, `quantifiers-overview` | partial | No systematic collective numeral set is demonstrated. Check forms such as `dúzia`, `centena`, `milhar`, `par` and their syntax with `de`. |
+| 166 | decimal numbers | `cardinals` | partial | No explicit decimal-number section was visible in the inspected cardinal article. Check decimal separator conventions and spoken `vírgula` readings in PT-PT/PT-BR. |
+| 167 | percentages | `cardinals`, `quantifiers-overview` | partial | Percentage syntax and agreement are not established by the inspected page. Check `por cento`, article use, agreement controller and number formatting. |
+| 168 | dates | `dates-time`, `ordinals` | mapped — dedicated/embedded | Dates article explains `no dia 3`, month/year prepositions and first-of-month ordinal usage; ordinal article gives the corresponding contrast. Check date ranges, numeric formats and regional conventions. |
+| 169 | years | `dates-time`, `cardinals` | mapped — embedded candidate | `dates-time` explicitly models `em 2024` and says years usually occur without an article; verify how years are read aloud and how decades/centuries are expressed. |
+| 170 | clock time | `dates-time` | mapped — dedicated | Article explains `é uma hora / são duas horas`, `que horas são?`, minutes, `às`, meio-dia/meia-noite and PT-PT/PT-BR variants. |
+| 171 | durations | `dates-time`, `cardinals` | partial | The inspected time article focuses on clock time, not elapsed duration. Check `durante`, `por`, `há`, `faz`, `leva` and duration measurement constructions. |
+| 172 | money amounts | `cardinals` | partial | Euro examples and large-number scale are present, but no systematic currency/amount syntax, decimal cents or currency-symbol conventions are established. |
+| 173 | measurements and units | `cardinals`, `quantifiers-overview` | partial | No dedicated measurement construction was verified. Check number + unit agreement, abbreviations, compound units and `de` after scale nouns. |
+| 174 | ranges and intervals | `cardinals`, preposition/range topics | partial | No exact range owner was established. Check `de… a…`, `entre… e…`, inclusive endpoints, dates, time and numerical intervals. |
+| 175 | numbers in noun phrases | `cardinals`, `ordinals`, `dates-time` | mapped — embedded candidate | Examples include `os dois irmãos`, bare numeral + noun, ordinal + noun and date noun phrases. Verify determiner ordering and complex NP structures. |
+| 176 | numeral agreement | `cardinals`, `ordinals` | mapped — embedded candidate | Gender/number agreement is explicit for `um/uma`, `dois/duas`, hundreds and ordinals. Check agreement across collective, fractional, decimal and percentage expressions. |
+| 177 | numerals as determiners | `cardinals`, `quantifiers-overview` | partial | Cardinal article contrasts bare quantity with `os dois irmãos`, but does not establish a complete determiner-vs-pronoun analysis or the full numeral determiner distribution. |
+| 178 | numerals as noun phrases | `cardinals`, `ordinals` | partial | `o primeiro` appears in classification contexts, but substantival cardinal/ordinal uses and their syntax are not systematically mapped. |
+| 179 | `mil` | `cardinals` | mapped — embedded | Dedicated explanation: `mil` is invariable, normally used without `um`, contrasted with `milhão`; includes PT-BR/PT-PT and legal/financial caveats. |
+| 180 | `milhão / milhões` | `cardinals` | mapped — embedded | Explicit noun-like behavior, `de` complement, examples and contrast with the long/short scales. Check agreement and article/quantifier combinations beyond the examples. |
+| 181 | large-number syntax | `cardinals` | partial | The article explains the 10⁹/10¹² scale and `mil milhões` vs `bilhão/bilião`, but not the full syntax and reading of arbitrarily large compound numbers. |
+| 182 | approximate quantity | `cardinals`, `quantifiers-overview` | mapped — embedded candidate | Explicit `uns/umas vinte pessoas`, `cerca de` and `mais ou menos`; verify other approximation operators, scope and register. |
+
+### Section G interim result
+
+- 22 inventory units reviewed against the numeral module, cardinal/ordinal/date-time article bodies and relevant catalog entries.
+- 10 have a dedicated or plausible embedded candidate owner.
+- 12 remain partial pending targeted content verification or a more exact owner.
+- The clearest unresolved areas are multiplicative, fractional and collective numerals; decimal/percentage syntax; duration, currency and measurement expressions; ranges; and numeral phrases used independently.
+- The cardinal page is substantially richer than its title suggests: it covers gender agreement, hundreds, `mil`, `milhão/milhões`, large-number scale, approximate quantities and selected regional conventions. This does not close the distinct inventory units whose full paradigms remain unverified.
+- These are structural dispositions, not claim-level closure. No article body was changed in this pass.
