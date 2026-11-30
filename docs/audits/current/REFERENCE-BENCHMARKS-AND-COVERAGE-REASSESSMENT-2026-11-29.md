@@ -233,3 +233,16 @@ The Portuguese crosswalk now extends through contractions and crase, units 216�
 The article bodies show substantial Ukrainian contrast and explicit PT-PT/PT-BR treatment. Important details include the distinction between article contractions and pronoun contractions, the article-conditioned use of personal/place names, and variety-/analysis-sensitive variation after até. This is strong structural alignment, but each rule and regional claim still requires claim-level source verification.
 
 Cumulative Portuguese crosswalk progress: units 1–233, with **147 dedicated/plausible embedded candidate owners and 86 partial units**. These are structural dispositions, not verified closures. The next batch is section J, verbs and verbal morphology (units 234–265).
+
+
+## 15. Inventory crosswalk update — section J (units 234–265)
+
+The Portuguese crosswalk now extends through verbs and verbal morphology, units 234–265. This batch has 27 dedicated/plausible embedded candidate owners and 5 partial units. Strong candidate coverage includes the three regular conjugation classes, stem/spelling changes, irregular-verb overview, dedicated pages for ser/estar/ficar/ter/haver/pôr, ir/vir, modal and pronominal verbs, valency/government/argument structure, causatives, raising/control and verb-frame alternations.
+
+The partial units are:
+- suppletive paradigms as an explicit system;
+- standalone paradigms for fazer and dizer;
+- a full lexical-aspect classification and diagnostics;
+- productive verbal morphology beyond a general affix overview.
+
+Cumulative Portuguese structural crosswalk progress: units 1–265, with **174 dedicated/plausible embedded candidate owners and 91 partial units**. This remains a structural mapping, not a quality score or claim-level closure. Next is section K, tense and temporal interpretation (units 266–288).
