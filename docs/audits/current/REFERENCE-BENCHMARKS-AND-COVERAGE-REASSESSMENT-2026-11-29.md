@@ -202,3 +202,12 @@ The pronoun pass found a particularly important distinction: a dedicated pronoun
 The clitic pass extends the incremental crosswalk through unit 160. Across sections A–F (units 1–160), the current structural dispositions are **109 dedicated/plausible embedded candidate owners and 51 partial units**. The new section identifies dedicated owners for the clitic inventory, placement, proclisis/enclisis/mesoclisis, imperative, infinitive, gerund, combinations and PT-BR/PT-PT comparison. Partial items remain around relative-clause triggers, full trigger taxonomy, fused-clitic details and register within each variety. These figures remain provisional mappings, not claim-level closure counts.
 
 **Next sequence:** section G, numerals and quantitative expressions (units 161–182).
+
+
+### Crosswalk progress update — section G (units 161–182)
+
+The numeral pass extends the incremental crosswalk through unit 182. Across sections A–G (units 1–182), the current structural dispositions are **119 dedicated/plausible embedded candidate owners and 63 partial units**. Section G contributes 10 candidate owners and 12 partial units.
+
+The cardinal article contains substantive material on gender agreement, hundreds, `mil`, `milhão/milhões`, the PT-PT/PT-BR long/short scale contrast and approximate quantities. The ordinal and date/time articles also provide dedicated coverage. Remaining partial areas include multiplicative/fractional/collective numerals, decimals and percentages, durations, money and measurements, numerical ranges, and independent numeral phrases. These are not all confirmed gaps: some may be embedded in other modules, and require targeted article-body checks.
+
+**Next sequence:** section H, prepositions and prepositional government (units 183–215). Maintain the distinction between a structural candidate owner and claim-level closure.
