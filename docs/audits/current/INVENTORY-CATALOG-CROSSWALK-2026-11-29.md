@@ -324,3 +324,55 @@ This pass inspected the clitic overview and the catalog's dedicated clitic modul
 - The clearest unresolved areas are multiplicative, fractional and collective numerals; decimal/percentage syntax; duration, currency and measurement expressions; ranges; and numeral phrases used independently.
 - The cardinal page is substantially richer than its title suggests: it covers gender agreement, hundreds, `mil`, `milhão/milhões`, large-number scale, approximate quantities and selected regional conventions. This does not close the distinct inventory units whose full paradigms remain unverified.
 - These are structural dispositions, not claim-level closure. No article body was changed in this pass.
+
+
+## Inventory section H — Prepositions and prepositional government (units 183–215)
+
+This pass reads the canonical inventory and the live preposition and valency page modules on the audit branch. It is a structural/body-level spot check of the candidate owners, not a complete claim-level review of every preposition or government frame.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 183 | preposition system overview | `prepositions-overview` — `src/content/pages/prepositions.ts` | mapped — dedicated | The overview distinguishes argument, adjunct and fixed-construction functions and warns against mapping Portuguese prepositions mechanically to Ukrainian cases. Expand the taxonomy and phrase-level structure if the article body does not do so elsewhere. |
+| 184 | `a` | `prep-a` | mapped — dedicated | Dedicated article covers direction, addressee, time and selected verb-governed uses, with `ao/à/aos/às` contractions. Check spatial vs temporal vs argument uses systematically. |
+| 185 | `de` | `prep-de` | mapped — dedicated | Dedicated article covers origin, possession, material and selected governed/infinitival uses, with `do/da/dos/das`. Check source, cause, content and complement uses separately. |
+| 186 | `em` | `prep-em` | mapped — dedicated | Dedicated article covers place, time and state, including `no/na/nos/nas`. Verify static location vs goal, medium and abstract uses. |
+| 187 | `por` | `prep-por`, `por-para` | mapped — dedicated/embedded | Dedicated article and contrast page cover path, cause, means, duration and passive agent. Verify exchange, distribution, substitution and discourse-sensitive readings. |
+| 188 | `para` | `prep-para`, `por-para` | mapped — dedicated/embedded | Dedicated article covers goal, destination, addressee and purpose, including colloquial `pra`. Verify temporal deadline, beneficiary and regional/register scope. |
+| 189 | `com` | `prep-com` (combined `com/sem`) | mapped — embedded | The combined page distinguishes accompaniment, instrument, manner, material and special tonic forms `comigo/contigo/consigo`. Check less central complement and idiomatic uses. |
+| 190 | `sem` | `prep-com` (combined `com/sem`) | mapped — embedded | The page covers absence and `sem + infinitive`, including learner errors. Verify contrast with negative coordination and other privative frames. |
+| 191 | `sobre` | `prep-other` | partial | The generic “other prepositions” page names `sobre` in its summary but its visible examples do not demonstrate its spatial, topical and figurative senses. |
+| 192 | `entre` | `prep-other` | partial | One example (`entre amigos`) establishes a basic relation only; check spatial, temporal, reciprocal and choice-set readings. |
+| 193 | `até` | `prep-other` | partial | One temporal example is present; distinguish endpoint, extent, destination, scalar and inclusive readings. |
+| 194 | `desde` | `prep-other` | partial | One temporal example is present; check origin/source and temporal interval with the relevant aspectual constructions. |
+| 195 | `contra` | `prep-other` | partial | Named in the summary, but no inspected example or separate explanation demonstrates opposition, contact or direction. |
+| 196 | `perante` | `prep-other` | partial | Named in the summary only; register, institutional/legal contexts and contrast with `diante de` remain unchecked. |
+| 197 | `sob` | `prep-other` | partial | No inspected example or dedicated explanation; distinguish literal spatial and figurative uses and register. |
+| 198 | `sobre` (second occurrence in the inventory) | `prep-other` | partial / inventory anomaly | This repeats unit 191 verbatim. The inventory currently assigns `sobre` twice (191 and 198); determine whether one was intended to be another preposition before treating the 889-unit inventory as a unique-item count. |
+| 199 | `trás` | `prep-other` | partial / terminology check | The generic page does not establish `trás` as an independent preposition. Check whether the intended item is the adverb `trás` or a locution such as `por trás de` before mapping it as a preposition. |
+| 200 | spatial prepositions | `prep-a`, `prep-em`, `prep-de`, `prep-other` | partial | Several relevant forms are present, but a coherent spatial system (location, source, path, boundary and reference point) has not been demonstrated. |
+| 201 | direction and destination | `prep-a`, `prep-para`, `prep-em` | partial | Examples show `a` and `para`; the choice among `a/em/para` and motion predicates needs a systematic contrastive treatment. |
+| 202 | temporal prepositions | `prep-a`, `prep-em`, `prep-other` | partial | Time is mentioned in `a` and `em`, with `até/desde` examples; interval, deadline, duration and starting-point distinctions need consolidation. |
+| 203 | cause | `prep-por`, `compound-prepositions`, causal clauses | partial | `por` and `por causa de` provide candidate coverage, but prepositional cause must be separated from causal conjunctions and clause structures. |
+| 204 | purpose | `prep-para`, `compound-prepositions`, purpose clauses | partial | `para` and `a fim de` are represented; distinguish preposition + infinitive from `para que` + finite subjunctive and other purpose frames. |
+| 205 | means and instrument | `prep-com`, `prep-por` | partial | The `com` article explicitly covers instrument and means; `por` has a broad summary. Verify contrast with `por meio de`, `através de` and instrumental adjuncts. |
+| 206 | origin/source | `prep-de`, `prep-desde`, `prep-por` | partial | `de` includes origin, and `desde` appears in a basic example; distinguish spatial, temporal, material and informational sources. |
+| 207 | manner | `prep-com`, adverbial/locution pages | partial | `com cuidado` is explicitly illustrated, but manner PPs and adverbial phrases need a fuller distributional account. |
+| 208 | comparison | comparison constructions and `prep-com` / `prep-de` | partial | No specific prepositional comparison paradigm was demonstrated in the inspected preposition pages. Check `em comparação com`, `do que`, `como` and their syntactic status. |
+| 209 | fixed prepositional phrases | `compound-prepositions` | mapped — dedicated candidate | The article explicitly defines multiword prepositional frames and gives cause, conformity, concession, substitution, purpose and location examples. Verify the inventory, argument type, contractions and register. |
+| 210 | preposition + infinitive | `infinitive-prepositions`, `compound-prepositions`, `prep-de`, `prep-para` | partial | Cross-links and examples establish candidate coverage, but a full matrix of preposition/locution + infinitive, subject interpretation and finite-clause alternatives needs body-level verification. |
+| 211 | verb government | `government-overview`, `verb-preposition`, verb-valency pages | mapped — dedicated candidate | The valency module has a dedicated `government-overview` page and a `verb-preposition` article. Verify lexical frame coverage, alternations, regional/normative labels and source evidence. |
+| 212 | adjective government | `adjective-government` | mapped — dedicated candidate | The catalog contains a dedicated high-depth adjective-government topic. Its full page body still needs verification for selected prepositions, complement vs adjunct and meaning alternations. |
+| 213 | noun government | noun complements / nominal syntax candidates | partial / unmapped candidate | No dedicated noun-government identity was established in the inspected preposition/valency modules. Check whether noun complements cover selection of `de`, `a`, `em` and other prepositions rather than mere possession/modification. |
+| 214 | prepositional complements | `verb-complement-types`, `verb-valency-frames`, `argument-vs-adjunct`, phrase-structure units | partial | The valency family provides candidate distinctions, but the inventory requires prepositional complement status across predicates and phrase types, contrasted with optional adjuncts. |
+| 215 | preposition choice as a meaning contrast | `por-para`, `prep-a`, `prep-de`, `prep-em`, government alternations | partial | A useful `por/para` contrast exists, but no general treatment yet demonstrates how changing the preposition changes lexical meaning or argument structure across multiple predicates. |
+
+### Section H interim result
+
+- 33 numbered units inspected (183–215).
+- 10 have a dedicated or plausible embedded candidate owner; 23 remain partial.
+- No unit is certified closed by this structural pass. The dedicated preposition articles are uneven in depth: `a/de/em/por/para` have individual explanations, while several other prepositions are only named in a generic overview.
+- **Inventory integrity issue:** unit 191 and unit 198 both read `sobre`. This is a source-inventory duplication, not a catalog duplication. Preserve both numbered records until the inventory owner resolves whether the repeated item is intentional; do not silently renumber the 889-unit scope.
+- **Terminology issue:** unit 199 lists `trás` under prepositions, but the live page evidence does not establish it as an independent preposition. Verify the intended category (adverb vs `por trás de` locution) before declaring coverage.
+- The clearest depth gaps for the next pass are prepositional senses of `sobre/contra/perante/sob`, a coherent spatial and temporal system, comparison frames, noun government, preposition + infinitive selection and a general meaning-alternation map.
+
+**Next sequence:** section I, contractions and crase (units 216 onward). Keep the repeated inventory item and terminology questions visible as audit findings; do not resolve them by silently editing the canonical inventory.
