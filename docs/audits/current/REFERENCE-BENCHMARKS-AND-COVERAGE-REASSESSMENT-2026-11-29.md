@@ -586,3 +586,11 @@ The Portuguese crosswalk now covers lexical grammar (units 702–718): **14 dedi
 Partial areas are the broader multiword-expression taxonomy, formulaic sequences and an explicit lexical-calque framework. The audit distinguishes collocations from idioms and formulaic sequences rather than treating the former as a complete phraseology curriculum.
 
 Cumulative Portuguese structural crosswalk progress: units 1–718, with **526 dedicated/plausible embedded candidate owners and 192 partial units**. These are structural dispositions only. Next is section AE, variation, standards and registers (units 719–743).
+
+## 36. Inventory crosswalk update — section AE (units 719–743)
+
+The Portuguese crosswalk now covers variation, standards and registers (units 719–743): **19 dedicated/plausible embedded candidate owners and 6 partial units**. Strong coverage includes pluricentric Portuguese, PT-BR/PT-PT, Angola, Mozambique, other Lusophone varieties, normative vs descriptive variation, frequency, register, address systems, clitic placement, progressive constructions, article use, spelling and syntax.
+
+Partial areas include broader social variation, systematic spoken/written comparison, comprehensive regional pronunciation, agreement variation, discourse-pragmatic variation and a consistent claim-level evidence/provenance system for regional assertions. Regional pages correctly caution against unsupported generalizations; illustrative examples are not automatically evidence of unique national norms.
+
+Cumulative Portuguese structural crosswalk progress: units 1–743, with **545 dedicated/plausible embedded candidate owners and 198 partial units**. These are structural dispositions only. Next is section AF, contrastive Ukrainian learner needs and transfer (unit 744 onward).
