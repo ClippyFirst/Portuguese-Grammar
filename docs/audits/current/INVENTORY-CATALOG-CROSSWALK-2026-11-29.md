@@ -942,3 +942,39 @@ This pass maps the main relative forms by syntactic function, preposition govern
 **Cumulative structural crosswalk progress:** sections A–U now cover units 1–494. Running totals before the full module-backed recheck of sections A–Q: **371 dedicated/plausible candidate owners and 123 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
 
 **Next sequence:** section V, passive, impersonal and existential constructions (units 495–510). Keep passive voice, impersonal se, existential haver/ter/existir and resultative estar + participle distinct.
+
+
+## Inventory section V — Passive, impersonal and existential constructions (units 495–510)
+
+This pass separates passive voice, passive/impersonal se, impersonal predicates, existential haver/ter/existir and resultative estar + participle. The repository has a focused passive module with ser-passive, agent-expression, passive-vs-impersonal, existential and impersonal-constructions pages, plus the se and verb modules.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 495 | passive with ser + participle | ser-passive | mapped — dedicated | Dedicated page covers patient promotion, ser + participle, participle agreement and contrast with estar result state. |
+| 496 | passive agent | agent-expression; ser-passive | mapped — dedicated | Dedicated agent-expression page covers por + agent, omission of an unknown/irrelevant agent and examples; ser-passive provides the constructional context. |
+| 497 | por vs other agent expressions | agent-expression; prep-por | partial | The agent page explains por, but no systematic contrast with alternative agent expressions or the boundary between passive agent and other por/de/com complements was identified. |
+| 498 | passive se | se-passive; passive-vs-impersonal | mapped — dedicated | Dedicated page explains patient-subject, transitivity, number agreement and contrast with impersonal se. |
+| 499 | impersonal se | se-impersonal; passive-vs-impersonal | mapped — dedicated | Dedicated page explains unspecified agent, third-person singular and intransitive/prepositional frames; the comparison page provides minimal pairs. |
+| 500 | passive vs impersonal diagnostics | passive-vs-impersonal; se-agreement | mapped — dedicated | Dedicated page contrasts agreement with the patient in passive se against invariant singular in impersonal se. |
+| 501 | impersonal haver | haver; impersonal-constructions; existential | mapped — embedded | The haver page states that existential há is invariant; the impersonal-constructions page gives há + NP and distinguishes it from other impersonal models. |
+| 502 | existential há | existential; haver | mapped — dedicated | Dedicated existential page gives há + NP and explains invariant number; haver page adds the lexical/auxiliary distinction. |
+| 503 | existential ter in Brazilian usage | existential; ter; ter-haver | mapped — dedicated | Dedicated existential page gives colloquial PT-BR tem muita gente and explicitly warns against transferring it to all formal registers. |
+| 504 | existir | existential | mapped — embedded | The existential page explicitly includes há/existe/existem in its scope; verify agreement and the distinction from invariant haver in full paradigms. |
+| 505 | meteorological predicates | impersonal-constructions; complex-predicates | partial | The impersonal page mentions weather-related fazer models, and complex-predicates includes começar a chover, but no systematic inventory of meteorological predicates (chover, nevar, trovejar, etc.) or their impersonal syntax was identified. |
+| 506 | temporal fazer | impersonal-constructions | mapped — dedicated/embedded | Dedicated impersonal page explicitly gives Faz dois anos and identifies temporal fazer as impersonal. |
+| 507 | impersonal predicates | impersonal-constructions; se-impersonal; existential | mapped — embedded | The impersonal page gives the structural principle (no expressed agent/experiencer) and links haver, fazer and se; focused pages expand the constructions. |
+| 508 | é preciso and related constructions | modal-clauses; impersonal-constructions | partial | The inspected pages do not explicitly cover é preciso, é necessário and related impersonal necessity predicates with their complement types and mood selection. |
+| 509 | resultative estar + participle | estar-participle; ser-estar; ser-estar-ficar | mapped — dedicated | Dedicated page explains estar + participle as a result state and distinguishes it from eventive ser passive. |
+| 510 | passive vs resultative | ser-passive; estar-participle | mapped — dedicated | Both pages explicitly contrast eventive passive (ser) with resultant state (estar), using minimal examples such as foi fechada vs está fechada. |
+
+### Section V interim result
+
+- 16 numbered units inspected (495–510).
+- **13** have dedicated or plausible embedded module-backed owners; **3** remain partial.
+- Strongest coverage: ser passive, passive agent, passive/impersonal se contrast and agreement, existential haver/ter, temporal fazer, general impersonal constructions and resultative estar + participle.
+- Main partial areas: por vs alternative agent expressions, a systematic inventory of meteorological predicates and é preciso/related necessity predicates.
+- The existential page's summary includes existe/existem, but the current examples focus on há and colloquial PT-BR ter; full agreement paradigms remain a claim-level check.
+
+**Cumulative structural crosswalk progress:** sections A–V now cover units 1–510. Running totals before the full module-backed recheck of sections A–Q: **384 dedicated/plausible candidate owners and 126 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
+
+**Next sequence:** section W, agreement and concordance (units 511–525). Separate nominal agreement, subject–verb agreement, predicative agreement, participle agreement and semantic vs grammatical agreement.
