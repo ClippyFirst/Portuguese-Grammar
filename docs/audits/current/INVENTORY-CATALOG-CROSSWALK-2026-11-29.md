@@ -978,3 +978,38 @@ This pass separates passive voice, passive/impersonal se, impersonal predicates,
 **Cumulative structural crosswalk progress:** sections A–V now cover units 1–510. Running totals before the full module-backed recheck of sections A–Q: **384 dedicated/plausible candidate owners and 126 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
 
 **Next sequence:** section W, agreement and concordance (units 511–525). Separate nominal agreement, subject–verb agreement, predicative agreement, participle agreement and semantic vs grammatical agreement.
+
+
+## Inventory section W — Agreement and concordance (units 511–525)
+
+This pass distinguishes nominal agreement, subject–verb agreement, predicative agreement, semantic agreement and construction-specific agreement. The repository has a coherent agreement cluster, with focused pages for noun/adjective agreement, determiners, subject–verb agreement and special cases, plus dedicated se and passive-participle agreement.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 511 | nominal agreement overview | agreement-na; determiners-agreement; adjective-agreement | mapped — embedded | The agreement cluster separates noun/adjective and determiner agreement and links gender/number features to the head noun. |
+| 512 | noun–adjective agreement | agreement-na; adjective-agreement | mapped — dedicated | Dedicated pages cover gender/number concord, attributive vs predicative adjectives, postnominal adjectives and coordinated noun heads. |
+| 513 | determiner agreement | determiners-agreement; articles; demonstratives | mapped — dedicated | Dedicated determiner page covers gender/number matching and contrasts articles, demonstratives, possessives and quantifiers. |
+| 514 | subject–verb agreement | agreement-sv | mapped — dedicated | Dedicated page covers person/number agreement, postverbal subjects, coordinated subjects and non-canonical agreement environments. |
+| 515 | predicative agreement | agreement-na; agreement-sv; agreement-edge-cases | mapped — embedded | Agreement-na distinguishes attributive and predicative adjective functions; subject–verb and edge-case pages add predicate agreement contexts. The edge-case module is marked status: draft. |
+| 516 | mixed-gender agreement | agreement-na; agreement-edge-cases | mapped — embedded | Pages explain masculine plural as the default for mixed-gender coordinated noun phrases and give examples; the expanded edge-case page remains draft. |
+| 517 | coordinated subjects | agreement-sv; agreement-edge-cases | mapped — dedicated/embedded | Subject–verb agreement page explicitly gives coordinated subjects and plural agreement, with edge cases for proximity/semantic agreement. |
+| 518 | collective nouns | agreement-special; agreement-edge-cases | mapped — embedded | Special agreement page and edge-case draft distinguish grammatical singular with collective heads from semantically plural agreement in selected contexts. |
+| 519 | a gente agreement | agreement-sv | mapped — dedicated | Dedicated page explains a gente + third-person singular verb despite plural reference and contrasts with nós. |
+| 520 | haver agreement | agreement-sv; haver | mapped — dedicated | Dedicated subject–verb page states existential haver is invariant third-person singular, unlike lexical haver/ter uses. |
+| 521 | se agreement | se-agreement; passive-vs-impersonal | mapped — dedicated | Dedicated page distinguishes agreement with the patient in passive se from invariant singular impersonal se. |
+| 522 | numeral agreement | cardinal-numbers; ordinal-numbers; agreement-na | mapped — embedded | Cardinal/ordinal pages cover gender/number forms (um/uma, dois/duas, ordinal agreement); the full interaction with complex quantified NPs is a depth check. |
+| 523 | participle agreement | ser-passive; estar-participle; double-participles; agreement-na | mapped — embedded | Passive ser explicitly requires agreement with the patient; resultative estar and double-participle pages provide adjacent adjectival and auxiliary contrasts. |
+| 524 | semantic vs grammatical agreement | agreement-special; agreement-edge-cases; agreement-sv | mapped — embedded | The special/edge-case pages distinguish agreement with grammatical head from agreement by semantic plurality; the expanded edge-case page is draft. |
+| 525 | agreement in complex noun phrases | agreement-na; agreement-edge-cases; agreement-sv | mapped — embedded | The agreement cluster covers coordinated heads, intervening PPs, collective nouns and postposed subjects; full edge-case article remains draft. |
+
+### Section W interim result
+
+- 15 numbered units inspected (511–525).
+- **15** have dedicated or plausible embedded module-backed owners; **0** remain structurally unmapped in this pass.
+- Strongest coverage: noun/adjective and determiner agreement, subject–verb agreement, a gente, impersonal haver, passive se, participle agreement and semantic-vs-grammatical agreement.
+- The expanded `agreement-edge-cases` module is substantive but marked status: draft; its content should not be treated as editorially approved until reviewed.
+- Unit 522 is counted as embedded because cardinal/ordinal pages teach form agreement; complex quantified NP edge cases still need claim-level review.
+
+**Cumulative structural crosswalk progress:** sections A–W now cover units 1–525. Running totals before the full module-backed recheck of sections A–Q: **399 dedicated/plausible candidate owners and 126 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
+
+**Next sequence:** section X, word formation and derivational morphology (units 526–545). Keep derivation separate from inflection, and distinguish productive patterns from lexicalized items.
