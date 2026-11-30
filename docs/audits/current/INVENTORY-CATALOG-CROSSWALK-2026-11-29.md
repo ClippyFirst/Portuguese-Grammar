@@ -2084,3 +2084,50 @@ The repository has a compact but useful pragmatics cluster: overview, speech act
 **Cumulative structural crosswalk progress:** sections A–AB now cover units 1–674. Running totals: **493 dedicated/plausible embedded candidate owners and 181 partial units**. Totals sum to 674 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section AC, discourse and text (units 675–701). Keep discourse cohesion, information structure, text genres, reported speech, direct quotation and paraphrase distinct.
+
+## Inventory section AC — Discourse and text (units 675–701)
+
+The repository has a useful discourse cluster for information structure, cohesion, ellipsis and discourse markers. It also has draft-status direct/indirect speech pages. Coverage is much thinner for text genres and paragraph-level organization; these should not be inferred from a general discourse overview.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 675 | discourse overview | discourse-overview | mapped — dedicated | Dedicated page defines discourse as connected language beyond a sentence and introduces cohesion, reference and discourse organization. |
+| 676 | topic/comment | information-structure | mapped — dedicated | Dedicated page distinguishes topic from comment and relates topic placement to discourse context and word order. |
+| 677 | theme/rheme | information-structure | mapped — embedded | The information-structure page covers topic/comment and given/new distinctions that overlap with theme/rheme; terminology and theoretical equivalence should be made explicit. |
+| 678 | focus | information-structure; emphasis-focus; clefts | mapped — dedicated | Dedicated page distinguishes focus from topic and shows focus through word order, clefts and particles. |
+| 679 | given/new information | information-structure; reference-overview | mapped — embedded | Information-structure and reference pages explain new vs previously identifiable referents and how articles/pronouns maintain them. |
+| 680 | contrastive focus | information-structure; emphasis-focus; clefts | mapped — dedicated/embedded | Pages give contrastive/corrective focus and syntactic strategies such as clefts and marked position. |
+| 681 | anaphoric cohesion | cohesion-reference; reference-overview | mapped — dedicated | Dedicated cohesion page explicitly explains anaphora, pronoun reference and lexical chains. |
+| 682 | lexical cohesion | cohesion-reference | mapped — dedicated | Cohesion page treats repetition and synonymic replacement as lexical links between sentences. |
+| 683 | textual reference | cohesion-reference; reference-overview | mapped — dedicated | Dedicated pages explain referential chains and how articles/pronouns identify the discourse referent. |
+| 684 | ellipsis | ellipsis | mapped — dedicated | Dedicated page treats recoverable omission, coordinated structures, null subjects and short answers as distinct ellipsis environments. |
+| 685 | discourse markers | discourse-markers; modal-particles | mapped — dedicated | Dedicated page covers então, afinal, aliás, enfim and related markers, with distinctions between discourse and lexical/temporal functions. |
+| 686 | paragraph-level cohesion | cohesion-reference; discourse-overview | partial | The cohesion page gives sentence-to-sentence reference chains, but no explicit paragraph-level progression, topic maintenance or paragraph-linking procedure was identified. |
+| 687 | sequencing | discourse-markers; sequence-of-tenses; discourse-overview | mapped — embedded | Discourse markers include sequencing and transition functions; tense sequencing provides temporal ordering. A full text-level sequencing framework remains a depth check. |
+| 688 | narrative discourse | discourse-overview; tenses; aspect-overview | partial | Narrative tense/aspect and discourse overview are available, but no dedicated narrative-text structure (orientation, complication, event sequence, resolution) was identified. |
+| 689 | description | discourse-overview; adjectives; ser-estar | partial | Descriptive grammar resources exist, but no text-genre account of descriptive discourse, spatial organization and descriptive progression was found. |
+| 690 | exposition | discourse-overview; information-structure | partial | Information structure and discourse overview provide adjacent concepts, but no expository text structure or explanatory sequencing article was identified. |
+| 691 | argumentation | discourse-overview; pragmatics-overview | partial | Pragmatics and discourse resources discuss stance and focus, but no argumentative-text structure, claim/evidence/counterargument organization or connector progression was identified. |
+| 692 | academic/formal prose | register-and-directness; politeness | partial | Register page distinguishes formal from neutral language, but no academic prose conventions, argument structure, citation/reporting style or genre-specific grammar account was found. |
+| 693 | journalistic prose | register-and-directness; discourse-markers | partial | General register and discourse markers are relevant, but no journalistic genre structure, headline/lead conventions or report style was identified. |
+| 694 | spoken discourse | discourse-overview; discourse-markers; pragmatics-overview | partial | Conversational markers and pragmatic context are covered, but no systematic spoken-discourse organization (turn-taking, repair, adjacency pairs, disfluency and overlap) was identified. |
+| 695 | direct speech | direct-speech | mapped — draft candidate | A dedicated direct-speech page exists in discourse-production.ts, but status=draft. It defines quotation as an independent utterance and gives statement/question examples; punctuation and speaker framing need completion. |
+| 696 | indirect speech | indirect-speech | mapped — draft candidate | A dedicated indirect-speech page exists with status=draft; it introduces embedding, pronoun/tense/deictic shifts and indirect questions. |
+| 697 | reported speech | indirect-speech; sequence-of-tenses | mapped — draft candidate | The draft indirect-speech page is the likely umbrella owner; it needs broader reported assertions, questions, directives, modality and register coverage before publication. |
+| 698 | sequence of tense in reported speech | sequence-of-tenses; indirect-speech | mapped — dedicated/embedded | Dedicated sequence-of-tenses page explains temporal reference in subordinate/reporting contexts; draft indirect-speech page provides reported-speech examples. |
+| 699 | deictic shift in reported speech | indirect-speech; reference-overview | mapped — draft candidate | Draft indirect-speech page explicitly says that time/place expressions can shift with the new reference point; no published focused owner was found. |
+| 700 | pronoun shift in reported speech | indirect-speech; pronouns | mapped — draft candidate | Draft indirect-speech page identifies person/pronoun changes; pronoun pages supply forms, but the reporting transformation is still draft. |
+| 701 | paraphrase and grammatical reformulation | indirect-speech; speech-acts | mapped — draft candidate | Draft indirect-speech page frames indirect report as syntactic reformulation rather than quotation; a broader paraphrase/grammar transformation method remains to be built. |
+
+### Section AC interim result
+
+- 27 inventory units inspected (675–701).
+- **19** have dedicated or plausible embedded candidate owners; **8** remain partial.
+- The 19 candidates include **6 draft-dependent reported-speech owners** (direct speech, indirect speech, reported speech, deictic shift, pronoun shift and paraphrase/reformulation). They are not publication-ready coverage.
+- Strongest published coverage: discourse overview, topic/comment, focus, given/new, contrastive focus, anaphoric/lexical cohesion, textual reference, ellipsis, discourse markers and sequencing.
+- Partial areas: paragraph-level cohesion, narrative/description/exposition/argumentation genres, academic/journalistic prose and spoken-discourse organization.
+- Do not treat a register page as a genre curriculum; likewise, reported-speech draft pages should not be counted as published content until reviewed and promoted.
+
+**Cumulative structural crosswalk progress:** sections A–AC now cover units 1–701. Running totals: **512 dedicated/plausible embedded candidate owners and 189 partial units**. Totals sum to 701 inspected units and remain structural dispositions, not claim-level closure. Six candidate owners in this section are draft-dependent.
+
+**Next sequence:** section AD, lexical grammar (units 702 onward). Map collocations, idioms, fixed expressions, valency, lexical selection and phraseological patterns separately from general syntax.
