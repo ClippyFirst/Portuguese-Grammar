@@ -1013,3 +1013,43 @@ This pass distinguishes nominal agreement, subject–verb agreement, predicative
 **Cumulative structural crosswalk progress:** sections A–W now cover units 1–525. Running totals before the full module-backed recheck of sections A–Q: **399 dedicated/plausible candidate owners and 126 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
 
 **Next sequence:** section X, word formation and derivational morphology (units 526–545). Keep derivation separate from inflection, and distinguish productive patterns from lexicalized items.
+
+
+## Inventory section X — Word formation and derivational morphology (units 526–545)
+
+This pass separates derivation from inflection, prefixation from suffixation, productive models from lexicalized forms, and general compounding from specific compound word classes. The repository has a substantial affix overview, focused diminutive/augmentative and compound-noun pages, a nominalisation owner and a dedicated -mente adverb-formation page. Several word-class-specific derivation families remain thin or unrepresented.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 526 | derivation vs inflection | word-formation-affixes; nominalization | mapped — dedicated/embedded | Affix page explicitly distinguishes derivational category/polarity change from inflection and notes that word formation is not just a list of endings. |
+| 527 | prefixation | word-formation-affixes | mapped — dedicated | Dedicated page explains prefix attachment, typical category preservation and examples such as feliz → infeliz and fazer → desfazer. |
+| 528 | suffixation | word-formation-affixes | mapped — dedicated | Dedicated page covers nominal, adjectival and verbal suffix families and notes that suffix choice is lexically constrained. |
+| 529 | productive prefixes | word-formation-affixes | mapped — dedicated | Page lists productive negative/reversive prefixes in-, im-, i-, ir- and des-, with assimilation patterns and examples. |
+| 530 | productive suffixes | word-formation-affixes; mente-formation | mapped — dedicated/embedded | Page covers -ção, -mento, -idade, -ência, -agem, -ável/-ível, -oso, -al, -izar, -ecer and -ificar; mente-formation covers -mente. Productivity limits and lexical gaps need claim-level review. |
+| 531 | negative prefixes | word-formation-affixes | mapped — dedicated | Dedicated section explains in- and its phonological variants, des- reversal, examples and non-compositional lookalikes. |
+| 532 | evaluative suffixes | diminutives; augmentatives; word-formation-affixes | mapped — dedicated/embedded | Separate diminutive and augmentative pages explain evaluative meaning, gender/number effects and pragmatic nuance. |
+| 533 | diminutives | diminutives | mapped — dedicated | Dedicated page covers -inho/-zinho, phonological/orthographic adjustments, gender and pragmatic uses beyond physical size. |
+| 534 | augmentatives | augmentatives | mapped — dedicated | Dedicated page covers -ão/-ona and other augmentative patterns, lexicalisation, gender and expressive meanings. |
+| 535 | pejorative/affective derivation | diminutives; augmentatives | mapped — embedded | Evaluative pages include affective, ironic and pejorative uses; verify that pejorative readings are not presented as automatic suffix meanings. |
+| 536 | nominalisation | word-formation-affixes; nominalization | mapped — dedicated/embedded | Affix page covers V→N models (-ção, -mento, -ência, -agem) and lexical restrictions; syntax page adds nominalisation consequences. |
+| 537 | adjectivisation | word-formation-affixes | partial | Affix page lists adjectival suffixes such as -ável/-ível, -oso and -al, but no systematic account of verbal/nominal bases, category diagnostics and productivity restrictions for adjective formation was found. |
+| 538 | verbal derivation | word-formation-affixes | partial | The page gives -izar, -ecer and -ificar examples, but does not establish a systematic productive verbal-derivation inventory, base restrictions or semantic classes. |
+| 539 | adverb formation | mente-formation | mapped — dedicated | Dedicated page explains the productive -mente pattern from feminine adjective forms, spelling and lexical restrictions. Other adverbial formation strategies remain a depth check. |
+| 540 | conversion / zero derivation | word-formation-affixes | mapped — embedded candidate | The affix page explicitly identifies falar → fala as conversion and contrasts it with suffixation. A fuller category-shift inventory and diagnostics are still needed. |
+| 541 | compounding | compound-nouns; word-formation-affixes | mapped — embedded candidate | The compound-noun page provides a concrete compounding owner; the general word-formation map should be checked for compound structure across word classes. |
+| 542 | compound nouns | compound-nouns | mapped — dedicated | Dedicated page covers compound noun structures, spelling and gender/number behaviour. |
+| 543 | compound adjectives | compound-nouns; adjective pages | partial | No module-backed compound-adjective article or systematic adjective-compound patterns were identified; catalog-only entries are generated scaffolds. |
+| 544 | compound verbs | word-formation-affixes; complex-predicates | partial | Complex predicates are syntactic multi-verb combinations, not necessarily lexical compound verbs. No module-backed lexical compound-verb system was identified. |
+| 545 | lexicalisation | word-formation-affixes; diminutives; augmentatives | partial | Lexicalisation is mentioned as a restriction on suffix choice and on some evaluative forms, but no systematic account of lexicalisation, semantic opacity and productivity loss was found. |
+
+### Section X interim result
+
+- 20 numbered units inspected (526–545).
+- **15** have dedicated or plausible embedded module-backed owners; **5** remain partial.
+- Strongest coverage: prefixation/suffixation overview, negative prefixes, nominalisation, evaluative suffixes, diminutives, augmentatives, -mente adverbs and compound nouns.
+- Main partial areas: adjectivisation, systematic verbal derivation, compound adjectives, lexical compound verbs and lexicalisation as a process.
+- Keep syntactic complex predicates distinct from lexical compound verbs; keep inflection distinct from derivation.
+
+**Cumulative structural crosswalk progress:** sections A–X now cover units 1–545. Running totals before the full module-backed recheck of sections A–Q: **414 dedicated/plausible candidate owners and 131 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
+
+**Next sequence:** section Y, spelling and orthography (units 546 onward). Distinguish phonological rules, grapheme-to-phoneme correspondences, accentuation, hyphenation, capitalization and punctuation.
