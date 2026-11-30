@@ -534,9 +534,9 @@ export const pages: GrammarPage[] = [
         title: "quando + майбутня відкрита подія",
         body: "Це не звичне «коли» індикатива. `Quando chego, ligo` — звичка, кожен раз. `Quando chegar, ligo` — один (або конкретний) майбутній приїзд, момент ще не настав.\n\nГоловне речення — майбутнє будь-якої форми: просте `ligarei`, перифраза `vou ligar`, теперішній зі значенням майбутнього `ligo`, наказ `liga`. Не ставте в підрядному індикативне майбутнє: `*quando eu chegarei`.",
         examples: [
-          ex("Quando eu chegar a casa, ligo-te.", "Коли я добереться додому, зателефоную."),
+          ex("Quando eu chegar a casa, ligo-te.", "Коли я дістануся додому, зателефоную тобі."),
           ex("Quando fores a Kyiv, visita a Sofia.", "Коли будеш у Києві, відвідай Софію."),
-          ex("Quando formos vizinhos, vemos-nos mais.", "Коли станемо сусідами, бачитимемось частіше."),
+          ex("Quando formos vizinhos, vemo-nos mais.", "Коли станемо сусідами, бачитимемось частіше.", { variety: "PT" }),
           ex("Quando o vir, digo-lhe.", "Коли його побачу, скажу."),
           ex("Quando ele vier, começamos.", "Коли він прийде, почнемо."),
         ],
@@ -760,6 +760,30 @@ export const pages: GrammarPage[] = [
           ["гіпотеза / контрфакт", "imperfeito do conjuntivo", "Se chovesse, ficava em casa."],
           ["минулий контрфакт", "m.-q.-perf. do conjuntivo", "Se tivesse chovido, teríamos ficado."],
         ],
+      },
+    ],
+    sources: [
+      {
+        label: "Ciberdúvidas — Regra para distinguir o futuro do conjuntivo do infinitivo pessoal",
+        url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/regra-para-distinguir-o-futuro-do-conjuntivo-do-infinitivo-pessoal/13081",
+        note: "Порівнює правильні й неправильні парадигми та синтаксичні контексти.",
+      },
+      {
+        label: "Ciberdúvidas — Verbo ir: «fosse»",
+        url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/verbo-ir-fosse/7580",
+        note: "Пояснює суплетивні форми ser/ir, зокрема futuro do conjuntivo for/formos/forem.",
+      },
+      {
+        label: "Infopédia — conjugação de VER",
+        url: "https://www.infopedia.pt/dicionarios/verbos-portugueses/VER",
+      },
+      {
+        label: "Infopédia — conjugação de VIR",
+        url: "https://www.infopedia.pt/dicionarios/verbos-portugueses/VIR",
+      },
+      {
+        label: "Raposo et al. (2013), Gramática do Português, vol. II, Fundação Calouste Gulbenkian.",
+        note: "Довідкове академічне джерело для системи способів і часових форм португальської.",
       },
     ],
   },
