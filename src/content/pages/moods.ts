@@ -782,6 +782,10 @@ export const pages: GrammarPage[] = [
         url: "https://www.infopedia.pt/dicionarios/verbos-portugueses/VIR",
       },
       {
+        label: "Ciberdúvidas — Damos-vos (elision of final -s in 1pl before enclitic nos)",
+        url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/damos-vos/12339",
+      },
+      {
         label: "Raposo et al. (2013), Gramática do Português, vol. II, Fundação Calouste Gulbenkian.",
         note: "Довідкове академічне джерело для системи способів і часових форм португальської.",
       },
