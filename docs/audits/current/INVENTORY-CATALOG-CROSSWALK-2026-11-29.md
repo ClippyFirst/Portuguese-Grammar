@@ -1120,3 +1120,49 @@ The repository's core pronunciation coverage is concentrated in five pages in `p
 **Cumulative structural crosswalk progress:** sections A–Y now cover units 1–583. Running totals before the full module-backed recheck of sections A–Q: **434 dedicated/plausible candidate owners and 149 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
 
 **Next sequence:** section Z, orthography and punctuation (units 584–609). Separate orthographic accentuation from phonological stress, and punctuation from syntax and prosody.
+
+
+## Inventory section Z — Orthography and punctuation (units 584–609)
+
+This pass separates alphabet/letter names, grapheme-to-sound rules, accentuation, individual diacritics, capitalization and punctuation. The spelling module has a strong orthographic core, while punctuation is concentrated in one broad system page and one draft advanced-accentuation page.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 584 | Portuguese alphabet | alphabet | mapped — dedicated | Dedicated page presents the modern Portuguese alphabet and its use in reading/spelling. |
+| 585 | letter names | alphabet | mapped — embedded | Alphabet page includes letter names and examples; verify regional naming variants and names of K/W/Y where relevant. |
+| 586 | grapheme-sound correspondences | reading-rules; alphabet | mapped — dedicated | Dedicated reading-rules page explains major letter/digraph correspondences and position-sensitive readings. |
+| 587 | reading rules | reading-rules | mapped — dedicated | Dedicated page provides a practical decoding system for c/qu, g/gu, r/rr, s, x, b/v and other common patterns. |
+| 588 | accentuation | stress; diacritics; accentuation-advanced | mapped — dedicated/embedded | Stress and diacritics pages cover the core system; the high-depth accentuation-advanced page adds hiatus and complex cases but is marked status: draft. |
+| 589 | oxytone/paroxytone/proparoxytone patterns | stress; stress-phonology; accentuation-advanced | mapped — dedicated | Dedicated stress page names the three classes and basic accentuation patterns; advanced draft adds exceptions and hiatus cases. |
+| 590 | acute accent | diacritics; stress; accentuation-advanced | mapped — dedicated | Diacritics page explains acute accent, stressed vowel marking and open e/o contrasts. |
+| 591 | circumflex | diacritics; vowels-phonetics; accentuation-advanced | mapped — dedicated | Diacritics and vowel pages distinguish circumflex from acute and connect it with closed stressed e/o in relevant words. |
+| 592 | grave accent | diacritics; crase; crase-rules | mapped — embedded | The grave mark is covered through à/crase and the diacritics overview; its function must remain distinct from acute/circumflex stress marking. |
+| 593 | tilde | diacritics; nasal-vowels | mapped — dedicated | Dedicated diacritics and nasal-vowel pages explain ã/õ and nasalisation; tilde is not simply a stress mark. |
+| 594 | cedilla | diacritics; reading-rules | mapped — embedded | The spelling pages cover ç and its soft-s value before a/o/u; confirm the exact environments and lexical exceptions. |
+| 595 | distinctive accents | homograph-accents | mapped — dedicated | Dedicated page covers pôr/por and pôde/pode as orthographic distinctions; it warns against generalising the rule to every homograph. |
+| 596 | capitalisation | capitalization | mapped — dedicated | Dedicated page covers sentence starts, proper names, geographical/institutional names, titles and language/nationality conventions. |
+| 597 | punctuation overview | punctuation | mapped — dedicated | Dedicated page treats punctuation as a system for signalling syntax, text boundaries, insertions, quotation and some prosodic organisation. |
+| 598 | comma | punctuation | mapped — embedded | The punctuation page gives coordination, subordination and restrictive/explanatory relative-clause comma examples, and warns against using pause alone as a rule. |
+| 599 | semicolon | punctuation | partial | The system page lists semicolon as a stronger internal boundary, but no worked rules or examples for independent clauses/lists containing commas were found. |
+| 600 | colon | punctuation | mapped — embedded | The page gives colon examples for explanation and specification (Só quero uma coisa: descanso; Ele tinha uma certeza: voltaria). |
+| 601 | dash | punctuation | partial | Dash appears in the punctuation map as a structural/stylistic marker, but no systematic dialogue, parenthetical or emphasis rules were identified. |
+| 602 | quotation marks | punctuation; direct-speech | partial | Quotation marks appear in the sign-function table and direct speech is linked, but no full treatment of quotation typography, nesting, dialogue conventions or spacing was found. |
+| 603 | parentheses and brackets | punctuation | partial | No dedicated explanation or examples for parentheses/brackets and their distinction from commas/dashes were identified. |
+| 604 | question and exclamation marks | punctuation; questions-yesno; rhetorical-questions | partial | Question pages use interrogative punctuation, but no orthographic account of question/exclamation marks, paired marks, scope or rhetorical punctuation was identified. |
+| 605 | ellipsis points / reticências | punctuation; ellipsis | partial | Syntactic ellipsis is covered, but punctuation ellipsis points as a typographic mark and their discourse functions are not systematically explained. |
+| 606 | punctuation with coordination | punctuation; coordination; coordinating | mapped — embedded | Punctuation page explicitly explains comma use with coordination and gives contrastive examples; conjunction page provides the syntactic relation. |
+| 607 | punctuation with subordination | punctuation; subordinate-clause-punctuation | mapped — embedded candidate | Punctuation page explains initial/final subordinate placement; a dedicated subordinate-punctuation page adds more rules but is marked status: draft. |
+| 608 | punctuation with relative clauses | punctuation; relative-restrictive | mapped — dedicated/embedded | The punctuation page and relative-restrictive page explicitly distinguish restrictive no-comma from explanatory comma readings. |
+| 609 | punctuation and information structure | punctuation; information-structure; topicalization | partial | Punctuation page states a relation to prosody and information structure, but no systematic mapping of comma/dash placement to topic, focus, dislocation and prosodic boundaries was identified. |
+
+### Section Z interim result
+
+- 26 numbered units inspected (584–609).
+- **19** have dedicated or plausible embedded module-backed owners; **7** remain partial.
+- Strongest coverage: alphabet/letter names, grapheme-to-sound reading rules, core accentuation/diacritics, distinctive accents, capitalization, punctuation overview, comma/colon and punctuation with coordination/subordination/relative clauses.
+- Main partial areas: semicolon, dash, quotation typography, parentheses/brackets, question/exclamation punctuation, ellipsis points and punctuation-information-structure interaction.
+- The accentuation-advanced and subordinate-clause-punctuation modules are substantive drafts, not reviewed/approved pages.
+
+**Cumulative structural crosswalk progress:** sections A–Z now cover units 1–609. Running totals before the full module-backed recheck of sections A–Q: **453 dedicated/plausible candidate owners and 156 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
+
+**Next sequence:** section AA, discourse and pragmatics (units 610 onward). Separate discourse markers, information structure, speech acts, politeness, modality, deixis, reported speech and genre-level conventions.
