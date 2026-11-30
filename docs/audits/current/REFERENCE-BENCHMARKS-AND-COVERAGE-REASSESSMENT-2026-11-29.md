@@ -538,3 +538,11 @@ The Portuguese crosswalk now covers word formation and derivational morphology (
 Partial areas are compounding, compound nouns/adjectives/verbs and systematic neologism formation. The audit keeps derivation and compounding separate: productive affix patterns do not prove coverage of compound formation.
 
 Cumulative Portuguese structural crosswalk progress: units 1–549, with **412 dedicated/plausible embedded candidate owners and 137 partial units**. These are structural dispositions only. Next is section Y, phonetics, phonology and pronunciation (unit 550 onward).
+
+## 30. Inventory crosswalk update — section Y (units 550–583)
+
+The Portuguese crosswalk now covers phonetics, phonology and pronunciation (units 550–583): **17 dedicated/plausible embedded candidate owners and 17 partial units**. Strongest coverage is vowel quality, broad unstressed-vowel reduction, nasal vowels/diphthongs, selected consonant contrasts, stress classes and selected PT-BR/PT-PT/regional pronunciation differences.
+
+Partial areas include phoneme/allophone diagnostics, oral diphthongs, triphthongs, glides, the full consonant inventory, syllable structure/syllabification, prosody, intonation, rhythm, connected speech, phonetic elision/linking, IPA transcription, pronunciation lookup and unfamiliar-word decoding. The audit explicitly separates spelling-based reading rules from phonological inventory and connected-speech processes.
+
+Cumulative Portuguese structural crosswalk progress: units 1–583, with **429 dedicated/plausible embedded candidate owners and 154 partial units**. These are structural dispositions only. Next is section Z, orthography and punctuation (units 584–615).
