@@ -273,3 +273,12 @@ The partial areas are a unified infinitive overview, perception-verb infinitives
 A metadata/runtime caveat was also found: the catalog contains `infinitival-reduced-clauses`, `gerundial-reduced-clauses` and `modal-clauses`, but their production module marks them `status: draft`. The current loader selects catalog pages from all page modules without filtering that status. These entries are structurally present but need editorial-status reconciliation; no runtime code was changed.
 
 Cumulative Portuguese structural crosswalk progress: units 1–340, with **234 dedicated/plausible embedded candidate owners and 106 partial units**. These are structural dispositions only, not claim-level closure. Next is section N, verbal periphrases and aspectual constructions (units 341–360).
+
+
+## 19. Inventory crosswalk update — section N (units 341–360)
+
+The Portuguese crosswalk now covers verbal periphrases and aspectual constructions, units 341–360. This batch has **18 dedicated/plausible embedded candidate owners and 2 partial units**. The strongest coverage is the aspect overview, inchoative and repetitive constructions, recent-past `acabar de`, `ir + infinitivo`, progressive structures, other-periphrases, obligation/intentional periphrases and modal verbs.
+
+The main gap is terminative/cessative meaning, especially `deixar de`. A concrete catalog/page mismatch was also identified: the `comecar-a` catalog title advertises começar a / continuar a / deixar de, but its selected page body currently explains only começar a. The title is not evidence that the other two constructions are taught. No content or catalog code was changed.
+
+Cumulative Portuguese structural crosswalk progress: units 1–360, with **252 dedicated/plausible embedded candidate owners and 108 partial units**. These are structural dispositions only, not claim-level closure. Next is section O, `se` and related constructions (units 361–373).
