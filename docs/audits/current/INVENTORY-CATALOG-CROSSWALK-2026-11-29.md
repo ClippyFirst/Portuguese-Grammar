@@ -1839,3 +1839,46 @@ The agreement cluster has a general nominal-agreement page, subject–verb agree
 **Cumulative structural crosswalk progress:** sections A–W now cover units 1–525. Running totals: **393 dedicated/plausible embedded candidate owners and 132 partial units**. Totals sum to 525 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section X, word formation and derivational morphology (units 526 onward). Distinguish derivation from inflection and productive affix patterns from lexicalised exceptions.
+
+## Inventory section X — Word formation and derivational morphology (units 526–549)
+
+The repository has one general affix/derivation page, dedicated diminutive and augmentative pages, a nominalization page and a dedicated -mente adverb-formation page. Coverage is strongest for prefixation/suffixation and common derivational outputs. Compounding and neologism formation are not represented as systematic topics in the inspected modules.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 526 | derivation vs inflection | word-formation-affixes | mapped — dedicated | The page distinguishes word-class/meaning change from inflection and explicitly warns that a derivational suffix is not freely selectable for every base. |
+| 527 | prefixation | word-formation-affixes | mapped — dedicated | Dedicated page explains prefix + base structure and gives negative/reversative examples. |
+| 528 | suffixation | word-formation-affixes | mapped — dedicated | Dedicated page explains suffixes that change category or evaluation, with nominal, adjectival and verbal examples. |
+| 529 | productive prefixes | word-formation-affixes | mapped — dedicated | The page gives productive in-/im-/i-/ir- and des- patterns, including phonological assimilation and limits. |
+| 530 | productive suffixes | word-formation-affixes; mente-formation | mapped — dedicated/embedded | The page covers -ção, -mento, -idade, -ência, -agem, -ável/-ível, -oso, -al, -izar, -ecer and -ificar; mente-formation adds -mente. |
+| 531 | negative prefixes | word-formation-affixes | mapped — dedicated | Dedicated table explains in-, im-, i-, ir- and des- with examples and lexicalised exceptions. |
+| 532 | evaluative suffixes | diminutives; augmentatives; word-formation-affixes | mapped — dedicated/embedded | Diminutive and augmentative pages treat size and evaluative/pragmatic readings; general affix page links them as separate grammar topics. |
+| 533 | diminutives | diminutives | mapped — dedicated | Dedicated page covers -inho/-inha and -zinho/-zinha, diminutive size, affection and context-dependent pragmatic readings. |
+| 534 | augmentatives | augmentatives | mapped — dedicated | Dedicated page covers -ão/-ona and -zão/-zona, size, intensity and positive/ironic/negative evaluation. |
+| 535 | pejorative/affective derivation | diminutives; augmentatives; word-formation-affixes | mapped — embedded | Evaluative suffix pages include affectionate, ironic and negative readings. A wider inventory of pejorative suffixes beyond the main diminutive/augmentative patterns remains a depth check. |
+| 536 | nominalisation | nominalization; word-formation-affixes | mapped — dedicated | Dedicated nominalization page treats the change from event/predicate to noun and explains that argument structure and syntactic organization change with it. |
+| 537 | adjectivisation | word-formation-affixes | mapped — embedded | Dedicated affix page gives adjectival outputs -ável/-ível, -oso and -al, with examples and category changes. |
+| 538 | verbal derivation | word-formation-affixes | mapped — embedded | Dedicated affix page gives verbal suffixes -izar, -ecer and -ificar and examples; verify productivity restrictions by base class. |
+| 539 | adverb formation | mente-formation; adverbs-overview | mapped — dedicated | Dedicated -mente page explains feminine adjective base + -mente, examples and lexical restrictions. |
+| 540 | conversion / zero derivation | word-formation-affixes | mapped — embedded | The affix page explicitly contrasts suffixation with conversion (falar → fala), but gives limited diagnostics and category-shift classes. |
+| 541 | compounding | word-formation-affixes (no explicit owner) | partial | The general derivation page does not establish compounding as a productive morphological process. No dedicated compounding overview was identified. |
+| 542 | compound nouns | nouns; word-formation-affixes | partial | Noun pages cover gender/number and plural formation, but no systematic inventory or structure of compound nouns was identified. |
+| 543 | compound adjectives | adjectives; word-formation-affixes | partial | Adjective pages cover agreement/position/meaning, but no systematic compound-adjective formation or agreement treatment was identified. |
+| 544 | compound verbs | verbs; word-formation-affixes | partial | Verb pages cover inflection and lexical valency, but no compound-verb formation system was identified. |
+| 545 | lexicalisation | word-formation-affixes | mapped — embedded | The affix page explicitly notes that many nominalisations and derived forms are lexicalised and warns against mechanical suffix substitution. |
+| 546 | productive vs lexicalised derivation | word-formation-affixes | mapped — dedicated | Dedicated page distinguishes productive patterns from fixed lexical outputs and provides explicit counterexamples to free derivation. |
+| 547 | neologism formation | word-formation-affixes | partial | The affix page describes productive patterns in general but does not provide a systematic account of neologism formation, acceptability, borrowing, compounding and lexical diffusion. |
+| 548 | derivational semantic shifts | word-formation-affixes; diminutives; augmentatives | mapped — embedded | Examples show reversative vs negative des-, lexicalised in- forms and evaluative shifts in diminutives/augmentatives. A fuller semantic taxonomy remains a depth check. |
+| 549 | orthographic effects of derivation | word-formation-affixes; spelling | mapped — embedded | The affix page explicitly explains in- assimilation to im-/i-/ir- and gives spelling patterns; spelling pages supply broader orthographic context. |
+
+### Section X interim result
+
+- 24 inventory units inspected (526–549).
+- **19** have dedicated or plausible embedded candidate owners; **5** remain partial.
+- Strongest coverage: derivation vs inflection, prefixation/suffixation, negative prefixes, productive affixes, evaluative suffixes, diminutives/augmentatives, nominalization, adjectival/verbal derivation, -mente adverbs, conversion, lexicalisation and orthographic assimilation.
+- Partial areas: compounding as a process, compound nouns, compound adjectives, compound verbs and neologism formation.
+- Do not treat a productive suffix list as evidence of compound formation; the morphological processes require separate coverage and diagnostics.
+
+**Cumulative structural crosswalk progress:** sections A–X now cover units 1–549. Running totals: **412 dedicated/plausible embedded candidate owners and 137 partial units**. Totals sum to 549 inspected units and remain structural dispositions, not claim-level closure.
+
+**Next sequence:** section Y, phonetics, phonology and pronunciation (units 550 onward). Separate phonetic implementation, phonological contrast, allophony, syllable/stress, prosody and regional variation.
