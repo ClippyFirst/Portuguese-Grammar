@@ -1166,3 +1166,23 @@ This pass separates alphabet/letter names, grapheme-to-sound rules, accentuation
 **Cumulative structural crosswalk progress:** sections A–Z now cover units 1–609. Running totals before the full module-backed recheck of sections A–Q: **453 dedicated/plausible candidate owners and 156 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
 
 **Next sequence:** section AA, discourse and pragmatics (units 610 onward). Separate discourse markers, information structure, speech acts, politeness, modality, deixis, reported speech and genre-level conventions.
+
+
+## Inventory section Z continued — Orthographic conventions (units 610–615)
+
+The canonical orthography section continues with direct-speech punctuation, hyphenation, word division, compound spelling, AO90 and PT-BR/PT-PT spelling variants.
+
+| Unit | Inventory unit | Candidate page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 610 | punctuation and direct speech | punctuation; direct-speech | partial | The punctuation page links to direct speech and includes quotation marks in its sign table, but no module-backed direct-speech punctuation page or detailed dialogue/quotation rules were identified. |
+| 611 | hyphenation | hyphenation; acordo-ortografico | mapped — dedicated candidate | The handwritten hyphenation page covers compound words, prefix rules, clitic hyphens and AO90 changes. It is substantive but marked status: draft. |
+| 612 | word division | hyphenation; reading-rules | partial | Hyphenation covers orthographic hyphens and compound forms, but no systematic end-of-line word division, syllable-based break rules or exceptions were identified. |
+| 613 | compound spelling | compound-nouns; hyphenation | mapped — embedded | Compound-noun page and hyphenation draft cover closed, open and hyphenated compounds and warn against assuming “two words = hyphen”. |
+| 614 | Acordo Ortográfico | acordo-ortografico; hyphenation; accentuation-advanced | mapped — dedicated | Dedicated AO90 page explains spelling changes, silent consonants, accentuation, hyphenation and the fact that the agreement did not eliminate all regional spelling variants. |
+| 615 | PT-BR vs PT-PT spelling variants | spelling-br-pt; acordo-ortografico | mapped — dedicated | Dedicated page covers pronunciation-conditioned spelling variants and the distinction between shared norm and retained lexical variants. |
+
+**Section Z cumulative result:** units 584–615: **23** dedicated/plausible module-backed owners and **9** partial units. Direct-speech punctuation and word division remain partial; hyphenation is substantive but draft.
+
+**Cumulative structural crosswalk progress:** sections A–Z now cover units 1–615. Running totals before the full module-backed recheck of sections A–Q: **457 dedicated/plausible candidate owners and 158 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
+
+**Next sequence:** section AA, semantics and interpretation (units 616–648). Separate lexical aspect from grammatical aspect, event structure from tense, and semantic scope from structural ambiguity.
