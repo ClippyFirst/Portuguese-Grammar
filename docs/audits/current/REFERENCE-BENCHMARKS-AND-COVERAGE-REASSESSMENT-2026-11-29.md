@@ -288,7 +288,7 @@ Cumulative Portuguese structural crosswalk progress: units 1–360, with **252 d
 
 The Portuguese crosswalk now covers `se` and related constructions, units 361–373. All **13** units have dedicated or plausible embedded candidate owners. The `se.ts` cluster explicitly distinguishes reflexive, reciprocal, pronominal, passive, impersonal and middle uses; the middle page also covers anticausative meaning, while the pronominal page includes lexicalised constructions. Dedicated pages cover passive/impersonal contrast and agreement diagnostics.
 
-The overview and focused pages explicitly address Ukrainian `-ся) false equivalences and PT-PT/PT-BR clitic placement. These are structural mappings only; no unit is certified closed without claim-level review.
+The overview and focused pages explicitly address Ukrainian `-ся` false equivalences and PT-PT/PT-BR clitic placement. These are structural mappings only; no unit is certified closed without claim-level review.
 
 Cumulative Portuguese structural crosswalk progress: units 1–373, with **265 dedicated/plausible embedded candidate owners and 108 partial units**. These are structural dispositions only, not claim-level closure. Next is section P, negation (units 374–390).
 
