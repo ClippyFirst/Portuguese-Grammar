@@ -414,3 +414,55 @@ This pass compared the canonical inventory with the live contractions and crase 
 **Cumulative structural crosswalk progress:** sections A–I now cover units 1–233. The running totals are **147 dedicated/plausible embedded candidate owners and 86 partial units**. These counts sum to the 233 inspected units and must not be described as 147 certified closures.
 
 **Next sequence:** section J, verbs and verbal morphology (units 234–265). Maintain separate dispositions for conjugation, lexical verb classes, valency, argument structure, control/raising and verbal derivation.
+
+
+## Inventory section J — Verbs and verbal morphology (units 234–265)
+
+This pass compared the inventory with the live verbs, fundamentals, valency, infinitive, advanced-syntax, tense/aspect and word-formation modules. The current structure is deep: regular conjugation classes, several high-frequency verbs, valency/government, causative constructions and raising/control have explicit owners. The remaining partial units concern specific lexemes, suppletion, lexical aspect and the scope of productive verbal morphology.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 234 | verb system overview | verb-system | mapped — dedicated | Introduces person, number, tense, mood and analytic constructions; links the system to syntax rather than presenting isolated tables. |
+| 235 | person and number | gender-number-person | mapped — dedicated/embedded | Explicitly distinguishes person/number of the verb from gender/number in the NP and covers você/vocês as third-person agreement. |
+| 236 | conjugation classes | regular-ar, regular-er, regular-ir | mapped — embedded family | Three separate paradigms represent the -ar/-er/-ir classes; verify all relevant tenses and moods against the class pattern, not only the present examples. |
+| 237 | regular -ar verbs | regular-ar | mapped — dedicated | Falar model and stem/ending distinction; examples and present forms. |
+| 238 | regular -er verbs | regular-er | mapped — dedicated | Comer model with distinct -er endings. |
+| 239 | regular -ir verbs | regular-ir | mapped — dedicated | Abrir model and -ir-specific forms. |
+| 240 | stem-changing verbs | stem-changing | mapped — dedicated | Covers vowel alternations and distinguishes lexical stem change from orthographic adjustment. |
+| 241 | spelling-changing verbs | spelling-changing | mapped — dedicated | Explains c/qu, g/gu and related orthographic adjustments, including ficar/pagar/começar examples; separates spelling from morphological irregularity. |
+| 242 | irregular verbs | irregular-verbs | mapped — dedicated | Provides a high-level irregular-verb framework and links to high-frequency paradigms; individual lexical frames still need separate verification. |
+| 243 | suppletive/irregular paradigms | irregular-verbs; ser; ir-vir; pôr | partial | The main irregular verbs have owners, but no inspected page explicitly classifies suppletion and the full set of suppletive paradigms as a distinct system. Verify the inventory's intended scope and paradigms such as ser/ir. |
+| 244 | ser | ser; ser-estar | mapped — dedicated | Dedicated page covers identification/classification and predication; contrast page warns against a simplistic permanent/temporary rule. |
+| 245 | estar | estar; ser-estar | mapped — dedicated | Dedicated page covers state, location and progressive constructions; contrast page provides minimal contexts. |
+| 246 | ficar | ficar; ser-estar-ficar | mapped — dedicated | Dedicated lexical page and three-verb contrast cover location, persistence, change of state and resultative readings. |
+| 247 | ter | ter; ter-haver | mapped — dedicated | Covers possession, auxiliary uses and the contrast with haver. |
+| 248 | haver | haver; ter-haver | mapped — dedicated | Covers existential há and auxiliary uses; explicitly warns against extending existential invariability to every haver construction. |
+| 249 | ir | ir-vir; ir-infinitive | mapped — embedded | The ir/vir contrast gives deictic movement; ir + infinitive has a separate future/periphrastic owner. |
+| 250 | vir | ir-vir; levar-trazer | mapped — embedded | The ir/vir and levar/trazer pages distinguish direction relative to a deictic centre. |
+| 251 | pôr | por-verb | mapped — dedicated | Dedicated full paradigm includes present, perfeito simples and future forms, derivatives and the pôr/por orthographic contrast. |
+| 252 | fazer | stem-changing; irregular-verbs | partial | Appears as an example of faço and as a member of the irregular class, but no dedicated paradigm or full inventory of its principal irregular forms was identified. |
+| 253 | dizer | irregular-verbs; reported-speech/syntax examples | partial | Named as an irregular verb and appears in syntactic examples, but no dedicated lexical paradigm or systematic principal-parts treatment was identified. |
+| 254 | modal verbs | poder-dever-querer | mapped — dedicated | Covers possibility, obligation, desire and context-sensitive modal interpretation. |
+| 255 | pronominal verbs | pronominal-verbs | mapped — dedicated | Explains lexical pronominal frames and distinguishes them from simple reflexivity; links to clitic placement. |
+| 256 | transitivity | valency-overview; verb-complement-types | mapped — dedicated/embedded | Valency examples distinguish intransitive, transitive and ditransitive frames; complement types include NP, PP, finite clause and infinitive. |
+| 257 | valency | valency-overview; verb-valency-frames | mapped — dedicated | Defines argument slots and illustrates one-, two- and three-place predicates; separate frame article maps lexical frames. |
+| 258 | verb government | government-overview; verb-preposition | mapped — dedicated | Dedicated government overview treats selected prepositions as lexical requirements and links to individual preposition/verb frames. |
+| 259 | argument structure | verb-valency-arguments; verb-valency-frames; argument-vs-adjunct | mapped — dedicated | Distinguishes semantic roles, syntactic realization, lexical argument slots and optional modifiers. |
+| 260 | causative verbs | causative-constructions | mapped — dedicated | Dedicated construction article covers causative predicates and their infinitival/complement structure. |
+| 261 | raising predicates | raising-and-control | mapped — embedded | Combined article distinguishes raising predicates such as parecer from control predicates; check range of raising verbs and diagnostics. |
+| 262 | control predicates | raising-and-control | mapped — embedded | Covers semantic control of an unexpressed infinitival subject with tentar/querer/decidir examples; check control types and subject interpretation. |
+| 263 | lexical aspect | tense-aspect; aspect-overview; periphrases | partial | A dedicated tense/aspect overview distinguishes temporal location from event structure, but a full lexical-aspect classification (states, activities, accomplishments, achievements and diagnostics) was not established in the inspected excerpt. |
+| 264 | verb alternations | verb-meaning-alternations | mapped — dedicated | Dedicated article explains alternations of valency frame and meaning, including asistir examples and variety-sensitive frames. |
+| 265 | productive verbal morphology | word-formation-affixes; spelling-changing | partial | General affix article includes verbal derivation such as -izar, -ecer and -ificar, but does not yet establish a systematic account of productive verbal morphology, inflection/derivation boundaries and productivity restrictions. |
+
+### Section J interim result
+
+- 32 numbered units inspected (234–265).
+- 27 have dedicated or plausible embedded candidate owners; 5 remain partial.
+- Strongest coverage families: the three regular conjugation classes, high-frequency copular/existential verbs, modal and pronominal verbs, verb government, valency/argument structure, causatives, raising/control and valency alternations.
+- Main depth gaps: explicit treatment of suppletion; standalone paradigms for fazer and dizer; lexical-aspect classes and diagnostics; and a more systematic account of productive verbal derivation.
+- **No unit is certified closed by this structural pass.** Several catalog pages are deliberately concise and need their complete paradigms, variety/register labels and evidence checked before a release claim.
+
+**Cumulative structural crosswalk progress:** sections A–J now cover units 1–265. Running totals: **174 dedicated/plausible embedded candidate owners and 91 partial units**. The two totals sum to the 265 inspected units; they are not a quality score.
+
+**Next sequence:** section K, tense and temporal interpretation (units 266–288). Keep grammatical tense, aspect, temporal reference, discourse sequencing and Ukrainian aspect contrast as separate dimensions.
