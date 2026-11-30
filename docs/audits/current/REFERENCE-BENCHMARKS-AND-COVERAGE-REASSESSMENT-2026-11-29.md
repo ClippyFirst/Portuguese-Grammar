@@ -390,3 +390,10 @@ The Portuguese crosswalk now covers orthography and punctuation, units 584–609
 Partial areas are semicolon, dash, quotation typography, parentheses/brackets, question/exclamation punctuation, ellipsis points and the interaction between punctuation and information structure. The accentuation-advanced and subordinate-clause-punctuation pages are substantive drafts, not reviewed/approved content.
 
 Cumulative structural crosswalk progress: units 1–609, with **453 candidate owners and 156 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section AA, discourse and pragmatics.
+
+
+## 32. Inventory crosswalk update — section Z continued (units 610–615)
+
+The Portuguese crosswalk now includes the final orthographic units: direct-speech punctuation, hyphenation, word division, compound spelling, Acordo Ortográfico and PT-BR/PT-PT spelling variants. This batch has **4 candidate owners and 2 partial units**. The hyphenation page is substantive handwritten content but remains status: draft. Direct-speech punctuation and word division lack a systematic module-backed treatment.
+
+Cumulative structural crosswalk progress: units 1–615, with **457 candidate owners and 158 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section AA, semantics and interpretation.
