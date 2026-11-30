@@ -506,3 +506,11 @@ The Portuguese crosswalk now covers subordination and clause types (units 456–
 Important editorial qualification: eight candidate owners in this section have status=draft (conformative, proportional, modal, locative and the reduced-clause overview/infinitive/gerund/participle pages). They are structural candidates, not published coverage or closure. The audit records the missing comparative-clauses target rather than treating a related-page link as an existing owner.
 
 Cumulative Portuguese structural crosswalk progress: units 1–482, with **353 dedicated/plausible embedded candidate owners and 129 partial units**. These are structural dispositions only. Next is section U, relative constructions (units 483–494).
+
+## 26. Inventory crosswalk update — section U (units 483–494)
+
+The Portuguese crosswalk now covers relative constructions (units 483–494): **11 dedicated/plausible embedded candidate owners and 1 partial unit**. Dedicated coverage exists for que, quem, o qual, cujo and onde; embedded coverage includes o que, preposition + relative, pied-piping/stranding, restrictive vs explanatory interpretation, punctuation and antecedent selection.
+
+The partial area is a systematic mood-selection framework across relative-clause types and antecedent classes. The audit also preserves the register distinction between formal PT pied-piping and colloquial PT-BR stranded-preposition patterns.
+
+Cumulative Portuguese structural crosswalk progress: units 1–494, with **364 dedicated/plausible embedded candidate owners and 130 partial units**. These are structural dispositions only. Next is section V, passive, impersonal and existential constructions (unit 495 onward).
