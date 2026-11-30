@@ -490,3 +490,11 @@ The Portuguese crosswalk now covers sentence structure and syntax (units 413–4
 Partial areas are predicative complements as a syntactic class, right dislocation, a systematic inventory of constituent tests and structural ambiguity/attachment diagnostics. The audit explicitly avoids treating isolated omission/movement examples as proof of a complete constituency-test framework.
 
 Cumulative Portuguese structural crosswalk progress: units 1–443, with **317 dedicated/plausible embedded candidate owners and 126 partial units**. These are structural dispositions only. Next is section S, coordination (units 444–455).
+
+## 24. Inventory crosswalk update — section S (units 444–455)
+
+The Portuguese crosswalk now covers coordination (units 444–455): **12 dedicated/plausible embedded candidate owners and 0 structurally partial units**. The dedicated conjunction page classifies additive, adversative, alternative, explanatory and conclusive coordination; other owners cover coordinated clauses, agreement, punctuation and discourse connectives.
+
+This is a structural mapping result, not claim-level closure. Further depth checks remain for coordinated adjective phrases, complex noun phrases, agreement variants and punctuation in longer coordinated structures.
+
+Cumulative Portuguese structural crosswalk progress: units 1–455, with **329 dedicated/plausible embedded candidate owners and 126 partial units**. Next is section T, subordination and clause types (unit 456 onward).
