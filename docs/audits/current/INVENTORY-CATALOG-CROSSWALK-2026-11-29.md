@@ -1239,3 +1239,49 @@ This pass separates grammatical tense/aspect and modality from lexical event str
 **Cumulative structural crosswalk progress:** sections A–AA now cover units 1–648. Running totals before the full module-backed recheck of sections A–Q: **479 dedicated/plausible candidate owners and 169 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
 
 **Next sequence:** section AB, pragmatics (units 649–674). Map speech acts, politeness, indirectness, hedging, address forms, pragmatic particles and context-sensitive interpretation.
+
+
+## Inventory section AB — Pragmatics (units 649–674)
+
+This pass checks whether the repository teaches not only grammatical forms but also what speakers do with them in context. The pragmatics module has five substantial pages: overview, speech acts, politeness, pragmatic particles and register/directness. Related owners include forms of address, imperative/subjunctive, negation and diminutives.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 649 | pragmatics overview | pragmatics-overview | mapped — dedicated | Dedicated page distinguishes grammatical sentence meaning from speaker action in context and gives indirect-request and corrective-negation examples. |
+| 650 | speech acts | speech-acts; pragmatics-overview | mapped — dedicated | Dedicated page explains that one form can realise different actions and gives requests, advice and invitations; overview adds context-dependent force. |
+| 651 | requests | speech-acts; politeness | mapped — dedicated | Dedicated pages contrast imperative, poder-question and conditional request forms by degree of directness. |
+| 652 | commands | speech-acts; imperative-affirmative; imperative-negative | mapped — dedicated/embedded | Imperative pages provide the grammatical forms; speech-acts distinguishes commands from instructions, invitations and other contextual uses. |
+| 653 | advice | speech-acts; poder-dever-querer | mapped — embedded | Speech-acts page explicitly treats dever + infinitive as advice rather than legal obligation. |
+| 654 | offers | speech-acts; pragmatics-overview | partial | The speech-act page covers requests, advice and invitations, but no clear offer formula set or offer/acceptance/refusal sequence was identified. |
+| 655 | invitations | speech-acts; imperative-affirmative | mapped — embedded | Speech-acts page explicitly gives vamos + infinitive as an invitation to joint action. |
+| 656 | permission | politeness; modality-overview; poder-dever-querer | mapped — embedded | Poder-question forms and politeness examples cover permission as a modal and a speech act. |
+| 657 | prohibition | imperative-negative; subjunctive-triggers; speech-acts | mapped — embedded | Negative imperative forms and proibir que + subjunctive cover prohibition grammatically and pragmatically. |
+| 658 | agreement and disagreement | sim-nao-emphasis; speech-acts | partial | The sim/não page covers affirmative/negative answers, but no systematic agreement/disagreement strategies, mitigated disagreement or response tokens were identified. |
+| 659 | correction | pragmatics-overview; sim-nao-emphasis; negation-nao | mapped — embedded | Pragmatics overview explicitly treats não as correction/repair and gives a corrective contrastive response. |
+| 660 | confirmation | sim-nao-emphasis; questions-yesno; pragmatics-overview | mapped — embedded | Yes/no responses and question-as-request patterns provide a basic confirmation layer; confirmation-seeking and confirmation checks need a fuller dialogue-level treatment. |
+| 661 | refusal | speech-acts; politeness; negation-nao | partial | Refusal is not explicitly treated as a speech-act family with direct/indirect formulas, softening, explanation and acceptance of refusal. |
+| 662 | politeness | politeness | mapped — dedicated | Dedicated page covers direct vs indirect requests, conditional softening, forms of address and social distance, with PT-PT/PT-BR contrasts. |
+| 663 | directness and indirectness | register-and-directness; politeness; speech-acts | mapped — dedicated | Dedicated page compares neutral, colloquial and formal ways to realise the same function; politeness adds social and regional factors. |
+| 664 | hedging | politeness; register-and-directness; conditional | mapped — embedded | Conditional forms and indirect questions soften requests; examples show degree of directness, though a full hedge inventory is a depth check. |
+| 665 | social distance | politeness; forms-of-address; tu-voce | mapped — dedicated/embedded | Politeness page explicitly names social distance and shows how tu/você/o senhor/a senhora vary by region and relationship. |
+| 666 | forms of address | forms-of-address; tu-voce; voces-vos | mapped — dedicated | Dedicated page covers tu, você, o senhor/a senhora and regional/social distribution; focused pages expand number and agreement. |
+| 667 | pragmatic particles | modal-particles; discourse-markers; sim-nao-emphasis | mapped — dedicated/embedded | Dedicated page treats já, ainda and só as context-sensitive particles; discourse markers add então, afinal and related connectors. This is a selected inventory, not a complete particle dictionary. |
+| 668 | pragmatic uses of tense/mood | speech-acts; politeness; imperative; conditional; subjunctive | mapped — embedded | Imperative, conditional and subjunctive pages show requests, advice, invitations, softened directives and non-asserted content. |
+| 669 | pragmatic uses of negation | pragmatics-overview; negation-nao; sim-nao-emphasis | mapped — embedded | Overview explicitly treats negation as correction; sim/não and sentence negation supply response and contrastive functions. |
+| 670 | pragmatic uses of diminutives | diminutives; augmentatives | mapped — dedicated | Diminutive page explicitly covers affection, closeness, irony and context-dependent evaluation beyond physical size. |
+| 671 | register | register-and-directness; politeness | mapped — dedicated | Dedicated page distinguishes neutral, colloquial, formal and written formulations and warns against equating register with grammaticality. |
+| 672 | formality | register-and-directness; politeness; forms-of-address | mapped — embedded | Formal requests, titles, conditional forms and register labels are explicit; PALOP conventions need more corpus examples. |
+| 673 | conversational implicature | pragmatics-overview; speech-acts | partial | Indirect requests are shown, but no systematic account of conversational implicature, cancellability, inference and context-dependent enrichment was identified. |
+| 674 | discourse-sensitive interpretation | pragmatics-overview; modal-particles; information-structure; discourse-markers | mapped — embedded | The overview states that context changes interpretation; particles and information-structure pages provide mechanisms for contrast, focus and inferred speaker action. |
+
+### Section AB interim result
+
+- 26 numbered units inspected (649–674).
+- **22** have dedicated or plausible embedded module-backed owners; **4** remain partial.
+- Strongest coverage: requests, commands, advice, invitations, permission/prohibition, politeness, directness, social distance, forms of address, pragmatic particles, contextual negation and diminutives.
+- Main partial areas: offers, agreement/disagreement, refusal and a formal account of conversational implicature.
+- Confirmation and pragmatic particles have useful candidate pages, but their coverage is selective and should not be mistaken for an exhaustive speech-act/particle inventory.
+
+**Cumulative structural crosswalk progress:** sections A–AB now cover units 1–674. Running totals before the full module-backed recheck of sections A–Q: **501 dedicated/plausible candidate owners and 173 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
+
+**Next sequence:** section AC, discourse and text (units 675–701). Separate information structure, cohesion, discourse markers, text organisation, genres and reported speech.
