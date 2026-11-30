@@ -505,7 +505,7 @@ The Portuguese crosswalk now covers subordination and clause types (units 456–
 
 Important editorial qualification: eight candidate owners in this section have status=draft (conformative, proportional, modal, locative and the reduced-clause overview/infinitive/gerund/participle pages). They are structural candidates, not published coverage or closure. The audit records the missing comparative-clauses target rather than treating a related-page link as an existing owner.
 
-Cumulative Portuguese structural crosswalk progress: units 1–482, with **353 dedicated/plausible embedded candidate owners and 129 partial units**. These are structural dispositions only. Next is section U, relative constructions (units 483–494).
+Cumulative Portuguese structural crosswalk progress: units 1–482, with **354 dedicated/plausible embedded candidate owners and 128 partial units**. These are structural dispositions only. Next is section U, relative constructions (units 483–494).
 
 ## 26. Inventory crosswalk update — section U (units 483–494)
 
@@ -513,7 +513,7 @@ The Portuguese crosswalk now covers relative constructions (units 483–494): **
 
 The partial area is a systematic mood-selection framework across relative-clause types and antecedent classes. The audit also preserves the register distinction between formal PT pied-piping and colloquial PT-BR stranded-preposition patterns.
 
-Cumulative Portuguese structural crosswalk progress: units 1–494, with **364 dedicated/plausible embedded candidate owners and 130 partial units**. These are structural dispositions only. Next is section V, passive, impersonal and existential constructions (unit 495 onward).
+Cumulative Portuguese structural crosswalk progress: units 1–494, with **365 dedicated/plausible embedded candidate owners and 129 partial units**. These are structural dispositions only. Next is section V, passive, impersonal and existential constructions (unit 495 onward).
 
 ## 27. Inventory crosswalk update — section V (units 495–510)
 
@@ -521,7 +521,7 @@ The Portuguese crosswalk now covers passive, impersonal and existential construc
 
 Partial areas are agent expressions beyond por and a systematic inventory of meteorological predicates. The audit explicitly distinguishes eventive passive (ser + participle) from resultative state (estar + participle).
 
-Cumulative Portuguese structural crosswalk progress: units 1–510, with **378 dedicated/plausible embedded candidate owners and 132 partial units**. These are structural dispositions only. Next is section W, agreement and concordance (units 511–525).
+Cumulative Portuguese structural crosswalk progress: units 1–510, with **379 dedicated/plausible embedded candidate owners and 131 partial units**. These are structural dispositions only. Next is section W, agreement and concordance (units 511–525).
 
 ## 28. Inventory crosswalk update — section W (units 511–525)
 
@@ -529,7 +529,7 @@ The Portuguese crosswalk now covers agreement and concordance (units 511–525):
 
 This is a structural mapping result, not claim-level closure. Further checks remain for predicative agreement, variation between formal and notional agreement, and participle agreement across compound, passive, adjectival and resultative environments.
 
-Cumulative Portuguese structural crosswalk progress: units 1–525, with **393 dedicated/plausible embedded candidate owners and 132 partial units**. Next is section X, word formation and derivational morphology (unit 526 onward).
+Cumulative Portuguese structural crosswalk progress: units 1–525, with **394 dedicated/plausible embedded candidate owners and 131 partial units**. Next is section X, word formation and derivational morphology (unit 526 onward).
 
 ## 29. Inventory crosswalk update — section X (units 526–549)
 
@@ -537,7 +537,7 @@ The Portuguese crosswalk now covers word formation and derivational morphology (
 
 Partial areas are compounding, compound nouns/adjectives/verbs and systematic neologism formation. The audit keeps derivation and compounding separate: productive affix patterns do not prove coverage of compound formation.
 
-Cumulative Portuguese structural crosswalk progress: units 1–549, with **412 dedicated/plausible embedded candidate owners and 137 partial units**. These are structural dispositions only. Next is section Y, phonetics, phonology and pronunciation (unit 550 onward).
+Cumulative Portuguese structural crosswalk progress: units 1–549, with **413 dedicated/plausible embedded candidate owners and 136 partial units**. These are structural dispositions only. Next is section Y, phonetics, phonology and pronunciation (unit 550 onward).
 
 ## 30. Inventory crosswalk update — section Y (units 550–583)
 
@@ -545,7 +545,7 @@ The Portuguese crosswalk now covers phonetics, phonology and pronunciation (unit
 
 Partial areas include phoneme/allophone diagnostics, oral diphthongs, triphthongs, glides, the full consonant inventory, syllable structure/syllabification, prosody, intonation, rhythm, connected speech, phonetic elision/linking, IPA transcription, pronunciation lookup and unfamiliar-word decoding. The audit explicitly separates spelling-based reading rules from phonological inventory and connected-speech processes.
 
-Cumulative Portuguese structural crosswalk progress: units 1–583, with **429 dedicated/plausible embedded candidate owners and 154 partial units**. These are structural dispositions only. Next is section Z, orthography and punctuation (units 584–615).
+Cumulative Portuguese structural crosswalk progress: units 1–583, with **430 dedicated/plausible embedded candidate owners and 153 partial units**. These are structural dispositions only. Next is section Z, orthography and punctuation (units 584–615).
 
 ## 31. Inventory crosswalk update — section Z (units 584–615)
 
@@ -553,7 +553,7 @@ The Portuguese crosswalk now covers orthography and punctuation (units 584–615
 
 Partial areas are quotation marks, parentheses/brackets, question/exclamation mark conventions, ellipsis points, direct-speech punctuation and word division. Two candidate pages (advanced accentuation and hyphenation) are status=draft, so they are structural candidates rather than publication-ready coverage.
 
-Cumulative Portuguese structural crosswalk progress: units 1–615, with **455 dedicated/plausible embedded candidate owners and 160 partial units**. These are structural dispositions only. Next is section AA, semantics and interpretation (unit 616 onward).
+Cumulative Portuguese structural crosswalk progress: units 1–615, with **456 dedicated/plausible embedded candidate owners and 159 partial units**. These are structural dispositions only. Next is section AA, semantics and interpretation (unit 616 onward).
 
 ## 32. Inventory crosswalk update — section AA (units 616–648)
 
@@ -561,7 +561,7 @@ The Portuguese crosswalk now covers semantics and interpretation (units 616–64
 
 Partial areas include lexical aspect classes/event structure, states/activities/accomplishments/achievements, continuation/termination, evidential interpretation, cataphora and a general semantic/structural/lexical ambiguity framework. The audit does not treat examples of perfective/imperfective tense or local polysemy as evidence of a complete event-structure or ambiguity system.
 
-Cumulative Portuguese structural crosswalk progress: units 1–648, with **474 dedicated/plausible embedded candidate owners and 174 partial units**. These are structural dispositions only. Next is section AB, pragmatics (unit 649 onward).
+Cumulative Portuguese structural crosswalk progress: units 1–648, with **475 dedicated/plausible embedded candidate owners and 173 partial units**. These are structural dispositions only. Next is section AB, pragmatics (unit 649 onward).
 
 ## 33. Inventory crosswalk update — section AB (units 649–674)
 
@@ -569,7 +569,7 @@ The Portuguese crosswalk now covers pragmatics (units 649–674): **19 dedicated
 
 Partial areas are offers, agreement/disagreement, confirmation, refusal, hedging, pragmatic uses of negation and conversational implicature. The audit does not treat a general speech-act page as proof that each interactional act has been taught with its own forms and response sequences.
 
-Cumulative Portuguese structural crosswalk progress: units 1–674, with **493 dedicated/plausible embedded candidate owners and 181 partial units**. These are structural dispositions only. Next is section AC, discourse and text (units 675–701).
+Cumulative Portuguese structural crosswalk progress: units 1–674, with **494 dedicated/plausible embedded candidate owners and 180 partial units**. These are structural dispositions only. Next is section AC, discourse and text (units 675–701).
 
 ## 34. Inventory crosswalk update — section AC (units 675–701)
 
@@ -577,7 +577,7 @@ The Portuguese crosswalk now covers discourse and text (units 675–701): **19 d
 
 Partial areas include paragraph-level cohesion, narrative/description/exposition/argumentation genres, academic/journalistic prose and spoken-discourse organization. Six candidate owners for direct/indirect/reported speech, deictic/pronoun shift and paraphrase depend on draft-status pages; they are not publication-ready coverage.
 
-Cumulative Portuguese structural crosswalk progress: units 1–701, with **512 dedicated/plausible embedded candidate owners and 189 partial units**. These are structural dispositions only. Next is section AD, lexical grammar (unit 702 onward).
+Cumulative Portuguese structural crosswalk progress: units 1–701, with **513 dedicated/plausible embedded candidate owners and 188 partial units**. These are structural dispositions only. Next is section AD, lexical grammar (unit 702 onward).
 
 ## 35. Inventory crosswalk update — section AD (units 702–718)
 
@@ -585,7 +585,7 @@ The Portuguese crosswalk now covers lexical grammar (units 702–718): **14 dedi
 
 Partial areas are the broader multiword-expression taxonomy, formulaic sequences and an explicit lexical-calque framework. The audit distinguishes collocations from idioms and formulaic sequences rather than treating the former as a complete phraseology curriculum.
 
-Cumulative Portuguese structural crosswalk progress: units 1–718, with **526 dedicated/plausible embedded candidate owners and 192 partial units**. These are structural dispositions only. Next is section AE, variation, standards and registers (units 719–743).
+Cumulative Portuguese structural crosswalk progress: units 1–718, with **527 dedicated/plausible embedded candidate owners and 191 partial units**. These are structural dispositions only. Next is section AE, variation, standards and registers (units 719–743).
 
 ## 36. Inventory crosswalk update — section AE (units 719–743)
 
@@ -593,7 +593,7 @@ The Portuguese crosswalk now covers variation, standards and registers (units 71
 
 Partial areas include broader social variation, systematic spoken/written comparison, comprehensive regional pronunciation, agreement variation, discourse-pragmatic variation and a consistent claim-level evidence/provenance system for regional assertions. Regional pages correctly caution against unsupported generalizations; illustrative examples are not automatically evidence of unique national norms.
 
-Cumulative Portuguese structural crosswalk progress: units 1–743, with **545 dedicated/plausible embedded candidate owners and 198 partial units**. These are structural dispositions only. Next is section AF, contrastive Ukrainian learner needs and transfer (unit 744 onward).
+Cumulative Portuguese structural crosswalk progress: units 1–743, with **546 dedicated/plausible embedded candidate owners and 197 partial units**. These are structural dispositions only. Next is section AF, contrastive Ukrainian learner needs and transfer (unit 744 onward).
 
 ## 37. Inventory crosswalk update — section AF (units 744–781)
 
@@ -601,4 +601,4 @@ The Portuguese crosswalk now covers adverbs and adverbial locutions (units 744�
 
 Partial areas are adverbial modification of noun phrases and adverbial register variation. Eight candidate owners depend on review/draft pages (time/manner/locutions and scope/sentence/epistemic/connective/-mente deep dives), so they are not publication-ready closure.
 
-Cumulative Portuguese structural crosswalk progress: units 1–781, with **581 dedicated/plausible embedded candidate owners and 200 partial units**. These are structural dispositions only. Next is section AG, conjunctions and connective expressions (units 782–813).
+Cumulative Portuguese structural crosswalk progress: units 1–781, with **582 dedicated/plausible embedded candidate owners and 199 partial units**. These are structural dispositions only. Next is section AG, conjunctions and connective expressions (units 782–813).
