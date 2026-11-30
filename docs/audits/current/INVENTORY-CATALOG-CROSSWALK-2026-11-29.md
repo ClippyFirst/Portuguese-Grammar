@@ -836,11 +836,11 @@ This pass distinguishes the general coordination relation from the five traditio
 | Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
 |---:|---|---|---|---|
 | 444 | coordination overview | coordination; coordinating | mapped — dedicated | The syntax overview contrasts equal-rank coordination with embedding/subordination; the conjunction page defines the coordinating relation and its forms. |
-| 445 | additive coordination | coordinating | mapped — dedicated | Dedicated page covers `e), `nem), and repeated `nem…nem), with NP and clause examples. |
-| 446 | adversative coordination | coordinating | mapped — dedicated | Dedicated page covers `mas), `porém), `contudo), `todavia), register and punctuation position. |
-| 447 | alternative coordination | coordinating | mapped — dedicated | Dedicated page covers `ou), `ou…ou), `quer…quer) and `seja…seja). |
-| 448 | explanatory coordination | coordinating | mapped — embedded | The coordinating page explicitly classifies `pois), `que) and coordinating `porque) as explanatory; verify connector-specific distribution and punctuation in claim-level review. |
-| 449 | conclusive coordination | coordinating | mapped — embedded | The coordinating page explicitly classifies `logo), `portanto) and post-comma `pois) as conclusive and gives examples. |
+| 445 | additive coordination | coordinating | mapped — dedicated | Dedicated page covers `e`, `nem`, and repeated `nem…nem`, with NP and clause examples. |
+| 446 | adversative coordination | coordinating | mapped — dedicated | Dedicated page covers `mas`, `porém`, `contudo`, `todavia`, register and punctuation position. |
+| 447 | alternative coordination | coordinating | mapped — dedicated | Dedicated page covers `ou`, `ou…ou`, `quer…quer` and `seja…seja`. |
+| 448 | explanatory coordination | coordinating | mapped — embedded | The coordinating page explicitly classifies `pois`, `que` and coordinating `porque` as explanatory; verify connector-specific distribution and punctuation in claim-level review. |
+| 449 | conclusive coordination | coordinating | mapped — embedded | The coordinating page explicitly classifies `logo`, `portanto` and post-comma `pois` as conclusive and gives examples. |
 | 450 | coordinated noun phrases | coordinating; coordination; agreement-na; agreement-sv | mapped — embedded | The coordinating page states that coordination joins words and groups as well as clauses; agreement pages show plural agreement with coordinated subjects/nouns. Verify determiner sharing and agreement edge cases. |
 | 451 | coordinated adjectives | adjective-agreement; agreement-na | partial | The adjective and nominal-agreement pages cover agreement with the head noun and multiple coordinated nouns, but no systematic account of coordinated adjective strings, shared modification or order/coordination ambiguity was identified. |
 | 452 | coordinated clauses | coordination; coordinating | mapped — dedicated/embedded | Both pages explicitly give clause-level coordination and examples with e/mas/ou/nem. |
