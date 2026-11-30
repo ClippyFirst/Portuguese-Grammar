@@ -546,3 +546,11 @@ The Portuguese crosswalk now covers phonetics, phonology and pronunciation (unit
 Partial areas include phoneme/allophone diagnostics, oral diphthongs, triphthongs, glides, the full consonant inventory, syllable structure/syllabification, prosody, intonation, rhythm, connected speech, phonetic elision/linking, IPA transcription, pronunciation lookup and unfamiliar-word decoding. The audit explicitly separates spelling-based reading rules from phonological inventory and connected-speech processes.
 
 Cumulative Portuguese structural crosswalk progress: units 1–583, with **429 dedicated/plausible embedded candidate owners and 154 partial units**. These are structural dispositions only. Next is section Z, orthography and punctuation (units 584–615).
+
+## 31. Inventory crosswalk update — section Z (units 584–615)
+
+The Portuguese crosswalk now covers orthography and punctuation (units 584–615): **26 dedicated/plausible embedded candidate owners and 6 partial units**. Strong coverage includes alphabet, grapheme-sound rules, accentuation/diacritics, capitalization, core syntactic punctuation, AO90 and PT-BR/PT-PT spelling variants.
+
+Partial areas are quotation marks, parentheses/brackets, question/exclamation mark conventions, ellipsis points, direct-speech punctuation and word division. Two candidate pages (advanced accentuation and hyphenation) are status=draft, so they are structural candidates rather than publication-ready coverage.
+
+Cumulative Portuguese structural crosswalk progress: units 1–615, with **455 dedicated/plausible embedded candidate owners and 160 partial units**. These are structural dispositions only. Next is section AA, semantics and interpretation (unit 616 onward).
