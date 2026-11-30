@@ -859,3 +859,54 @@ This pass distinguishes the general coordination relation from the five traditio
 **Cumulative structural crosswalk progress:** sections A–S now cover units 1–455. Running totals before a full module-backed recheck of sections A–Q: **336 dedicated/plausible candidate owners and 119 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see the methodology refinement in section R.
 
 **Next sequence:** section T, subordination and clause types (units 456 onward). Inspect each clause family by syntactic function and semantic relation; keep finite/non-finite complements, adjunct clauses and relative clauses distinct.
+
+
+## Inventory section T — Subordination and clause types (units 456–482)
+
+This pass maps dependent clauses by syntactic function and semantic relation. It distinguishes complement clauses from adjunct clauses, finite from reduced clauses, and relative clauses from other subordinate types. Several advanced clause pages exist as module-backed drafts; their presence is a candidate mapping, not evidence of editorial approval.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 456 | subordinate clauses overview | coordination; complement-clauses; finite-vs-nonfinite-subordination | mapped — embedded | The syntax overview contrasts coordination with subordination; complement and finite/non-finite pages give the core dependent-clause model. A single comprehensive hierarchy remains a depth check. |
+| 457 | complement clauses | complement-clauses | mapped — dedicated | Dedicated page defines complements as arguments of verbs, adjectives or nouns and contrasts indicative, subjunctive and infinitive selection. |
+| 458 | subject clauses | complement-clauses; sentence-basics | partial | The complement page explains argument clauses but does not explicitly map subject-clause tests, agreement and clause-subject positions. |
+| 459 | object clauses | complement-clauses; indicative-vs-subjunctive; infinitive-vs-subjunctive | mapped — embedded | Examples such as Sei que ele vem and Quero que ele venha show finite object complements and mood selection. A fuller distinction from subject/predicative clauses is needed. |
+| 460 | predicative clauses | complement-clauses; complex-predicates | partial | The inspected complement page does not establish a systematic predicative-clause class or diagnostics against subject/object clauses. |
+| 461 | relative clauses overview | advanced-relatives; relative-que; relative-restrictive | mapped — embedded | Advanced-relatives gives an overview of restrictive/explanatory relatives, preposition + relative, cujo and o que; focused pages expand the main forms. |
+| 462 | restrictive relatives | relative-restrictive | mapped — dedicated | Dedicated page explains identification of a subset and the absence of commas in the restrictive reading. |
+| 463 | non-restrictive relatives | relative-restrictive | mapped — dedicated | The same page explicitly contrasts explanatory/appositive relatives, already identified antecedents and comma punctuation. |
+| 464 | free relatives | relative-que; advanced-relatives | partial | The inspected relative pages cover relative pronouns and o que, but do not provide a systematic free-relative category with nominal distribution and diagnostics. |
+| 465 | causal clauses | causal-clauses | mapped — dedicated | Dedicated page covers porque/como/visto que and distinguishes cause from consequence; verify mood/register alternatives. |
+| 466 | concessive clauses | concessive-clauses | mapped — dedicated | Dedicated page covers embora/apesar de and finite vs infinitival patterns, with mood selection. |
+| 467 | conditional clauses | conditional-clauses | mapped — dedicated | Dedicated page distinguishes open, hypothetical and counterfactual conditions and links to future/imperfect subjunctive. |
+| 468 | temporal clauses | temporal-clauses | mapped — dedicated | Dedicated page covers temporal conjunctions and tense/mood interaction; compare with the separate temporal-conjunction and aspect inventories. |
+| 469 | final/purpose clauses | purpose-clauses | mapped — dedicated | Dedicated page distinguishes para + infinitive from para que + subjunctive when subject/control conditions differ. |
+| 470 | consecutive clauses | consecutive-clauses | mapped — dedicated | Dedicated page covers consequence/result patterns and their connective forms; verify degree-triggered que constructions. |
+| 471 | comparative clauses | comparative-clauses | mapped — dedicated | Dedicated page covers equality, inequality and comparative subordination; check ellipsis and standard/non-standard variants. |
+| 472 | conformative clauses | conformative-clauses | mapped — dedicated candidate | A module-backed page exists and distinguishes conforme/consoante/como patterns. It is marked status: draft; do not treat as editorially approved. |
+| 473 | proportional clauses | proportional-clauses | mapped — dedicated candidate | A module-backed page exists for quanto mais…mais and related proportional patterns. It is marked status: draft. |
+| 474 | modal clauses | modal-clauses | mapped — dedicated candidate | A module-backed page exists for manner/modal clauses and como/conforme patterns. It is marked status: draft. |
+| 475 | locative clauses | locative-clauses | mapped — dedicated candidate | A module-backed page exists for onde/por onde/para onde clause relations. It is marked status: draft. |
+| 476 | reduced clauses overview | reduced-clauses | mapped — dedicated candidate | A module-backed overview distinguishes infinitival, gerundial and participial reduced clauses, subject interpretation and temporal/causal/purpose relations. It is marked status: draft. |
+| 477 | infinitival reduced clauses | infinitival-reduced-clauses | mapped — dedicated candidate | A module-backed page covers para, antes de, depois de, ao, separate subjects and personal infinitive. It is marked status: draft. |
+| 478 | gerundial reduced clauses | gerundial-reduced-clauses | mapped — dedicated candidate | A module-backed page distinguishes gerundial adjunct clauses from estar + gerúndio and covers simultaneity, manner and context-driven causal/conditional readings. It is marked status: draft. |
+| 479 | participial reduced clauses | participial-reduced-clauses | mapped — dedicated candidate | A module-backed page covers participial reduced clauses, anteriority/result state and agreement. It is marked status: draft. |
+| 480 | finite vs non-finite subordination | finite-vs-nonfinite-subordination | mapped — dedicated candidate | A module-backed page contrasts finite personal forms with infinitive/gerund/participle and explains subject/time interpretation. It is marked status: draft. |
+| 481 | clause mood selection | subjunctive-triggers; subjunctive-logic; indicative-vs-subjunctive; complement-clauses | mapped — embedded | Mood pages cover assertion/non-assertion and major predicate triggers; complement/causal/concessive/conditional pages show clause-specific environments. A unified connector × predicate × polarity matrix remains a depth check. |
+| 482 | subordinate-clause punctuation | subordinate-clause-punctuation; relative-restrictive | mapped — dedicated candidate | A module-backed page covers initial/medial/final subordinate placement and relative punctuation. It is marked status: draft. |
+
+### Section T interim result
+
+- 27 numbered units inspected (456–482).
+- **24** have dedicated or plausible embedded module-backed owners; **3** remain partial.
+- Strongest coverage: complement, causal, concessive, conditional, temporal, purpose, consecutive and comparative clauses; restrictive/explanatory relatives; and reduced infinitival/gerundial/participial clauses.
+- Main partial areas: subject clauses, predicative clauses and free relatives.
+- Six advanced subordinate pages in production modules (conformative, proportional, modal, locative, reduced overview, subordinate punctuation) and the finite/non-finite page are marked status: draft. Their module-backed content is real, but review/approval state must remain visible.
+
+### Editorial-status caveat — subordinate production pages
+
+The current catalog contains rows for the draft subordinate pages, and the loader selects module-backed pages by catalog ID without filtering status. They are not generic generated placeholders; they contain substantive handwritten draft content. However, their status remains draft and should not be upgraded without editorial/source review. No status or routing code was changed.
+
+**Cumulative structural crosswalk progress:** sections A–T now cover units 1–482. Running totals before the full module-backed recheck of sections A–Q: **360 dedicated/plausible candidate owners and 122 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see the methodology refinement in section R.
+
+**Next sequence:** section U, relative constructions (units 483–494). Check each relative form by its syntactic function, preposition government, antecedent selection, restriction, punctuation and mood.
