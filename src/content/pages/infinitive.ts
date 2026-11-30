@@ -249,8 +249,8 @@ export const pages: GrammarPage[] = [
         title: "Заперечення й особа",
         body: "`sem` + особовий інфінітив = «не зробивши» з названим агенсом: `saímos sem eles perceberem`. Це стисліше за `saímos sem que eles percebessem` і дуже природне.",
         examples: [
-          ex("Entrou sem nós virmos.", "Він увійшов, ми не бачили.", {
-            note: "virmos — особовий інфінітив ver, не майбутній кон'юнктив vir «приходити».",
+          ex("Entrou sem nós vermos.", "Він увійшов, а ми цього не побачили.", {
+            note: "`vermos` — особовий інфінітив `ver`; `virmos` — майбутній кон'юнктив `ver` або особовий інфінітив `vir`.",
           }),
           ex("Assinou sem lermos o contrato.", "Підписав, а ми контракт не читали."),
         ],
@@ -369,7 +369,7 @@ export const pages: GrammarPage[] = [
           ["querer", "querermos / quererem", "quisermos / quiserem"],
           ["trazer", "trazermos / trazerem", "trouxermos / trouxerem"],
         ],
-        note: "ver → virmos (інфінітив) vs virmos (кон'юнктив ver) збігаються в 1.pl, але 3.pl: verem vs virem. vir «приходити»: virmos / virem (INF) vs viermos / vierem (conj.).",
+        note: "Для `ver`: особовий інфінітив `vermos/verem`, майбутній кон'юнктив `virmos/virem`. Для `vir` «приходити»: особовий інфінітив `virmos/virem`, майбутній кон'юнктив `viermos/vierem`. Отже, `virmos` — це майбутній кон'юнктив `ver` або особовий інфінітив `vir`, але не особовий інфінітив `ver`.",
         scroll: true,
       },
       {
