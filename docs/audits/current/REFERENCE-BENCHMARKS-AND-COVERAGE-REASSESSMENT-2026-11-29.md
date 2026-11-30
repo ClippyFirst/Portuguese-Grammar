@@ -372,3 +372,12 @@ The Portuguese crosswalk now covers word formation and derivational morphology, 
 Partial areas are systematic adjectivisation, verbal derivation, compound adjectives, lexical compound verbs and lexicalisation. In particular, syntactic complex predicates are not evidence of lexical compound verbs, and a list of suffixes is not a complete account of productive word formation.
 
 Cumulative structural crosswalk progress: units 1–545, with **414 candidate owners and 131 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section Y, spelling and orthography.
+
+
+## 30. Inventory crosswalk update — sections X continued and Y (units 546–583)
+
+The Portuguese crosswalk now extends through the full word-formation section and the phonetics/phonology/pronunciation section. Units 546–549 add **3 candidate owners and 1 partial**; units 550–583 add **17 candidate owners and 17 partial**.
+
+The phonetics core has five module-backed pages: overview, vowels, nasal vowels, consonants and stress/prosody. Strong areas are phonetics-vs-phonology, open/closed e/o, nasal vowels/diphthongs, selected consonant contrasts, lexical stress and basic PT-BR/PT-PT differences. Major partial areas are allophone diagnostics, oral diphthongs/triphthongs/glides, full consonant inventory, syllable structure/syllabification, intonation, rhythm, connected speech, elision/linking, IPA and pronunciation lookup.
+
+Cumulative structural crosswalk progress: units 1–583, with **434 candidate owners and 149 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section Z, orthography and punctuation.
