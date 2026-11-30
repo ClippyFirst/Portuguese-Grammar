@@ -291,3 +291,12 @@ The Portuguese crosswalk now covers `se` and related constructions, units 361–
 The overview and focused pages explicitly address Ukrainian `-ся) false equivalences and PT-PT/PT-BR clitic placement. These are structural mappings only; no unit is certified closed without claim-level review.
 
 Cumulative Portuguese structural crosswalk progress: units 1–373, with **265 dedicated/plausible embedded candidate owners and 108 partial units**. These are structural dispositions only, not claim-level closure. Next is section P, negation (units 374–390).
+
+
+## 21. Inventory crosswalk update — section P (units 374–390)
+
+The Portuguese crosswalk now covers negation, units 374–390. This batch has **14 dedicated/plausible embedded candidate owners and 3 partial units**. Core sentence negation, negative concord, negative pronouns/adverbs, preverbal/postverbal placement, clitic proclisis and negation-related mood selection have clear owners.
+
+Partial areas are constituent negation, contrastive focus/scope and the wider pragmatic range of negation (refusal, mitigation, disagreement and face-work). The four canonical negation pages provide strong core coverage but do not by themselves close every inventory unit.
+
+Cumulative Portuguese structural crosswalk progress: units 1–390, with **279 dedicated/plausible embedded candidate owners and 111 partial units**. These are structural dispositions only, not claim-level closure. Next is section Q, questions and interrogatives (units 391–412).
