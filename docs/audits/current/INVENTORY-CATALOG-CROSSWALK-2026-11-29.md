@@ -910,3 +910,35 @@ The current catalog contains rows for the draft subordinate pages, and the loade
 **Cumulative structural crosswalk progress:** sections A–T now cover units 1–482. Running totals before the full module-backed recheck of sections A–Q: **360 dedicated/plausible candidate owners and 122 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see the methodology refinement in section R.
 
 **Next sequence:** section U, relative constructions (units 483–494). Check each relative form by its syntactic function, preposition government, antecedent selection, restriction, punctuation and mood.
+
+
+## Inventory section U — Relative constructions (units 483–494)
+
+This pass maps the main relative forms by syntactic function, preposition government, antecedent relation, interpretation and mood. The repository has focused module-backed pages for que, quem, o qual, cujo, onde and restrictive/explanatory relatives, plus an advanced-relatives synthesis.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 483 | relative que | relative-que | mapped — dedicated | Dedicated page explains que as a relative element with a syntactic role inside the relative clause; it is not merely a translation equivalent of Ukrainian який. |
+| 484 | relative quem | relative-quem | mapped — dedicated | Dedicated page covers human antecedents, preposition + quem and the restrictions on bare quem. |
+| 485 | relative o qual | relative-o-qual; advanced-relatives | mapped — dedicated | Dedicated page covers gender/number agreement, prepositional forms and formal/register distribution. |
+| 486 | relative cujo | relative-cujo; advanced-relatives | mapped — dedicated | Dedicated page explains possessive relation, agreement with the following noun and the prohibition on an article immediately after cujo. |
+| 487 | relative onde | relative-onde | mapped — dedicated | Dedicated page distinguishes locative antecedents from temporal/abstract extensions and contrasts with em que/no qual. |
+| 488 | relative o que | advanced-relatives; relative-que | mapped — embedded | Advanced-relatives explicitly covers o que as a relative construction and distinguishes it from interrogative o que. |
+| 489 | preposition + relative | advanced-relatives; relative-quem; relative-o-qual | mapped — embedded | Examples include com quem and de que; the preposition is selected by the role of the relative element inside its clause. |
+| 490 | pied-piping and preposition-stranding alternatives | advanced-relatives; relative-que | mapped — embedded | The advanced page contrasts formal preposition-fronted forms (de que/sobre o qual) with colloquial PT-BR stranding (a pessoa que falei com), while requiring register/variety-sensitive evaluation. |
+| 491 | restrictive vs explanatory interpretation | relative-restrictive; advanced-relatives | mapped — dedicated | Dedicated page explains subset identification vs additional comment, antecedent identifiability and the role of commas/information structure. |
+| 492 | relative-clause punctuation | relative-restrictive; subordinate-clause-punctuation | mapped — embedded candidate | Restrictive/explanatory page gives the core comma distinction; the broader subordinate-punctuation page adds initial/medial/final placement but remains status: draft. |
+| 493 | antecedent selection | relative-que; relative-quem; relative-o-qual; relative-cujo; relative-onde; advanced-relatives | mapped — embedded | The form-specific pages repeatedly tie the relative element to an antecedent and its syntactic role. The catalog-only relative-antecedent row is a generated scaffold, not an independent substantive owner. |
+| 494 | relative-clause mood | subjunctive-triggers; subjunctive-logic; futuro-subjuntivo | partial | The mood pages mention non-specific/searched-for antecedents and future relative readings, but no systematic account of mood choice across restrictive/explanatory, specific/non-specific, affirmative/negative and temporal contexts was identified. |
+
+### Section U interim result
+
+- 12 numbered units inspected (483–494).
+- **11** have dedicated or plausible embedded module-backed owners; **1** remains partial.
+- Strongest coverage: the main relative forms, possessive relative cujo, locative onde, preposition + relative, formal pied-piping vs colloquial stranding, and restrictive/explanatory interpretation.
+- Main partial area: relative-clause mood selection as a complete system.
+- The catalog-only relative-antecedent entry is not counted as a substantive owner; the module-backed form pages provide embedded antecedent guidance.
+
+**Cumulative structural crosswalk progress:** sections A–U now cover units 1–494. Running totals before the full module-backed recheck of sections A–Q: **371 dedicated/plausible candidate owners and 123 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
+
+**Next sequence:** section V, passive, impersonal and existential constructions (units 495–510). Keep passive voice, impersonal se, existential haver/ter/existir and resultative estar + participle distinct.
