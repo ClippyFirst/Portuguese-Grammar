@@ -2501,7 +2501,7 @@ The catalog/page mismatch for `comecar-a` identified in the 889-unit crosswalk h
 - The catalog had advertised `começar a / continuar a / deixar de`, overstating the material actually present.
 - PR #15 narrows the catalog labels, summary and aliases to the construction the page teaches.
 - It changes one catalog row only; no grammar-page body, canonical ID, slug or route is changed.
-- PR #15 is stacked on PR #14 and remains draft/unmerged; runtime QA is pending on the follow-up PR.
+- PR #15 is stacked on PR #14 and remains draft/unmerged. Its exact HEAD `fa3374285ad6871a250de482acf1ae2ae0191ffa` passed Reference QA run [46449758668](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/46449758668); no separate Validate static site run is recorded for that exact follow-up HEAD.
 
 This closes the catalog/body *label mismatch* in the proposed branch, not the broader aspectual-periphrasis coverage question. The missing treatment of `continuar a` and `deixar de` remains an explicit content gap to assess separately.
 
