@@ -1332,3 +1332,40 @@ This pass separates information structure within the sentence from cohesion acro
 **Cumulative structural crosswalk progress:** sections A–AC now cover units 1–701. Running totals before the full module-backed recheck of sections A–Q: **519 dedicated/plausible candidate owners and 182 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
 
 **Next sequence:** section AD, lexical grammar (units 702–718). Separate collocations, lexicalised constructions, fixed frames, support verbs, multiword expressions, false friends and register/region-conditioned lexical choice.
+
+
+## Inventory section AD — Lexical grammar (units 702–718)
+
+This pass maps lexical combinations where grammatical structure alone does not predict natural usage. The repository has a dedicated collocations overview, verb–noun collocations, adjective government and false-friends pages, supported by verb valency, preposition and regional pages.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 702 | collocations overview | collocations-overview | mapped — dedicated | Dedicated page explains that grammatical structure does not guarantee natural lexical combination and gives verb–noun, verb–preposition and adjective–noun examples. |
+| 703 | verb–noun collocations | verb-noun-collocations; collocations-overview | mapped — dedicated | Dedicated page covers tomar uma decisão, tomar medidas, dar um exemplo/resposta, ter acesso a and prestar atenção a, with Ukrainian calque warnings. |
+| 704 | adjective–noun collocations | collocations-overview | mapped — embedded | The overview explicitly gives forte chuva and grande importância as fixed adjective–noun combinations; a larger lexical inventory is a depth check. |
+| 705 | verb–preposition collocations | verb-preposition; government-overview; verb-valency-frames | mapped — dedicated | Dedicated pages teach lexical government with gostar de, precisar de, assistir a and no-preposition frames, with warnings against translating from Ukrainian case/prepositions. |
+| 706 | adjective–preposition collocations | adjective-government | mapped — dedicated | Dedicated page covers capaz de, interessado em, responsável por and habituado a, with meaning-sensitive contrasts. |
+| 707 | noun–preposition collocations | collocations-overview; compound-prepositions | mapped — embedded | Overview includes ter medo de algo and dar importância a algo; compound-preposition page adds multiword prepositional frames. A larger noun-government inventory remains a depth check. |
+| 708 | lexicalised constructions | collocations-overview; compound-prepositions; periphrases | mapped — embedded | Pages teach combinations as stored lexical/syntactic patterns rather than compositional word-by-word translation. The full boundary between collocation, idiom and lexicalised construction remains a depth check. |
+| 709 | fixed prepositional frames | verb-preposition; adjective-government; compound-prepositions; government-overview | mapped — dedicated/embedded | Dedicated government pages cover verb/adjective selection and fixed multiword prepositions such as por causa de, de acordo com and apesar de. |
+| 710 | semantic restrictions on lexical combinations | collocations-overview; verb-meaning-alternations; false-friends | mapped — dedicated/embedded | Collocation page explains lexical selection restrictions; valency alternation and false-friends pages show that meaning changes the permitted frame and natural combination. |
+| 711 | support/light verbs | verb-noun-collocations; collocations-overview | mapped — embedded | Examples with fazer, dar, tomar, ter and prestar show light/support-verb choices (fazer uma pergunta, dar uma resposta, tomar uma decisão); no full support-verb taxonomy is implied. |
+| 712 | multiword expressions | collocations-overview; compound-prepositions; discourse-markers | mapped — embedded | Collocations and prepositional locutions are taught as multiword units; discourse markers provide additional fixed discourse expressions. |
+| 713 | formulaic sequences | speech-acts; politeness; collocations-overview; discourse-markers | mapped — embedded | Reusable request, invitation and politeness formulas appear alongside collocations and discourse markers; no full formulaic-language inventory is implied. |
+| 714 | false friends for Ukrainian speakers | false-friends | mapped — dedicated | Dedicated page gives context-sensitive examples (pretender, assistir, eventualmente, pasta), lexical frames and explicit Ukrainian-interference warnings. |
+| 715 | lexical calques | false-friends; collocations-overview | mapped — embedded | False-friends and collocation pages give concrete calque errors such as fazer uma decisão/fazer atenção and replace them with natural Portuguese combinations. A broader taxonomy of lexical calques remains a depth check. |
+| 716 | lexical choice constrained by grammar | collocations-overview; government-overview; verb-preposition; adjective-government | mapped — dedicated/embedded | Government and collocation pages explicitly connect lexical choice with complement type, preposition and naturalness. |
+| 717 | lexical variation by register | register-and-directness; collocations-overview | partial | Register page mainly contrasts grammatical forms of address/directness; collocations page mentions frequency differences but gives no systematic lexical register pairs or genre-conditioned lexical choices. |
+| 718 | lexical variation by region | pt-br-pt-pt; pluricentric; angola; mozambique; other-lusophone | partial | Regional pages establish pluricentricity and broad lexical variation, but no structured PT-BR/PT-PT/PALOP lexical contrast inventory or corpus-scoped examples were identified. |
+
+### Section AD interim result
+
+- 17 numbered units inspected (702–718).
+- **15** have dedicated or plausible embedded module-backed owners; **2** remain partial.
+- Strongest coverage: verb–noun and adjective–noun collocations, verb/adjective government, fixed prepositional frames, support-verb examples, multiword expressions and Ukrainian false friends/calques.
+- Main partial areas: lexical variation by register and region.
+- Do not infer that a few collocation examples constitute a comprehensive collocation dictionary; the current pages are a useful grammar-facing core.
+
+**Cumulative structural crosswalk progress:** sections A–AD now cover units 1–718. Running totals before the full module-backed recheck of sections A–Q: **534 dedicated/plausible candidate owners and 184 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
+
+**Next sequence:** section AE, variation, standards and registers (units 719–743). Keep grammaticality, normativity, frequency, register and regional distribution distinct.
