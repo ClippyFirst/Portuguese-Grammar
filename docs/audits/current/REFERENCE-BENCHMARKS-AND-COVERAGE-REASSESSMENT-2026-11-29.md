@@ -300,3 +300,12 @@ The Portuguese crosswalk now covers negation, units 374–390. This batch has **
 Partial areas are constituent negation, contrastive focus/scope and the wider pragmatic range of negation (refusal, mitigation, disagreement and face-work). The four canonical negation pages provide strong core coverage but do not by themselves close every inventory unit.
 
 Cumulative Portuguese structural crosswalk progress: units 1–390, with **279 dedicated/plausible embedded candidate owners and 111 partial units**. These are structural dispositions only, not claim-level closure. Next is section Q, questions and interrogatives (units 391–412).
+
+
+## 22. Inventory crosswalk update — section Q (units 391–412)
+
+The Portuguese crosswalk now covers questions and interrogatives, units 391–412. This batch has **20 dedicated/plausible embedded candidate owners and 2 partial units**. Strong coverage includes yes/no and wh-questions, interrogative pronouns, the four `porque) spellings, question word order, inversion, `é que) and PT-BR/PT-PT patterns.
+
+Alternative questions and the pragmatic system of negative questions remain partial. Echo, rhetorical and intonation material is present in catalog-linked pages, but the relevant pages are marked `status: draft`; the current loader does not filter that status. Their structural presence should not be mistaken for editorial approval.
+
+Cumulative Portuguese structural crosswalk progress: units 1–412, with **299 dedicated/plausible embedded candidate owners and 113 partial units**. These are structural dispositions only, not claim-level closure. Next is section R, sentence structure and syntax.
