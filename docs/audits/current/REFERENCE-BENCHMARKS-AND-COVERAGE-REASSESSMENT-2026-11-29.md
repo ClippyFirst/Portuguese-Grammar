@@ -522,3 +522,11 @@ The Portuguese crosswalk now covers passive, impersonal and existential construc
 Partial areas are agent expressions beyond por and a systematic inventory of meteorological predicates. The audit explicitly distinguishes eventive passive (ser + participle) from resultative state (estar + participle).
 
 Cumulative Portuguese structural crosswalk progress: units 1–510, with **378 dedicated/plausible embedded candidate owners and 132 partial units**. These are structural dispositions only. Next is section W, agreement and concordance (units 511–525).
+
+## 28. Inventory crosswalk update — section W (units 511–525)
+
+The Portuguese crosswalk now covers agreement and concordance (units 511–525): **15 dedicated/plausible embedded candidate owners and 0 structurally partial units**. The candidate owners include nominal agreement, subject–verb agreement, determiner agreement, mixed-gender and coordinated-subject patterns, collective nouns, a gente, haver, se, numeral and participle agreement, and complex NP heads.
+
+This is a structural mapping result, not claim-level closure. Further checks remain for predicative agreement, variation between formal and notional agreement, and participle agreement across compound, passive, adjectival and resultative environments.
+
+Cumulative Portuguese structural crosswalk progress: units 1–525, with **393 dedicated/plausible embedded candidate owners and 132 partial units**. Next is section X, word formation and derivational morphology (unit 526 onward).
