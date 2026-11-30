@@ -466,3 +466,11 @@ The Portuguese crosswalk now covers se and related constructions (units 361–37
 The only partial area is the semantic separation of middle and anticausative se: the existing page groups the labels and gives causative alternations, but does not fully establish whether the inventory intends distinct semantic classes. Conditional conjunction se is explicitly distinguished from the clitic system.
 
 Cumulative Portuguese structural crosswalk progress: units 1–373, with **258 dedicated/plausible embedded candidate owners and 115 partial units**. These are structural dispositions only. Next is section P, negation (unit 374 onward).
+
+## 21. Inventory crosswalk update — section P (units 374–390)
+
+The Portuguese crosswalk now covers negation (units 374–390): **14 dedicated/plausible embedded candidate owners and 3 partial units**. Strong coverage includes sentence negation, negative concord, negative indefinites, preverbal/postverbal patterns, negative pronouns/adverbs, clitic placement and mood selection under negation.
+
+Partial areas are constituent scope, a systematic contrastive-negation account and pragmatic/interactional uses beyond a brief correction example. The audit keeps negative concord distinct from logical cancellation and constituent negation distinct from sentence negation.
+
+Cumulative Portuguese structural crosswalk progress: units 1–390, with **272 dedicated/plausible embedded candidate owners and 118 partial units**. These are structural dispositions only. Next is section Q, questions and interrogatives (units 391–412).
