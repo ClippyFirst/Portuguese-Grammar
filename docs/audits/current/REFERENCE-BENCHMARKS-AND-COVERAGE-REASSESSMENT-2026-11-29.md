@@ -594,3 +594,11 @@ The Portuguese crosswalk now covers variation, standards and registers (units 71
 Partial areas include broader social variation, systematic spoken/written comparison, comprehensive regional pronunciation, agreement variation, discourse-pragmatic variation and a consistent claim-level evidence/provenance system for regional assertions. Regional pages correctly caution against unsupported generalizations; illustrative examples are not automatically evidence of unique national norms.
 
 Cumulative Portuguese structural crosswalk progress: units 1–743, with **545 dedicated/plausible embedded candidate owners and 198 partial units**. These are structural dispositions only. Next is section AF, contrastive Ukrainian learner needs and transfer (unit 744 onward).
+
+## 37. Inventory crosswalk update — section AF (units 744–781)
+
+The Portuguese crosswalk now covers adverbs and adverbial locutions (units 744–781): **36 dedicated/plausible embedded candidate owners and 2 partial units**. Strong coverage includes adverb classes, degree, position, scope, -mente formation, sentence/epistemic/evaluative/connective functions and interrogative/relative/negative adverbs.
+
+Partial areas are adverbial modification of noun phrases and adverbial register variation. Eight candidate owners depend on review/draft pages (time/manner/locutions and scope/sentence/epistemic/connective/-mente deep dives), so they are not publication-ready closure.
+
+Cumulative Portuguese structural crosswalk progress: units 1–781, with **581 dedicated/plausible embedded candidate owners and 200 partial units**. These are structural dispositions only. Next is section AG, conjunctions and connective expressions (units 782–813).
