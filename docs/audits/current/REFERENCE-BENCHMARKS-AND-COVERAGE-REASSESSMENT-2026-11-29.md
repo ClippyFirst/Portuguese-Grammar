@@ -498,3 +498,11 @@ The Portuguese crosswalk now covers coordination (units 444–455): **12 dedicat
 This is a structural mapping result, not claim-level closure. Further depth checks remain for coordinated adjective phrases, complex noun phrases, agreement variants and punctuation in longer coordinated structures.
 
 Cumulative Portuguese structural crosswalk progress: units 1–455, with **329 dedicated/plausible embedded candidate owners and 126 partial units**. Next is section T, subordination and clause types (unit 456 onward).
+
+## 25. Inventory crosswalk update — section T (units 456–482)
+
+The Portuguese crosswalk now covers subordination and clause types (units 456–482): **24 dedicated/plausible embedded candidate owners and 3 partial units**. The partial areas are subject clauses, predicative clauses and comparative clauses; the referenced comparative-clauses ID was not found in the inspected page modules.
+
+Important editorial qualification: eight candidate owners in this section have status=draft (conformative, proportional, modal, locative and the reduced-clause overview/infinitive/gerund/participle pages). They are structural candidates, not published coverage or closure. The audit records the missing comparative-clauses target rather than treating a related-page link as an existing owner.
+
+Cumulative Portuguese structural crosswalk progress: units 1–482, with **353 dedicated/plausible embedded candidate owners and 129 partial units**. These are structural dispositions only. Next is section U, relative constructions (units 483–494).
