@@ -554,3 +554,11 @@ The Portuguese crosswalk now covers orthography and punctuation (units 584–615
 Partial areas are quotation marks, parentheses/brackets, question/exclamation mark conventions, ellipsis points, direct-speech punctuation and word division. Two candidate pages (advanced accentuation and hyphenation) are status=draft, so they are structural candidates rather than publication-ready coverage.
 
 Cumulative Portuguese structural crosswalk progress: units 1–615, with **455 dedicated/plausible embedded candidate owners and 160 partial units**. These are structural dispositions only. Next is section AA, semantics and interpretation (unit 616 onward).
+
+## 32. Inventory crosswalk update — section AA (units 616–648)
+
+The Portuguese crosswalk now covers semantics and interpretation (units 616–648): **19 dedicated/plausible embedded candidate owners and 14 partial units**. Strong coverage includes tense/aspect, habituality, iteration, inception, resultatives, modality, definiteness, specificity, genericity, deixis, anaphora, quantification and scope.
+
+Partial areas include lexical aspect classes/event structure, states/activities/accomplishments/achievements, continuation/termination, evidential interpretation, cataphora and a general semantic/structural/lexical ambiguity framework. The audit does not treat examples of perfective/imperfective tense or local polysemy as evidence of a complete event-structure or ambiguity system.
+
+Cumulative Portuguese structural crosswalk progress: units 1–648, with **474 dedicated/plausible embedded candidate owners and 174 partial units**. These are structural dispositions only. Next is section AB, pragmatics (unit 649 onward).
