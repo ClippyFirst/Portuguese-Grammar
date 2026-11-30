@@ -424,3 +424,12 @@ The Portuguese crosswalk now covers discourse and text, units 675–701. This ba
 Partial areas are paragraph-level cohesion, narrative/description/exposition/argumentation genres, academic/journalistic/spoken discourse conventions and general paraphrase/reformulation. Direct- and indirect-speech pages are substantive handwritten modules but remain status: draft.
 
 Cumulative structural crosswalk progress: units 1–701, with **519 candidate owners and 182 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section AD, lexical grammar.
+
+
+## 36. Inventory crosswalk update — section AD (units 702–718)
+
+The Portuguese crosswalk now covers lexical grammar, units 702–718. This batch has **15 dedicated/plausible module-backed owners and 2 partial units**. Strong coverage includes verb–noun and adjective–noun collocations, verb/adjective government, fixed prepositional frames, support-verb examples, multiword expressions and Ukrainian false friends/calques.
+
+Partial areas are lexical variation by register and region. A few collocation examples do not constitute a comprehensive collocation dictionary; the current pages provide a useful grammar-facing core.
+
+Cumulative structural crosswalk progress: units 1–718, with **534 candidate owners and 184 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section AE, variation, standards and registers.
