@@ -376,3 +376,41 @@ This pass reads the canonical inventory and the live preposition and valency pag
 - The clearest depth gaps for the next pass are prepositional senses of `sobre/contra/perante/sob`, a coherent spatial and temporal system, comparison frames, noun government, preposition + infinitive selection and a general meaning-alternation map.
 
 **Next sequence:** section I, contractions and crase (units 216 onward). Keep the repeated inventory item and terminology questions visible as audit findings; do not resolve them by silently editing the canonical inventory.
+
+
+## Inventory section I — Contractions and crase (units 216–233)
+
+This pass compared the canonical inventory with the live contractions and crase page modules. Unlike the preceding preposition cluster, this section has a strong and explicit canonical structure: the core contraction paradigms, demonstrative/pronoun combinations and the orthographic crase system each have dedicated owners.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 216 | de + article | de-article — src/content/pages/contractions.ts | mapped — dedicated | Explains de + o/a/os/as → do/da/dos/das, possession/source/material/topic, governed complements, zero article and PT-PT/PT-BR differences in article use. |
+| 217 | em + article | em-article | mapped — dedicated | Explains em + o/a/os/as → no/na/nos/nas across spatial, temporal and abstract/state uses; contrasts with bare em and place-name article patterns. |
+| 218 | a + article | a-article | mapped — dedicated | Explains a + o/a/os/as → ao/à/aos/às, including direction, time, addressee and government; explicitly connects feminine à to crase. |
+| 219 | por + article | por-article | mapped — dedicated | Explains por + o/a/os/as → pelo/pela/pelos/pelas, with passive agent, route, cause, payment and duration examples; contrasts with para. |
+| 220 | em + demonstrative | prep-demonstrative | mapped — embedded | Explicitly gives em + este/esse/aquele → neste/nesse/naquele and neutral forms; includes deixis and PT-BR/PT-PT usage notes. |
+| 221 | de + demonstrative | prep-demonstrative | mapped — embedded | Explicitly gives de + demonstrative forms such as deste, desse, daquele, disto/disso/daquilo; distinguishes them from article contractions. |
+| 222 | a + demonstrative | prep-demonstrative | mapped — embedded | Explains a + aquele/aquela/aquilo → àquele/àquela/àquilo and why the grave accent is obligatory; distinguishes a este/a essa, written separately. |
+| 223 | contractions with pronouns | prep-pronoun-contr | mapped — dedicated | Covers dele/dela, nele/nela, comigo/contigo/consigo and connosco/conosco, including the infinitive-subject exception and contrast with possessive seu. |
+| 224 | à and crase | crase; a-article | mapped — dedicated/embedded | The crase overview defines the two-a fusion and grave accent; the a-article page keeps à within the ao/à/aos/às contraction paradigm. |
+| 225 | crase diagnostics | a-vs-crase; crase-rules | mapped — dedicated | A dedicated minimal-substitution test uses the masculine ao counterpart; the article warns not to change government, article presence or preposition during substitution. |
+| 226 | crase with feminine noun phrases | crase-rules | mapped — dedicated/embedded | Explains obligatory a + definite feminine article, with the masculine ao test and contrast against bare article a. |
+| 227 | crase with place names | crase-rules | mapped — embedded | Explicitly conditions crase on whether the place name takes an article (e.g. França vs Portugal), not on its gender in Ukrainian. |
+| 228 | crase with time expressions | crase-rules | mapped — embedded | Covers às + clock time, à meia-noite, à tarde and related expressions; distinguishes à uma hora from a uma amiga. |
+| 229 | crase with fixed expressions | crase-rules | mapped — embedded | Lists adverbial/prepositional locutions such as à procura de, à espera de, à direita, à noite, às vezes and à medida que. |
+| 230 | prohibited crase | crase-optional | mapped — embedded | Explicitly excludes masculine nouns, infinitives, indefinite um/uma, most pronouns and place names without an article; separates clitic a from prepositional a. |
+| 231 | optional/variable crase | crase-optional | mapped — dedicated | Explains optionality where the article itself varies, especially personal names and possessives, with PT-PT/PT-BR patterns rather than a context-free rule. |
+| 232 | crase after até | crase-optional; crase | mapped — embedded | Explicitly treats até às vs até as as variety-/analysis-sensitive and warns against presenting one form as universal. |
+| 233 | orthography vs underlying contraction | crase; contractions-overview | mapped — embedded | Explains that the grave accent marks a morphosyntactic fusion, not lexical stress; relates à to the larger contraction paradigm and to àquele. |
+
+### Section I interim result
+
+- 18 numbered units inspected (216–233).
+- All 18 have a dedicated or plausible embedded candidate owner; none is marked partial in this structural pass.
+- This is unusually strong structural alignment: the contraction module covers the four article paradigms, demonstratives and pronouns; the crase module separates the overview, obligatory environments, optional/prohibited cases and the diagnostic test.
+- The article bodies include substantial Ukrainian contrast and explicit PT-PT/PT-BR distinctions. Particularly important: the difference in crase after até is treated as variety-/analysis-sensitive, and article presence in personal/place names is not reduced to a mechanical gender rule.
+- **Not yet claim-level closure:** verify every listed environment and regional claim against the cited Portuguese grammars and current orthographic sources; confirm the article metadata/evidence locators and examples. A mapped owner is not an independent source-verification result.
+
+**Cumulative structural crosswalk progress:** sections A–I now cover units 1–233. The running totals are **147 dedicated/plausible embedded candidate owners and 86 partial units**. These counts sum to the 233 inspected units and must not be described as 147 certified closures.
+
+**Next sequence:** section J, verbs and verbal morphology (units 234–265). Maintain separate dispositions for conjugation, lexical verb classes, valency, argument structure, control/raising and verbal derivation.
