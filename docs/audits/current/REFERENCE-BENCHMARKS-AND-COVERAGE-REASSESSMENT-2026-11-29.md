@@ -363,3 +363,12 @@ The Portuguese crosswalk now covers agreement and concordance, units 511–525. 
 The expanded `agreement-edge-cases` module is substantive but marked status: draft. Its content is a candidate owner, not editorial approval. Numeral agreement is embedded in cardinal/ordinal form pages; complex quantified NP edge cases still need claim-level review.
 
 Cumulative structural crosswalk progress: units 1–525, with **399 candidate owners and 126 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section X, word formation and derivational morphology.
+
+
+## 29. Inventory crosswalk update — section X (units 526–545)
+
+The Portuguese crosswalk now covers word formation and derivational morphology, units 526–545. This batch has **15 dedicated/plausible module-backed owners and 5 partial units**. Strong coverage includes prefixation/suffixation, negative prefixes, nominalisation, evaluative suffixes, diminutives, augmentatives, -mente adverbs and compound nouns.
+
+Partial areas are systematic adjectivisation, verbal derivation, compound adjectives, lexical compound verbs and lexicalisation. In particular, syntactic complex predicates are not evidence of lexical compound verbs, and a list of suffixes is not a complete account of productive word formation.
+
+Cumulative structural crosswalk progress: units 1–545, with **414 candidate owners and 131 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section Y, spelling and orthography.
