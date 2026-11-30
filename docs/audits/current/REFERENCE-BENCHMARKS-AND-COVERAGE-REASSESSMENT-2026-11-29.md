@@ -415,3 +415,12 @@ The Portuguese crosswalk now covers pragmatics, units 649–674. This batch has 
 Partial areas are offers, agreement/disagreement, refusal and a formal account of conversational implicature. The confirmation and particle pages provide useful but selective examples, not an exhaustive inventory.
 
 Cumulative structural crosswalk progress: units 1–674, with **501 candidate owners and 173 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section AC, discourse and text.
+
+
+## 35. Inventory crosswalk update — section AC (units 675–701)
+
+The Portuguese crosswalk now covers discourse and text, units 675–701. This batch has **18 dedicated/plausible module-backed owners and 9 partial units**. Strong coverage includes topic/comment, theme/rheme, focus, given/new information, anaphoric cohesion, ellipsis, discourse markers, reported speech and tense/deixis/pronoun shifts.
+
+Partial areas are paragraph-level cohesion, narrative/description/exposition/argumentation genres, academic/journalistic/spoken discourse conventions and general paraphrase/reformulation. Direct- and indirect-speech pages are substantive handwritten modules but remain status: draft.
+
+Cumulative structural crosswalk progress: units 1–701, with **519 candidate owners and 182 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section AD, lexical grammar.
