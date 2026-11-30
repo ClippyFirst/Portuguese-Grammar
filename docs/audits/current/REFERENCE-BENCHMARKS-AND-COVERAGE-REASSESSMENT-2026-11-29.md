@@ -211,3 +211,16 @@ The numeral pass extends the incremental crosswalk through unit 182. Across sect
 The cardinal article contains substantive material on gender agreement, hundreds, `mil`, `milhão/milhões`, the PT-PT/PT-BR long/short scale contrast and approximate quantities. The ordinal and date/time articles also provide dedicated coverage. Remaining partial areas include multiplicative/fractional/collective numerals, decimals and percentages, durations, money and measurements, numerical ranges, and independent numeral phrases. These are not all confirmed gaps: some may be embedded in other modules, and require targeted article-body checks.
 
 **Next sequence:** section H, prepositions and prepositional government (units 183–215). Maintain the distinction between a structural candidate owner and claim-level closure.
+
+
+## 13. Inventory crosswalk update — section H (units 183–215)
+
+The Portuguese crosswalk now extends through the preposition and government cluster, units 183–215. This batch contains 33 numbered units: 10 dedicated/plausible embedded candidate owners and 23 partial dispositions. These counts describe structural mapping, not certified content closure.
+
+The live page modules show dedicated articles for the system overview and the major prepositions `a`, `de`, `em`, `por`, and `para`; `com` and `sem` share a substantive page; fixed prepositional locutions have a dedicated article; and verb government has a dedicated owner. Adjective government has a catalog owner but still needs a complete article-body check. Several other prepositions are named only in the generic overview, while spatial/temporal systems, noun government, preposition + infinitive selection and general meaning alternations remain partial.
+
+Two source-inventory anomalies were recorded without modifying the canonical inventory:
+- Units 191 and 198 both say `sobre`.
+- Unit 199 lists `trás` as a preposition, although the inspected content does not establish it as an independent preposition rather than an adverb or part of `por trás de`.
+
+The next inventory batch is section I, contractions and crase (unit 216 onward). The source inventory remains authoritative; do not silently renumber or rewrite it to improve mapping statistics.
