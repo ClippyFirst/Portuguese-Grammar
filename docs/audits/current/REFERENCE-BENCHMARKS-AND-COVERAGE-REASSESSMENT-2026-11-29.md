@@ -615,3 +615,12 @@ Four candidate owners (conformative, proportional, modal and locative clauses) a
 Cumulative Portuguese structural crosswalk progress: units 1–813, with **597 dedicated/plausible embedded candidate owners and 216 partial units**. These are structural dispositions only, not claim-level closure. Next is section AH, interjections and exclamative expressions (units 814–830).
 
 Sources for the section-level reassessment include Ciberdúvidas on [conjunctions and connective adverbs](https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/conjuncoes-correlativas-conjuncoes-subordinativas-e-adverbios-conectivos/38273), [conclusive coordination vs consecutive subordination](https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/coordenadas-explicativas-e-subordinadas-consecutivas/35035), and [correlative nem... nem](https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/coordenacao-correlativa-nem-nem/38821).
+
+
+## 39. Inventory crosswalk update — section AH (units 814–830)
+
+The Portuguese crosswalk now covers interjections and exclamative expressions (units 814–830): **0 reviewed/published structural closures and 17 partial units**. A draft interjections page contains a definition and isolated examples for reactions, attention-getting and greetings; a separate draft exclamatives page covers que/como constructions. Focused exclamative word-order and sentence-type/intonation owners are also draft-status.
+
+The remaining gaps are not simply a lack of examples. The reference still needs clear boundaries between primary and secondary interjections, interjections and pragmatic particles, and interjections and ordinary lexical items used interjectionally. Functional coverage is sparse for fear, agreement/disagreement, hesitation, discourse management, vocative combinations, farewell formulas, interjectional locutions, punctuation and Ukrainian false equivalents.
+
+Cumulative Portuguese structural crosswalk progress: units 1–830, with **597 dedicated/plausible embedded candidate owners and 233 partial units**. These are structural dispositions only. Next is section AI, sentence types, polarity and illocutionary force (units 831–853).
