@@ -1987,3 +1987,55 @@ The orthography cluster has focused pages for alphabet, reading rules, stress, d
 **Cumulative structural crosswalk progress:** sections A–Z now cover units 1–615. Running totals: **455 dedicated/plausible embedded candidate owners and 160 partial units**. Totals sum to 615 inspected units and remain structural dispositions, not claim-level closure. Two candidate owners in this section remain draft.
 
 **Next sequence:** section AA, semantics and interpretation (units 616 onward). Keep lexical meaning, grammatical meaning, aspectual/event meaning, modality, scope, presupposition and pragmatic inference distinct.
+
+## Inventory section AA — Semantics and interpretation (units 616–648)
+
+The repository has focused pages for aspect, modality, reference, genericity, quantification and scope. These are useful conceptual anchors, but the inventory's event-structure classes and ambiguity taxonomy are more detailed than the current semantic cluster. This pass separates a broad owner from the specific semantic claim it can support.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 616 | lexical vs grammatical meaning | parts-of-speech; word-formation-affixes | partial | Parts of speech and derivation pages distinguish lexical categories and grammatical morphology indirectly, but no explicit semantic account of lexical vs grammatical meaning was identified. |
+| 617 | tense meaning | tense-aspect; tenses cluster | mapped — dedicated/embedded | Tense-aspect page distinguishes temporal location from event-internal aspect; individual tense pages illustrate temporal reference and discourse interpretation. |
+| 618 | aspect | aspect-overview; tense-aspect | mapped — dedicated | Dedicated aspect overview distinguishes completion, duration, repetition and phase from grammatical tense and contrasts Portuguese with Ukrainian aspect. |
+| 619 | lexical aspect | aspect-overview; verb-meaning-alternations | partial | The aspect page explains aspectual interpretation through lexical verbs and periphrases, but no systematic lexical aspect classification (telicity, duration, dynamicity and diagnostics) was found. |
+| 620 | event structure | verb-meaning-alternations; valency-overview | partial | Valency and meaning-alternation pages describe changes in argument frame and meaning, but do not establish a general event-structure model with subevents, participants and result states. |
+| 621 | states | aspect-overview; preterito-imperfeito | partial | State readings appear in tense/aspect examples, but no lexical-aspect class of states with diagnostics and contrasts was identified. |
+| 622 | activities | aspect-overview; progressive constructions | partial | Progressive and duration examples occur, but no explicit activity class with atelicity/duration diagnostics was established. |
+| 623 | accomplishments | aspect-overview; progressive constructions | partial | The repository has completed-event and progressive contrasts, but no explicit accomplishment class with duration plus natural endpoint. |
+| 624 | achievements | aspect-overview; perfective tenses | partial | Perfective examples exist, but no explicit achievement class (near-instantaneous transition/result) or diagnostic contrast with accomplishments was found. |
+| 625 | habituality | aspect-overview; preterito-imperfeito; adverbs | mapped — embedded | Aspect overview explicitly lists habit/state readings under the imperfect and gives a habitual past example; tense pages expand the imperfect's habitual and background uses. |
+| 626 | iteration | aspect-overview; voltar-a; ja-ainda | mapped — embedded | Aspect overview lists repetition; voltar a + infinitive explicitly marks repetition/resumption, while adverbs can mark recurrence. |
+| 627 | inception | aspect-overview; comecar-a | mapped — dedicated/embedded | Dedicated começar a page gives inchoative meaning; aspect overview places it in the phase system. |
+| 628 | continuation | aspect-overview; other-periphrases | partial | Continuation is named in the aspect overview and examples, but the construction continuar a lacks a focused page and diagnostics. |
+| 629 | termination | aspect-overview; acabar-de; impersonal-infinitive | partial | Aspect overview names phase completion, but acabar de is taught as recent past and deixar de/parar de are not systematically described as terminative constructions. |
+| 630 | resultative meaning | estar-participle; ser-passive; aspect-overview | mapped — dedicated/embedded | Dedicated estar + participle page explains resultative state and contrasts it with eventive passive; aspect overview gives result/result-state framing. |
+| 631 | modality | modality-overview | mapped — dedicated | Dedicated overview defines modality and covers possibility, necessity, permission, inference and volition through modal verbs and subjunctive constructions. |
+| 632 | possibility | modality-overview; poder-dever-querer | mapped — embedded | Modal overview and modal-verb page distinguish ability, permission and epistemic possibility readings of poder. |
+| 633 | necessity | modality-overview; ter-de; poder-dever-querer | mapped — embedded | Dedicated modality page covers dever, ter de/que and necessity; phase/impersonal pages add é preciso-type constructions. |
+| 634 | permission | modality-overview; poder-dever-querer | mapped — embedded | Modal overview explicitly includes permission and gives Posso entrar?; modal-verb page provides the core poder paradigm. |
+| 635 | volition | modality-overview; subjunctive-triggers; poder-dever-querer | mapped — embedded | Modality page covers querer + infinitive/que + subjunctive and distinguishes control of one's own action from desire for another participant's action. |
+| 636 | evidential/epistemic interpretation | modality-overview; futuro; condicional | partial | Epistemic possibility/inference appears under poder, dever and future/conditional readings, but no integrated account of evidential source, inference strength and grammatical marking was established. |
+| 637 | definiteness | reference-overview; articles-definite; articles-indefinite | mapped — dedicated/embedded | Reference overview defines identifiability and situational/previously introduced reference; article pages teach definite/indefinite forms. |
+| 638 | specificity | reference-overview; scope-and-reference | mapped — dedicated | Reference overview explicitly distinguishes specificity from definiteness and gives specific/non-specific interpretations of um. |
+| 639 | genericity | generic-reference; generic-reference-articles | mapped — dedicated | Dedicated generic-reference page explains class-level reference through plural definite, bare plural and generic singular patterns. |
+| 640 | deixis | reference-overview; demonstratives | mapped — dedicated/embedded | Reference overview defines deixis and points to este/esse/aquele; demonstrative page gives the forms and spatial/discourse contrasts. |
+| 641 | anaphora | reference-overview; cohesion-reference | mapped — dedicated/embedded | Reference overview explains anaphoric definiteness; cohesion-reference page treats pronouns, repetition and lexical chains that maintain a discourse referent. |
+| 642 | cataphora | cohesion-reference | partial | Cohesion page gives anaphoric chains and reference continuity, but no explicit cataphoric pattern or forward-reference diagnostics were found. |
+| 643 | quantification | quantifiers-overview; indefinites; cardinals | mapped — dedicated | Dedicated quantifier overview covers todo, cada, algum, nenhum, qualquer, muito/pouco and distributive/collective readings. |
+| 644 | scope | scope-and-reference; adverb-position; negation pages | mapped — dedicated/embedded | Scope-and-reference page treats quantifier scope; adverb-position gives só scope contrasts; negation pages supply negative operator interactions. A unified scope framework remains a depth check. |
+| 645 | semantic ambiguity | verb-meaning-alternations; scope-and-reference | partial | Polysemy and scope-sensitive readings appear in focused examples, but no general semantic ambiguity taxonomy or interpretation procedure was identified. |
+| 646 | structural ambiguity | word-order; relative-restrictive; information-structure | partial | Word order and relative-clause pages give local ambiguity/interpretation contrasts, but no systematic structural ambiguity and attachment diagnostics were established. |
+| 647 | lexical ambiguity | verb-meaning-alternations; false-friends | partial | Selected polysemous verbs and false friends are covered, but no general account of lexical ambiguity, homonymy vs polysemy and contextual disambiguation was identified. |
+| 648 | semantic contrasts that affect grammar choice | ser-estar; perfeito-vs-imperfeito; indicative-vs-subjunctive; verb-meaning-alternations; reference-overview | mapped — embedded | Multiple focused pages explicitly connect meaning to grammar choice: aspect/tense, mood, valency frame, ser/estar and reference/determiner selection. A cross-topic semantic decision map remains a depth check. |
+
+### Section AA interim result
+
+- 33 inventory units inspected (616–648).
+- **19** have dedicated or plausible embedded candidate owners; **14** remain partial.
+- Strongest coverage: tense/aspect distinction, habituality, iteration, inception, resultative meaning, modality (possibility/necessity/permission/volition), definiteness, specificity, genericity, deixis, anaphora, quantification, scope and semantic contrasts that drive grammar selection.
+- Partial areas: lexical vs grammatical meaning, lexical aspect classes/event structure, states/activities/accomplishments/achievements, continuation/termination, evidential interpretation, cataphora and semantic/structural/lexical ambiguity.
+- Do not treat a broad aspect overview as evidence that the four lexical aspect classes are taught; likewise, local polysemy examples do not establish a general ambiguity taxonomy.
+
+**Cumulative structural crosswalk progress:** sections A–AA now cover units 1–648. Running totals: **474 dedicated/plausible embedded candidate owners and 174 partial units**. Totals sum to 648 inspected units and remain structural dispositions, not claim-level closure.
+
+**Next sequence:** section AB, pragmatics (units 649 onward). Separate illocutionary acts, interpersonal force, politeness strategies, register, conversational sequencing and discourse markers.
