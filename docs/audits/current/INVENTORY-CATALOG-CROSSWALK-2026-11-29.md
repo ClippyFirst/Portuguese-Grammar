@@ -1285,3 +1285,50 @@ This pass checks whether the repository teaches not only grammatical forms but a
 **Cumulative structural crosswalk progress:** sections A–AB now cover units 1–674. Running totals before the full module-backed recheck of sections A–Q: **501 dedicated/plausible candidate owners and 173 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
 
 **Next sequence:** section AC, discourse and text (units 675–701). Separate information structure, cohesion, discourse markers, text organisation, genres and reported speech.
+
+
+## Inventory section AC — Discourse and text (units 675–701)
+
+This pass separates information structure within the sentence from cohesion across sentences and from whole-text genres. The repository has module-backed discourse overview, discourse markers, information structure, ellipsis and textual cohesion pages, plus reported/direct/indirect speech pages.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 675 | discourse overview | discourse-overview; cohesion-reference | mapped — dedicated | Dedicated overview explains that grammatical sentences do not automatically form coherent text and names referents, temporal sequence, cause, contrast and topic. |
+| 676 | topic/comment | information-structure; topicalization | mapped — dedicated | Information-structure page explicitly defines topic and contrasts it with focus; topicalization supplies left-frame examples. |
+| 677 | theme/rheme | information-structure | mapped — dedicated | Dedicated page defines theme/topic vs rheme and gives a neutral SVO example with new information. |
+| 678 | focus | information-structure; emphasis-focus; clefts | mapped — dedicated | Dedicated page distinguishes new and contrastive focus and links it to clefts, order and intonation. |
+| 679 | given/new information | information-structure | mapped — dedicated | Dedicated page explicitly distinguishes given/topic material from new/focal information. |
+| 680 | contrastive focus | information-structure; emphasis-focus; clefts | mapped — dedicated | Cleft examples and explicit contrastive-focus section provide a clear owner. |
+| 681 | anaphoric cohesion | cohesion-reference; discourse-overview; pronouns | mapped — dedicated | Cohesion page explains reference back to an introduced entity and gives pronoun/definite-NP examples; overview repeats the anaphoric mechanism. |
+| 682 | lexical cohesion | cohesion-reference; discourse-overview | mapped — embedded | Cohesion overview explicitly names repetition and synonymic replacement; examples focus more heavily on referential chains than on a full lexical cohesion taxonomy. |
+| 683 | textual reference | cohesion-reference; reference-overview; articles-definite | mapped — dedicated/embedded | Dedicated cohesion page explains anaphoric chains and definite-NP/pronoun reference across sentences. |
+| 684 | ellipsis | ellipsis | mapped — dedicated | Dedicated page covers subject omission vs ellipsis, shared material in coordination, short answers and comparative ellipsis. |
+| 685 | discourse markers | discourse-markers; modal-particles; coordinating | mapped — dedicated | Dedicated page covers então, afinal, aliás and enfim as transition, conclusion, correction and closure markers. |
+| 686 | paragraph-level cohesion | cohesion-reference; discourse-overview | partial | The pages explain sentence-to-sentence reference and logical links, but do not provide a paragraph-level organisation model, paragraph transitions or topic-chain diagnostics. |
+| 687 | sequencing | discourse-markers; temporal-clauses; tenses | mapped — embedded | Então/enfim and temporal clauses provide sequence, transition and closure mechanisms; a dedicated narrative sequencing system remains a depth check. |
+| 688 | narrative discourse | discourse-overview; tenses; reported-speech | partial | Tense and reported-speech pages provide grammar useful in narratives, but no narrative text structure, event progression or narrative viewpoint system was identified. |
+| 689 | description | discourse-overview; adjectives; ser-estar | partial | Adjectives and copulas provide descriptive grammar, but no descriptive-text organisation, attribute sequencing or descriptive genre page was identified. |
+| 690 | exposition | discourse-overview; discourse-markers | partial | Discourse markers support explanation, but no expository text structure or expository genre conventions were identified. |
+| 691 | argumentation | discourse-markers; modality-overview | partial | Logical connectors and modality are present, but no argument structure, claim/evidence/counterargument or argumentative genre page was found. |
+| 692 | academic/formal prose | register-and-directness; politeness | partial | Register page distinguishes formal and written formulations, but no academic prose conventions, stance, citation language or academic genre system was identified. |
+| 693 | journalistic prose | discourse-markers; reported-speech | partial | Reported speech and discourse markers are relevant, but no journalistic genre conventions, attribution or news-report structure was found. |
+| 694 | spoken discourse | pragmatics-overview; speech-acts; modal-particles; discourse-markers | partial | The pages discuss conversational acts and particles, but no systematic spoken discourse organisation, turn-taking, repair, overlap or spoken-vs-written comparison was identified. |
+| 695 | direct speech | direct-speech; punctuation | mapped — dedicated candidate | Dedicated page defines direct quotation and gives declarative/question examples. It is handwritten and module-backed but marked status: draft. |
+| 696 | indirect speech | indirect-speech; reported-speech | mapped — dedicated candidate | Dedicated page defines syntactically integrated reporting and gives statement/question examples; it is marked status: draft. |
+| 697 | reported speech | reported-speech; sequence-of-tenses | mapped — dedicated | Syntax page covers reported statements, questions and directives with tense sequence, question embedding and infinitive/subjunctive directives. |
+| 698 | sequence of tense in reported speech | sequence-of-tenses; reported-speech | mapped — dedicated/embedded | Tense page and reported-speech page explicitly show backshift and no-backshift when the reported proposition remains current. |
+| 699 | deictic shift in reported speech | reported-speech; indirect-speech | mapped — embedded | Examples change amanhã to no dia seguinte and relocate the temporal viewpoint; the fuller indirect-speech module remains draft. |
+| 700 | pronoun shift in reported speech | reported-speech; indirect-speech | mapped — embedded | Reported questions/examples show the shift from the original addressee to the reporter's reference frame; the draft page states the person/deixis shift explicitly. |
+| 701 | paraphrase and grammatical reformulation | indirect-speech; reported-speech; speech-acts | partial | Direct-to-indirect conversion is a specific reformulation task, but no broader system of paraphrase, clause restructuring, register-preserving reformulation or grammatical recoding was identified. |
+
+### Section AC interim result
+
+- 27 numbered units inspected (675–701).
+- **18** have dedicated or plausible embedded module-backed owners; **9** remain partial.
+- Strongest coverage: topic/comment, theme/rheme, focus, given/new, anaphoric cohesion, ellipsis, discourse markers, reported speech and tense/deixis/pronoun shifts.
+- Main partial areas: paragraph-level cohesion, narrative/description/exposition/argumentation genres, academic/journalistic/spoken discourse conventions and general paraphrase/reformulation.
+- Direct- and indirect-speech pages are substantive handwritten modules but remain status: draft; they must not be treated as reviewed/approved content.
+
+**Cumulative structural crosswalk progress:** sections A–AC now cover units 1–701. Running totals before the full module-backed recheck of sections A–Q: **519 dedicated/plausible candidate owners and 182 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
+
+**Next sequence:** section AD, lexical grammar (units 702–718). Separate collocations, lexicalised constructions, fixed frames, support verbs, multiword expressions, false friends and register/region-conditioned lexical choice.
