@@ -1502,3 +1502,35 @@ This pass distinguishes aspectual phase from tense, lexical aspect and modality.
 **Cumulative structural crosswalk progress:** sections A–N now cover units 1–360. Running totals: **246 dedicated/plausible embedded candidate owners and 114 partial units**. Totals sum to 360 inspected units and are structural dispositions, not a quality score or claim-level closure.
 
 **Next sequence:** section O, se and related constructions (units 361–372). Distinguish reflexive, reciprocal, pronominal, passive, impersonal, middle and anticausative uses before assigning a shared owner.
+
+## Inventory section O — se and related constructions (units 361–373)
+
+The repository has a substantial dedicated se cluster. The audit distinguishes the clitic/morphological se from the conditional conjunction se, and separates argument structure, voice, agreement and lexical requirements rather than treating every se form as reflexive.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 361 | se overview | se-overview | mapped — dedicated | Dedicated overview defines the clitic/morphological se system, lists reflexive, reciprocal, pronominal, passive, impersonal and middle uses, and explicitly separates conditional conjunction se. |
+| 362 | reflexive se | se-reflexive | mapped — dedicated | Dedicated page explains coreference of agent and patient, the paradigm me/te/se/nos/vos, PT-PT/PT-BR placement and a si mesmo diagnostics. |
+| 363 | reciprocal se | se-reciprocal | mapped — dedicated | Dedicated page explains symmetric participant relations, plural subjects, um ao outro clarification and ambiguity with reflexive readings. |
+| 364 | pronominal se | se-pronominal; pronominal-verbs | mapped — dedicated | Dedicated page treats se as part of lexical valency (queixar-se, lembrar-se, arrepender-se), preposition government and PT-BR variation where some verbs can occur without se. |
+| 365 | passive se | se-passive; passive-vs-impersonal | mapped — dedicated | Dedicated page explains patient subject, agent suppression, transitivity requirements, agreement and ser + participle paraphrase. |
+| 366 | impersonal se | se-impersonal; impersonal-constructions | mapped — dedicated | Dedicated page explains indefinite agent, third-person singular, intransitive and prepositional-complement environments, and variable transitive patterns. |
+| 367 | middle se | se-middle | mapped — dedicated | Dedicated page describes spontaneous change of state without an agent and distinguishes eventive middle use from reflexive and passive readings. |
+| 368 | anticausative se | se-middle | partial | The same page explicitly labels the construction “middle / anticausative” and provides causative alternations (abrir a porta vs a porta abre-se). However, it does not establish a separate diagnostic account of middle vs anticausative readings. Preserve the overlap but verify whether the inventory intends two distinct semantic classes. |
+| 369 | se in lexicalised constructions | se-pronominal; pronominal-verbs | mapped — dedicated | Dedicated pronominal page explains lexicalised se, non-compositional meanings and government patterns such as lembrar-se de and queixar-se de. |
+| 370 | passive vs impersonal se | se-agreement; se-passive; se-impersonal | mapped — dedicated | Dedicated agreement page contrasts normative passive agreement with impersonal singular, prepositional complements and variable PT-BR transitive singular. |
+| 371 | agreement with se | se-agreement | mapped — dedicated | Dedicated page gives agreement diagnostics, normative rules and descriptive variation, including vendem-se casas vs vende-se casas. |
+| 372 | diagnostics for se | se-overview; se-agreement | mapped — embedded | The overview gives an argument-structure/agreement/rephrasing diagnostic; the agreement page supplies the passive-vs-impersonal decision sequence and examples. |
+| 373 | Ukrainian false equivalents of se | se-overview; se-pronominal; se-reflexive | mapped — embedded | The overview compares Ukrainian -ся functions and lists false correspondences such as rir (not rir-se for “сміятися”), ter medo / assustar-se and ir-se embora; the pronominal page adds lexical and regional contrasts. |
+
+### Section O interim result
+
+- 13 inventory units inspected (361–373).
+- **12** have dedicated or plausible embedded candidate owners; **1** remains partial.
+- Strong coverage: reflexive, reciprocal, pronominal, passive, impersonal and middle se; lexicalised pronominal verbs; passive/impersonal agreement and diagnostics; Ukrainian false-equivalent warnings.
+- The only partial area is the separate semantic distinction between middle and anticausative se. The existing page groups them together; the taxonomy should not be treated as proof that the two labels are fully differentiated.
+- Conditional conjunction se is explicitly distinguished from clitic se in the overview and is not double-counted as another use of the pronoun.
+
+**Cumulative structural crosswalk progress:** sections A–O now cover units 1–373. Running totals: **258 dedicated/plausible embedded candidate owners and 115 partial units**. Totals sum to 373 inspected units and remain structural dispositions, not claim-level closure.
+
+**Next sequence:** section P, negation (units 374 onward). Keep sentence negation, constituent negation, negative concord, negative indefinites, and lexicalised negative expressions distinct.
