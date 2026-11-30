@@ -766,3 +766,64 @@ This pass separates question type, interrogative word class, constituent choice,
 **Cumulative structural crosswalk progress:** sections A–Q now cover units 1–412. Running totals: **299 dedicated/plausible embedded candidate owners and 113 partial units**. These totals sum to 412 inspected units and remain structural dispositions, not a quality score or claim-level closure.
 
 **Next sequence:** section R, sentence structure and syntax (units 413 onward). Keep constituent order, subject placement, object/clitic order, focus, topicalisation, ellipsis, subordination and discourse structure distinct.
+
+
+## Inventory section R — Sentence structure and syntax (units 413–443)
+
+This pass maps core clause structure, argument/complement roles, word order, information structure, syntactic constructions and clause linking. The strongest owners are `sentence-basics`, `word-order`, `subject-placement`, `topicalization`, `clefts`, valency pages, `causative-constructions`, `raising-and-control`, `complex-predicates), `nominalization`, `ellipsis) and `coordination).
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 413 | canonical SVO order | sentence-basics; word-order | mapped — dedicated | Both pages state neutral SVO; word-order explains it as a baseline, not an absolute rule, and connects it to topic, clitics and regional patterns. |
+| 414 | subject placement | subject-placement; word-order | mapped — dedicated | Dedicated page covers preverbal subject, postverbal subjects with unaccusatives/motion, quotations and information-structural inversion. |
+| 415 | object placement | sentence-basics; word-order; direct-object; indirect-object; clitic-placement | mapped — embedded | The basic structure page gives OD/OI order; word-order distinguishes full NPs from clitics; dedicated object pages and clitic-placement cover their own position systems. |
+| 416 | null-subject syntax | null-subject; sentence-basics | mapped — dedicated | Dedicated pro-drop page explains null subject licensing, person marking, contrast/emphasis, referent shift, PT-BR/PT-PT distribution and the distinction from impersonal clauses. |
+| 417 | predicate structure | sentence-basics; complex-predicates; verb-complement-types | mapped — embedded | Sentence-basics explicitly defines subject/predicate and clause skeleton; complex-predicates and complement-type pages add multi-verb and selected-complement structures. Verify predicate-internal distinctions at claim level. |
+| 418 | direct object | direct-object; verb-complement-types | mapped — dedicated | Dedicated direct-object page explains object role, NP realization and contrast with indirect/oblique complements. |
+| 419 | indirect object | indirect-object; verb-complement-types | mapped — dedicated | Dedicated indirect-object page covers dative role, a/lhe patterns and distinction from direct objects and other PPs. |
+| 420 | oblique complement | verb-complement-types; verb-valency-frames; government-overview; null-oblique-objects | mapped — embedded | Valency and government pages explain selected PP complements, preposition choice and argument frames. The catalog-only null-oblique entry is not counted as substantive coverage. |
+| 421 | predicative complement | verb-complement-types; complex-predicates | partial | The inspected complement-type page covers NP, PP, finite clause and infinitive complements but does not establish a systematic predicative-complement class (subject/object predicatives, copular vs complex-transitive frames). |
+| 422 | adjuncts | argument-vs-adjunct | mapped — dedicated | Dedicated page contrasts selected complements with freely added time/place/manner modifiers and gives removal/meaning diagnostics. |
+| 423 | argument vs adjunct | argument-vs-adjunct; verb-valency-arguments | mapped — dedicated | Dedicated page explicitly distinguishes argument selection from adjunct modification and links the distinction to valency. |
+| 424 | word-order variation | word-order; subject-placement; inversion; topicalization; information-structure | mapped — dedicated/embedded | Pages explain neutral SVO, V–S inversion, topicalization, contrastive focus and information packaging; PT-BR/PT-PT differences are explicit. |
+| 425 | inversion | inversion; subject-placement | mapped — dedicated | Dedicated inversion page distinguishes stylistic/genre/lexically licensed V–S from a general English-style question rule. |
+| 426 | topicalisation | topicalization | mapped — dedicated | Dedicated page covers leftward topic placement, clitic resumption and topic vs focus. |
+| 427 | left dislocation | topicalization; information-structure | mapped — embedded | Topicalization page gives left-dislocated constituents with clitic resumption (e.g. `A Maria, ninguém a viu`) and distinguishes topic from focus. |
+| 428 | right dislocation | information-structure; discourse-overview | partial | The inspected information-structure page explains leftward topic framing and focus, but no systematic right-dislocation owner, right-edge placement diagnostics or resumptive patterns were identified. |
+| 429 | cleft constructions | clefts | mapped — dedicated | Dedicated page covers `é X que`, `é X quem), focus interpretation and contrasts with neutral clauses. |
+| 430 | pseudo-clefts | clefts | mapped — dedicated | The same page explicitly labels and exemplifies `o que ... é X` pseudo-clefts. |
+| 431 | focus | emphasis-focus; information-structure; clefts | mapped — dedicated/embedded | Dedicated pages distinguish topic, new focus and contrastive focus and show cleft and lexical emphasis strategies. |
+| 432 | emphasis | emphasis-focus; sim-nao-emphasis | mapped — dedicated/embedded | Dedicated page covers explicit subject pronouns, emphatic `sim/não), contrast and correction. |
+| 433 | information structure | information-structure; discourse-overview | mapped — dedicated | Dedicated topic/rheme/focus page relates order, intonation, clefts and pronouns to given/new information. |
+| 434 | causative constructions | causative-constructions | mapped — dedicated | Dedicated page distinguishes causing, ordering and permitting, with argument roles and infinitival patterns. |
+| 435 | raising | raising-and-control | mapped — dedicated | Dedicated page contrasts raising with control and explains why the raised subject is not a semantic argument of the higher predicate. |
+| 436 | control | raising-and-control | mapped — dedicated | Dedicated page explains controller/controlled subject relations and contrasts them with raising. |
+| 437 | complex predicates | complex-predicates | mapped — dedicated | Dedicated page covers multi-verb predicate combinations and distinguishes lexical, modal, phase and causative components. |
+| 438 | nominalisation | nominalization | mapped — dedicated | Dedicated page covers conversion of verbal/adjectival material into nouns and related syntactic consequences. |
+| 439 | ellipsis | ellipsis | mapped — dedicated | Dedicated discourse page covers recoverable omission, subject omission vs ellipsis, coordination, short answers and comparative ellipsis. |
+| 440 | coordination | coordination | mapped — dedicated | Dedicated page contrasts equal-rank coordination (`e/mas/ou/nem`) with embedding/subordination and gives clause examples. |
+| 441 | subordination | coordination; complement-clauses; subordinate clause pages | mapped — embedded | The coordination page provides the overview contrast; subordinate pages cover complement and major clause types. A single comprehensive clause hierarchy is a depth check. |
+| 442 | constituent tests | argument-vs-adjunct; verb-valency-arguments | partial | Some valency diagnostics are present, but no systematic toolkit of constituency tests (substitution, movement, coordination, clefting, question tests) was identified. |
+| 443 | ambiguity and attachment | word-order; subject-placement; clefts; information-structure | partial | The pages explain word order and focus but do not provide a systematic account of structural attachment ambiguity, competing parses and diagnostics. The catalog-only `semantic-ambiguity` row falls back to a generic scaffold and is not counted as substantive coverage. |
+
+### Section R interim result
+
+- 31 numbered units inspected (413–443).
+- **27** have dedicated or plausible embedded module-backed owners; **4** remain partial.
+- Strongest coverage: SVO and subject placement, null subjects, direct/indirect objects, valency and argument/adjunct distinction, inversion/topicalization/clefts, information structure, causative/raising/control/complex predicates, nominalisation, ellipsis and clause linking.
+- Main partial areas: predicative complements, right dislocation, constituent tests and structural attachment ambiguity.
+- The catalog contains additional rows such as `subject-object-order`, `null-and-expletive-subjects`, `brazilian-topic-subject`, `vp-ellipsis) and `semantic-ambiguity` that do not have a corresponding reviewed page module in the inspected source set. Under the loader, these fall back to `generatedPageFor`; the generic category scaffold is explicitly documented in `generated-pages.ts` as **not equivalent to a dedicated article**. They are not counted as substantive owners here.
+
+### Methodology refinement — module-backed vs generated catalog entries
+
+The loader first selects a page module by catalog ID; if none exists, it creates a generated catalog page. `generated-pages.ts` states that the generic scaffold is for navigation continuity and is deliberately not treated as equivalent to a dedicated article. Accordingly:
+- a catalog row alone is not evidence of content coverage;
+- a module-backed page can still be draft or too shallow and must be inspected;
+- a generated generic scaffold is a structural placeholder, not a grammar explanation;
+- future cumulative totals should be treated as provisional until earlier sections are checked for catalog-only fallback entries.
+
+This is a refinement to the audit method, not a change to the content loader. No code was changed.
+
+**Cumulative structural crosswalk progress:** sections A–R now cover units 1–443. Running totals before a full module-backed recheck of sections A–Q: **326 dedicated/plausible candidate owners and 117 partial units**. Because this section makes the module-backed/generated distinction explicit, the cumulative total is provisional and may be reduced when earlier catalog-only fallbacks are audited. It remains a structural disposition, not a quality score or claim-level closure.
+
+**Next sequence:** section S, coordination (units 444–455). Inspect the actual coordination module and do not count catalog-only clause/coordination rows as substantive content unless a reviewed module or curated learner layer supports them.
