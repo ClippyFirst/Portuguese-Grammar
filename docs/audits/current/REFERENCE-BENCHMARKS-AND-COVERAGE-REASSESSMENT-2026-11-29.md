@@ -262,3 +262,14 @@ The Portuguese crosswalk now covers mood and modality, units 289–312. This bat
 The audit distinguishes a grammatical mood from semantic modality and from imperative speech-act force. In particular, a page about modal verbs is not by itself a complete epistemic/deontic/volitional framework. Unit 310 is a plausible embedded mapping, not a certified closure.
 
 Cumulative Portuguese structural crosswalk progress: units 1–312, with **209 dedicated/plausible embedded candidate owners and 103 partial units**. These are structural dispositions only, not claim-level closure. Next is section M, infinitive, gerund and participle (units 313–340).
+
+
+## 18. Inventory crosswalk update — section M (units 313–340)
+
+The Portuguese crosswalk now covers infinitive, gerund and participle, units 313–340. This batch has **25 dedicated/plausible embedded candidate owners and 3 partial units**. The strongest coverage is personal/impersonal infinitive, control vs raising, causative constructions, reduced infinitival/gerundial clauses, clitic placement, gerund formation and functions, progressive constructions, and irregular/double participles.
+
+The partial areas are a unified infinitive overview, perception-verb infinitives as a construction family, and regular participle formation. Participle agreement is counted as an embedded candidate because the ser passive explicitly marks agreement with the patient and other pages provide adjacent resultative/nominal evidence; the complete interaction remains open for claim-level review.
+
+A metadata/runtime caveat was also found: the catalog contains `infinitival-reduced-clauses`, `gerundial-reduced-clauses` and `modal-clauses`, but their production module marks them `status: draft`. The current loader selects catalog pages from all page modules without filtering that status. These entries are structurally present but need editorial-status reconciliation; no runtime code was changed.
+
+Cumulative Portuguese structural crosswalk progress: units 1–340, with **234 dedicated/plausible embedded candidate owners and 106 partial units**. These are structural dispositions only, not claim-level closure. Next is section N, verbal periphrases and aspectual constructions (units 341–360).
