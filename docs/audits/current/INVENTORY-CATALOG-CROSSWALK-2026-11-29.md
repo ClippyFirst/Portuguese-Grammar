@@ -2269,3 +2269,61 @@ The adverb cluster has a published overview, degree and position pages, and focu
 **Cumulative structural crosswalk progress:** sections A–AF now cover units 1–781. Running totals: **582 dedicated/plausible embedded candidate owners and 199 partial units**. Totals sum to 781 inspected units and remain structural dispositions, not claim-level closure. Eight candidate owners in this section are review/draft dependent.
 
 **Next sequence:** section AG, conjunctions and connective expressions (units 782–813). Distinguish conjunctions from connective adverbs, discourse markers and multiword conjunctional locutions.
+
+
+## 12. Inventory section AG — Conjunctions and connective expressions (units 782–813)
+
+This batch checks the canonical conjunction and subordinate-clause modules against the inventory. It distinguishes a conjunction from a connective adverb/discourse marker and records editorial status separately from structural existence. A catalog row or loaded draft is not publication-ready coverage.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 782 | conjunction system overview | coordinating; subordinating; coordination | partial | The two overview pages distinguish coordination from subordination, but there is no single system map covering clause vs constituent coordination, locutions, correlatives and the boundary with connective adverbs. |
+| 783 | coordinating conjunctions | coordinating | mapped — dedicated | The page explains e, nem, ou and mas, gives the traditional subclasses, examples, Ukrainian contrasts and PT-BR/PT-PT notes. Reconcile its treatment of conclusives/explanatives with modern analyses of connective adverbs. |
+| 784 | subordinating conjunctions | subordinating; subordinate clause family | mapped — dedicated | The page explains clause dependency, semantic classes and indicative/conjunctive selection, with examples and Ukrainian contrasts. Its inventory of classes is selective rather than exhaustive. |
+| 785 | conjunctive locutions | subordinating; compound-prepositions; subordinate clause family | partial | Examples include ainda que, apesar de que, assim que, já que and para que. The distinction between conjunctive locutions, prepositional locutions and multiword operators is not systematically mapped. |
+| 786 | additive conjunctions | coordinating | mapped — embedded | e and nem are explicitly treated as additive/cumulative; nem... nem is exemplified. Additive correlatives such as não só... mas/como também need fuller treatment. |
+| 787 | alternative conjunctions | coordinating | mapped — embedded | ou, ou... ou, quer... quer and seja... seja are named; confirm ora... ora and the inclusive/exclusive readings with more examples. |
+| 788 | adversative conjunctions | coordinating; connective-adverbs; discourse-markers | partial | mas, porém, contudo and todavia are listed together. The page does not consistently distinguish conjunctions from mobile connective adverbs, nor explain their syntactic diagnostics. |
+| 789 | explanatory conjunctions | coordinating; causal-clauses | partial | pois, que and porque are listed as explanatory in the traditional taxonomy, but their syntactic status and boundary with causal subordination are not resolved. |
+| 790 | conclusive conjunctions | coordinating; connective-adverbs; discourse-markers | partial | logo, portanto, por isso and pois are listed as conclusives. Modern analyses do not treat all of these as conjunctions; distinguish prototypical logo from connective adverbs and discourse markers. |
+| 791 | causal conjunctions | causal-clauses; subordinating | mapped — dedicated/embedded | Dedicated causal-clause owner exists and names porque, como and visto que. The article remains concise; expand the range of causal connectors and the factuality/information-structure conditions where needed. |
+| 792 | temporal conjunctions | temporal-clauses; subordinating | mapped — dedicated/embedded | Dedicated temporal-clause page covers factual, habitual, future and unrealized events; examples contrast indicative with future conjunctive. Verify coverage of the main temporal locutions. |
+| 793 | conditional conjunctions | conditional-clauses; subordinating | mapped — dedicated | Dedicated page covers open, hypothetical and counterfactual conditions and the future/imperfect conjunctive. Check the range of conditional markers beyond se. |
+| 794 | concessive conjunctions | concessive-clauses; subordinating | mapped — dedicated | Dedicated page contrasts embora + conjunctive with apesar de + NP/infinitive and distinguishes concession from cause. Expand marker inventory and register notes if required. |
+| 795 | final/purpose conjunctions | purpose-clauses; subordinating | mapped — dedicated | Dedicated page contrasts para + infinitive with para que + conjunctive and considers subject control. |
+| 796 | comparative conjunctions | comparative-clauses; comparatives | mapped — dedicated | Dedicated page covers inequality, equality, correlatives and ellipsis; do not conflate a comparative marker with a fixed conjunction in every construction. |
+| 797 | consecutive conjunctions | consecutive-clauses; subordinating | mapped — dedicated | Dedicated page covers degree/result with tão/tanto... que. Verify that the degree operator in the main clause is not mislabeled as part of a single conjunctional locution. |
+| 798 | conformative conjunctions | conformative-clauses | partial — draft candidate | A substantive draft exists with conforme, segundo and como, but the page is explicitly status: draft; it is not publication-ready coverage. |
+| 799 | proportional conjunctions | proportional-clauses | partial — draft candidate | A draft owner exists, but its editorial status is draft. Confirm the full range of à medida que, ao passo que and quanto mais... mais... and its distinctions from temporal/comparative clauses. |
+| 800 | modal conjunctions | modal-clauses | partial — draft candidate | A draft owner exists, not a reviewed/published article. Clarify the intended scope of modal clauses and distinguish manner from conformity and comparison. |
+| 801 | locative conjunctions | locative-clauses | partial — draft candidate | A draft owner exists, not a reviewed/published article. Verify whether the category is finite locative subordination, free-relative location or another construction family. |
+| 802 | conjunction vs discourse connective | coordinating; subordinating; connective-adverbs; discourse-markers | partial | Separate articles exist for discourse markers and connective adverbs, but the conjunction page still groups some mobile adverbs with conjunctions. Add diagnostics: fixed clause-initial position, mobility, co-occurrence and constituent coordination. |
+| 803 | conjunction selection and meaning | coordinating; subordinating; individual clause pages | partial | The overview gives semantic classes and some mood-selection patterns; no decision procedure covers polyfunctionality, clause type, register, factuality and syntactic distribution. |
+| 804 | coordination with asyndesis | coordination; ellipsis | partial | Ellipsis discusses omission in coordination, but an explicit account of asyndetic coordination, punctuation, discourse relation and limits is not demonstrated. |
+| 805 | coordination with multiple conjunctions | coordination; coordinating | partial | The overview gives paired forms, but no systematic account of repeated coordinators, scope, parallelism or agreement across multi-member coordination. |
+| 806 | correlative conjunctions | coordinating | partial | Some pairs (ou... ou, quer... quer, seja... seja) appear, but the article does not systematically define correlativity or distinguish additive, alternative and negative pairs. |
+| 807 | negative coordination (nem... nem) | coordinating | mapped — embedded | The page explicitly treats nem and nem... nem, negative concord and the Ukrainian equivalent; clarify additive vs alternative analyses where relevant rather than forcing one universal label. |
+| 808 | additive correlative patterns | coordinating | partial | não só... mas também appears in the table, but lacks a full section on não só... como também, tanto... como, parallelism and agreement. |
+| 809 | conjunctions and punctuation | punctuation; subordinate-clause-punctuation | mapped — embedded | General punctuation and a subordinate-specific draft owner exist. The latter is draft, so exact comma rules for coordinate/subordinate clauses still need a published, reviewed synthesis. |
+| 810 | conjunctions and clause mood | subordinating; subjunctive-triggers; individual clause pages | mapped — embedded | The subordinating page explicitly links semantic class to indicative/conjunctive choice and gives future temporal/conditional examples. Check each construction family and exceptions at claim level. |
+| 811 | Portuguese vs Ukrainian conjunction correspondence | coordinating; subordinating | mapped — embedded | Both overview pages include Ukrainian contrasts, including the mismatch between Ukrainian future forms and Portuguese futuro do conjuntivo. A systematic false-equivalent inventory is not yet present. |
+| 812 | false-equivalent conjunctions | false-friends; coordinating; subordinating | partial | General false-friends content is not equivalent to a conjunction-specific contrastive inventory. Identify high-risk pairs and context-dependent translations. |
+| 813 | fixed conjunctive expressions | subordinating; compound-prepositions; individual clause pages | partial | Several expressions are named across the overview and clause pages, but there is no consolidated inventory distinguishing conjunctional locutions from prepositional locutions and adverbial connectives. |
+
+### Section AG interim result
+
+- 32 inventory units inspected (782–813).
+- **15** have a dedicated or plausible embedded owner; **17** remain partial.
+- Four candidate owners in this section are explicitly draft-status: conformative, proportional, modal and locative clauses. The subordinate-clause punctuation page is also draft-status. Do not count these as reviewed/published closure merely because their catalog IDs exist.
+- The highest-priority conceptual correction is the boundary between conjunctions and connective adverbs/discourse markers. In particular, porém, contudo, todavia, portanto and por isso must not automatically be classified as conjunctions solely because they connect clauses.
+- nem... nem is genuinely negative and additive in many uses; traditional disjunctive labels should not erase this semantic fact.
+- Consecutive tão/tanto... que constructions require a distinction between the degree operator in the main clause and the subordinate que.
+- **Cumulative structural crosswalk progress:** sections A–AG now cover units 1–813. Running totals: **597 dedicated/plausible embedded candidate owners and 216 partial units**. These are structural dispositions, not claim-level closure or a content-quality score.
+- **Next sequence:** section AH, interjections and exclamative expressions (units 814–830). Keep interjections, pragmatic particles, discourse markers, vocatives and ordinary lexical items distinct.
+
+### Sources consulted for this section
+
+- Ciberdúvidas, [Conjunções e preposições](https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/conjuncoes-e-preposicoes/34609) — distinction between coordinating/subordinating conjunctions and conjunctional locutions.
+- Ciberdúvidas, [Conjunções e advérbios conectivos](https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/conjuncoes-correlativas-conjuncoes-subordinativas-e-adverbios-conectivos/38273) — diagnostics separating conjunctions from mobile connective adverbs and correlatives.
+- Ciberdúvidas, [Coordenadas conclusivas e subordinadas consecutivas](https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/coordenadas-explicativas-e-subordinadas-consecutivas/35035) — distinction between conclusive coordination/connectors and degree-based consecutive subordination.
+- Ciberdúvidas, [Coordenação correlativa: nem... nem...](https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/coordenacao-correlativa-nem-nem/38821) — negative additive interpretation of correlative nem... nem.
