@@ -553,3 +553,55 @@ This pass separates grammatical mood selection from semantic modality and from t
 **Cumulative structural crosswalk progress:** sections A–L now cover units 1–312. Running totals: **209 dedicated/plausible embedded candidate owners and 103 partial units**. These totals sum to 312 inspected units and remain structural dispositions, not a quality score or claim-level closure.
 
 **Next sequence:** section M, infinitive, gerund and participle (units 313–340). Keep the personal infinitive distinct from the subjunctive, and keep participial morphology distinct from compound tense, passive and resultative constructions.
+
+
+## Inventory section M — Infinitive, gerund and participle (units 313–340)
+
+This pass separates the three non-finite forms and their syntactic uses. The repository has distinct modules for infinitive, gerund and participle, clitic placement, passive constructions, agreement and subordinate reduced clauses. Most units have plausible owners; the main partial areas are a unified infinitive overview, perception-verb infinitives as a construction family, and regular participle formation.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 313 | infinitive overview | personal-vs-impersonal; impersonal-infinitive; personal-infinitive; finite-vs-nonfinite-subordination | partial | The core form contrast is explicit, and finite/non-finite subordination has an overview, but no single infinitive map integrates form, subject, control, complement/adjunct clauses, clitics and regional usage. |
+| 314 | personal infinitive | personal-infinitive | mapped — dedicated | Dedicated page explains personal endings, subject expression, overlap with future subjunctive in regular forms and contrasts for irregular verbs. |
+| 315 | impersonal infinitive | impersonal-infinitive | mapped — dedicated | Dedicated page explains the invariant infinitive, shared/implicit subject contexts and ordinary modal/periphrastic patterns. |
+| 316 | personal vs impersonal infinitive | personal-vs-impersonal; personal-infinitive | mapped — dedicated | Dedicated contrast page explains subject identity, explicit subject, ambiguity avoidance and the structural choice between forms. |
+| 317 | infinitive subjects | personal-infinitive; personal-vs-impersonal | mapped — embedded | Personal infinitive provides explicit person/number marking and subject diagnostics. Verify control, arbitrary subjects and subject interpretation in all clause types. |
+| 318 | infinitive control | raising-and-control | mapped — dedicated | Dedicated syntax page contrasts control (semantic controller) with raising (no added agent), using tentar/querer vs parecer. |
+| 319 | infinitive after prepositions | infinitive-prepositions; personal-infinitive | mapped — dedicated | Dedicated page covers preposition + infinitive, including personal infinitive when the dependent predication has its own subject. |
+| 320 | infinitival clauses | infinitival-reduced-clauses; finite-vs-nonfinite-subordination | mapped — dedicated/embedded | Dedicated reduced-infinitive clause page defines non-finite dependent predication and covers purpose, time, separate subjects and personal infinitive. It is currently marked `status: draft`; see editorial-status note below. |
+| 321 | infinitive after modal verbs | poder-dever-querer; modal-clauses; impersonal-infinitive | mapped — embedded | Modal verbs and the impersonal-infinitive page explicitly show modal + uninflected infinitive. The draft modal-clauses page may add a clause-level account; verify the catalog-selected version and status. |
+| 322 | infinitive with perception verbs | personal-infinitive; infinitive-vs-subjunctive | partial | Perception-verb contexts are mentioned in infinitive subject/selection explanations, but no dedicated page or systematic contrast of perception + NP + infinitive vs finite complement was identified. |
+| 323 | infinitive with causative verbs | causative-constructions | mapped — dedicated | Dedicated page distinguishes fazer, mandar and deixar; separates causing, ordering and permitting, with argument roles and examples. |
+| 324 | `ao + infinitivo` | infinitival-reduced-clauses; infinitive-prepositions; personal-infinitive | mapped — embedded | The reduced-infinitive page explicitly includes `ao` as a temporal marker and gives `Ao chegar...`; the personal-infinitive page also lists `ao + INF-flex`. Verify contrast with finite `quando)-clauses and aspectual readings. |
+| 325 | infinitive + clitic | clitics-infinitive | mapped — dedicated | Dedicated page covers enclisis after infinitive, clitic before infinitive after prepositions, spelling changes and PT-PT/PT-BR differences. |
+| 326 | gerund formation | gerund-form | mapped — dedicated | Dedicated page covers -ando/-endo/-indo, common irregular forms and orthographic changes. |
+| 327 | gerund functions | gerund-usage | mapped — dedicated | Dedicated page separates gerund form from its uses; examples include manner, accompaniment and non-progressive uses. |
+| 328 | progressive constructions | estar-gerundio; estar-a-infinitive; progressive-br-pt | mapped — dedicated | Dedicated pages cover both progressive structures and their distribution across PT-BR/PT-PT. |
+| 329 | gerundial clauses | gerundial-reduced-clauses | mapped — dedicated | Dedicated page distinguishes independent gerundial reduced clauses from `estar + gerúndio`, with simultaneity, manner and context-dependent causal/conditional readings. It is currently marked `status: draft`; see editorial-status note below. |
+| 330 | PT-BR gerund progressive | estar-gerundio; progressive-br-pt | mapped — dedicated | Dedicated page identifies `estar + gerúndio` as especially frequent in PT-BR without treating it as exclusive to Brazil. |
+| 331 | PT-PT `a + infinitivo` progressive | estar-a-infinitive; progressive-br-pt | mapped — dedicated | Dedicated page covers `estar a + infinitivo` and contrasts regional frequency with the Brazilian gerund construction. |
+| 332 | participle formation | participle; irregular-participles; double-participles | mapped — embedded candidate | The participle overview introduces the form and its roles in compound/passive constructions; irregular and double forms have dedicated pages. A full regular formation paradigm is still a depth check. |
+| 333 | regular participles | participle | partial | The general participle page is concise and does not establish a systematic regular `-ado/-ido` formation account, exceptions and morphophonological patterns. |
+| 334 | irregular participles | irregular-participles | mapped — dedicated | Dedicated page gives high-frequency irregular forms and warns against deriving them mechanically from the infinitive. |
+| 335 | double participles | double-participles | mapped — dedicated | Dedicated page explains long/short forms, auxiliary distribution, lexical exceptions and PT-PT/PT-BR variation. |
+| 336 | participle with `ter/haver` | ter-haver-participle; double-participles | mapped — dedicated | Dedicated page covers compound constructions with ter/haver; double-participle page adds form selection and distribution. |
+| 337 | participle with `ser` | ser-passive; double-participles | mapped — dedicated | The passive page explicitly covers ser + participle and agreement with the patient; double participles add the short-form distribution. |
+| 338 | participle with `estar` | estar-participle; double-participles | mapped — dedicated | Dedicated page distinguishes estar + participle as a result-state predicate from ser passive. |
+| 339 | resultative participles | estar-participle | mapped — dedicated | Dedicated page explicitly describes the result-state reading and contrasts it with eventive passive. |
+| 340 | participle agreement | ser-passive; agreement-na; estar-participle | mapped — embedded candidate | Passive participle agreement with the patient is explicit; nominal agreement and result-state examples provide adjacent evidence. A complete account across passive, adjectival/resultative and double-participle constructions remains a claim-level check. |
+
+### Section M interim result
+
+- 28 numbered units inspected (313–340).
+- **25** have dedicated or plausible embedded candidate owners; **3** remain partial.
+- Strongest coverage: personal/impersonal infinitive, control vs raising, causatives, infinitival reduced clauses, clitic placement, gerund formation/functions, progressive constructions, gerundial reduced clauses and double/irregular participles.
+- Main partial areas: an integrated infinitive overview, perception-verb infinitives as a construction family and regular participle formation.
+- Unit 340 is counted as a plausible embedded owner, not a certified closure: agreement is explicit in the ser passive, but the full interaction with resultative predicates and double participles needs claim-level verification.
+
+### Editorial-status caveat — draft subordinate modules
+
+The canonical catalog contains rows for `infinitival-reduced-clauses`, `gerundial-reduced-clauses` and `modal-clauses`, while their source module `subordinate-production-4.ts` marks them `status: draft`. The current `src/content/load.ts` loads all page modules and selects pages by catalog ID; the inspected loader does not filter candidates by editorial status. These are structurally present catalog owners, but their draft metadata should be reconciled with the intended publication/review policy. No routing or status code was changed in this audit.
+
+**Cumulative structural crosswalk progress:** sections A–M now cover units 1–340. Running totals: **234 dedicated/plausible embedded candidate owners and 106 partial units**. These totals sum to 340 inspected units and remain structural dispositions, not a quality score or claim-level closure.
+
+**Next sequence:** section N, verbal periphrases and aspectual constructions (units 341–360). Keep phase, aspect, tense and modality separate; distinguish a grammatical periphrasis from lexicalized verb + infinitive sequences.
