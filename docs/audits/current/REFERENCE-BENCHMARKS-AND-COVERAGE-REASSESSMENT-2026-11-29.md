@@ -514,3 +514,11 @@ The Portuguese crosswalk now covers relative constructions (units 483–494): **
 The partial area is a systematic mood-selection framework across relative-clause types and antecedent classes. The audit also preserves the register distinction between formal PT pied-piping and colloquial PT-BR stranded-preposition patterns.
 
 Cumulative Portuguese structural crosswalk progress: units 1–494, with **364 dedicated/plausible embedded candidate owners and 130 partial units**. These are structural dispositions only. Next is section V, passive, impersonal and existential constructions (unit 495 onward).
+
+## 27. Inventory crosswalk update — section V (units 495–510)
+
+The Portuguese crosswalk now covers passive, impersonal and existential constructions (units 495–510): **14 dedicated/plausible embedded candidate owners and 2 partial units**. Strong coverage includes ser passive, por-agent expression, passive/impersonal se, diagnostics, existential haver/ter, existir, temporal fazer, general impersonal predicates and resultative estar + participle.
+
+Partial areas are agent expressions beyond por and a systematic inventory of meteorological predicates. The audit explicitly distinguishes eventive passive (ser + participle) from resultative state (estar + participle).
+
+Cumulative Portuguese structural crosswalk progress: units 1–510, with **378 dedicated/plausible embedded candidate owners and 132 partial units**. These are structural dispositions only. Next is section W, agreement and concordance (units 511–525).
