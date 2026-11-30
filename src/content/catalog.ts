@@ -257,7 +257,7 @@ const ROWS: Row[] = [
   ["haver-de", "periphrases", "haver-de", "haver de", "haver de", "haver de", "Намір, приреченість, формальний обов'язок.", "haver de,hei de", "ter-de,haver", "high"],
   ["acabar-de", "periphrases", "acabar-de", "acabar de", "acabar de", "acabar de", "Щойно: acabo de chegar.", "acabar de,щойно", "comecar-a,tense-aspect", "medium"],
   ["voltar-a", "periphrases", "voltar-a", "voltar a", "voltar a", "voltar a", "Повторна дія: voltou a chover.", "voltar a,знову", "comecar-a", "high"],
-  ["comecar-a", "periphrases", "comecar-a", "começar a / continuar a / deixar de", "Perífrases aspetuais", "Aspectual periphrases", "Початок, тривання, припинення.", "começar a,continuar a,deixar de", "acabar-de,gerund-usage", "medium"],
+  ["comecar-a", "periphrases", "comecar-a", "Початкова фазова перифраза: começar a", "começar a + infinitivo", "começar a + infinitive", "Початок дії або процесу за моделлю começar a + infinitivo.", "começar a,começar a + infinitivo,початкова фазова перифраза", "acabar-de,gerund-usage", "medium"],
   ["ir-infinitive", "periphrases", "ir-infinitive", "ir + infinitivo", "ir + infinitivo", "ir + infinitive", "Найчастотніше майбутнє в розмові.", "ir infinitivo,vou fazer,майбутнє", "futuro,ir-vir", "high"],
   ["other-periphrases", "periphrases", "other", "Інші перифрази", "Outras perífrases", "Other periphrases", "andar a, ficar a, vir a, estar para.", "andar a,ficar a,vir a", "progressive-br-pt,estar-a-infinitive", "medium"],
 
