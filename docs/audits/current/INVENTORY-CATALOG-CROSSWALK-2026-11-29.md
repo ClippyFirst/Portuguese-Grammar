@@ -1053,3 +1053,70 @@ This pass separates derivation from inflection, prefixation from suffixation, pr
 **Cumulative structural crosswalk progress:** sections A–X now cover units 1–545. Running totals before the full module-backed recheck of sections A–Q: **414 dedicated/plausible candidate owners and 131 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
 
 **Next sequence:** section Y, spelling and orthography (units 546 onward). Distinguish phonological rules, grapheme-to-phoneme correspondences, accentuation, hyphenation, capitalization and punctuation.
+
+
+## Inventory section X continued — Derivation refinement (units 546–549)
+
+The canonical Section X continues after unit 545. These four units were checked against the module-backed affix overview and the focused evaluative/compound-noun pages.
+
+| Unit | Inventory unit | Candidate page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 546 | productive vs lexicalised derivation | word-formation-affixes; diminutives; augmentatives | mapped — embedded | The affix page explicitly distinguishes productive models from lexically fixed nominalisations and suffix choices; evaluative pages show forms whose meanings have lexicalised. |
+| 547 | neologism formation | word-formation-affixes | partial | The page states that Portuguese continuously forms new words with prefixes/suffixes, but does not explain neologism creation, borrowing/adaptation, blending or constraints on new formations. |
+| 548 | derivational semantic shifts | word-formation-affixes; diminutives; augmentatives; compound-nouns | mapped — embedded | Pages give examples of polarity reversal, category change, evaluative shifts and lexicalised meanings; a systematic semantic taxonomy remains a depth check. |
+| 549 | orthographic effects of derivation | word-formation-affixes; spelling; reading-rules | mapped — embedded | The affix page explicitly covers in-/im-/i-/ir- assimilation and orthographic forms; spelling/reading pages provide adjacent grapheme rules. Check suffix-driven stress and spelling changes systematically. |
+
+**Section X cumulative result:** units 526–549: **18** dedicated/plausible module-backed owners and **6** partial units. The partial set includes adjectivisation, systematic verbal derivation, compound adjectives, compound verbs, lexicalisation and neologism formation.
+
+## Inventory section Y — Phonetics, phonology and pronunciation (units 550–583)
+
+The repository's core pronunciation coverage is concentrated in five pages in `phonetics.ts`: phonetics overview, vowels, nasal vowels, consonants and stress/prosody. The spelling module adds grapheme-to-sound reading rules and orthographic stress. This is a useful core, but it is not a full phonological or pronunciation curriculum.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 550 | phonetics vs phonology | phonetics-overview | mapped — dedicated | The overview explicitly distinguishes orthography, phonology (contrast system) and phonetics (realisation), with grapheme → phoneme → phonetic realisation. |
+| 551 | phoneme vs allophone | phonetics-overview; consonants-phonetics | partial | The overview distinguishes phoneme from phonetic realisation, but no explicit allophone definition, conditioning environment or contrastive diagnostic was identified. |
+| 552 | vowel system | vowels-phonetics | mapped — dedicated | Dedicated page introduces the vowel system, stressed/unstressed positions and open/closed e/o contrasts. It is a learner overview, not a complete dialectal IPA chart. |
+| 553 | open vs closed e/o | vowels-phonetics | mapped — dedicated | Dedicated page gives /e/–/ɛ/ and /o/–/ɔ/ contrasts, acute/circumflex spelling cues and minimal lexical examples. |
+| 554 | unstressed-vowel reduction | vowels-phonetics; phonetics-overview | mapped — embedded | Vowel page explicitly contrasts stronger PT-PT reduction with PT-BR position/region-sensitive realisation. Detailed vowel charts and reduction environments remain a depth check. |
+| 555 | nasal vowels | nasal-vowels | mapped — dedicated | Dedicated page explains nasal resonance as part of vowel/syllable structure and contrasts it with a full following nasal consonant. |
+| 556 | nasal diphthongs | nasal-vowels | mapped — dedicated | Dedicated page names -am/-em/-ão and gives mãe, não, nação and bem; a full inventory of nasal diphthongs is still a depth check. |
+| 557 | oral diphthongs | vowels-phonetics; reading-rules | partial | No dedicated oral-diphthong inventory or systematic rising/falling classification was found in the phonetics module. |
+| 558 | triphthongs | vowels-phonetics; reading-rules | partial | No dedicated triphthong inventory, syllable analysis or regional realisation guide was identified. |
+| 559 | semivowels/glides | vowels-phonetics; reading-rules | partial | No systematic treatment of /j/ and /w/ as glides, their distribution or syllabification was found. |
+| 560 | consonant system | consonants-phonetics | partial | The page focuses on selected difficult consonants/digraphs (r, s, x, nh, lh, ch), not a complete consonant inventory with place/manner/voicing and all major variants. |
+| 561 | r/rr | consonants-phonetics; reading-rules | mapped — dedicated | Dedicated consonant page distinguishes strong r and intervocalic rr from single r and explains major positional/variety differences. |
+| 562 | s and positional variants | consonants-phonetics; reading-rules | mapped — dedicated | Dedicated page notes s before consonants and word-final s, with sibilant/sh-like variants and regional differences. |
+| 563 | x | consonants-phonetics; reading-rules | mapped — dedicated | Dedicated page warns that x has multiple realisations and requires lexical/positional analysis rather than a single sound rule. |
+| 564 | lh/nh/ch | consonants-phonetics; reading-rules | mapped — dedicated | Dedicated page provides the core digraph contrasts and examples vinho, filho and chave. |
+| 565 | c/ç | reading-rules | mapped — embedded | Reading rules cover c/ç/qu grapheme-to-sound patterns. This is useful orthographic decoding, not a complete phoneme/allophone account. |
+| 566 | g/j | reading-rules | mapped — embedded | Reading rules explain g before e/i, gu before e/i and j; check regional/lexical exceptions separately. |
+| 567 | b/v | reading-rules | mapped — embedded | Reading rules explain the shared phonemic value of b/v in standard Portuguese and contrast it with Ukrainian spelling expectations. |
+| 568 | syllable structure | phonetics-overview; stress-phonology | partial | Syllable is mentioned in stress/phonetic explanations, but no systematic onset/nucleus/coda or permissible-cluster account was identified. |
+| 569 | syllabification | spelling; stress-phonology | partial | No dedicated syllable-division page or complete orthographic/phonological syllabification algorithm was identified. |
+| 570 | stress | stress-phonology; stress | mapped — dedicated | Dedicated phonology page distinguishes lexical stress from written accent and names the main stress classes. |
+| 571 | word stress patterns | stress-phonology; stress | mapped — embedded | Oxytone/paroxytone/proparoxytone classes are explicit; irregular stress and suffix/ending interactions need deeper coverage. |
+| 572 | prosody | stress-phonology; phonetics-overview | partial | Prosody is named and linked to rhythm/variety, but there is no integrated account of prosodic phrases, prominence, boundary tones and discourse functions. |
+| 573 | intonation | questions-yesno; sentence-types; phonetics-overview | partial | Question pages mention intonation and the phonetics overview notes prosodic variation, but no contour inventory or production/perception progression was found. |
+| 574 | rhythm | phonetics-overview; stress-phonology | partial | Rhythm is mentioned as a PT-BR/PT-PT difference, but no account of timing, syllable/foot organisation, speech rate or rhythm diagnostics was identified. |
+| 575 | connected speech | phonetics-overview; consonants-phonetics | partial | No systematic account of cross-word processes in running speech was identified. Individual consonant and vowel variations do not close connected-speech coverage. |
+| 576 | reduction and deletion in connected speech | vowels-phonetics | partial | Unstressed vowel reduction is mentioned, especially PT-PT, but deletion processes and connected-speech environments are not mapped systematically. |
+| 577 | elision | phonetics-overview | partial | No dedicated elision page or explicit inventory of vowel/consonant deletion at word boundaries was found. |
+| 578 | linking phenomena where relevant | phonetics-overview; clitics | partial | No systematic account of linking/resyllabification across word boundaries was identified; clitic attachment is syntactic and should not be mistaken for phonetic linking. |
+| 579 | IPA transcription | phonetics-overview; consonants-phonetics | partial | The pages use phonological notation selectively, but do not teach IPA symbols, broad/narrow transcription or transcription conventions. |
+| 580 | pronunciation lookup methodology | reading-rules; phonetics-overview | partial | Reading rules help decode familiar grapheme patterns, but no procedure for consulting dictionaries/audio, interpreting pronunciation keys or comparing regional recordings was found. |
+| 581 | pronunciation of unfamiliar words | reading-rules; phonetics-overview | mapped — embedded | Reading-rules gives a practical grapheme-to-sound algorithm and phonetics overview explains why position/lexeme/variety matter. It does not replace dictionary lookup for exceptions. |
+| 582 | PT-BR vs PT-PT pronunciation | phonetics-overview; vowels-phonetics; consonants-phonetics; pt-br-pt-pt | mapped — embedded | The phonetics pages explicitly contrast vowel reduction and selected consonant realisations; regional overview contextualises the standards without treating one as defective. |
+| 583 | regional pronunciation variation | phonetics-overview; regional | partial | Regional variation is acknowledged, but there is no structured map of major Brazilian, European, African and regional phonetic patterns with conditioning environments and audio examples. |
+
+### Section Y interim result
+
+- 34 numbered units inspected (550–583).
+- **17** have dedicated or plausible embedded module-backed owners; **17** remain partial.
+- Strongest coverage: phonetics vs phonology, vowel/open-closed e/o contrasts, nasal vowels/diphthongs, selected consonant contrasts, stress and basic PT-BR/PT-PT pronunciation differences.
+- Main partial areas: phoneme/allophone diagnostics, oral diphthongs/triphthongs/glides, full consonant inventory, syllable structure/syllabification, prosodic phrasing, intonation contours, rhythm, connected speech, elision/linking, IPA and pronunciation lookup.
+- The spelling module's reading rules are counted only as embedded grapheme-to-sound support; they do not substitute for a phonological explanation.
+
+**Cumulative structural crosswalk progress:** sections A–Y now cover units 1–583. Running totals before the full module-backed recheck of sections A–Q: **434 dedicated/plausible candidate owners and 149 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see section R.
+
+**Next sequence:** section Z, orthography and punctuation (units 584–609). Separate orthographic accentuation from phonological stress, and punctuation from syntax and prosody.
