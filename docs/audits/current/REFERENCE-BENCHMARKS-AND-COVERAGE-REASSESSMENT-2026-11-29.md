@@ -349,11 +349,11 @@ Cumulative structural crosswalk progress: units 1–494, with **371 candidate ow
 
 ## 27. Inventory crosswalk update — section V (units 495–510)
 
-The Portuguese crosswalk now covers passive, impersonal and existential constructions, units 495–510. This batch has **13 dedicated/plausible module-backed owners and 3 partial units**. Strong coverage includes ser passive, passive agent, passive/impersonal se contrast and agreement, existential haver/ter, temporal fazer, general impersonal constructions and resultative estar + participle.
+The Portuguese crosswalk now covers passive, impersonal and existential constructions, units 495–510. This batch has **14 dedicated/plausible module-backed owners and 2 partial units**. Strong coverage includes ser passive, passive agent, passive/impersonal se contrast and agreement, existential haver/ter, temporal fazer, general impersonal constructions and resultative estar + participle.
 
 Partial areas are por vs other agent expressions, a systematic meteorological-predicate inventory and é preciso/related impersonal necessity predicates. The existential page includes existe/existem in its scope, but its examples focus on há and colloquial Brazilian ter; full paradigms need claim-level verification.
 
-Cumulative structural crosswalk progress: units 1–510, with **384 candidate owners and 126 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section W, agreement and concordance.
+Cumulative structural crosswalk progress: units 1–510, with **385 candidate owners and 125 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section W, agreement and concordance.
 
 
 ## 28. Inventory crosswalk update — section W (units 511–525)
@@ -362,7 +362,7 @@ The Portuguese crosswalk now covers agreement and concordance, units 511–525. 
 
 The expanded `agreement-edge-cases` module is substantive but marked status: draft. Its content is a candidate owner, not editorial approval. Numeral agreement is embedded in cardinal/ordinal form pages; complex quantified NP edge cases still need claim-level review.
 
-Cumulative structural crosswalk progress: units 1–525, with **399 candidate owners and 126 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section X, word formation and derivational morphology.
+Cumulative structural crosswalk progress: units 1–525, with **400 candidate owners and 125 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section X, word formation and derivational morphology.
 
 
 ## 29. Inventory crosswalk update — section X (units 526–545)
@@ -371,7 +371,7 @@ The Portuguese crosswalk now covers word formation and derivational morphology, 
 
 Partial areas are systematic adjectivisation, verbal derivation, compound adjectives, lexical compound verbs and lexicalisation. In particular, syntactic complex predicates are not evidence of lexical compound verbs, and a list of suffixes is not a complete account of productive word formation.
 
-Cumulative structural crosswalk progress: units 1–545, with **414 candidate owners and 131 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section Y, spelling and orthography.
+Cumulative structural crosswalk progress: units 1–545, with **415 candidate owners and 130 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section Y, spelling and orthography.
 
 
 ## 30. Inventory crosswalk update — sections X continued and Y (units 546–583)
@@ -380,7 +380,7 @@ The Portuguese crosswalk now extends through the full word-formation section and
 
 The phonetics core has five module-backed pages: overview, vowels, nasal vowels, consonants and stress/prosody. Strong areas are phonetics-vs-phonology, open/closed e/o, nasal vowels/diphthongs, selected consonant contrasts, lexical stress and basic PT-BR/PT-PT differences. Major partial areas are allophone diagnostics, oral diphthongs/triphthongs/glides, full consonant inventory, syllable structure/syllabification, intonation, rhythm, connected speech, elision/linking, IPA and pronunciation lookup.
 
-Cumulative structural crosswalk progress: units 1–583, with **434 candidate owners and 149 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section Z, orthography and punctuation.
+Cumulative structural crosswalk progress: units 1–583, with **435 candidate owners and 148 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section Z, orthography and punctuation.
 
 
 ## 31. Inventory crosswalk update — section Z (units 584–609)
@@ -389,14 +389,14 @@ The Portuguese crosswalk now covers orthography and punctuation, units 584–609
 
 Partial areas are semicolon, dash, quotation typography, parentheses/brackets, question/exclamation punctuation, ellipsis points and the interaction between punctuation and information structure. The accentuation-advanced and subordinate-clause-punctuation pages are substantive drafts, not reviewed/approved content.
 
-Cumulative structural crosswalk progress: units 1–609, with **453 candidate owners and 156 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section AA, discourse and pragmatics.
+Cumulative structural crosswalk progress: units 1–609, with **454 candidate owners and 155 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section AA, discourse and pragmatics.
 
 
 ## 32. Inventory crosswalk update — section Z continued (units 610–615)
 
 The Portuguese crosswalk now includes the final orthographic units: direct-speech punctuation, hyphenation, word division, compound spelling, Acordo Ortográfico and PT-BR/PT-PT spelling variants. This batch has **4 candidate owners and 2 partial units**. The hyphenation page is substantive handwritten content but remains status: draft. Direct-speech punctuation and word division lack a systematic module-backed treatment.
 
-Cumulative structural crosswalk progress: units 1–615, with **457 candidate owners and 158 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section AA, semantics and interpretation.
+Cumulative structural crosswalk progress: units 1–615, with **458 candidate owners and 157 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section AA, semantics and interpretation.
 
 
 ## 33. Inventory crosswalk update — section AA (units 616–648)
@@ -405,4 +405,4 @@ The Portuguese crosswalk now covers semantics and interpretation, units 616–64
 
 Partial areas are lexical aspect classes, event structure, states/activities/accomplishments/achievements, general termination, cataphora and semantic/structural/lexical ambiguity. Catalog-only rows such as specificity, discourse-reference and semantic-ambiguity are not counted as substantive owners unless a module-backed page supplies the explanation.
 
-Cumulative structural crosswalk progress: units 1–648, with **478 candidate owners and 170 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section AB, pragmatics.
+Cumulative structural crosswalk progress: units 1–648, with **479 candidate owners and 169 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section AB, pragmatics.
