@@ -1,0 +1,105 @@
+# Portuguese Grammar Repository Completion Implementation Plan
+
+> **For agentic workers:** Use superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox syntax for tracking.
+
+**Goal:** Bring Portuguese-Grammar to an evidence-backed, structurally complete, region-aware, and technically verified reference state for Ukrainian-speaking learners.
+
+**Architecture:** Keep the current Portuguese page/catalog architecture and stable routes. Integrate the duplicate-ID/strict-QA audit branch with the focused content corrections, finish the 889-unit crosswalk, then audit remaining partial units, regional accuracy, and user-facing release quality.
+
+**Tech Stack:** TypeScript, Markdown content modules, Node.js, repository Reference QA, static-site validation, GitHub Actions.
+
+**Spec:** PR #14 audit/coverage benchmark and the repository's current content/catalog standards.
+
+## Global Constraints
+
+- Preserve canonical catalog identities and stable page paths.
+- Do not infer linguistic correctness from structural mapping or green CI.
+- Distinguish PT-PT and PT-BR explicitly wherever their grammar or usage differs.
+- Do not treat every partial inventory unit as a missing article; it may be embedded content, depth, evidence, or navigation.
+- Keep draft/review statuses conservative and evidence-based.
+- Use specialist grammar/dictionary sources for contested claims and examples.
+- Do not merge, close, retarget, or publish PRs without explicit approval.
+- Verify the exact final HEAD of every integration branch with both required workflows.
+
+## Review Focus
+
+- A catalog can have unique IDs while page content remains shallow or semantically mis-scoped.
+- PRs can be green on old base commits while the current audit branch has moved.
+- PT-PT proclisis and PT-BR proclisis are not governed by one identical trigger list.
+- A form can be valid in one variety but wrong in another or in the stated construction.
+- A successful static build does not prove live routing, accessibility, or deployment.
+
+---
+
+### Task 1: Consolidate PR #14–20 on one current integration branch
+
+**Files:** catalog, page modules, tests, audit/crosswalk documents.
+
+- [ ] Reconcile exact current PR #14 head with the older base SHAs of #15–20.
+- [ ] Port #15 catalog metadata correction, #16 null-argument/ellipsis refinements, #17 personal-infinitive correction, #18 clitic-placement sources, #19 future-subjunctive examples, and #20 proclisis-trigger precision onto one branch based on the current #14 head.
+- [ ] Preserve each PR's focused scope; do not copy entire stale files over newer audit content.
+- [ ] Add/retain regression tests for unique catalog IDs and the corrected linguistic examples.
+- [ ] Run Reference QA and Validate static site on the exact integrated HEAD.
+- [ ] Keep the original PRs open/draft until the integration result is reviewed; do not merge or close them.
+
+### Task 2: Complete the 889-unit structural crosswalk
+
+**Files:** PR #14 audit/crosswalk and catalog mapping.
+
+- [ ] Reconcile all 889 benchmark units with the current 352 catalog entries and current page owners.
+- [ ] Continue from the next unreviewed section after AG; verify section boundaries and unit counts.
+- [ ] Give each unit a disposition: dedicated, embedded, partial, absent, duplicate, out of scope, or research required.
+- [ ] Resolve the 285 partial units by distinguishing missing claims from insufficient depth, examples, source evidence, or navigation.
+- [ ] Verify the reverse mapping so every content page has a justified canonical/support/deprecated disposition.
+- [ ] Do not claim completion from the 889/889 structural mapping alone.
+
+### Task 3: Complete high-risk claim-level review
+
+**Files:** content modules and evidence/claim audit.
+
+- [ ] Verify null direct objects, null prepositional arguments, null possessors, and VP ellipsis with explicit antecedent/context examples.
+- [ ] Verify `vermos` vs `virmos`, personal infinitive, future subjunctive, and irregular paradigms.
+- [ ] Verify PT-PT `vemo-nos` and the -mos + -nos → -mo-nos rule with direct sources.
+- [ ] Verify PT-PT proclisis triggers and keep PT-BR's broader distribution distinct.
+- [ ] Review `se` constructions, clitic placement in complex predicates, mesoclisis, and agreement.
+- [ ] Review `ser/estar`, `ter/haver`, tense/aspect, subjunctive, personal `a`, articles, and high-impact Ukrainian translations.
+- [ ] For every correction, record the exact claim, source locator, variety, decision, and remaining uncertainty.
+
+### Task 4: Complete corpus and catalog disposition
+
+**Files:** `src/content/catalog.ts`, content modules, audit scripts.
+
+- [ ] Re-count all current modules, page definitions, catalog rows, IDs, and generated routes from the live branch.
+- [ ] Verify the old September audit finding of 132 missing topics is obsolete or still applicable; do not reuse it without a fresh count.
+- [ ] Classify any fallback, draft, stub, or short page against its advertised scope.
+- [ ] Remove filler-generation behavior or replace it with evidence-backed generation only; never emit identical placeholder grammar pages.
+- [ ] Verify every catalog link and related-topic link resolves to a real page.
+- [ ] Enforce unique IDs, unique paths, and justified reverse mapping in strict QA.
+
+### Task 5: Complete PT-PT/PT-BR variation review
+
+**Files:** regional metadata, clitic/verb/pronoun/tense content, source ledger.
+
+- [ ] Audit all material claims for the variety they actually describe.
+- [ ] Review clitic placement, proclisis/enclisis/mesoclisis, pronoun systems, null arguments, progressive constructions, tense/aspect, and address forms.
+- [ ] Avoid presenting PT-PT as a universal baseline or PT-BR as one uniform variety.
+- [ ] Distinguish normative recommendations, frequency, register, region, and speaker variation.
+- [ ] Keep unresolved evidence gaps visible.
+
+### Task 6: Complete technical, browser, accessibility, and SEO QA
+
+**Files:** QA scripts, build workflows, routes, navigation, generated artifacts.
+
+- [ ] Verify current npm scripts and exact-HEAD Reference QA plus Validate static site.
+- [ ] Check generated sitemap, routes, canonical URLs, and search/index artifacts.
+- [ ] Test home, category listings, comparison pages, key grammar articles, complex tables, and cross-links.
+- [ ] Test mobile/desktop, keyboard, focus, zoom 200%, accessible names, contrast, and reduced motion.
+- [ ] Record browser/version, viewport, URL, date, result, and defects; keep the gate open if browser access is unavailable.
+
+### Task 7: Final review and release readiness
+
+- [ ] Re-check PR dependencies, base/head, review state, and exact-head CI.
+- [ ] Perform whole-branch review; fix Critical/Important findings with RED→GREEN tests.
+- [ ] Record deferred minors and unresolved linguistic/source limitations.
+- [ ] Prepare a release-readiness report.
+- [ ] Ask for explicit merge/publish approval; do not merge or deploy before it.
