@@ -2504,3 +2504,14 @@ The catalog/page mismatch for `comecar-a` identified in the 889-unit crosswalk h
 - PR #15 is stacked on PR #14 and remains draft/unmerged; runtime QA is pending on the follow-up PR.
 
 This closes the catalog/body *label mismatch* in the proposed branch, not the broader aspectual-periphrasis coverage question. The missing treatment of `continuar a` and `deixar de` remains an explicit content gap to assess separately.
+
+
+## Follow-up disposition — draft content-quality fixes (2026-11-30)
+
+Two focused follow-ups now address substantive quality issues identified in the structural crosswalk:
+
+- [PR #16 — Refine draft coverage for null arguments, possessors and VP ellipsis](https://github.com/ClippyFirst/Portuguese-Grammar/pull/16) improves four draft pages: null direct objects, null prepositional arguments, null possessors and VP ellipsis. It corrects conceptual boundaries and examples, strengthens PT-BR/PT-PT qualification, and adds specialist sources. Exact-head Reference QA passed.
+- [PR #17 — Correct personal infinitive forms of ver](https://github.com/ClippyFirst/Portuguese-Grammar/pull/17) corrects a false example in the personal-infinitive page: `vermos` is the personal infinitive of `ver`; `virmos` is its future subjunctive (or the personal infinitive of `vir`); `viermos` is the future subjunctive of `vir`. It adds direct source locators. Exact-head Reference QA passed.
+
+Both remain draft and unmerged. The five pages retain draft status; these targeted repairs improve correctness but do not close the 13 partial units in section AL or constitute specialist editorial approval. The `continuar a` / `deixar de` aspectual-periphrasis gap also remains separate after PR #15 narrowed the catalog claim to match the current `começar a` page.
+
