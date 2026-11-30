@@ -691,21 +691,21 @@ This pass distinguishes sentence negation, constituent negation, negative concor
 
 | Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
 |---:|---|---|---|---|
-| 374 | sentence negation with `não` | negation-nao | mapped — dedicated | Dedicated page explains preverbal `não), placement before the verbal group, interaction with clitics and basic examples. |
-| 375 | constituent negation | negation-nao; sim-nao-emphasis | partial | The `não) page gives a simple `café, não chá` contrast, but does not establish the scope, focus, constituent types and prosodic/contextual diagnostics of constituent negation. |
+| 374 | sentence negation with `não` | negation-nao | mapped — dedicated | Dedicated page explains preverbal `não`, placement before the verbal group, interaction with clitics and basic examples. |
+| 375 | constituent negation | negation-nao; sim-nao-emphasis | partial | The `não` page gives a simple `café, não chá` contrast, but does not establish the scope, focus, constituent types and prosodic/contextual diagnostics of constituent negation. |
 | 376 | negative concord | double-negation | mapped — dedicated | Dedicated page explains that multiple negative elements form one negative interpretation, with preverbal/postverbal patterns and Ukrainian contrast. |
 | 377 | negative indefinites | negation-ninguem; double-negation | mapped — embedded | The negative-pronoun page groups ninguém/nada/nenhum and explains position-sensitive negative concord. |
 | 378 | `ninguém` | negation-ninguem | mapped — dedicated | Dedicated section covers preverbal `Ninguém veio` and postverbal `Não vi ninguém`, with common errors. |
-| 379 | `nada` | negation-ninguem; double-negation | mapped — embedded | The pages cover `nada) before/after the verb and combinations such as `não disse nada` and `ninguém disse nada`. |
-| 380 | `nenhum) | negation-ninguem; double-negation | mapped — embedded | Examples cover `nenhuma resposta` and `não conheço nenhum médico`; adjective/pronoun distribution and scope remain a depth check. |
-| 381 | `nunca) | nunca-jamais | mapped — dedicated | Dedicated page explains preverbal `nunca) as independently negative and postverbal `não ... nunca` as a separate positional pattern. |
-| 382 | `jamais) | nunca-jamais | mapped — dedicated | Dedicated page covers the stronger/more formal value and examples; verify register and variety details in claim-level review. |
-| 383 | `nem) | nunca-jamais | mapped — dedicated | Dedicated page covers both correlative `nem...nem` and additive negative uses. |
-| 384 | preverbal negative | negation-ninguem; nunca-jamais; double-negation | mapped — embedded | Preverbal negative indefinites/adverbs independently license negation; the pages contrast them with postverbal forms requiring `não). |
+| 379 | `nada` | negation-ninguem; double-negation | mapped — embedded | The pages cover `nada` before/after the verb and combinations such as `não disse nada` and `ninguém disse nada`. |
+| 380 | `nenhum` | negation-ninguem; double-negation | mapped — embedded | Examples cover `nenhuma resposta` and `não conheço nenhum médico`; adjective/pronoun distribution and scope remain a depth check. |
+| 381 | `nunca) | nunca-jamais | mapped — dedicated | Dedicated page explains preverbal `nunca` as independently negative and postverbal `não ... nunca` as a separate positional pattern. |
+| 382 | `jamais` | nunca-jamais | mapped — dedicated | Dedicated page covers the stronger/more formal value and examples; verify register and variety details in claim-level review. |
+| 383 | `nem` | nunca-jamais | mapped — dedicated | Dedicated page covers both correlative `nem...nem` and additive negative uses. |
+| 384 | preverbal negative | negation-ninguem; nunca-jamais; double-negation | mapped — embedded | Preverbal negative indefinites/adverbs independently license negation; the pages contrast them with postverbal forms requiring `não`. |
 | 385 | postverbal negative | negation-ninguem; nunca-jamais; double-negation | mapped — embedded | Postverbal ninguém/nada and postverbal nunca are explicitly contrasted with preverbal negative forms. |
 | 386 | double negation | double-negation | mapped — dedicated | Dedicated page explains negative concord and multiple negative elements without the “two negatives make a positive” misconception. |
 | 387 | contrastive negation | negation-nao; pragmatics-overview; sim-nao-emphasis | partial | The pages show correction and contrast (`Não, não foi ontem; foi hoje`) and a constituent example, but do not establish a systematic contrastive-focus/scope account. |
-| 388 | negation and clitic placement | negation-nao; clitic-placement; proclisis | mapped — embedded | The `não) page explicitly states that negation triggers proclisis; the clitic page provides the wider placement system. |
+| 388 | negation and clitic placement | negation-nao; clitic-placement; proclisis | mapped — embedded | The `não` page explicitly states that negation triggers proclisis; the clitic page provides the wider placement system. |
 | 389 | negation and mood | subjunctive-not; indicative-vs-subjunctive; subjunctive-logic | mapped — embedded | Subjunctive pages explicitly show that negated opinion predicates such as `não acho que` can change assertion status and mood selection. |
 | 390 | pragmatic uses of negation | pragmatics-overview; sim-nao-emphasis; politeness | partial | The pragmatics overview treats `não` as correction/repair, and sim/não has response/emphasis functions. Refusal, mitigation, disagreement, face-work and register-sensitive indirect negation are not systematically mapped. |
 
@@ -724,19 +724,19 @@ This pass distinguishes sentence negation, constituent negation, negative concor
 
 ## Inventory section Q — Questions and interrogatives (units 391–412)
 
-This pass separates question type, interrogative word class, constituent choice, word order, inversion, `é que`, echo/alternative/negative/rhetorical questions, intonation and regional patterns. The repository has dedicated yes/no, wh-question, question-word-order, BR/PT and `porque) pages, supported by interrogative-pronoun, inversion, cleft and sentence-type pages.
+This pass separates question type, interrogative word class, constituent choice, word order, inversion, `é que`, echo/alternative/negative/rhetorical questions, intonation and regional patterns. The repository has dedicated yes/no, wh-question, question-word-order, BR/PT and `porque` pages, supported by interrogative-pronoun, inversion, cleft and sentence-type pages.
 
 | Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
 |---:|---|---|---|---|
-| 391 | yes/no questions | questions-yesno | mapped — dedicated | Dedicated page covers declarative order plus question intonation, punctuation, no obligatory equivalent of Ukrainian `чи), and selected PT-PT inversion. |
-| 392 | wh-questions | wh-questions | mapped — dedicated | Dedicated page covers initial interrogative words, order variation, examples and the distinction between `o que` and `que). |
+| 391 | yes/no questions | questions-yesno | mapped — dedicated | Dedicated page covers declarative order plus question intonation, punctuation, no obligatory equivalent of Ukrainian `чи`, and selected PT-PT inversion. |
+| 392 | wh-questions | wh-questions | mapped — dedicated | Dedicated page covers initial interrogative words, order variation, examples and the distinction between `o que` and `que`. |
 | 393 | interrogative pronouns | interrogative-pronouns; wh-questions | mapped — dedicated/embedded | Dedicated pronoun page covers quem, o que, qual and quanto; the wh page adds interrogative adverbs and question constructions. |
-| 394 | `o que` | wh-questions; interrogative-pronouns | mapped — embedded | The wh page explicitly distinguishes independent `o que` from `que) as a determiner before a noun. |
-| 395 | `que` | wh-questions; interrogative-pronouns | mapped — embedded | The wh page explains `que horas`, `que queres` and contrasts with `o que); check all determiner/pronoun and register cases. |
+| 394 | `o que` | wh-questions; interrogative-pronouns | mapped — embedded | The wh page explicitly distinguishes independent `o que` from `que` as a determiner before a noun. |
+| 395 | `que` | wh-questions; interrogative-pronouns | mapped — embedded | The wh page explains `que horas`, `que queres` and contrasts with `o que`; check all determiner/pronoun and register cases. |
 | 396 | `quem` | wh-questions; interrogative-pronouns | mapped — embedded | Dedicated interrogative-pronoun page gives `Quem chegou?`; wh page includes preposition + quem. |
 | 397 | `qual` | interrogative-pronouns; wh-questions | mapped — embedded | Interrogative-pronoun page gives `Qual preferes?`; verify determiner vs pronoun and number forms in claim-level review. |
 | 398 | `quanto` | interrogative-pronouns; wh-questions | mapped — embedded | Interrogative-pronoun page gives `Quanto custa?`; wh page includes quantity questions. |
-| 399 | `onde` | wh-questions; question-word-order | mapped — embedded | Dedicated wh page gives `Onde moras?`; word-order page covers subject placement and `onde é que). |
+| 399 | `onde` | wh-questions; question-word-order | mapped — embedded | Dedicated wh page gives `Onde moras?`; word-order page covers subject placement and `onde é que`. |
 | 400 | `quando` | wh-questions | mapped — embedded | Dedicated wh page gives `Quando chegas?`; temporal meaning is clear, though the full interrogative-adverb paradigm is not separate. |
 | 401 | `como` | wh-questions | mapped — embedded | Dedicated wh page gives `Como está?`; the full range of manner/state/degree readings remains a depth check. |
 | 402 | `por que / porque / porquê / por quê` | porque-forms | mapped — dedicated | Dedicated page explicitly contrasts four spellings and PT-BR/PT-PT interrogative and causal patterns. |
@@ -745,7 +745,7 @@ This pass separates question type, interrogative word class, constituent choice,
 | 405 | inversion | inversion; questions-yesno; questions-br-pt | mapped — dedicated/embedded | Dedicated syntax page distinguishes stylistic/lexically restricted inversion from question patterns and compares PT-PT/PT-BR. |
 | 406 | `é que` | questions-yesno; question-word-order; clefts | mapped — embedded | Question pages use `onde é que`; clefts explains focus and the related cleft/explanatory uses. Verify that interrogative `é que` is not conflated with all cleft uses. |
 | 407 | echo questions | sentence-type-vs-intonation; wh-questions | mapped — embedded candidate | The sentence-type/intonation page explicitly gives echo repetition and surprise (`Amanhã?`). It is marked `status: draft`; see editorial-status note. |
-| 408 | alternative questions | questions-yesno; wh-questions | partial | No dedicated alternative-question pattern or systematic `ou)-choice question account was found in the inspected pages. |
+| 408 | alternative questions | questions-yesno; wh-questions | partial | No dedicated alternative-question pattern or systematic `ou`-choice question account was found in the inspected pages. |
 | 409 | negative questions | questions-yesno; pragmatics-overview | partial | The yes/no page gives `Não queres café?`, but does not systematically explain negative-question presupposition, expectation, confirmation-seeking or pragmatic force. |
 | 410 | rhetorical questions | rhetorical-questions; sentence-type-vs-speech-act | mapped — dedicated candidate | Dedicated rhetorical-question page distinguishes information-seeking from evaluative, reproachful and reflective functions. It is marked `status: draft`; see editorial-status note. |
 | 411 | question intonation | questions-yesno; sentence-type-vs-intonation | mapped — embedded candidate | Yes/no page identifies question intonation; the sentence-type page explains prosodic interpretation and echo/surprise, but is marked `status: draft`. No detailed contour inventory is established. |
@@ -757,7 +757,7 @@ This pass separates question type, interrogative word class, constituent choice,
 - **20** have dedicated or plausible embedded candidate owners; **2** remain partial.
 - Strongest coverage: yes/no and wh-question formation, interrogative pronouns, `porque` orthography, question word order, inversion and PT-BR/PT-PT patterns.
 - Main partial areas: alternative questions and the pragmatic system of negative questions.
-- Echo, rhetorical and intonation material is present in catalog-linked pages, but some pages are marked `status: draft); their editorial status should be reconciled before treating them as reviewed/closed.
+- Echo, rhetorical and intonation material is present in catalog-linked pages, but some pages are marked `status: draft`; their editorial status should be reconciled before treating them as reviewed/closed.
 
 ### Editorial-status caveat — draft question/pragmatics pages
 
