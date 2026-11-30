@@ -683,3 +683,40 @@ This pass distinguishes reflexive, reciprocal, pronominal, passive, impersonal, 
 **Cumulative structural crosswalk progress:** sections A–O now cover units 1–373. Running totals: **265 dedicated/plausible embedded candidate owners and 108 partial units**. These totals sum to 373 inspected units and remain structural dispositions, not a quality score or claim-level closure.
 
 **Next sequence:** section P, negation (units 374–390). Keep sentence negation, constituent negation, negative concord, negative indefinites, negative polarity, postverbal negation and pragmatic uses distinct.
+
+
+## Inventory section P — Negation (units 374–390)
+
+This pass distinguishes sentence negation, constituent negation, negative concord, negative indefinites, position-sensitive negative elements, clitic placement, mood selection and pragmatic uses. The repository has four canonical negation pages, supported by clitic, subjunctive and pragmatics pages. Core negative concord and the major negative pronouns/adverbs have clear owners; constituent/contrastive scope and broader pragmatic functions remain partial.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 374 | sentence negation with `não` | negation-nao | mapped — dedicated | Dedicated page explains preverbal `não), placement before the verbal group, interaction with clitics and basic examples. |
+| 375 | constituent negation | negation-nao; sim-nao-emphasis | partial | The `não) page gives a simple `café, não chá` contrast, but does not establish the scope, focus, constituent types and prosodic/contextual diagnostics of constituent negation. |
+| 376 | negative concord | double-negation | mapped — dedicated | Dedicated page explains that multiple negative elements form one negative interpretation, with preverbal/postverbal patterns and Ukrainian contrast. |
+| 377 | negative indefinites | negation-ninguem; double-negation | mapped — embedded | The negative-pronoun page groups ninguém/nada/nenhum and explains position-sensitive negative concord. |
+| 378 | `ninguém` | negation-ninguem | mapped — dedicated | Dedicated section covers preverbal `Ninguém veio` and postverbal `Não vi ninguém`, with common errors. |
+| 379 | `nada` | negation-ninguem; double-negation | mapped — embedded | The pages cover `nada) before/after the verb and combinations such as `não disse nada` and `ninguém disse nada`. |
+| 380 | `nenhum) | negation-ninguem; double-negation | mapped — embedded | Examples cover `nenhuma resposta` and `não conheço nenhum médico`; adjective/pronoun distribution and scope remain a depth check. |
+| 381 | `nunca) | nunca-jamais | mapped — dedicated | Dedicated page explains preverbal `nunca) as independently negative and postverbal `não ... nunca` as a separate positional pattern. |
+| 382 | `jamais) | nunca-jamais | mapped — dedicated | Dedicated page covers the stronger/more formal value and examples; verify register and variety details in claim-level review. |
+| 383 | `nem) | nunca-jamais | mapped — dedicated | Dedicated page covers both correlative `nem...nem` and additive negative uses. |
+| 384 | preverbal negative | negation-ninguem; nunca-jamais; double-negation | mapped — embedded | Preverbal negative indefinites/adverbs independently license negation; the pages contrast them with postverbal forms requiring `não). |
+| 385 | postverbal negative | negation-ninguem; nunca-jamais; double-negation | mapped — embedded | Postverbal ninguém/nada and postverbal nunca are explicitly contrasted with preverbal negative forms. |
+| 386 | double negation | double-negation | mapped — dedicated | Dedicated page explains negative concord and multiple negative elements without the “two negatives make a positive” misconception. |
+| 387 | contrastive negation | negation-nao; pragmatics-overview; sim-nao-emphasis | partial | The pages show correction and contrast (`Não, não foi ontem; foi hoje`) and a constituent example, but do not establish a systematic contrastive-focus/scope account. |
+| 388 | negation and clitic placement | negation-nao; clitic-placement; proclisis | mapped — embedded | The `não) page explicitly states that negation triggers proclisis; the clitic page provides the wider placement system. |
+| 389 | negation and mood | subjunctive-not; indicative-vs-subjunctive; subjunctive-logic | mapped — embedded | Subjunctive pages explicitly show that negated opinion predicates such as `não acho que` can change assertion status and mood selection. |
+| 390 | pragmatic uses of negation | pragmatics-overview; sim-nao-emphasis; politeness | partial | The pragmatics overview treats `não` as correction/repair, and sim/não has response/emphasis functions. Refusal, mitigation, disagreement, face-work and register-sensitive indirect negation are not systematically mapped. |
+
+### Section P interim result
+
+- 17 numbered units inspected (374–390).
+- **14** have dedicated or plausible embedded candidate owners; **3** remain partial.
+- Strongest coverage: sentence negation, negative concord, negative pronouns/adverbs, preverbal/postverbal position, and negation-triggered proclisis/mood selection.
+- Main partial areas: constituent negation, contrastive focus/scope, and the pragmatic range of negation.
+- No claim-level closure is implied by the existence of the four negation pages.
+
+**Cumulative structural crosswalk progress:** sections A–P now cover units 1–390. Running totals: **279 dedicated/plausible embedded candidate owners and 111 partial units**. These totals sum to 390 inspected units and remain structural dispositions, not a quality score or claim-level closure.
+
+**Next sequence:** section Q, questions and interrogatives (units 391–412). Separate interrogative forms, question types, word order, inversion, `é que`, echo/alternative/rhetorical questions, intonation and PT-BR/PT-PT variation.
