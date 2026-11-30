@@ -1570,3 +1570,44 @@ The repository has four dedicated negation pages plus important cross-links into
 **Cumulative structural crosswalk progress:** sections A–P now cover units 1–390. Running totals: **272 dedicated/plausible embedded candidate owners and 118 partial units**. Totals sum to 390 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section Q, questions and interrogatives (units 391–412). Keep question form, interrogative word class, word order, intonation and pragmatic question types distinct.
+
+## Inventory section Q — Questions and interrogatives (units 391–412)
+
+This pass separates question form from interrogative word class, word order, inversion, intonation and interactional type. The repository has a compact but coherent question cluster, with some advanced question types still only implicit or represented by examples.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 391 | yes/no questions | questions-yesno | mapped — dedicated | Dedicated page explains declarative-like order plus interrogative intonation, PT-PT inversion possibilities and the absence of a required equivalent of Ukrainian чи. |
+| 392 | wh-questions | wh-questions | mapped — dedicated | Dedicated page covers initial interrogative words, common patterns and variation in word order and register. |
+| 393 | interrogative pronouns | interrogative-pronouns | mapped — dedicated | Dedicated page covers person, thing, choice and quantity forms and preposition + interrogative patterns. |
+| 394 | o que | wh-questions; interrogative-pronouns | mapped — embedded | The wh page distinguishes o que as an independent pronoun from que as a determiner before a noun; examples include O que aconteceu? and O que queres? |
+| 395 | que | wh-questions; interrogative-pronouns | mapped — embedded | The wh page explains que before a noun (Que horas são?) and contrasts it with o que; full distribution by syntactic role remains a depth check. |
+| 396 | quem | interrogative-pronouns; wh-questions | mapped — embedded | Dedicated interrogative-pronoun and wh pages cover person questions, with prepositional examples such as Com quem falas? |
+| 397 | qual | interrogative-pronouns | mapped — embedded | Dedicated pronoun page includes choice among alternatives (Qual preferes?); check plural forms and determiner use in claim-level review. |
+| 398 | quanto | interrogative-pronouns; wh-questions | mapped — embedded | The pages cover quantity questions (Quanto custa?); gender/number agreement and determiner/pronoun distinctions need depth review. |
+| 399 | onde | wh-questions; interrogative-pronouns | mapped — embedded | Dedicated wh page includes location questions and common placement; prepositional location questions need full paradigm verification. |
+| 400 | quando | wh-questions | mapped — embedded | Dedicated wh page includes temporal questions and common initial placement. |
+| 401 | como | wh-questions | mapped — embedded | Dedicated wh page includes manner/state questions and examples; idiomatic and pragmatic uses need separate depth review. |
+| 402 | por que / porque / porquê / por quê | porque-forms | mapped — dedicated | Dedicated page contrasts the four written forms and PT-BR/PT-PT distribution with examples and a table. |
+| 403 | preposition + interrogative | interrogative-pronouns; wh-questions | mapped — embedded | The wh page explicitly gives com quem and de que; the pronoun page states that the preposition often remains before the interrogative. A full preposition-by-pronoun matrix remains a depth check. |
+| 404 | interrogative word order | question-word-order; word-order | mapped — dedicated | Dedicated page treats subject position, new information, long subjects, regional variation and rejects mechanical English-style do-support/inversion. |
+| 405 | inversion | inversion; questions-br-pt | mapped — dedicated | Dedicated syntax page distinguishes optional/genre-sensitive V–S inversion from a universal question rule and compares PT-PT/PT-BR. |
+| 406 | é que | questions-yesno; question-word-order; clefts | mapped — embedded | Question pages explain é que as a common interrogative frame; the cleft page distinguishes interrogative é que from focus and explanatory uses. |
+| 407 | echo questions | questions-yesno; speech-acts | partial | No explicit echo-question page or systematic echo-question description was found in the inspected question/pragmatics modules. |
+| 408 | alternative questions | questions-yesno; wh-questions | partial | Alternative/disjunctive questions are not explicitly treated as a construction class in the inspected question module. |
+| 409 | negative questions | questions-yesno; negation-nao | mapped — embedded | A negative yes/no question is included as an example (Não queres café?), and the general negation page explains sentence negation. Dedicated pragmatic and response-pattern contrasts are not established. |
+| 410 | rhetorical questions | speech-acts; questions-yesno | partial | Speech acts and questions are covered separately, but no explicit account of rhetorical questions, expected answers or pragmatic force was found. |
+| 411 | question intonation | questions-yesno | partial | The yes/no page identifies interrogative intonation as a key signal, but no contour inventory, perception/production progression or systematic distinction among question types was established. |
+| 412 | PT-BR vs PT-PT interrogative patterns | questions-br-pt; questions-yesno; question-word-order | mapped — dedicated | Dedicated regional page compares typical declarative order in PT-BR with more frequent inversion / bare 2sg forms in PT-PT and explains shared é que patterns. |
+
+### Section Q interim result
+
+- 22 inventory units inspected (391–412).
+- **18** have dedicated or plausible embedded candidate owners; **4** remain partial.
+- Strong coverage: yes/no and wh questions, interrogative pronouns, question word order, inversion, é que, por que spelling distinctions and PT-BR/PT-PT patterns.
+- Partial areas: echo questions, alternative questions, rhetorical questions and systematic question intonation.
+- The presence of a negative question example does not establish a complete negative-question pragmatics account; similarly, mentioning intonation does not establish a contour curriculum.
+
+**Cumulative structural crosswalk progress:** sections A–Q now cover units 1–412. Running totals: **290 dedicated/plausible embedded candidate owners and 122 partial units**. Totals sum to 412 inspected units and remain structural dispositions, not claim-level closure.
+
+**Next sequence:** section R, sentence structure and syntax (units 413 onward). Keep canonical SVO, null subjects, argument structure, clause types, marked word order, information structure and constituent movement distinct.
