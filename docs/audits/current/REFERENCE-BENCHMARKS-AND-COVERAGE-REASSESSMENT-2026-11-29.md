@@ -530,3 +530,11 @@ The Portuguese crosswalk now covers agreement and concordance (units 511–525):
 This is a structural mapping result, not claim-level closure. Further checks remain for predicative agreement, variation between formal and notional agreement, and participle agreement across compound, passive, adjectival and resultative environments.
 
 Cumulative Portuguese structural crosswalk progress: units 1–525, with **393 dedicated/plausible embedded candidate owners and 132 partial units**. Next is section X, word formation and derivational morphology (unit 526 onward).
+
+## 29. Inventory crosswalk update — section X (units 526–549)
+
+The Portuguese crosswalk now covers word formation and derivational morphology (units 526–549): **19 dedicated/plausible embedded candidate owners and 5 partial units**. Strong coverage includes prefixation/suffixation, productive negative prefixes, evaluative suffixes, diminutives/augmentatives, nominalization, adjectival/verbal derivation, -mente adverbs, conversion, lexicalisation and orthographic assimilation.
+
+Partial areas are compounding, compound nouns/adjectives/verbs and systematic neologism formation. The audit keeps derivation and compounding separate: productive affix patterns do not prove coverage of compound formation.
+
+Cumulative Portuguese structural crosswalk progress: units 1–549, with **412 dedicated/plausible embedded candidate owners and 137 partial units**. These are structural dispositions only. Next is section Y, phonetics, phonology and pronunciation (unit 550 onward).
