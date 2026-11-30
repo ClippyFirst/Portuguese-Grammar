@@ -482,3 +482,11 @@ The Portuguese crosswalk now covers questions and interrogatives (units 391–41
 Partial areas are echo questions, alternative questions, rhetorical questions and a systematic question-intonation curriculum. The audit does not treat one negative-question example or a brief mention of intonation as proof of full pragmatic/phonological coverage.
 
 Cumulative Portuguese structural crosswalk progress: units 1–412, with **290 dedicated/plausible embedded candidate owners and 122 partial units**. These are structural dispositions only. Next is section R, sentence structure and syntax (unit 413 onward).
+
+## 23. Inventory crosswalk update — section R (units 413–443)
+
+The Portuguese crosswalk now covers sentence structure and syntax (units 413–443): **27 dedicated/plausible embedded candidate owners and 4 partial units**. Strong coverage includes SVO, subject placement/pro-drop, object functions, valency, argument vs adjunct, inversion, topicalization, clefts, focus/information structure, causatives, raising/control, complex predicates, nominalization, ellipsis, coordination and subordination.
+
+Partial areas are predicative complements as a syntactic class, right dislocation, a systematic inventory of constituent tests and structural ambiguity/attachment diagnostics. The audit explicitly avoids treating isolated omission/movement examples as proof of a complete constituency-test framework.
+
+Cumulative Portuguese structural crosswalk progress: units 1–443, with **317 dedicated/plausible embedded candidate owners and 126 partial units**. These are structural dispositions only. Next is section S, coordination (units 444–455).
