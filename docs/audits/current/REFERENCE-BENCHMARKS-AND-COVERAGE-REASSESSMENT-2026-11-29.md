@@ -309,3 +309,12 @@ The Portuguese crosswalk now covers questions and interrogatives, units 391–41
 Alternative questions and the pragmatic system of negative questions remain partial. Echo, rhetorical and intonation material is present in catalog-linked pages, but the relevant pages are marked `status: draft`; the current loader does not filter that status. Their structural presence should not be mistaken for editorial approval.
 
 Cumulative Portuguese structural crosswalk progress: units 1–412, with **299 dedicated/plausible embedded candidate owners and 113 partial units**. These are structural dispositions only, not claim-level closure. Next is section R, sentence structure and syntax.
+
+
+## 23. Inventory crosswalk update — section R (units 413–443)
+
+The Portuguese crosswalk now covers sentence structure and syntax, units 413–443. This batch has **27 dedicated/plausible module-backed owners and 4 partial units**. Strong coverage includes SVO, subject placement, null subjects, direct/indirect objects, valency, argument vs adjunct, inversion, topicalization, clefts/pseudo-clefts, focus, information structure, causatives, raising/control, complex predicates, nominalisation, ellipsis and coordination/subordination.
+
+Partial areas are predicative complements, right dislocation, constituency tests and attachment ambiguity. A source-level loader check also clarified that catalog rows without a page module fall back to a generic generated scaffold; the generator explicitly says this is not equivalent to a dedicated article. Such placeholders are not counted as substantive owners.
+
+The cumulative total through unit 443 is **326 candidate owners and 117 partial**, but is provisional until earlier sections A–Q receive the same module-backed vs generated-fallback check. No code was changed. Next is section S, coordination (units 444–455).
