@@ -354,3 +354,12 @@ The Portuguese crosswalk now covers passive, impersonal and existential construc
 Partial areas are por vs other agent expressions, a systematic meteorological-predicate inventory and é preciso/related impersonal necessity predicates. The existential page includes existe/existem in its scope, but its examples focus on há and colloquial Brazilian ter; full paradigms need claim-level verification.
 
 Cumulative structural crosswalk progress: units 1–510, with **384 candidate owners and 126 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section W, agreement and concordance.
+
+
+## 28. Inventory crosswalk update — section W (units 511–525)
+
+The Portuguese crosswalk now covers agreement and concordance, units 511–525. All **15** units have dedicated or plausible embedded module-backed owners. Strong coverage includes noun/adjective and determiner agreement, subject–verb agreement, a gente, impersonal haver, passive se, participle agreement, collective nouns and semantic-vs-grammatical agreement.
+
+The expanded `agreement-edge-cases` module is substantive but marked status: draft. Its content is a candidate owner, not editorial approval. Numeral agreement is embedded in cardinal/ordinal form pages; complex quantified NP edge cases still need claim-level review.
+
+Cumulative structural crosswalk progress: units 1–525, with **399 candidate owners and 126 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section X, word formation and derivational morphology.
