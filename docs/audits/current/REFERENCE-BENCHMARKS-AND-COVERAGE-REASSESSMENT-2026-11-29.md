@@ -318,3 +318,12 @@ The Portuguese crosswalk now covers sentence structure and syntax, units 413–4
 Partial areas are predicative complements, right dislocation, constituency tests and attachment ambiguity. A source-level loader check also clarified that catalog rows without a page module fall back to a generic generated scaffold; the generator explicitly says this is not equivalent to a dedicated article. Such placeholders are not counted as substantive owners.
 
 The cumulative total through unit 443 is **326 candidate owners and 117 partial**, but is provisional until earlier sections A–Q receive the same module-backed vs generated-fallback check. No code was changed. Next is section S, coordination (units 444–455).
+
+
+## 24. Inventory crosswalk update — section S (units 444–455)
+
+The Portuguese crosswalk now covers coordination, units 444–455. This batch has **10 dedicated/plausible module-backed owners and 2 partial units**. The strongest coverage is the coordination overview, additive/adversative/alternative conjunctions, explanatory/conclusive classes, coordinated clauses, agreement with coordinated subjects/nouns and discourse markers.
+
+Partial areas are coordinated adjective structures and a systematic punctuation account for coordination. The coordinating page also explicitly warns that a coordinating conjunction does not mechanically determine subjunctive mood; preserve this distinction in later clause/mood mapping.
+
+Cumulative structural crosswalk progress: units 1–455, with **336 candidate owners and 119 partial units**, provisional pending module-backed recheck of sections A–Q. Next is section T, subordination and clause types.
