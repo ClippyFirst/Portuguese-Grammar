@@ -652,3 +652,13 @@ Cumulative Portuguese structural progress: units 1–875, with **603 dedicated/p
 Section AL completes the 889-unit structural pass. Only the published discourse-markers page is counted as a dedicated/plausible embedded owner in this batch. Null direct/oblique objects, null possessors, VP ellipsis, bare nominals and PT-BR topic-subject constructions have substantive dedicated bodies in `core-production-3.ts`, but all are draft-status. Emphatic affirmation, biased polar questions, definite/indefinite/expletive null subjects and secondary stress also have substantive but draft-status candidate pages. Minimal answers have two candidate bodies with different editorial statuses (one review, one draft); reconcile before closure.
 
 Final cumulative structural crosswalk: **889/889 units inspected; 604 dedicated/plausible embedded candidate owners; 285 partial units**. This is a completed structural mapping pass, not full claim-level linguistic verification, editorial approval or publication readiness.
+
+
+## 44. Content-quality follow-ups — section AL and personal infinitive (2026-11-30)
+
+- PR #16 refines four substantive but draft-status pages (null direct objects, null prepositional arguments, null possessors, VP ellipsis). It addresses terminology, argument/adjunct and construction boundaries, PT-BR/PT-PT caution, and examples that previously illustrated gapping rather than VP ellipsis. Exact-head Reference QA passed.
+- PR #17 fixes a concrete paradigm/example contradiction in the personal-infinitive page and adds Infopédia and Ciberdúvidas source locators. Exact-head Reference QA passed.
+- PR #15 corrects the `começar a` catalog/body mismatch, but the content coverage of `continuar a` and `deixar de` remains a distinct gap.
+
+These changes do not change article statuses or close the remaining structural/claim-level gaps. All three follow-ups are draft and unmerged; human linguistic review and route/render verification remain required.
+
