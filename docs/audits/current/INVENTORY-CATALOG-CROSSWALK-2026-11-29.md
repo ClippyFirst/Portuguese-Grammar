@@ -1534,3 +1534,39 @@ The repository has a substantial dedicated se cluster. The audit distinguishes t
 **Cumulative structural crosswalk progress:** sections A–O now cover units 1–373. Running totals: **258 dedicated/plausible embedded candidate owners and 115 partial units**. Totals sum to 373 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section P, negation (units 374 onward). Keep sentence negation, constituent negation, negative concord, negative indefinites, and lexicalised negative expressions distinct.
+
+## Inventory section P — Negation (units 374–390)
+
+The repository has four dedicated negation pages plus important cross-links into clitic placement, mood selection, questions and pragmatics. The audit separates negative concord from logical “double negation”, and sentence negation from constituent/contrastive focus.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 374 | sentence negation with não | negation-nao | mapped — dedicated | Dedicated page explains não as the primary sentence-negation marker, its preverbal position, core examples and its effect on clitic placement. |
+| 375 | constituent negation | negation-nao; information-structure | partial | The não page briefly contrasts “Quero café, não chá”, but no systematic constituent-scope account (focus, contrast set, position and ambiguity) was established. |
+| 376 | negative concord | double-negation; negation-ninguem | mapped — dedicated | Dedicated page explains that multiple negative elements express one negative meaning, with postverbal vs preverbal patterns and examples. |
+| 377 | negative indefinites | negation-ninguem; indefinites | mapped — dedicated | Dedicated page treats ninguém, nada and nenhum/nenhuma and their distribution relative to the verb and não. |
+| 378 | ninguém | negation-ninguem | mapped — embedded | Dedicated negative-pronoun page includes preverbal Ninguém veio and postverbal não vi ninguém, with errors and contrast. |
+| 379 | nada | negation-ninguem; double-negation | mapped — embedded | Dedicated page includes Não disse nada and chains with other negative elements; check all syntactic positions in claim-level review. |
+| 380 | nenhum | negation-ninguem; double-negation | mapped — embedded | The same page explains nenhum/nenhuma as negative determiners and gives examples; a fuller paradigm and determiner/pronoun split may be needed. |
+| 381 | nunca | nunca-jamais; double-negation | mapped — dedicated | Dedicated page explains preverbal nunca and postverbal não ... nunca, with examples and warnings against mechanical transfer from Ukrainian. |
+| 382 | jamais | nunca-jamais | mapped — embedded | The same page explains stronger or more literary jamais and gives examples. |
+| 383 | nem | nunca-jamais; double-negation | mapped — embedded | The page treats nem as coordination (“nem... nem”) and additive negative (“nem eu sei”), with examples. |
+| 384 | preverbal negative | negation-ninguem; nunca-jamais; negation-nao | mapped — embedded | Preverbal negative elements can independently license the negative reading: Ninguém veio, Nunca vi isso. |
+| 385 | postverbal negative | negation-ninguem; nunca-jamais | mapped — embedded | Postverbal negative indefinites require preverbal não; postverbal nunca can co-occur with não. The distribution is explained with minimal contrasts. |
+| 386 | double negation | double-negation | mapped — dedicated | Dedicated page explains negative concord and contrasts it with the false logical “two negatives make a positive” analysis. |
+| 387 | contrastive negation | negation-nao; information-structure; pragmatics-overview | partial | Contrastive “X, não Y” is present as a brief example, and discourse pages cover focus/correction, but a full contrastive-negation system and scope diagnostics were not established. |
+| 388 | negation and clitic placement | negation-nao; clitic-placement; proclisis | mapped — dedicated/embedded | The não page identifies proclisis; the clitic-placement page explicitly lists negative operators (não, nunca, jamais, nem, ninguém, nada, nenhum) as triggers and shows the NEG + CL + V pattern. |
+| 389 | negation and mood | subjunctive-not; indicative-vs-subjunctive; imperative-negative | mapped — dedicated/embedded | Dedicated mood pages explain how negated opinion predicates (e.g. não acho que) can select subjunctive; negative imperative uses the subjunctive form. |
+| 390 | pragmatic uses of negation | pragmatics-overview; speech-acts; questions-yesno | partial | The pragmatics overview treats Não as a corrective response and questions can use negative forms, but no systematic account of refusal, correction, mitigation, denial, rhetorical effect and interactional force was identified. |
+
+### Section P interim result
+
+- 17 inventory units inspected (374–390).
+- **14** have dedicated or plausible embedded candidate owners; **3** remain partial.
+- Strongest coverage: sentence negation, negative concord, negative indefinites, ninguém/nada/nenhum, nunca/jamais/nem, preverbal/postverbal distribution, double negation, proclisis triggers and negation-sensitive mood selection.
+- Partial areas: constituent scope, a full contrastive-negation system and pragmatic/interactional uses beyond a brief correction example.
+- Do not conflate negative concord with logical cancellation, or constituent negation with sentence negation.
+
+**Cumulative structural crosswalk progress:** sections A–P now cover units 1–390. Running totals: **272 dedicated/plausible embedded candidate owners and 118 partial units**. Totals sum to 390 inspected units and remain structural dispositions, not claim-level closure.
+
+**Next sequence:** section Q, questions and interrogatives (units 391–412). Keep question form, interrogative word class, word order, intonation and pragmatic question types distinct.
