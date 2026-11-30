@@ -1661,3 +1661,34 @@ This pass separates clause skeleton and argument structure from information stru
 **Cumulative structural crosswalk progress:** sections A–R now cover units 1–443. Running totals: **317 dedicated/plausible embedded candidate owners and 126 partial units**. Totals sum to 443 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section S, coordination (units 444–455). Distinguish semantic relations between conjuncts, syntactic coordination of unlike categories, agreement and punctuation.
+
+## Inventory section S — Coordination (units 444–455)
+
+The repository has a general coordination overview, a dedicated coordinating-conjunctions page that classifies the five traditional semantic types, an agreement page that treats coordinated subjects, a punctuation page and a discourse-markers page. This gives all twelve inventory units plausible owners; the next pass should test the depth and distribution of examples rather than assume the general overview closes each subtype.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 444 | coordination overview | coordination; coordinating | mapped — dedicated | Syntax overview distinguishes coordination from subordination and explains that coordinated clauses are structurally equal; conjunction page gives the traditional classes and examples. |
+| 445 | additive coordination | coordinating | mapped — dedicated | Dedicated conjunction page covers e, nem and não só… mas também, with NP/clause examples and negative-concord notes. |
+| 446 | adversative coordination | coordinating | mapped — dedicated | Dedicated page covers mas, porém, contudo and todavia, with register/position distinctions and examples. |
+| 447 | alternative coordination | coordinating | mapped — dedicated | Dedicated page covers ou, ou… ou, ora… ora, quer… quer and seja… seja. |
+| 448 | explanatory coordination | coordinating | mapped — dedicated | Dedicated page identifies pois, que and porque in explanatory coordination and distinguishes coordinating use from subordinate causal clauses. |
+| 449 | conclusive coordination | coordinating | mapped — dedicated | Dedicated page covers logo, portanto, por isso and pois in conclusive use, with position and discourse notes. |
+| 450 | coordinated noun phrases | coordinating; coordination | mapped — embedded | The conjunction page explicitly states that coordination joins words and groups as well as clauses; examples include coordinated nouns. Verify agreement and determiner sharing in more complex NP structures. |
+| 451 | coordinated adjectives | coordinating; agreement-na | mapped — embedded | The general conjunction page licenses coordination of words/groups; nominal agreement page includes coordinated nominal material. A dedicated adjective-phrase coordination example and agreement diagnostics remain a depth check. |
+| 452 | coordinated clauses | coordination; coordinating | mapped — dedicated/embedded | The syntax page gives coordinated clauses and distinguishes them from subordination; conjunction page provides clause-level examples. |
+| 453 | coordination and agreement | agreement-sv; agreement-na; agreement-special | mapped — embedded | Subject–verb agreement page explicitly says coordinated subjects usually take plural agreement; nominal agreement page gives mixed-gender coordinated noun phrases. Verify proximity and notional agreement variants. |
+| 454 | coordination and punctuation | punctuation; coordinating | mapped — embedded | Punctuation page has a dedicated coordination section and contrasts comma use with and-coordination; the conjunction page notes punctuation-sensitive placement of porém/contudo/todavia. |
+| 455 | discourse connectives | discourse-markers; coordinating | mapped — dedicated/embedded | Dedicated discourse-markers page covers então, afinal, aliás and enfim, and distinguishes discourse function from conjunction/temporal use. The conjunction page covers logical connective classes. |
+
+### Section S interim result
+
+- 12 inventory units inspected (444–455).
+- **12** have dedicated or plausible embedded candidate owners; **0** remain structurally unmapped.
+- Strongest coverage: the five traditional coordination classes, their major conjunctions, clause coordination, agreement of coordinated subjects and discourse connectives.
+- Depth checks remain for adjective-phrase coordination, complex NP coordination, proximity/notional agreement and punctuation across longer coordinated structures.
+- Zero partial units in this section means that a plausible structural owner exists for each unit; it does not mean each subtype has passed claim-level review.
+
+**Cumulative structural crosswalk progress:** sections A–S now cover units 1–455. Running totals: **329 dedicated/plausible embedded candidate owners and 126 partial units**. Totals sum to 455 inspected units and remain structural dispositions, not claim-level closure.
+
+**Next sequence:** section T, subordination and clause types (units 456 onward). Map complement, relative, adverbial and non-finite clauses separately; distinguish clause function from connector form and mood selection.
