@@ -827,3 +827,35 @@ This is a refinement to the audit method, not a change to the content loader. No
 **Cumulative structural crosswalk progress:** sections A–R now cover units 1–443. Running totals before a full module-backed recheck of sections A–Q: **326 dedicated/plausible candidate owners and 117 partial units**. Because this section makes the module-backed/generated distinction explicit, the cumulative total is provisional and may be reduced when earlier catalog-only fallbacks are audited. It remains a structural disposition, not a quality score or claim-level closure.
 
 **Next sequence:** section S, coordination (units 444–455). Inspect the actual coordination module and do not count catalog-only clause/coordination rows as substantive content unless a reviewed module or curated learner layer supports them.
+
+
+## Inventory section S — Coordination (units 444–455)
+
+This pass distinguishes the general coordination relation from the five traditional classes of coordinating conjunctions, coordination of phrases vs clauses, agreement effects, punctuation and broader discourse connectives. The repository has a substantial `coordinating` conjunction page, a `coordination` syntax overview, subject/nominal agreement pages and a discourse-markers page.
+
+| Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
+|---:|---|---|---|---|
+| 444 | coordination overview | coordination; coordinating | mapped — dedicated | The syntax overview contrasts equal-rank coordination with embedding/subordination; the conjunction page defines the coordinating relation and its forms. |
+| 445 | additive coordination | coordinating | mapped — dedicated | Dedicated page covers `e), `nem), and repeated `nem…nem), with NP and clause examples. |
+| 446 | adversative coordination | coordinating | mapped — dedicated | Dedicated page covers `mas), `porém), `contudo), `todavia), register and punctuation position. |
+| 447 | alternative coordination | coordinating | mapped — dedicated | Dedicated page covers `ou), `ou…ou), `quer…quer) and `seja…seja). |
+| 448 | explanatory coordination | coordinating | mapped — embedded | The coordinating page explicitly classifies `pois), `que) and coordinating `porque) as explanatory; verify connector-specific distribution and punctuation in claim-level review. |
+| 449 | conclusive coordination | coordinating | mapped — embedded | The coordinating page explicitly classifies `logo), `portanto) and post-comma `pois) as conclusive and gives examples. |
+| 450 | coordinated noun phrases | coordinating; coordination; agreement-na; agreement-sv | mapped — embedded | The coordinating page states that coordination joins words and groups as well as clauses; agreement pages show plural agreement with coordinated subjects/nouns. Verify determiner sharing and agreement edge cases. |
+| 451 | coordinated adjectives | adjective-agreement; agreement-na | partial | The adjective and nominal-agreement pages cover agreement with the head noun and multiple coordinated nouns, but no systematic account of coordinated adjective strings, shared modification or order/coordination ambiguity was identified. |
+| 452 | coordinated clauses | coordination; coordinating | mapped — dedicated/embedded | Both pages explicitly give clause-level coordination and examples with e/mas/ou/nem. |
+| 453 | coordination and agreement | agreement-sv; agreement-na | mapped — embedded | Subject-verb agreement gives coordinated subjects in the plural; nominal agreement gives coordinated nouns and variation in adjective agreement. |
+| 454 | coordination and punctuation | coordinating; coordination | partial | The pages use commas, semicolons and conjunctions in examples and mention connector placement, but no systematic punctuation rule set for NP/clause coordination, comma omission and multi-member lists was found. |
+| 455 | discourse connectives | discourse-markers; discourse-overview; coordinating | mapped — dedicated | Discourse-markers covers então, afinal, aliás, enfim and their discourse functions; coordinating adds logical relations and the boundary between conjunction and discourse marker. |
+
+### Section S interim result
+
+- 12 numbered units inspected (444–455).
+- **10** have dedicated or plausible embedded module-backed owners; **2** remain partial.
+- Strongest coverage: coordination overview, additive/adversative/alternative conjunctions, explanatory/conclusive connector classes, coordinated clauses, subject/nominal agreement and discourse markers.
+- Main partial areas: coordinated adjective structures and systematic punctuation of coordination.
+- The coordinating page explicitly warns that a conjunction does not mechanically determine subjunctive mood; this distinction should be preserved when integrating coordination with the mood inventory.
+
+**Cumulative structural crosswalk progress:** sections A–S now cover units 1–455. Running totals before a full module-backed recheck of sections A–Q: **336 dedicated/plausible candidate owners and 119 partial units**. These totals remain provisional because earlier sections may contain catalog-only generated fallbacks; see the methodology refinement in section R.
+
+**Next sequence:** section T, subordination and clause types (units 456 onward). Inspect each clause family by syntactic function and semantic relation; keep finite/non-finite complements, adjunct clauses and relative clauses distinct.
