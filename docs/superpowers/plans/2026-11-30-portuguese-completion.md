@@ -149,3 +149,6 @@ Inspected the live `common-epicene` and `professions-gender` page owners in `src
 
 
 **Progress record (2026-12-01):** Completed a bounded Task 2 depth audit of inventory unit 28 (gender of professions and personal nouns). The live pages provide paired `professor/professora`, common-gender `estudante`, and `médica`, and warn against a universal suffix rule. They do not yet establish contemporary distribution, institutional style preferences or regional/register variation. Keep mapped — dedicated/embedded, with depth review open. Crosswalk updated; no article or catalog ID changed.
+
+
+**Progress record (2026-12-01):** Completed one bounded Task 2 page-body audit for inventory unit 30 (gender of proper names). The live `articles-proper-names` page covers gender/agreement of personal names and nicknames; `articles-geography` gives fixed gender and agreement for toponyms. These are real embedded owners, but the material is framed mainly around article use and does not form a unified account of lexical gender, referent gender and agreement across proper-name classes. Unit 30 remains partial; the crosswalk records the precise boundary and smallest follow-up. No article, catalog ID or status changed.
