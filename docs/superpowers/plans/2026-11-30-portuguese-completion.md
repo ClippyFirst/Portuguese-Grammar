@@ -163,3 +163,8 @@ Completed a bounded Task 2 body audit of units 32–41 against the live noun-num
 ## Implementation record — 2026-12-01: correct Portuguese `crise → crises`
 
 Moved `crise → crises` into the regular vowel-final plural examples and removed it from the invariant-form examples in both `noun-number` and `irregular-plurals`. Added a regression test that checks the correct section and asserts that neither invariant section contains `crise`. The test was first run RED (205 passed, 1 expected failure) and then passed after the content correction. Exact-head Reference QA and static validation both passed on implementation commit `8131821` (run IDs 46653543834 and 46653543887). Unit 39 is now closed for this issue; units 38, 40 and 41 remain partial.
+
+
+## Progress record — 2026-12-01: noun-number units 38–41
+
+Completed one bounded Task 2 page-body audit. The live owners contain examples for stem alternation, invariant spelling and plural-only lexical forms, but units 38–41 remain partial for the reasons recorded in `docs/audits/current/INVENTORY-CATALOG-CROSSWALK-2026-11-29.md`. No content, catalog ID or review status changed.
