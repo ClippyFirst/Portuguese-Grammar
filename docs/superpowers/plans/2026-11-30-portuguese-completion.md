@@ -173,3 +173,8 @@ Completed one bounded Task 2 page-body audit. The live owners contain examples f
 ## Progress record — 2026-12-01: inventory unit 43 collective nouns
 
 The live `agreement-special` page already contains real but narrow collective-noun coverage: `a maioria` and `um grupo` with singular formal vs plural notional agreement. It does not teach the semantic noun class or its lexical/contextual range. Unit 43 remains partial; no new page or catalog identity was added. See `docs/audits/current/INVENTORY-CATALOG-CROSSWALK-2026-11-29.md`.
+
+
+## Progress record — 2026-12-01: noun classes and multi-noun phrases (units 45–48)
+
+Completed a bounded live-body audit of units 45, 46 and 48. Unit 45 remains partial: the proper-name article page teaches article distribution, not the general proper/common noun-class distinction. Unit 46 has a substantive dedicated compound-nouns owner with structure-sensitive plural patterns. Unit 48 remains partial: compound morphology does not teach syntactic multi-noun phrases (coordination, apposition, noun complements or stacked nominal groups). Unit 47 was not reclassified. Evidence and scope boundaries are recorded in `INVENTORY-CATALOG-CROSSWALK-2026-11-29.md`. No content, catalog ID or review status changed.
