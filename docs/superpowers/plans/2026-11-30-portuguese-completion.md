@@ -155,3 +155,7 @@ Inspected the live `common-epicene` and `professions-gender` page owners in `src
 
 
 **Progress record (2026-12-01):** Completed one bounded depth check for inventory unit 31 (Portuguese gender vs Ukrainian). The dedicated contrast page states the central mismatch principle but illustrates it with only `o problema` and `a foto`; `agreement-na` supplies the useful error `uma problema séria` → `um problema sério`. Unit 31 remains mapped/dedicated for topic presence, with representative false-equivalence coverage still open. No article, ID or status changed.
+
+## Progress record — 2026-12-01: noun-number units 32–41
+
+Completed a bounded Task 2 body audit of units 32–41 against the live noun-number, plural-formation, -ão-plurals and irregular-plurals owners. Units 32–37 have dedicated or explicit embedded coverage for number, regular plural patterns, consonant-final patterns, -ão subclasses and irregular plural formation. Units 38–41 remain partial: stem alternation lacks a systematic subclass explanation; the invariant-form section misplaces `crise → crises` (Priberam confirms `crises` is plural of `crise`); and singularia tantum/pluralia tantum are not explicitly taught. Findings and the direct dictionary locator are recorded in `INVENTORY-CATALOG-CROSSWALK-2026-11-29.md`. No content, ID or review status changed.
