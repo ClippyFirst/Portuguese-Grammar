@@ -143,3 +143,6 @@ Completed one bounded Task 2 audit of inventory unit 8 against the live `fundame
 ## Progress record — 2026-12-01: inventory unit 27 gender vs natural sex audit
 
 Inspected the live `common-epicene` and `professions-gender` page owners in `src/content/pages/nouns.ts`. They show common-gender forms (`o/a estudante`, `o/a artista`) and paired profession forms, but do not explicitly distinguish grammatical gender as an agreement class from the sex/gender of the referent, nor explain epicene nouns whose grammatical gender remains fixed regardless of referent sex. Unit 27 therefore remains partial. The crosswalk now records the exact omission and the smallest adequate content follow-up; no article, catalog ID, or review status was changed. This is a structural/content-depth audit, not a claim that all Portuguese gender usage has been verified.
+
+
+**Progress record (2026-12-01):** Completed one bounded Task 2 page-body audit for inventory unit 29 (gender of borrowed nouns). Live `noun-gender` and `gender-vs-ukrainian` owners cover grammatical gender, agreement and Ukrainian contrasts, but not loanword gender assignment/adaptation. Unit 29 remains partial; next content follow-up should explain sourced assignment tendencies and lexical exceptions without inventing a universal ending rule. Crosswalk updated; no page, catalog ID or status changed.
