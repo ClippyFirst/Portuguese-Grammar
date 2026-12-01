@@ -146,3 +146,6 @@ Inspected the live `common-epicene` and `professions-gender` page owners in `src
 
 
 **Progress record (2026-12-01):** Completed one bounded Task 2 page-body audit for inventory unit 29 (gender of borrowed nouns). Live `noun-gender` and `gender-vs-ukrainian` owners cover grammatical gender, agreement and Ukrainian contrasts, but not loanword gender assignment/adaptation. Unit 29 remains partial; next content follow-up should explain sourced assignment tendencies and lexical exceptions without inventing a universal ending rule. Crosswalk updated; no page, catalog ID or status changed.
+
+
+**Progress record (2026-12-01):** Completed a bounded Task 2 depth audit of inventory unit 28 (gender of professions and personal nouns). The live pages provide paired `professor/professora`, common-gender `estudante`, and `médica`, and warn against a universal suffix rule. They do not yet establish contemporary distribution, institutional style preferences or regional/register variation. Keep mapped — dedicated/embedded, with depth review open. Crosswalk updated; no article or catalog ID changed.
