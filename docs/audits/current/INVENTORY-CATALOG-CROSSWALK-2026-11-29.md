@@ -2556,3 +2556,20 @@ Re-read the live `articles-proper-names` and `articles-geography` owners in `src
 Re-read the live `gender-vs-ukrainian` catalog body in `src/content/pages/nouns.ts` and the full nominal-agreement owner `agreement-na` in `src/content/pages/agreement.ts`. The contrast page states that Portuguese grammatical gender may diverge from Ukrainian and affect articles/adjectives/pronouns, but its worked lexical contrasts are limited to `o problema é sério` and `a foto está pronta`. The agreement owner adds the high-value correction `um problema sério` vs the Ukrainian-influenced error `uma problema séria`, and explicitly relates adjective agreement to the Portuguese noun's grammatical gender.
 
 **Disposition: mapped — dedicated owner, with depth/contrastive-example review still open.** The current pages establish the central principle and one productive false-equivalence diagnostic, but do not yet provide a representative set of high-frequency false friends or distinguish lexical-gender mismatch from differences in the Ukrainian translation's grammatical form (e.g. neuter/collective or mass-like translations). Keep unit 31 mapped rather than partial for topic presence; do not claim comprehensive contrastive coverage. Smallest follow-up: add a sourced, curated mini-set of frequent mismatches and label the exact agreement target in each example. No article, ID or status changed.
+
+### Progress record — 2026-12-01: inventory units 32–41, noun number and plural formation
+
+Read the live `noun-number`, `plural-formation`, `ao-plurals` and `irregular-plurals` owners in `src/content/pages/nouns.ts`. This is a bounded page-body check, not a claim that all nominal morphology is closed.
+
+- **32 — noun number: mapped/dedicated.** `noun-number` defines singular/plural and distinguishes noun-form marking from determiner/adjective agreement and verbal agreement.
+- **33 — regular plural formation: mapped/dedicated-embedded.** The short `plural-formation` owner points to the fuller `noun-number` treatment, which gives the major productive patterns.
+- **34 — plural in -s: embedded.** Examples include `casa → casas`, `livro → livros`, and `café → cafés`.
+- **35 — plural after consonants: embedded.** The page explicitly covers `-r/-z → -es`, `-m → -ns`, and `-al/-el/-ol/-ul → -ais/-éis/-óis/-uis`, with examples.
+- **36 — plural in -ão: mapped/dedicated.** `ao-plurals` distinguishes `-ões`, `-ães` and `-ãos` and correctly warns that the choice is substantially lexical.
+- **37 — irregular plural formation: mapped/dedicated.** `irregular-plurals` distinguishes stem/final-vowel changes, lexicalized `-ão` patterns and invariant graphic forms.
+- **38 — stem alternations: partial.** Examples such as `cão → cães` and `mão → mãos` are present, but the page does not yet systematically distinguish stem alternation from suffix choice or explain the relevant phonological/lexical subclasses.
+- **39 — invariant nouns: partial.** `lápis` and `vírus` correctly illustrate unchanged spelling across number, but `uma crise → duas crises` is mistakenly placed in the same “final -s and invariant forms” example group. `crise` changes to `crises`; Priberam explicitly labels `crises` as the feminine plural of `crise` (https://www.dicionario.priberam.org/crises). This is a concrete example-placement defect, not evidence that the whole page's number explanation is wrong.
+- **40 — singularia tantum: partial.** The inspected pages do not explain lexical nouns restricted to singular; mass-noun treatment is not an equivalent substitute.
+- **41 — pluralia tantum: partial.** The inspected pages do not explain lexical nouns restricted to plural or their agreement behaviour.
+
+**Disposition:** units 32–37 have visible coverage at the level described above; units 38–41 remain partial for the specific reasons recorded. The highest-value correction is to remove `crise → crises` from the invariant-form examples or relocate it to an ordinary plural pattern, then add explicit singularia/pluralia distinctions if those inventory units remain in scope. No article body, catalog ID or review status was changed in this audit checkpoint.
