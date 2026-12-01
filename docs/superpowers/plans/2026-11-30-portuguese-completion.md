@@ -168,3 +168,8 @@ Moved `crise → crises` into the regular vowel-final plural examples and remove
 ## Progress record — 2026-12-01: noun-number units 38–41
 
 Completed one bounded Task 2 page-body audit. The live owners contain examples for stem alternation, invariant spelling and plural-only lexical forms, but units 38–41 remain partial for the reasons recorded in `docs/audits/current/INVENTORY-CATALOG-CROSSWALK-2026-11-29.md`. No content, catalog ID or review status changed.
+
+
+## Progress record — 2026-12-01: inventory unit 43 collective nouns
+
+The live `agreement-special` page already contains real but narrow collective-noun coverage: `a maioria` and `um grupo` with singular formal vs plural notional agreement. It does not teach the semantic noun class or its lexical/contextual range. Unit 43 remains partial; no new page or catalog identity was added. See `docs/audits/current/INVENTORY-CATALOG-CROSSWALK-2026-11-29.md`.
