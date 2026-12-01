@@ -2587,3 +2587,14 @@ Re-read the live `irregular-plurals` and `noun-number` owners in `src/content/pa
 ## Progress record — 2026-12-01: inventory unit 43 collective nouns
 
 Rechecked the catalog and live `src/content/pages/agreement.ts`. There is no dedicated `noun-classes` catalog identity. `agreement-special` does explicitly discuss collective nouns (`a maioria`, `um grupo`) and singular formal vs plural notional agreement, so the topic is not absent. It does not provide a semantic/classification account of collective nouns or a broad set of contextual examples; unit 43 remains partial. This is an owner-depth finding, not a claim that Portuguese collective agreement has been exhaustively checked. No article, catalog ID or review status changed.
+
+
+## Focused partial-resolution batch — noun classes and multi-noun phrases (units 45 and 48, 2026-12-01)
+
+Re-read the live noun and article page modules on PR #14 HEAD `ab7e8149efb8f8561a40e908d2fd32a6435e12aa`, focusing on the actual learner-facing bodies rather than catalog labels.
+
+- **Unit 45 — proper vs common nouns: partial.** The live `articles-proper-names` owner explains article distribution with personal and geographical proper names, but that is not a general definition or contrast of proper-name and common-noun classes. The inspected noun module has no `noun-classes` owner or explicit class-level treatment. Article behaviour is useful adjacent coverage, not a substitute for the semantic/grammatical distinction.
+- **Unit 48 — noun phrases with multiple nouns: partial.** The dedicated `compound-nouns` page defines a compound as one lexical/nominal unit and teaches component-sensitive plural formation (e.g. `guarda-chuva → guarda-chuvas`, `segunda-feira → segundas-feiras`). This does not cover syntactic multi-noun groups: coordination, apposition, noun complements or stacked nominal groups. Do not infer phrase structure from compound morphology.
+- **Unit 46 — compound nouns: mapped — dedicated.** The same page provides a definition, structural patterns, plural examples, exceptions and learner warnings; the remaining question is claim-level/source validation, not whether a dedicated owner exists.
+
+Units 45 and 48 remain partial for distinct reasons. No new catalog identity or article was added; no content, metadata or review status changed. Units 44 and 47 were not reclassified in this pass. This is a bounded owner-depth audit, not a complete resolution of the nominal inventory.
