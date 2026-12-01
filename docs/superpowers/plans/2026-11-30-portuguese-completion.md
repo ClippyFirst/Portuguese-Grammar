@@ -46,9 +46,9 @@
 
 **Files:** PR #14 audit/crosswalk and catalog mapping.
 
-- [ ] Reconcile all 889 benchmark units with the current 352 catalog entries and current page owners.
-- [ ] Continue from the next unreviewed section after AG; verify section boundaries and unit counts.
-- [ ] Give each unit a disposition: dedicated, embedded, partial, absent, duplicate, out of scope, or research required.
+- [x] Reconcile all 889 benchmark units with the current 352 catalog entries and current page owners.
+- [x] Continue from the next unreviewed section after AG; verify section boundaries and unit counts.
+- [x] Give each unit a disposition: dedicated, embedded, partial, absent, duplicate, out of scope, or research required.
 - [ ] Resolve the 285 partial units by distinguishing missing claims from insufficient depth, examples, source evidence, or navigation.
 - [ ] Verify the reverse mapping so every content page has a justified canonical/support/deprecated disposition.
 - [ ] Do not claim completion from the 889/889 structural mapping alone.
@@ -103,3 +103,16 @@
 - [ ] Record deferred minors and unresolved linguistic/source limitations.
 - [ ] Prepare a release-readiness report.
 - [ ] Ask for explicit merge/publish approval; do not merge or deploy before it.
+
+
+## Progress record — 2026-12-01: structural crosswalk verified
+
+The live PR #14 head `56009a27ca4950620fffc2396cdb6d004dc94d12` contains the complete section-by-section crosswalk in `docs/audits/current/INVENTORY-CATALOG-CROSSWALK-2026-11-29.md`. Its sections A–AL account for all 889 inventory units and assign each a structural disposition. The cumulative result is 604 dedicated/plausible embedded candidate owners and 285 partial units. The catalog baseline is 352 entries with 352 unique IDs.
+
+The first three structural-mapping subtasks above are therefore checked. The 285 partial units have **not** been resolved; reverse mapping of every content page has **not** been independently verified; and the crosswalk is not claim-level linguistic validation or publication approval. Those items remain open.
+
+Exact-head technical evidence for PR #14 at `56009a27ca4950620fffc2396cdb6d004dc94d12`:
+- Reference QA: [run 46519202081](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/46519202081) — success.
+- Validate static site: [run 46519202141](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/46519202141) — success.
+
+PR #14 remains open and draft. No branch synchronization, merge, close, or change to `main` was performed.
