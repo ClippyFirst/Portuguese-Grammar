@@ -98,3 +98,40 @@ test("word-formation page distinguishes morphemes, inflection and derivation", (
   assert.match(page, /casa.*casas/s);
   assert.match(page, /feliz.*infeliz/s);
 });
+
+
+test("crise is treated as an ordinary plural, not an invariant noun", () => {
+  const source = fs.readFileSync("src/content/pages/nouns.ts", "utf8");
+
+  const numberStart = source.indexOf('id: "noun-number"');
+  const numberEnd = source.indexOf('p("plural-formation"', numberStart);
+  assert.notEqual(numberStart, -1);
+  assert.notEqual(numberEnd, -1);
+  const numberPage = source.slice(numberStart, numberEnd);
+
+  const regularStart = numberPage.indexOf('title: "Після голосного"');
+  const regularEnd = numberPage.indexOf('title: "Після -r, -z та -m"', regularStart);
+  assert.notEqual(regularStart, -1);
+  assert.notEqual(regularEnd, -1);
+  assert.match(numberPage.slice(regularStart, regularEnd), /crise → crises/);
+
+  const invariantStart = numberPage.indexOf('title: "Фінальне -s та незмінювані форми"');
+  const invariantEnd = numberPage.indexOf('title: "Число видно не лише', invariantStart);
+  assert.notEqual(invariantStart, -1);
+  assert.notEqual(invariantEnd, -1);
+  assert.doesNotMatch(numberPage.slice(invariantStart, invariantEnd), /crise/);
+
+  const irregularStart = source.indexOf('id:"irregular-plurals"');
+  const irregularEnd = source.indexOf('\n{\n  id:"compound-nouns"', irregularStart);
+  assert.notEqual(irregularStart, -1);
+  assert.notEqual(irregularEnd, -1);
+  const irregularPage = source.slice(irregularStart, irregularEnd);
+  const invariantIrregularStart = irregularPage.indexOf('title:"Незмінювана графічна форма"');
+  const invariantIrregularEnd = irregularPage.indexOf('title:"Лексикалізована множина"', invariantIrregularStart);
+  assert.notEqual(invariantIrregularStart, -1);
+  assert.notEqual(invariantIrregularEnd, -1);
+  assert.doesNotMatch(
+    irregularPage.slice(invariantIrregularStart, invariantIrregularEnd),
+    /crise/,
+  );
+});
