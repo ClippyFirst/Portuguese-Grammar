@@ -85,3 +85,15 @@ test("audit:content runs strict identity audit before rich content audit", () =>
     "node scripts/content-audit.mjs && node scripts/audit-grammar-content.mjs",
   );
 });
+
+test("word-formation page distinguishes morphemes, inflection and derivation", () => {
+  const source = fs.readFileSync("src/content/pages/word-formation.ts", "utf8");
+  const start = source.indexOf('id: "word-formation-affixes"');
+  const end = source.indexOf("\\n  },", start);
+  const page = source.slice(start, end < 0 ? undefined : end);
+  assert.match(page, /морфем/i);
+  assert.match(page, /словозмін/i);
+  assert.match(page, /словотвір/i);
+  assert.match(page, /закінчен/i);
+  assert.match(page, /книжк|книжк/i);
+});
