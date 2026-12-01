@@ -95,5 +95,6 @@ test("word-formation page distinguishes morphemes, inflection and derivation", (
   assert.match(page, /словозмін/i);
   assert.match(page, /словотвір/i);
   assert.match(page, /закінчен/i);
-  assert.match(page, /casa.*casas/s);\n  assert.match(page, /feliz.*infeliz/s);
+  assert.match(page, /casa.*casas/s);
+  assert.match(page, /feliz.*infeliz/s);
 });
