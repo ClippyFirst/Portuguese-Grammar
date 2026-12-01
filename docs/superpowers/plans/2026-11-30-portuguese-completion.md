@@ -152,3 +152,6 @@ Inspected the live `common-epicene` and `professions-gender` page owners in `src
 
 
 **Progress record (2026-12-01):** Completed one bounded Task 2 page-body audit for inventory unit 30 (gender of proper names). The live `articles-proper-names` page covers gender/agreement of personal names and nicknames; `articles-geography` gives fixed gender and agreement for toponyms. These are real embedded owners, but the material is framed mainly around article use and does not form a unified account of lexical gender, referent gender and agreement across proper-name classes. Unit 30 remains partial; the crosswalk records the precise boundary and smallest follow-up. No article, catalog ID or status changed.
+
+
+**Progress record (2026-12-01):** Completed one bounded depth check for inventory unit 31 (Portuguese gender vs Ukrainian). The dedicated contrast page states the central mismatch principle but illustrates it with only `o problema` and `a foto`; `agreement-na` supplies the useful error `uma problema séria` → `um problema sério`. Unit 31 remains mapped/dedicated for topic presence, with representative false-equivalence coverage still open. No article, ID or status changed.
