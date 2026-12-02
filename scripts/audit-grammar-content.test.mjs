@@ -297,8 +297,8 @@ test("grammaticalisation guide uses attested Portuguese pathways without treatin
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
-  assert.match(page, /olha/);
-  assert.match(page, /aliás/);
+  assert.match(page, /Olha, não sei/);
+  assert.match(page, /Aliás, queria perguntar-te/);
   assert.match(page, /Mendes.*Lejeune|Lejeune.*Mendes/);
   assert.match(page, /Fagard/);
   assert.match(page, /не.*лінійн|не обов'язково.*лінійн|не всі.*однаков/);
