@@ -448,3 +448,102 @@ test("rhetorical figures draft keeps its canonical catalog identity and review g
   assert.match(page, /status: "draft"/);
   assert.match(catalog, /\["syntactic-rhetorical-figures", "syntax", "syntactic-rhetorical-figures"/);
 });
+
+
+test("AL null-object guide distinguishes null objects from intransitivity and clitic substitution", () => {
+  const source = fs.readFileSync("src/content/pages/core-production-3.ts", "utf8");
+  const start = source.indexOf('id: "null-direct-objects"');
+  const end = source.indexOf("\\n  }),", start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /intransitiv/);
+  assert.match(page, /clitic|клітик/);
+  assert.match(page, /genéricos|generic|узагальнен/);
+  assert.match(page, /anaphoric|анафорич/);
+});
+
+test("AL null oblique arguments preserve verb-selected prepositions and distinguish adjuncts", () => {
+  const source = fs.readFileSync("src/content/pages/core-production-3.ts", "utf8");
+  const start = source.indexOf('id: "null-oblique-objects"');
+  const end = source.indexOf("\\n  }),", start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /argument.*adjunct|аргумент.*обставин/);
+  assert.match(page, /gostar de/);
+  assert.match(page, /PT-PT.*PT-BR|PT-BR.*PT-PT/);
+});
+
+test("AL null possessors distinguish subject and dative external possessors by variety", () => {
+  const source = fs.readFileSync("src/content/pages/core-production-3.ts", "utf8");
+  const start = source.indexOf('id: "null-possessors"');
+  const end = source.indexOf("\\n  }),", start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /external possessor|посесорн.*конструкц/);
+  assert.match(page, /dative|давальн/);
+  assert.match(page, /Brazilian Portuguese|PT-BR/);
+  assert.match(page, /European Portuguese|PT-PT/);
+});
+
+test("AL VP ellipsis is distinguished from null-object ellipsis and gapping", () => {
+  const source = fs.readFileSync("src/content/pages/core-production-3.ts", "utf8");
+  const start = source.indexOf('id: "vp-ellipsis"');
+  const end = source.indexOf("\\n  }),", start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /null object|нульов.*об'єкт/i);
+  assert.match(page, /gapping/i);
+  assert.match(page, /verbal sequences|дієслівн.*послідовност/);
+});
+
+test("AL bare nominal guide contrasts generic, existential, institutional and predicative readings", () => {
+  const source = fs.readFileSync("src/content/pages/core-production-3.ts", "utf8");
+  const start = source.indexOf('id: "bare-nominals"');
+  const end = source.indexOf("\\n  }),", start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /kind|родов|генерич/);
+  assert.match(page, /existential|екзистенц/);
+  assert.match(page, /institutional|інституц/);
+  assert.match(page, /predicative|предикатив/);
+  assert.match(page, /Brazilian Portuguese|PT-BR/);
+});
+
+test("AL Brazilian topic-subject guide contrasts topic-subject with left dislocation and canonical subjects", () => {
+  const source = fs.readFileSync("src/content/pages/core-production-3.ts", "utf8");
+  const start = source.indexOf('id: "brazilian-topic-subject"');
+  const end = source.indexOf("\\n  })", start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /Essa casa bate muito sol/);
+  assert.match(page, /left dislocation|ліва дислокац/);
+  assert.match(page, /Essa cidade tem muitos problemas/);
+  assert.match(page, /agreement|узгоджен/);
+  assert.match(page, /Brazilian Portuguese|PT-BR/);
+});
+
+test("AL null-subject subtype pages separate referential, generic and expletive constructions", () => {
+  const source = fs.readFileSync("src/content/pages/coverage-closure-production-2.ts", "utf8");
+  for (const id of ["definite-null-subjects", "indefinite-null-subjects", "expletive-null-subjects"]) {
+    assert.ok(source.includes(id), `missing ${id}`);
+  }
+  assert.match(source, /generic null subject|узагальнен.*нульов.*підмет/i);
+  assert.match(source, /weather|погодн/);
+  assert.match(source, /existential|екзистенц/);
+});
+
+test("AL secondary stress guide distinguishes phonological prominence from written accent marks", () => {
+  const source = fs.readFileSync("src/content/pages/phonetics.ts", "utf8");
+  const start = source.indexOf('id: "stress-phonology"');
+  assert.notEqual(start, -1);
+  const page = source.slice(start, source.indexOf("\\n  }),", start));
+  assert.match(page, /secondary stress|вторинн.*наголос/i);
+  assert.match(page, /pretonic|переднаголосн/);
+  assert.match(page, /written accent|графічн.*наголос|акцентуац/);
+});
