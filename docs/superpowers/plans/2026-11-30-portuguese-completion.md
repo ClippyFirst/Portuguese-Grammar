@@ -257,3 +257,18 @@ Extended the pass into section AJ after the AI refinements.
 - Added two regression checks and updated AJ rows 860–861. Unit 860 is now mapped to a plausible embedded owner; unit 861 remains mapped as plausible embedded. AJ therefore has 2 mapped/plausible units and 8 partial units; cumulative structural counts are 603/260 through unit 863, 604/271 through unit 875, and 605/284 through unit 889. These are structural dispositions only.
 
 Both pages are published owners; this does not close the remaining AJ phrase-structure units (854–859), free indirect discourse (862), or denotative words/particles (863). Claim-level review and variety coverage remain open.
+
+
+## Progress record — 2026-12-02: AK syntax, rhetorical constructions and locution analysis — units 865–875
+
+Extended the advanced syntax/style pass with a deliberately conservative split between published embedded owners and a new draft guide.
+
+- **Prepositional locutions (865):** expanded the published `compound-prepositions` explanation to distinguish degrees of lexicalisation and semantic transparency, complement frames, and verb-selected prepositional arguments. Added Hardarik Blühdorn's USP study on Portuguese prepositions/locutions. Unit 865 is now a plausible embedded owner; detailed borderline classification remains open.
+- **Rhetorical syntax guide (866–868, 870, 872–873, 875):** added catalogued draft page `syntactic-rhetorical-figures`. It introduces figures of construction and contrasts pleonasm (including its expressive/informative uses and clitic doubling), hyperbaton/anastrophe, anacoluthon, asyndeton and polysyndeton. It explicitly separates grammatical structure from stylistic effect, avoids treating all pleonasm as error, and distinguishes ordinary inversion or regular left dislocation from marked figures. Specialist references include Ciberdúvidas on pleonasm, anacoluthon/hyperbaton, asyndeton/polysyndeton and hyperbaton in Ricardo Reis.
+- **Prolepsis / topicalisation (869):** refined the published topicalisation page to distinguish left dislocation with resumptive clitics from narrative `prolepse` (anticipation of later events). The inventory label remains partial pending specialist reconciliation of the unstable term; no false claim that ordinary topicalisation is a dedicated syntactic prolepsis.
+- **Silepsis (871):** expanded the published special-agreement page with a contrast between regular agreement and agreement with the nearer embedded noun (`Gotas de água pesadas e frias` / `Gotas de água pesada e fria`), with Ciberdúvidas support. Now a plausible embedded owner.
+- **Rhetorical anaphora (874):** expanded the published cohesion page to distinguish referential anaphora from repeated initial material in successive syntactic segments; added the current Ciberdúvidas example `tão leve, tão fresca, tão feliz`. Now a plausible embedded owner.
+- Added five regression tests before the content changes; the initial test-only workflow run failed all five expected new assertions (229 tests, 224 pass, 5 fail). Production content was then added, and the page-boundary test selectors were corrected before the final verification run.
+- Updated AK crosswalk rows and running structural counts: 4 mapped/dedicated-plausible owners and 8 partial units in AK; cumulative **608 dedicated/plausible embedded owners and 281 partial units** across units 1–889. These are structural dispositions, not linguistic closure or a quality score.
+
+The new rhetorical-figures page intentionally remains `draft`; its seven mapped units remain partial until editorial review and publication. Unit 869 also remains partial. No canonical IDs were renamed, no routes or review states were changed, and `main` remains untouched.
