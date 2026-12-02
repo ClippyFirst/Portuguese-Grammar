@@ -2671,3 +2671,8 @@ Re-read the live `discourse-markers` and adjacent `discourse-overview`, `informa
 - **Adjacent owners do not close the gap automatically:** `discourse-overview` gives anaphora and a causal link; `information-structure` covers topic/focus; `cohesion-reference` covers anaphora, repetition and reference chains. These are useful neighbouring modules, but not a full discourse-marker inventory.
 
 **Disposition:** keep unit 889 mapped to its dedicated owner, but treat it as introductory coverage rather than claim-level closure. The structural crosswalk classification remains valid; the remaining work is a bounded content-depth and source audit, not a new overview page. No learner-facing page, catalog identity, route or review status changed.
+
+
+## 2026-12-02 follow-up — unit 889 disposition boundary
+
+The dedicated `discourse-markers` owner is correctly mapped and contains meaningful introductory explanations for `então`, `afinal`, `aliás` and `enfim`. The adjacent `discourse-overview`, `information-structure` and `cohesion-reference` owners add anaphora, topic/focus and reference-chain coverage, but do not collectively demonstrate a complete discourse-marker taxonomy. The current evidence supports **mapped — dedicated** as a structural ownership decision, not claim-level closure. Keep the existing status and do not create another overview. Remaining work is targeted source-backed expansion of interactional, textual, epistemic, reformulative and turn-management functions, with variety/register evidence attached to individual forms rather than a generic regional note.
