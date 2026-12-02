@@ -152,6 +152,7 @@ test("interjections guide covers response functions, register and false-equivale
   assert.match(page, /хибн|нееквівалент/);
   assert.match(page, /Ó pá/);
   assert.match(page, /Ciberdúvidas — «Ó pá/);
+  assert.match(page, /Priberam — fixe/);
   assert.match(page, /SciELO|repositório/);
 });
 
