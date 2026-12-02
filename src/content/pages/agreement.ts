@@ -81,7 +81,7 @@ export const pages: GrammarPage[] = [
         body: "Особовий займенник може відновлювати рід і число свого антецедента. Це референційне узгодження поза самою іменною групою, а не ще один детермінатив перед іменником.",
         examples: [
           ex("As casas são antigas. Elas precisam de obras.", "Будинки старі. Вони потребують ремонту."),
-          ex("O livro é novo. Ele está na mesa.", "Книжка нова. Він лежить на столі.")
+          ex("O livro é novo. Ele está na mesa.", "Книжка нова. Вона лежить на столі.", "PT" as never)
         ]
       },
       {
