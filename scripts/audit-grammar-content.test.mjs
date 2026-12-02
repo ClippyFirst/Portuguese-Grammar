@@ -435,3 +435,16 @@ test("compound prepositions guide distinguishes lexicalised frames from uniform 
   assert.match(page, /regência|керуван/);
   assert.match(page, /USP|Universidade de São Paulo/);
 });
+
+
+test("rhetorical figures draft keeps its canonical catalog identity and review gate", () => {
+  const source = fs.readFileSync("src/content/pages/syntax.ts", "utf8");
+  const catalog = fs.readFileSync("src/content/catalog.ts", "utf8");
+  const start = source.indexOf('id: "syntactic-rhetorical-figures"');
+  const end = source.indexOf("\n  },", start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /status: "draft"/);
+  assert.match(catalog, /\["syntactic-rhetorical-figures", "syntax", "syntactic-rhetorical-figures"/);
+});
