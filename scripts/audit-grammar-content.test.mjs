@@ -596,3 +596,33 @@ test("minimal answers guide distinguishes polarity particles from verbal echo an
   assert.match(page, /Ana Maria Martins|The Syntax of Portuguese/);
   assert.match(page, /status: "review"/);
 });
+
+
+test("emphatic affirmation has an independently discoverable canonical page with variety-scoped strategies", () => {
+  const source = fs.readFileSync("src/content/pages/syntax.ts", "utf8");
+  const start = source.indexOf('id: "emphatic-affirmation"');
+  const end = source.indexOf('id: "reported-speech"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /status: "draft"/);
+  assert.match(page, /Comprou, comprou/);
+  assert.match(page, /PT-PT/);
+  assert.match(page, /PT-BR/);
+  assert.match(page, /The Syntax of Portuguese/);
+});
+
+test("biased polar questions have an independently discoverable page distinct from neutral yes-no questions and tags", () => {
+  const source = fs.readFileSync("src/content/pages/questions.ts", "utf8");
+  const start = source.indexOf('id: "biased-polar-questions"');
+  const end = source.indexOf('id: "wh-questions"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /status: "draft"/);
+  assert.match(page, /Você não vem amanhã\?/);
+  assert.match(page, /Ainda não acabaste\?/);
+  assert.match(page, /context|контекст/);
+  assert.match(page, /question-tags/);
+  assert.match(page, /The Syntax of Portuguese/);
+});
