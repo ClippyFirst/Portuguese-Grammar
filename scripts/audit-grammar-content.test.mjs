@@ -303,3 +303,33 @@ test("grammaticalisation guide uses attested Portuguese pathways without treatin
   assert.match(page, /Fagard/);
   assert.match(page, /не.*лінійн|не обов'язково.*лінійн|не всі.*однаков/);
 });
+
+
+test("question-tag guide distinguishes European Portuguese patterns from Brazilian né", () => {
+  const source = fs.readFileSync("src/content/pages/coverage-closure-production-3.ts", "utf8");
+  const start = source.indexOf('id: "question-tags"');
+  const end = source.indexOf("\\n  }),", start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /A Joana saiu, não saiu\?/);
+  assert.match(page, /A Joana não saiu, pois não\?/);
+  assert.match(page, /Você vem amanhã, né\?/);
+  assert.match(page, /Ciberdúvidas — As interrogativas tag/);
+  assert.match(page, /Brazilian Portuguese|português do Brasil|PT-BR/);
+});
+
+test("echo-question guide distinguishes echo wh-in-situ from a fresh information question", () => {
+  const source = fs.readFileSync("src/content/pages/coverage-closure-production-3.ts", "utf8");
+  const start = source.indexOf('id: "echo-questions"');
+  const end = source.indexOf("\\n  }),", start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /Vais chegar a que horas\?/);
+  assert.match(page, /Você comeu o quê\?/);
+  assert.match(page, /попередн|попереднь/);
+  assert.match(page, /PT-BR|Brazilian Portuguese|португальськ.*Бразил/);
+  assert.match(page, /Figueiredo Silva|Grolla/);
+  assert.match(page, /questionnaire.*Portuguese|Portuguese.*questionnaire/i);
+});
