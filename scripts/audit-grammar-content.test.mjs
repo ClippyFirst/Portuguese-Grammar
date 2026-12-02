@@ -135,3 +135,21 @@ test("crise is treated as an ordinary plural, not an invariant noun", () => {
     /crise/,
   );
 });
+
+test("coordinating guide distinguishes conjunctions from connective adverbs", () => {
+  const source = fs.readFileSync("src/content/pages/conjunctions.ts", "utf8");
+  const start = source.indexOf('id: "coordinating"');
+  const end = source.indexOf('id: "subordinating"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+
+  assert.match(page, /mas — прототиповий протиставний сурядний сполучник/);
+  assert.match(page, /porém, contudo, todavia зазвичай є зв'язковими прислівниками/);
+  assert.match(page, /Queria ir; estava, contudo, cansado/);
+  assert.match(page, /Estava doente; por isso, ficou em casa/);
+  assert.match(page, /Leva um casaco, pois está frio/);
+  assert.match(page, /não veio, pois, à reunião/);
+  assert.match(page, /Ciberdúvidas — Conjunções e advérbios conectivos/);
+  assert.doesNotMatch(page, /Está frio, pois fecha a janela/);
+});
