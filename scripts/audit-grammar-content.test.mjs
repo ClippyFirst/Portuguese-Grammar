@@ -140,7 +140,7 @@ test("interjections guide distinguishes autonomous reactions, interjectional loc
   const source = fs.readFileSync("src/content/pages/fundamentals-production.ts", "utf8");
   const start = source.indexOf('id: "interjections"');
   assert.notEqual(start, -1);
-  const page = source.slice(start, source.indexOf("\\n  }", start));
+  const page = source.slice(start, source.indexOf("\n  }", start));
 
   assert.match(page, /первинні вигуки/);
   assert.match(page, /вторинні/);
