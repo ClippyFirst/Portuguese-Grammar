@@ -551,3 +551,46 @@ test("AL secondary stress guide distinguishes phonological prominence from writt
   assert.match(page, /pretonic|переднаголош/);
   assert.match(page, /written accent|графічн.*наголос|акцентуац/);
 });
+
+
+test("emphasis guide distinguishes emphatic affirmative polarity from neutral confirmation and scopes verb reduplication to EP", () => {
+  const source = fs.readFileSync("src/content/pages/syntax.ts", "utf8");
+  const start = source.indexOf('id: "emphasis-focus"');
+  const end = source.indexOf('id: "reported-speech"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /O João vai vir, vai/);
+  assert.match(page, /European Portuguese|PT-PT/);
+  assert.match(page, /Brazilian Portuguese|PT-BR/);
+  assert.match(page, /emphatic affirmation|підсилен.*ствердж/);
+  assert.match(page, /Cambridge University Press.*Affirmation, Negation|The Syntax of Portuguese/);
+});
+
+test("yes-no question guide explains contextual bias in negative polar questions without treating it as a separate form", () => {
+  const source = fs.readFileSync("src/content/pages/questions.ts", "utf8");
+  const start = source.indexOf('id: "questions-yesno"');
+  const end = source.indexOf('id: "wh-questions"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /Você não vem amanhã\?/);
+  assert.match(page, /biased polar|очікуван.*відповід/);
+  assert.match(page, /context|контекст/);
+  assert.match(page, /question-tags|питальн.*хвостик/);
+  assert.match(page, /The Syntax of Portuguese|Cambridge University Press/);
+});
+
+test("minimal answers guide distinguishes polarity particles from verbal echo answers and keeps one primary owner", () => {
+  const source = fs.readFileSync("src/content/pages/syntax-closure-2.ts", "utf8");
+  const start = source.indexOf('id: "minimal-answers"');
+  const end = source.indexOf("\n  })", start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /Terminaste\.|Terminou\.|Vou\./);
+  assert.match(page, /verbal answer|відповід.*дієслов/);
+  assert.match(page, /negative polar|негативн.*поляр/);
+  assert.match(page, /Ana Maria Martins|The Syntax of Portuguese/);
+  assert.match(page, /status: "review"/);
+});
