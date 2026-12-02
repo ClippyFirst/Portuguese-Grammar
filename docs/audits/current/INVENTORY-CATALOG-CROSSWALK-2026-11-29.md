@@ -2627,3 +2627,14 @@ Inspected the live bodies of `articles-proper-names`, `articles-regional`, `arti
 - **Unit 64 — mass nouns:** dedicated page contrasts substance, identified mass and portion/unit readings. Quantifier interaction is not a complete paradigm yet, so do not overstate closure; page remains draft.
 
 This was a bounded audit of existing owners and mapping quality. No content page, catalog identity, route, or review status was changed.
+
+
+## Focused partial-resolution audit — conjunction/connective boundaries (units 788, 790, 802; 2026-12-02)
+
+Re-read the live page bodies in `src/content/pages/conjunctions.ts` and `src/content/pages/discourse.ts`, plus the sentence-adverb owners in `src/content/pages/adverbs-deep.ts`.
+
+- **Unit 788 — adversative conjunctions: partial.** The coordinating page groups `mas`, `porém`, `contudo` and `todavia` under the traditional adversative class, but its own usage note says the latter forms often occur after a full stop or semicolon. That is useful descriptive coverage, yet it does not establish a consistent syntactic diagnostic for conjunctional use versus mobile connective-adverb use. The discourse-marker page's actual examples (`então`, `afinal`, `aliás`, `enfim`) do not fill this lexical/structural gap.
+- **Unit 790 — conclusive conjunctions: partial.** `logo`, `portanto`, `por isso` and `pois` appear in the traditional class/table, but the page offers a worked example only for `logo` (`Penso, logo existo`). It does not compare clause-linking behaviour, mobility, punctuation and discourse-level scope across the other forms. The discourse page's `por isso` example is a causal/result relation in connected text, not a syntactic classification of all conclusive markers.
+- **Unit 802 — conjunction vs discourse connective: partial.** The sentence-adverb page explicitly notes that the boundary among sentence adverbs, discourse markers and particles depends on lexical item and context. This is a correct caution, not a learner-facing diagnostic. The coordinating page still places several mobile forms inside traditional conjunction classes without a contrastive account of their distribution.
+
+**Disposition:** retain all three units as `partial`. Do not reclassify every traditional adversative/conclusive item as a conjunction, and do not reclassify every mobile item as an adverb without lexical/contextual evidence. The smallest useful follow-up is a sourced contrastive section with syntactic integration, mobility, scope, punctuation and clause-structure diagnostics, using separate worked examples for `mas/porém/contudo/todavia` and `logo/portanto/por isso/pois`. No learner-facing page, catalog identity, route or review status changed.
