@@ -220,3 +220,18 @@ Expanded the exclamatives page with productive patterns: que + NP/adjective; com
 Expanded the exclamative word-order page to show canonical order, no obligatory subject–verb inversion, focus/topicalisation and elliptical fragments. Expanded the sentence-type/punctuation page with interjection boundaries, vocative commas, ó + vocative, comma-integrated vs separately punctuated Ah, and Portuguese closing exclamation punctuation.
 
 Added regression tests covering these page-level distinctions and updated AH crosswalk units 814, 819, 821–824, 828–830. All 17 AH units remain partial; the relevant pages remain `draft`. No catalog IDs, routes, review states or `main` content were changed. Intermediate static-test runs on earlier commits failed because the newly added assertions were evaluated before the corresponding production content was fully integrated; see subsequent exact-head verification rather than treating those intermediate failures as final.
+
+
+## Progress record — 2026-12-02: AI learner-content refinement — units 835, 836, 841, 852 and 853
+
+Refined five existing draft owners in the AI sentence-type / polarity / illocutionary-force batch.
+
+- **Optative wishes (835):** distinguished `Que + conjuntivo`, `Oxalá + conjuntivo`, `Tomara que + conjuntivo`, and `Quem me dera` with an infinitive vs a `que` clause. Added the contrast `Quem me dera ter mais tempo!` / `Quem me dera que fosses feliz!`, grounded in Ciberdúvidas' optative and infinitive/complement-clause guidance.
+- **Hortative constructions (836):** contrasted joint-action `Vamos começar` with literal motion `Vamos ao mercado`; explained that formulaic `vamos ver` / `vamos dizer` can serve discourse-management functions. The added corpus source is specifically spoken Brazilian Portuguese from Fortaleza, not evidence for all Portuguese varieties.
+- **Fragments and verbless utterances (841):** added an adjectival response fragment (`Muito giro`) and separated contextually recoverable ellipsis from standalone nominal/exclamative reactions. The page warns against mechanically positing the same silent verb in every fragment.
+- **Illocutionary force (852):** added a declarative `Está frio aqui` whose interpretation may be a report, complaint or indirect request depending on context, shared knowledge and intonation.
+- **Grammaticalisation (853):** added the lexical/discourse contrast `Olha o carro!` / `Olha, não sei` and a polyfunctionality example with `aliás`. Added specialist sources by Fagard, Lopes, and Mendes & Lejeune; the page explicitly avoids treating grammaticalisation as a single obligatory linear path for every discourse marker.
+
+Added five regression checks in `scripts/audit-grammar-content.test.mjs` and updated AI crosswalk rows 835, 836, 841, 852 and 853. The tests' target distinctions were checked against the fetched pre-change and post-change source text; the repository's node:test suite and CI have not yet been run on the resulting exact HEAD, because these GitHub contents-API commits did not create an Actions run. Treat this as content progress, not a verified green build.
+
+**Disposition remains conservative:** all five owners remain `draft`; the AI crosswalk still has 4 mapped/plausible units and 19 partial units overall. No catalog identity, slug, route, review status or `main` content changed. Claim-level linguistic review, complete PT-BR/PT-PT/PALOP coverage and review of the remaining AI partial units are still open.
