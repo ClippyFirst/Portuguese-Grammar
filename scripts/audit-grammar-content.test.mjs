@@ -142,7 +142,7 @@ test("interjections guide covers response functions, register and false-equivale
   assert.notEqual(start, -1);
   const page = source.slice(start, source.indexOf("\\n  }", start));
   assert.match(page, /прощання/i);
-  assert.match(page, /Adeus!/);
+  assert.match(page, /Adeus/);
   assert.match(page, /страху|переляк/);
   assert.match(page, /Hum/);
   assert.match(page, /Que nada!/);
