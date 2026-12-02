@@ -130,6 +130,7 @@ export const pages: GrammarPage[] = [
       },
     ],
   },
+  {
     id: "subordinating",
     slug: "subordinating",
     category: "conjunctions",
