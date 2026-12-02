@@ -233,3 +233,67 @@ test("coordinating guide distinguishes conjunctions from connective adverbs", ()
   assert.match(page, /Ciberdúvidas — Conjunções e advérbios conectivos/);
   assert.doesNotMatch(page, /Está frio, pois fecha a janela/);
 });
+
+
+test("optative guide distinguishes wish constructions from the subjunctive mood itself", () => {
+  const source = fs.readFileSync("src/content/pages/coverage-closure-production-3.ts", "utf8");
+  const start = source.indexOf('id: "optative-wish-constructions"');
+  const end = source.indexOf('id: "hortative-exhortative-constructions"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /Quem me dera/);
+  assert.match(page, /Oxalá/);
+  assert.match(page, /Tomara que/);
+  assert.match(page, /не.*тотож|не є.*тотож|не зводиться/);
+  assert.match(page, /Universidade de Coimbra|Portuguese: A Linguistic Introduction/);
+});
+
+test("hortative guide contrasts inclusive joint action with literal motion", () => {
+  const source = fs.readFileSync("src/content/pages/coverage-closure-production-3.ts", "utf8");
+  const start = source.indexOf('id: "hortative-exhortative-constructions"');
+  const end = source.indexOf('id: "sentence-fragments"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /Vamos ao mercado/);
+  assert.match(page, /Vamos começar/);
+  assert.match(page, /рух|переміщенн/);
+  assert.match(page, /Travis|Silveira|hortative/i);
+});
+
+test("sentence fragments distinguish recoverable ellipsis from verbless predication", () => {
+  const source = fs.readFileSync("src/content/pages/coverage-closure-production-3.ts", "utf8");
+  const start = source.indexOf('id: "sentence-fragments"');
+  const end = source.indexOf('id: "reduced-clauses"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /Muito giro/);
+  assert.match(page, /не.*відновлю|не завжди.*відновлю|не можна.*відновлю/);
+  assert.match(page, /predic|предикат|предикатив/);
+});
+
+test("illocutionary guide separates sentence form from contextually inferred force", () => {
+  const source = fs.readFileSync("src/content/pages/sentence-types-production-2.ts", "utf8");
+  const start = source.indexOf('id: "illocutionary-force-and-grammatical-form"');
+  const end = source.indexOf('id: "grammaticalisation-of-discourse-functions"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /Amanhã chove/);
+  assert.match(page, /попереджен|порада/);
+  assert.match(page, /контекст/);
+});
+
+test("grammaticalisation guide uses attested Portuguese pathways without treating all markers alike", () => {
+  const source = fs.readFileSync("src/content/pages/sentence-types-production-2.ts", "utf8");
+  const start = source.indexOf('id: "grammaticalisation-of-discourse-functions"');
+  assert.notEqual(start, -1);
+  const page = source.slice(start);
+  assert.match(page, /olha/);
+  assert.match(page, /aliás/);
+  assert.match(page, /Mendes.*Lejeune|Lejeune.*Mendes/);
+  assert.match(page, /Fagard/);
+  assert.match(page, /не.*лінійн|не обов'язково.*лінійн|не всі.*однаков/);
+});
