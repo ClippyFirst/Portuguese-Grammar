@@ -2685,3 +2685,14 @@ The source module `src/content/pages/discourse.ts` confirms that the dedicated `
 The adjacent `cohesion-reference` owner explicitly names anaphora, repetition, synonymic substitution, conjunctions and temporal links; its examples demonstrate repeated nominal reference and a relative-clause link, but not a developed lexical-chain progression. `discourse-overview` adds anaphora and explicit causal linking; `information-structure` distinguishes topic from contrastive/new focus. These are valid neighboring owners, not evidence that all discourse functions are covered by `discourse-markers`.
 
 **Claim-level disposition:** mapped and meaningful introductory coverage is confirmed. The page summary advertises `portanto` and `contudo`, but the inspected marker examples currently develop only `então`, `afinal`, `aliás` and `enfim`; avoid counting the summary list as full treatment. No learner-facing content was changed. The remaining gap is sourced, function-by-function coverage (including epistemic stance, reformulation, interaction management and turn-taking), with explicit examples and register/variety qualification.
+
+
+## 2026-12-02 follow-up — connective-adverb owner boundary (units 788, 790, 802)
+
+A further source-level check of `src/content/pages/conjunctions.ts` and `src/content/pages/adverbs-deep.ts` refines, but does not close, the earlier partial dispositions:
+
+- The coordinating-conjunction owner explicitly lists `mas/porém/contudo/todavia` as adversatives and `logo/portanto/por isso/pois` as conclusives. Its worked examples include `mas`, `porém` and `logo`, but do not give a consistent contrastive test across all listed items.
+- There is a distinct `connective-adverbs` owner in `adverbs-deep.ts`. It explicitly warns that translation does not determine syntactic status and gives worked examples for `portanto` and `contudo`. This is stronger ownership evidence than the generic sentence-adverb caution alone.
+- The connective-adverbs owner still does not compare the same lexemes across syntactic integration, mobility, scope, punctuation and clause structure, nor distinguish each item's conjunctional, adverbial and discourse uses in matched contexts.
+
+**Revised disposition:** retain units 788, 790 and 802 as partial, but record `connective-adverbs` as an explicit adjacent owner for unit 802 and as a useful comparison source for 788/790. Do not describe these units as having no owner; the remaining gap is a contrastive diagnostic and lexical distribution, not basic topic presence. No learner-facing content, catalog ID, route or review status changed.
