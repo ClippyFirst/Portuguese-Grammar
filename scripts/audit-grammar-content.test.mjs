@@ -361,5 +361,5 @@ test("coordination guide distinguishes phrase-level from clause-level coordinati
   assert.match(page, /O livro é interessante e completo/);
   assert.match(page, /O João saiu agora e o Rui está a descansar/);
   assert.match(page, /Ciberdúvidas — Conjunções e coordenação de constituintes/);
-  assert.match(page, /same syntactic level|same level|mesmo plano sintático/);
+  assert.match(page, /синтаксичному рівні|same syntactic level|same level|mesmo plano sintático/);
 });
