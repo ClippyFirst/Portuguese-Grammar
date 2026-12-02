@@ -246,3 +246,14 @@ Inspected and refined the existing draft owners `question-tags` and `echo-questi
 - Added two regression checks, updated crosswalk rows 843–844, and corrected the interim note so these draft page bodies are no longer described as unconfirmed.
 
 **Disposition remains conservative:** units 843 and 844 remain partial because both focused pages are still `draft`; claim-level prosody, register and PALOP review remain open. No catalog identity, slug, route, review status or `main` content changed.
+
+
+## Progress record — 2026-12-02: AJ phrase coordination and zeugma — units 860–861
+
+Extended the pass into section AJ after the AI refinements.
+
+- **Coordination of phrases vs clauses (860):** the published `coordination` page now identifies the syntactic unit linked by the coordinator. Added examples for nominal groups (`O João e o Pedro`), adjectival groups (`interessante e completo`) and two clauses (`O João saiu agora e o Rui está a descansar`), plus a diagnostic contrasting a coordinated group that fills one function with clauses that each have their own predication. Sources: Ciberdúvidas on constituent coordination and Eckhard Bick's *Portuguese Syntax*.
+- **Ellipsis and zeugma (861):** the published `ellipsis` page now treats zeugma as a subtype of ellipsis where the omitted term has already been expressed, including a same-sentence example and a warning about ambiguous distant antecedents. Added Ciberdúvidas' specialist answer on cross-clausal zeugma.
+- Added two regression checks and updated AJ rows 860–861. Unit 860 is now mapped to a plausible embedded owner; unit 861 remains mapped as plausible embedded. AJ therefore has 2 mapped/plausible units and 8 partial units; cumulative structural counts are 603/260 through unit 863, 604/271 through unit 875, and 605/284 through unit 889. These are structural dispositions only.
+
+Both pages are published owners; this does not close the remaining AJ phrase-structure units (854–859), free indirect discourse (862), or denotative words/particles (863). Claim-level review and variety coverage remain open.
