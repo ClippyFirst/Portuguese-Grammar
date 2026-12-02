@@ -88,6 +88,7 @@ const ROWS: Row[] = [
   ["spelling-br-pt", "spelling", "spelling-br-pt", "Орфографія PT-BR і PT-PT", "Ortografia BR/PT", "BR vs PT spelling", "facto/fato, aceção/acepção та живі відмінності після угоди.", "орфографія,fato,facto", "acordo-ortografico,pt-br-pt-pt", "medium"],
 
   ["noun-gender", "nouns", "noun-gender", "Рід іменників", "Género dos nomes", "Noun gender", "Чоловічий і жіночий рід, формальні моделі й пастки.", "рід,género,gênero,masculino,feminino", "gender-vs-ukrainian,professions-gender,adjective-agreement", "high"],
+  ["abstract-nouns", "nouns", "abstract-nouns", "Абстрактні іменники", "Nomes abstratos", "Abstract nouns", "Абстрактні й конкретні значення, типи абстрактних іменників та їхня злічуваність.", "абстрактні іменники,abstract nouns,nomes abstratos", "articles-abstract-nouns,noun-number,mass-count-nouns,nominalization", "high"],
   ["gender-vs-ukrainian", "nouns", "gender-vs-ukrainian", "Рід: португальська vs українська", "Género e o ucraniano", "Gender vs Ukrainian", "Чому o mapa і a foto не збігаються з українським родом.", "рід українська,mapa,foto,problema", "noun-gender,articles-definite", "high"],
   ["noun-number", "nouns", "noun-number", "Число іменників", "Número", "Noun number", "Однина й множина, злічувані та речовинні.", "число,однина,множина,plural", "plural-formation,irregular-plurals", "high"],
   ["plural-formation", "nouns", "plural-formation", "Утворення множини", "Plural", "Plural formation", "Голосний, приголосний, -ão, -l, -m, -r.", "множина,plural,-ões,-ães", "ao-plurals,irregular-plurals", "medium"],
