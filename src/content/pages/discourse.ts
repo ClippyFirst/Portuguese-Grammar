@@ -86,5 +86,9 @@ export const pages: GrammarPage[] = [
     ],
     mistakes: [mistake("міняти референт без маркування","використовувати займенники та артиклі послідовно","Читач має розуміти, до якого референта належить кожен ланцюжок.")],
     ukrainian: "Українська дозволяє більше нульових іменних повторів; португальський вибір артикля часто допомагає читачеві визначити статус референта.",
+    sources: [
+      { label: "Ciberdúvidas — Anáfora: «tão leve, tão fresca, tão feliz»", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/anafora-tao-leve-tao-fresca-tao-feliz/38880" },
+      { label: "Ciberdúvidas — Referência catafórica / referência anafórica", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/referencia-cataforica--referencia-anaforica/7015" }
+    ],
   },
 ];
