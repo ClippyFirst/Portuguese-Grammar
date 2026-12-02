@@ -335,3 +335,31 @@ test("echo-question guide distinguishes echo wh-in-situ from a fresh information
   assert.match(page, /Figueiredo Silva|Grolla/);
   assert.match(page, /questionnaire.*Portuguese|Portuguese.*questionnaire/i);
 });
+
+
+test("ellipsis guide distinguishes general ellipsis from zeugma", () => {
+  const source = fs.readFileSync("src/content/pages/discourse.ts", "utf8");
+  const start = source.indexOf('id: "ellipsis"');
+  const end = source.indexOf("\\n  },", start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /zeugma/i);
+  assert.match(page, /O Pedro foi ao mercado; a Ana, à oficina/);
+  assert.match(page, /Ciberdúvidas — Um caso de zeugma/);
+  assert.match(page, /já.*mencionad|м.*згадан/);
+});
+
+test("coordination guide distinguishes phrase-level from clause-level coordination", () => {
+  const source = fs.readFileSync("src/content/pages/syntax.ts", "utf8");
+  const start = source.indexOf('id: "coordination"');
+  const end = source.indexOf("\\n  },", start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /O João e o Pedro foram ao cinema/);
+  assert.match(page, /O livro é interessante e completo/);
+  assert.match(page, /O João saiu agora e o Rui está a descansar/);
+  assert.match(page, /Ciberdúvidas — Conjunções e coordenação de constituintes/);
+  assert.match(page, /same syntactic level|same level|mesmo plano sintático/);
+});
