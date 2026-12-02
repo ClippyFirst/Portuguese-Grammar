@@ -90,13 +90,16 @@ export const pages: GrammarPage[] = [
       { title: "Коротка відповідь", body: "У діалозі відповідь може містити лише інформаційно потрібний компонент.", examples: [ex("— Quem vem? — A Ana.", "— Хто прийде? — Ана.")] },
       { title: "Номінальна реакція", body: "Іменна група може функціонувати як самостійна репліка.", examples: [ex("Que surpresa!", "Яка несподіванка!")] },
       { title: "Заголовок або напис", body: "У писемному жанрі дієслово часто не потрібне для виконання номінативної функції.", examples: [ex("Entrada principal.", "Головний вхід.")] },
-      { title: "Еліптичний контекст", body: "Частину предикації можна не повторювати, якщо її легко відновити з попереднього висловлення.", examples: [ex("Eu, amanhã; ele, hoje.", "Я — завтра; він — сьогодні.")] }
+      { title: "Еліптичний контекст", body: "Частину предикації можна не повторювати, якщо її легко відновити з попереднього висловлення.", examples: [ex("Eu, amanhã; ele, hoje.", "Я — завтра; він — сьогодні.")] },
+      { title: "Прикметникова відповідь", body: "У діалозі коротка прикметникова група може оцінювати вже названий предмет: — Como é o autocarro novo? — Muito giro. Такий фрагмент функціонує як предикативна відповідь; не потрібно механічно вставляти в кожну подібну репліку одне й те саме пропущене дієслово.", examples: [ex("— Como é o autocarro novo? — Muito giro.", "— Який новий автобус? — Дуже гарний.")] },
+      { title: "Фрагмент не завжди означає еліпсис", body: "Самостійна номінальна реакція на зразок Que surpresa! може бути повноцінним висловленням у своєму жанрі, а не обов'язково реченням із доведеним нульовим дієсловом. Аналіз залежить від конструкції та контексту.", examples: [ex("Que surpresa!", "Яка несподіванка!")] }
     ],
     examples: [
       ex("— Quem vem? — A Ana.", "— Хто прийде? — Ана.", { purpose: "production" }),
       ex("Que surpresa!", "Яка несподіванка!", { purpose: "comprehension" }),
       ex("Entrada principal.", "Головний вхід.", { purpose: "contrast" }),
-      ex("Eu, amanhã; ele, hoje.", "Я — завтра; він — сьогодні.", { purpose: "comprehension" })
+      ex("Eu, amanhã; ele, hoje.", "Я — завтра; він — сьогодні.", { purpose: "comprehension" }),
+      ex("— Como é o autocarro novo? — Muito giro.", "— Який новий автобус? — Дуже гарний.", { purpose: "contrast" })
     ],
     mistakes: [
       mistake("виправляти кожне бездієслівне висловлення до повного речення", "визначати жанр, діалогічний контекст та відновлюваність пропущених компонентів", "Контекстуально повноцінний фрагмент не обов'язково є помилкою."),
@@ -105,7 +108,7 @@ export const pages: GrammarPage[] = [
     ],
     ukrainian: "Українська також має короткі відповіді, заголовки та еліптичні конструкції. Тому головна пастка — не відсутність самої категорії, а спокуса вважати повне речення єдиною нейтральною моделлю.",
     regional: "Частотність фрагментів сильно залежить від жанру й каналу. Розмовне мовлення, повідомлення, заголовки та вивіски мають різні норми повноти.",
-    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: G2 }, { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Ciberdúvidas", url: CIB }]
+    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: G2 }, { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Portuguese: A Linguistic Introduction — verbless and elliptical constructions", url: "https://elon.io/grammar/portuguese-portugal/sentences/sentence-fragments" }, { label: "Ciberdúvidas", url: CIB }]
   }),
 
   page({
@@ -127,12 +130,14 @@ export const pages: GrammarPage[] = [
     uses: [
       { title: "Побажання", body: "Мовець виражає бажану ситуацію без подання її як установленого факту.", examples: [ex("Que tudo corra bem!", "Нехай усе пройде добре!")] },
       { title: "Сильне бажання", body: "Oxalá та tomara que прямо маркують бажання або надію.", examples: [ex("Oxalá ele chegue a tempo.", "Хотілося б, щоб він вчасно приїхав.")] },
-      { title: "Експресивне побажання", body: "Формула може бути короткою й інтонаційно самодостатньою.", examples: [ex("Que seja feliz!", "Нехай буде щасливий!")] }
+      { title: "Експресивне побажання", body: "Формула може бути короткою й інтонаційно самодостатньою.", examples: [ex("Que seja feliz!", "Нехай буде щасливий!")] },
+      { title: "Бажання про себе", body: "Формула Quem me dera може вводити бажаний стан або дію; з інфінітивом вона не потребує окремого підрядного que: Quem me dera ter mais tempo! Не переносіть цю модель автоматично на всі конструкції з дієсловами бажання.", examples: [ex("Quem me dera ter mais tempo!", "От би мені мати більше часу!")] }
     ],
     examples: [
       ex("Que tudo corra bem!", "Нехай усе пройде добре!", { purpose: "production" }),
       ex("Oxalá ele chegue a tempo.", "Хотілося б, щоб він вчасно приїхав.", { purpose: "comprehension" }),
-      ex("Tomara que não chova.", "Сподіваюся, що не буде дощу.", { purpose: "contrast" })
+      ex("Tomara que não chova.", "Сподіваюся, що не буде дощу.", { purpose: "contrast" }),
+      ex("Quem me dera ter mais tempo!", "От би мені мати більше часу!", { purpose: "contrast" })
     ],
     mistakes: [
       mistake("вважати conjuntivo автоматично «способом бажання»", "визначати тригер і комунікативну функцію конструкції", "Conjuntivo має ширший спектр модальних і синтаксичних уживань."),
@@ -141,7 +146,7 @@ export const pages: GrammarPage[] = [
     ],
     ukrainian: "Українська має «нехай», «хай», «хотілося б», «сподіваюся, що» та інші засоби побажання. Тому корисно порівнювати функції, але не шукати прямого морфологічного відповідника conjuntivo.",
     regional: "Побажальні формули мають різну частотність і стилістичне забарвлення. Розмовні моделі не слід переносити як нейтральні у всі жанри; PT-BR/PT-PT відмінності треба описувати для конкретної формули.",
-    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: G2 }, { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Camões — Referencial Camões PLE", url: CAMOES }]
+    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: G2 }, { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Universidade de Coimbra — Actos Ilocutórios Expressivos em Português (frases optativas)", url: "https://www.uc.pt/uid/celga/recursosonline/dissertacoes/dissertacoesdemestrado/silveriamariaramospalrilha" }, { label: "Azevedo — Portuguese: A Linguistic Introduction, subjunctive in independent clauses", url: "https://studylib.net/doc/27882112/portuguese-a-linguistic-introduction-azevedo--milton-m.-2005" }, { label: "Camões — Referencial Camões PLE", url: CAMOES }]
   }),
 
   page({
@@ -163,12 +168,14 @@ export const pages: GrammarPage[] = [
     uses: [
       { title: "Пропозиція спільної дії", body: "Мовець включає себе до групи й пропонує виконати дію разом.", examples: [ex("Vamos começar.", "Почнімо.")] },
       { title: "Заклик", body: "Форма може набувати риторичного або публічного характеру, коли адресатів багато.", examples: [ex("Vamos trabalhar juntos.", "Працюймо разом.")] },
-      { title: "Організація наступного кроку", body: "У розмові хортативність може просто переходити до запропонованої дії.", examples: [ex("Vejamos o que acontece.", "Подивімося, що станеться.")] }
+      { title: "Організація наступного кроку", body: "У розмові хортативність може просто переходити до запропонованої дії.", examples: [ex("Vejamos o que acontece.", "Подивімося, що станеться.")] },
+      { title: "Не кожне vamos є хортативом", body: "Порівняйте Vamos ao mercado, де йдеться про рух до місця, з Vamos começar, де мовець пропонує спільну дію. Вирішальними є значення всієї конструкції та контекст, а не сама форма vamos. Деякі усталені сполуки на зразок vamos ver або vamos dizer можуть також організовувати дискурс, а не буквально описувати рух чи спільну дію.", examples: [ex("Vamos ao mercado.", "Ми йдемо на ринок."), ex("Vamos começar.", "Почнімо.")] }
     ],
     examples: [
       ex("Vamos começar.", "Почнімо.", { purpose: "production" }),
       ex("Vamos trabalhar juntos.", "Працюймо разом.", { purpose: "comprehension" }),
-      ex("Vejamos o que acontece.", "Подивімося, що станеться.", { purpose: "contrast" })
+      ex("Vejamos o que acontece.", "Подивімося, що станеться.", { purpose: "contrast" }),
+      ex("Vamos ao mercado.", "Ми йдемо на ринок.", { purpose: "contrast" })
     ],
     mistakes: [
       mistake("вважати vamos + infinitivo лише майбутнім часом", "визначати, чи конструкція прогнозує подію, чи пропонує спільну дію", "Той самий формальний матеріал може мати різну функцію залежно від контексту."),
@@ -177,7 +184,7 @@ export const pages: GrammarPage[] = [
     ],
     ukrainian: "Українська має «давайте почнемо», «почнімо», «ходімо» та інші спонукальні моделі. Аналогія особливо корисна для поняття спільної дії, але португальські конструкції не слід класифікувати лише за українським перекладом.",
     regional: "Частотність і стилістика моделей типу vamos та vejamos залежать від жанру, регіону й ситуації. Одна конструкція може мати директивне, пропозитивне або дискурсивне прочитання.",
-    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: G2 }, { label: "Camões — Referencial Camões PLE", url: CAMOES }, { label: "Ciberdúvidas", url: CIB }]
+    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: G2 }, { label: "Travis & Silveira — Hortative constructions in spoken Portuguese", url: "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e8011a61-5541-4b53-a5cf-7da712ea6f33/content" }, { label: "Camões — Referencial Camões PLE", url: CAMOES }, { label: "Ciberdúvidas", url: CIB }]
   }),
 
   page({
