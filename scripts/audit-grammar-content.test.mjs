@@ -482,7 +482,7 @@ test("AL null possessors distinguish subject and dative external possessors by v
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
-  assert.match(page, /external possessor|посесорн.*конструкц/);
+  assert.match(page, /external possessor|зовнішн.*посесор/i);
   assert.match(page, /dative|давальн/);
   assert.match(page, /Brazilian Portuguese|PT-BR/);
   assert.match(page, /European Portuguese|PT-PT/);
