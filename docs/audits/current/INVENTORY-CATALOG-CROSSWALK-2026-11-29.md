@@ -2421,18 +2421,18 @@ This batch distinguishes phrase-internal structure from clause-level syntax and 
 | 857 | modifier of the noun | adjective-position; adjective-agreement; articles | partial | Adjectival modifiers and determiner use are covered in separate contexts; the wider range of attributive modifiers and their attachment/order is not consolidated. |
 | 858 | apposition | cohesion-reference; noun phrase material | partial | Textual reference and noun phrases provide adjacent material, but no dedicated treatment of restrictive/non-restrictive apposition, punctuation and agreement was found. |
 | 859 | complement of the adjective | adjective pages; prepositional phrases (no dedicated owner confirmed) | partial | No systematic account of adjective-selected complements (e.g. adjective + preposition/infinitive/clause) was matched to a reviewed page body. |
-| 860 | coordination of phrases vs coordination of clauses | coordinating; coordination | partial | Published coordination material primarily explains conjunctions and clause coordination; phrase-level coordination and the diagnostic contrast with clause coordination remain unproven. |
-| 861 | ellipsis types and zeugma | ellipsis | mapped — plausible embedded | The published ellipsis page gives recoverable omission across subject, coordination, answer-fragment and comparative contexts. It does not yet provide a full taxonomy or explain zeugma as a distinct constructional/rhetorical pattern. |
+| 860 | coordination of phrases vs coordination of clauses | coordination; coordinating | mapped — plausible embedded | The published `coordination` page now explicitly distinguishes phrase-level coordination (NP and adjectival groups) from clause-level coordination, gives paired examples, and provides a diagnostic based on the units linked and their syntactic level. Ciberdúvidas directly confirms that coordinators connect lexical items, nominal groups and clauses at the same syntactic level. This is a plausible embedded owner, not a dedicated phrase-structure article. |
+| 861 | ellipsis types and zeugma | ellipsis | mapped — plausible embedded | The published `ellipsis` page now distinguishes general recoverable omission from zeugma, a subtype in which the omitted term has already been expressed in an earlier clause or sentence. It adds a contrastive example and cites Ciberdúvidas on cross-clausal zeugma. A complete taxonomy of syntactic ellipsis types remains open. |
 | 862 | free indirect discourse | direct-speech; discourse-overview (adjacent only) | partial | No dedicated owner or systematic contrast between direct, indirect and free indirect discourse was found. Narrative viewpoint, tense/deixis and voice remain unaddressed. |
 | 863 | denotative words and particles | modal-particles; discourse-markers | partial | Pragmatic particles and discourse markers are covered, but this is not equivalent to a taxonomy of denotative words/particles. Keep lexical, grammatical and discourse functions distinct. |
 
 ### Section AJ interim result
 
 - 10 inventory units inspected (854–863).
-- **1** has a plausible embedded published owner (ellipsis); **9** remain partial.
+- **2** have plausible embedded published owners (coordination and ellipsis); **8** remain partial.
 - Phrase-internal syntax is not closed by separate pages on adjective position, adverb position or noun formation. Those are related subtopics, not a complete phrase-structure account.
 - Free indirect discourse has no confirmed owner. Do not infer coverage from the direct-speech page.
-- Cumulative structural crosswalk progress: units 1–863, with **602 dedicated/plausible embedded candidate owners and 261 partial units**. These are structural dispositions, not claim-level linguistic closure.
+- Cumulative structural crosswalk progress: units 1–863, with **603 dedicated/plausible embedded candidate owners and 260 partial units**. These are structural dispositions, not claim-level linguistic closure.
 
 ## 16. Inventory section AK — Advanced syntax, constructional style and sentence-level rhetoric (units 864–875)
 
@@ -2459,7 +2459,7 @@ This batch separates lexicalised prepositional frames from syntactic analysis an
 - **1** has a dedicated published owner (prepositional locutions); **11** remain partial.
 - The locution page is a strong owner for unit 864, but not by itself for the theoretical/diagnostic unit 865.
 - Marked word order, emphasis and cohesion are adjacent evidence only; they must not be inflated into coverage of named rhetorical constructions.
-- Cumulative structural crosswalk progress: units 1–875, with **603 dedicated/plausible embedded candidate owners and 272 partial units**. These are structural dispositions, not claim-level linguistic closure.
+- Cumulative structural crosswalk progress: units 1–875, with **604 dedicated/plausible embedded candidate owners and 271 partial units**. These are structural dispositions, not claim-level linguistic closure.
 
 ## 17. Inventory section AL — Additional syntax, reference and variation structures (units 876–889)
 
@@ -2488,7 +2488,7 @@ This final batch checks the explicit closure identities added to the canonical i
 - **1** has a dedicated/plausible embedded published owner (discourse markers); **13** remain partial.
 - Draft candidates for emphatic affirmation, biased polar questions, null-subject subtypes and secondary stress must remain unresolved. The minimal-answer duplicate is a content/status reconciliation item, not two independent closures.
 - Null direct/oblique objects, null possessors, VP ellipsis, bare nominals and Brazilian topic-subject constructions each have substantive dedicated draft bodies in `core-production-3.ts`; none is reviewed/published closure.
-- Cumulative structural crosswalk progress: units **1–889 of 889**, with **604 dedicated/plausible embedded candidate owners and 285 partial units**. This completes the structural pass over the bounded inventory; it does not mean all 889 units have been linguistically reviewed or closed.
+- Cumulative structural crosswalk progress: units **1–889 of 889**, with **605 dedicated/plausible embedded candidate owners and 284 partial units**. This completes the structural pass over the bounded inventory; it does not mean all 889 units have been linguistically reviewed or closed.
 
 ---
 
