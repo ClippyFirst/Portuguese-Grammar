@@ -11,7 +11,7 @@ export const pages:GrammarPage[]=[
   titleEn: "Abstract nouns",
   summary: "Абстрактні й конкретні значення, типи абстрактних іменників та їхня злічуваність.",
   aliases: ["абстрактні іменники", "abstract nouns", "nomes abstratos"],
-  related: ["articles-abstract-nouns", "noun-number", "mass-count-nouns", "nominalization"],
+  related: ["articles-abstract-nouns", "noun-number", "articles-mass-nouns", "nominalization"],
   status: "draft",
   origin: "handwritten",
   depth: "high",
