@@ -209,3 +209,14 @@ Reviewed the actual draft owner in `src/content/pages/fundamentals-production.ts
 The page remains `draft`; units 815–818, 820, 825–827 remain partial — draft candidates. Units 819, 821–824 and 828–830 retain their gaps. No catalog identity, slug, route, review status or `main` content changed. This is not closure of section AH.
 
 Implementation commits: page refinement `588bc65bca9b37cf7c89bf738c17231517478afa`; regression test `2c686990d5a7f2c0137044133662acb1e1851af9`; wording polish `d58e5e17974ab78236c51e2d2498af6d2b999f96`; crosswalk update `427cc4ef42ce2622b7fe0725f39fe5aa5bab43b4`. Exact final HEAD verification is required after this plan update.
+
+
+## Progress record — 2026-12-02: AH expanded response, exclamative and punctuation coverage
+
+Expanded the existing draft interjections page with greeting/farewell formulas; surprise, admiration and disapproval; fear alongside pain/relief; agreement, disagreement and hesitation; discourse-management examples; cautious PT-PT/PT-BR register associations; and contextual Ukrainian correspondences. The page explicitly distinguishes communicative formulas from primary interjections, response tokens from discourse markers, and functional translations from one-to-one equivalence claims. Added Ciberdúvidas and SciELO source locators.
+
+Expanded the exclamatives page with productive patterns: que + NP/adjective; como + predicate; tão + adjective/adverb; agreeing tanto/a/os/as + noun; invariant adverbial tanto; quão/quanto; evaluative que ... que clauses; elliptical fragments; rhetorical/echo question boundaries; and exclamative vs interjection distinctions. Added agreement and polarity examples and direct Ciberdúvidas references.
+
+Expanded the exclamative word-order page to show canonical order, no obligatory subject–verb inversion, focus/topicalisation and elliptical fragments. Expanded the sentence-type/punctuation page with interjection boundaries, vocative commas, ó + vocative, comma-integrated vs separately punctuated Ah, and Portuguese closing exclamation punctuation.
+
+Added regression tests covering these page-level distinctions and updated AH crosswalk units 814, 819, 821–824, 828–830. All 17 AH units remain partial; the relevant pages remain `draft`. No catalog IDs, routes, review states or `main` content were changed. Intermediate static-test runs on earlier commits failed because the newly added assertions were evaluated before the corresponding production content was fully integrated; see subsequent exact-head verification rather than treating those intermediate failures as final.
