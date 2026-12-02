@@ -453,7 +453,7 @@ test("rhetorical figures draft keeps its canonical catalog identity and review g
 test("AL null-object guide distinguishes null objects from intransitivity and clitic substitution", () => {
   const source = fs.readFileSync("src/content/pages/core-production-3.ts", "utf8");
   const start = source.indexOf('id: "null-direct-objects"');
-  const end = source.indexOf("\\n  }),", start);
+  const end = source.indexOf("\n  }),", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
@@ -466,7 +466,7 @@ test("AL null-object guide distinguishes null objects from intransitivity and cl
 test("AL null oblique arguments preserve verb-selected prepositions and distinguish adjuncts", () => {
   const source = fs.readFileSync("src/content/pages/core-production-3.ts", "utf8");
   const start = source.indexOf('id: "null-oblique-objects"');
-  const end = source.indexOf("\\n  }),", start);
+  const end = source.indexOf("\n  }),", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
@@ -478,7 +478,7 @@ test("AL null oblique arguments preserve verb-selected prepositions and distingu
 test("AL null possessors distinguish subject and dative external possessors by variety", () => {
   const source = fs.readFileSync("src/content/pages/core-production-3.ts", "utf8");
   const start = source.indexOf('id: "null-possessors"');
-  const end = source.indexOf("\\n  }),", start);
+  const end = source.indexOf("\n  }),", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
@@ -491,7 +491,7 @@ test("AL null possessors distinguish subject and dative external possessors by v
 test("AL VP ellipsis is distinguished from null-object ellipsis and gapping", () => {
   const source = fs.readFileSync("src/content/pages/core-production-3.ts", "utf8");
   const start = source.indexOf('id: "vp-ellipsis"');
-  const end = source.indexOf("\\n  }),", start);
+  const end = source.indexOf("\n  }),", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
@@ -503,7 +503,7 @@ test("AL VP ellipsis is distinguished from null-object ellipsis and gapping", ()
 test("AL bare nominal guide contrasts generic, existential, institutional and predicative readings", () => {
   const source = fs.readFileSync("src/content/pages/core-production-3.ts", "utf8");
   const start = source.indexOf('id: "bare-nominals"');
-  const end = source.indexOf("\\n  }),", start);
+  const end = source.indexOf("\n  }),", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
@@ -517,7 +517,7 @@ test("AL bare nominal guide contrasts generic, existential, institutional and pr
 test("AL Brazilian topic-subject guide contrasts topic-subject with left dislocation and canonical subjects", () => {
   const source = fs.readFileSync("src/content/pages/core-production-3.ts", "utf8");
   const start = source.indexOf('id: "brazilian-topic-subject"');
-  const end = source.indexOf("\\n  })", start);
+  const end = source.indexOf("\n  })", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
@@ -531,7 +531,7 @@ test("AL Brazilian topic-subject guide contrasts topic-subject with left disloca
 test("AL null-subject subtype pages separate referential, generic and expletive constructions", () => {
   const source = fs.readFileSync("src/content/pages/coverage-closure-production-2.ts", "utf8");
   const start = source.indexOf('id: "null-and-expletive-subjects"');
-  const end = source.indexOf("\\n  }),", start);
+  const end = source.indexOf("\n  }),", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
@@ -546,7 +546,7 @@ test("AL secondary stress guide distinguishes phonological prominence from writt
   const source = fs.readFileSync("src/content/pages/phonetics.ts", "utf8");
   const start = source.indexOf('id: "stress-phonology"');
   assert.notEqual(start, -1);
-  const page = source.slice(start, source.indexOf("\\n  }),", start));
+  const page = source.slice(start, source.indexOf("\n  }),", start));
   assert.match(page, /secondary stress|вторинн.*наголос/i);
   assert.match(page, /pretonic|переднаголош/);
   assert.match(page, /written accent|графічн.*наголос|акцентуац/);
