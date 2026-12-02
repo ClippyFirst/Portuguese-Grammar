@@ -517,7 +517,7 @@ test("AL bare nominal guide contrasts generic, existential, institutional and pr
 test("AL Brazilian topic-subject guide contrasts topic-subject with left dislocation and canonical subjects", () => {
   const source = fs.readFileSync("src/content/pages/core-production-3.ts", "utf8");
   const start = source.indexOf('id: "brazilian-topic-subject"');
-  const end = source.indexOf("\n  })", start);
+  const end = source.indexOf("\n  }),", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
@@ -546,7 +546,9 @@ test("AL secondary stress guide distinguishes phonological prominence from writt
   const source = fs.readFileSync("src/content/pages/phonetics.ts", "utf8");
   const start = source.indexOf('id: "stress-phonology"');
   assert.notEqual(start, -1);
-  const page = source.slice(start, source.indexOf("\n  }),", start));
+  const end = source.indexOf("\n  },", start);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
   assert.match(page, /secondary stress|вторинн.*наголос/i);
   assert.match(page, /pretonic|переднаголош/);
   assert.match(page, /written accent|графічн.*наголос|акцентуац/);
