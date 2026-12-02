@@ -136,6 +136,24 @@ test("crise is treated as an ordinary plural, not an invariant noun", () => {
   );
 });
 
+test("interjections guide distinguishes autonomous reactions, interjectional locutions and vocatives", () => {
+  const source = fs.readFileSync("src/content/pages/fundamentals-production.ts", "utf8");
+  const start = source.indexOf('id: "interjections"');
+  assert.notEqual(start, -1);
+  const page = source.slice(start, source.indexOf("\\n  }", start));
+
+  assert.match(page, /первинні вигуки/);
+  assert.match(page, /вторинні/);
+  assert.match(page, /locução interjetiva/);
+  assert.match(page, /Ora essa!/);
+  assert.match(page, /Atenção!/);
+  assert.match(page, /Olá, João!/);
+  assert.match(page, /Ó João, espera!/);
+  assert.match(page, /pragmатична частка|прагматична частка/);
+  assert.match(page, /Ciberdúvidas — Interjeição ó/);
+  assert.match(page, /Ciberdúvidas — «Ora essa!»/);
+});
+
 test("coordinating guide distinguishes conjunctions from connective adverbs", () => {
   const source = fs.readFileSync("src/content/pages/conjunctions.ts", "utf8");
   const start = source.indexOf('id: "coordinating"');
