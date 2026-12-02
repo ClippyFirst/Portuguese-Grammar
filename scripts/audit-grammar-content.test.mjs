@@ -150,7 +150,9 @@ test("interjections guide covers response functions, register and false-equivale
   assert.match(page, /PT-BR/);
   assert.match(page, /PT-PT/);
   assert.match(page, /хибн|нееквівалент/);
-  assert.match(page, /Ciberdúvidas/);
+  assert.match(page, /Ó pá/);
+  assert.match(page, /Ciberdúvidas — «Ó pá/);
+  assert.match(page, /SciELO|repositório/);
 });
 
 test("exclamatives guide covers productive degree patterns and clause boundaries", () => {
@@ -192,6 +194,7 @@ test("punctuation guide distinguishes interjection boundaries from sentence punc
   assert.match(page, /Ah,/);
   assert.match(page, /Ah!/);
   assert.match(page, /пунктуац/);
+  assert.match(page, /менш експресивн/);
 });
 
 test("interjections guide distinguishes autonomous reactions, interjectional locutions and vocatives", () => {
