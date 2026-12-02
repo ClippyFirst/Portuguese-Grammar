@@ -21,7 +21,7 @@ test("catalog owns the abstract-nouns page exactly once", () => {
   const catalog = fs.readFileSync("src/content/catalog.ts", "utf8");
   const rows = [...catalog.matchAll(/^\s*\["abstract-nouns",/gm)];
   assert.equal(rows.length, 1);
-  assert.match(rows[0][0], /"nouns",\s*"abstract-nouns"/);
+  assert.match(catalog, /^\s*\["abstract-nouns",\s*"nouns",\s*"abstract-nouns",/m);
 });
 
 test("inventory unit 47 has an integrated nominal-inflection and agreement explanation", () => {
