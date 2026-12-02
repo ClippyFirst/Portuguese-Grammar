@@ -260,8 +260,6 @@ export const pages: GrammarPage[] = [
 
   },
   {
-
-  {
     id: "emphatic-affirmation",
     slug: "emphatic-affirmation",
     category: "syntax",
@@ -320,6 +318,7 @@ export const pages: GrammarPage[] = [
       { label: "Ana Maria Martins — Emphatic Verb Reduplication in European Portuguese", url: "https://www.meertens.knaw.nl/projecten/edisyn/Online_proceedings/Paper_Martins.pdf" }
     ]
   },
+  {
     id: "reported-speech",
     slug: "reported-speech",
     category: "syntax",
