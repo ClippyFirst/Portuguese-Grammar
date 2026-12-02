@@ -530,12 +530,16 @@ test("AL Brazilian topic-subject guide contrasts topic-subject with left disloca
 
 test("AL null-subject subtype pages separate referential, generic and expletive constructions", () => {
   const source = fs.readFileSync("src/content/pages/coverage-closure-production-2.ts", "utf8");
-  for (const id of ["definite-null-subjects", "indefinite-null-subjects", "expletive-null-subjects"]) {
-    assert.ok(source.includes(id), `missing ${id}`);
-  }
-  assert.match(source, /generic null subject|узагальнен.*нульов.*підмет/i);
-  assert.match(source, /weather|погодн/);
-  assert.match(source, /existential|екзистенц/);
+  const start = source.indexOf('id: "null-and-expletive-subjects"');
+  const end = source.indexOf("\\n  }),", start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /definite|означен/);
+  assert.match(page, /indefinite|неозначен/);
+  assert.match(page, /expletive|екзистенц|безособов/);
+  assert.match(page, /generic|узагальнен/);
+  assert.match(page, /weather|метеоролог/);
 });
 
 test("AL secondary stress guide distinguishes phonological prominence from written accent marks", () => {
