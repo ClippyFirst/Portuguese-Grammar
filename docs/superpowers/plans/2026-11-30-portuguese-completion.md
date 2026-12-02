@@ -322,3 +322,16 @@ Current exact branch HEAD after this pass: aa116fe2f0e7d29bca31b76f73b74c32fcb93
 - Critical issues found: none in the reviewed source excerpts.
 - Important open items: exact-HEAD Node suite, typecheck, lint and build have not run; the catalog identity 'minimal-yes-no-answers' still has no second page body and needs a deliberate alias/route decision; units 880–882 remain draft/review rather than closed.
 - Assessment: **not ready to merge**. Keep PR #14 draft until exact-HEAD CI is green and the remaining catalog alias is resolved or explicitly accepted by maintainers.
+
+## CI-driven correction — 2026-12-03
+
+The first exact-head CI attempt after adding the 880–881 pages found two issues that source-string assertions did not detect:
+
+1. The inserted objects in 'syntax.ts' and 'questions.ts' had duplicated/missing array object openers. The typecheck exposed these syntax errors. Restored the existing page-array boundaries in commits 8d51bbb and ee2ada5.
+2. After the syntax repair, typecheck and lint passed, but content audit correctly reported duplicate page IDs for 'emphatic-affirmation' and 'biased-polar-questions'. Investigation found that both canonical pages already existed in 'src/content/pages/reference-production-2.ts'; my initial owner search had missed that module. Removed the accidental duplicate page objects from 'syntax.ts' and 'questions.ts', retained their concise embedded summaries, and moved the new substantive coverage into the pre-existing canonical pages in 'reference-production-2.ts'.
+
+Also resolved the unit 882 duplication conservatively: 'minimal-answers' in 'syntax-closure-2.ts' remains the sole substantive review-status owner; 'minimal-yes-no-answers' in 'reference-production-2.ts' is now a short draft alias that points to 'minimal-answers'. This preserves the legacy route without maintaining a second independent grammar explanation.
+
+Added a regression test for the alias and updated the 880–881 canonical-page tests to inspect 'reference-production-2.ts'. The test file now contains 41 tests. The focused source assertion check on the post-repair branch returned 11/11 true across the selected AL content groups. Typecheck and lint passed on the pre-duplicate-cleanup head; content audit failed only on those duplicate IDs. The subsequent cleanup has not yet been validated by a new exact-head Actions run. Keep PR #14 draft until Reference QA and static-site workflows complete successfully.
+
+Current source/crosswalk head at this corrective record: 287a4c7356b100097d5229bc700063d5b0589892.
