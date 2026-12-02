@@ -232,7 +232,7 @@ export const pages: GrammarPage[] = [
     titleEn: "Articles with abstract nouns",
     summary: "Як відрізняти абстрактне поняття як тему від конкретного випадку або вияву.",
     aliases: ["абстрактні іменники", "abstract nouns", "nomes abstratos", "артикль з абстракціями"],
-    related: ["zero-article", "articles-definite", "generic-reference-articles", "specificity"],
+    related: ["abstract-nouns", "zero-article", "articles-definite", "generic-reference-articles", "specificity"],
     status: "draft", origin: "handwritten", depth: "high", ukrainianContrast: "high",
     intro: "Абстрактність сама по собі не визначає артикль. Такі іменники, як medo, amor, liberdade або paciência, можуть стояти без артикля в одних конструкціях і з означеним чи неозначеним — в інших. Вирішальними є референція, конструкція, кількісна інтерпретація та контекст.",
     definition: "Вибір детермінатора з абстрактним іменником залежить не від ознаки «абстрактний» як такої, а від того, як мовець структурує референт іменної групи.",
