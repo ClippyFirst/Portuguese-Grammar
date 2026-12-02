@@ -317,7 +317,7 @@ test("question-tag guide distinguishes European Portuguese patterns from Brazili
   assert.match(page, /Você vem amanhã, né\?/);
   assert.match(page, /Ciberdúvidas — As interrogativas tag/);
   assert.match(page, /Universidade Federal de Goiás|Gonçalves Nunes Lôbo/);
-  assert.match(page, /pois não\\? в обслуговуванні/);
+  assert.match(page, /pois não[?] в обслуговуванні/);
   assert.match(page, /Brazilian Portuguese|português do Brasil|PT-BR/);
 });
 
