@@ -308,7 +308,7 @@ test("grammaticalisation guide uses attested Portuguese pathways without treatin
 test("question-tag guide distinguishes European Portuguese patterns from Brazilian né", () => {
   const source = fs.readFileSync("src/content/pages/coverage-closure-production-3.ts", "utf8");
   const start = source.indexOf('id: "question-tags"');
-  const end = source.indexOf("\\n  }),", start);
+  const end = source.indexOf("\n  }),", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
@@ -322,7 +322,7 @@ test("question-tag guide distinguishes European Portuguese patterns from Brazili
 test("echo-question guide distinguishes echo wh-in-situ from a fresh information question", () => {
   const source = fs.readFileSync("src/content/pages/coverage-closure-production-3.ts", "utf8");
   const start = source.indexOf('id: "echo-questions"');
-  const end = source.indexOf("\\n  }),", start);
+  const end = source.indexOf("\n  }),", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
