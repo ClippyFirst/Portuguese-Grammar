@@ -369,7 +369,7 @@ test("syntactic figures guide separates grammar from marked stylistic constructi
   const source = fs.readFileSync("src/content/pages/syntax.ts", "utf8");
   const start = source.indexOf('id: "syntactic-rhetorical-figures"');
   assert.notEqual(start, -1);
-  const end = source.indexOf("\\n  },", start);
+  const end = source.indexOf("\n  },", start);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
   assert.match(page, /pleonasmo/i);
@@ -400,7 +400,7 @@ test("topicalization guide distinguishes syntactic fronting from narrative prole
 test("special agreement guide treats silepsis as marked semantic agreement", () => {
   const source = fs.readFileSync("src/content/pages/agreement.ts", "utf8");
   const start = source.indexOf('id: "agreement-special"');
-  const end = source.indexOf("\\n  },", start);
+  const end = source.indexOf("\n  },", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
@@ -413,7 +413,7 @@ test("special agreement guide treats silepsis as marked semantic agreement", () 
 test("cohesion guide distinguishes rhetorical anaphora from referential anaphora", () => {
   const source = fs.readFileSync("src/content/pages/discourse.ts", "utf8");
   const start = source.indexOf('id: "cohesion-reference"');
-  const end = source.indexOf("\\n  },", start);
+  const end = source.indexOf("\n  },", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
