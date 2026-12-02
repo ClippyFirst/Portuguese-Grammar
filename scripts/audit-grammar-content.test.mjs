@@ -636,6 +636,6 @@ test("minimal yes-no answer catalog entry redirects conceptually to the review-s
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
   assert.match(page, /minimal-answers/);
-  assert.match(page, /canonical|основн.*довідник|єдин.*основн/);
+  assert.match(page, /єдиний повний довідник|основний зміст/i);
   assert.match(page, /status: "draft"/);
 });
