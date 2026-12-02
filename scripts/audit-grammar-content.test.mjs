@@ -347,7 +347,7 @@ test("ellipsis guide distinguishes general ellipsis from zeugma", () => {
   assert.match(page, /zeugma/i);
   assert.match(page, /O Pedro foi ao mercado; a Ana, à oficina/);
   assert.match(page, /Ciberdúvidas — Um caso de zeugma/);
-  assert.match(page, /já.*mencionad|м.*згадан/);
+  assert.match(page, /já.*mencionad|вже.*виражен/);
 });
 
 test("coordination guide distinguishes phrase-level from clause-level coordination", () => {
