@@ -10,7 +10,7 @@ export const pages: GrammarPage[] = [
     titleEn: "Yes/no questions",
     summary: "Інтонація, питальні слова та порядок слів; окремі відмінності PT-PT.",
     aliases: ["загальні питання", "sim não"],
-    related: ["question-word-order", "questions-br-pt", "inversion"],
+    related: ["question-word-order", "questions-br-pt", "inversion", "biased-polar-questions", "question-tags"],
     intro:
       "Питання так/ні в португальській часто має той самий порядок, що й розповідь, плюс питальна інтонація і `?` на письмі: `Você vem?` / `Vens?`\n\nІнверсія на кшталт `Vem o João?` засвідчена в PT-PT та в певних письмових/стилістичних контекстах; розподіл залежить від типу конструкції й різновиду. Окремий еквівалент українського «чи» для звичайного питання так/ні не є обов'язковим; конструкція `é que` широко вживається в питальних моделях і може організовувати фокус: `Onde é que tu estás?`",
     formulas: [
@@ -22,12 +22,30 @@ export const pages: GrammarPage[] = [
       { pt: "Chegou o correio?", uk: "Пошта вже прийшла?" },
       { pt: "Não queres café?", uk: "Не хочеш кави?" },
     ],
+    uses: [
+      {
+        title: "Полярне питання з очікуваною відповіддю",
+        body: "Полярне питання може бути орієнтоване на позитивну або негативну відповідь: мовець сигналізує очікування, здивування чи сумнів. У PT-BR негативне питання на кшталт Você não vem amanhã? може бути biased polar question. Проте сама частка não не доводить, що мовець має фіксоване очікування: важливі контекст, просодія та попередній дискурс.",
+        examples: [
+          { pt: "Você não vem amanhã?", uk: "Ти завтра не прийдеш?", variety: "BR", note: "Може бути орієнтованим на очікувану відповідь; інтерпретація залежить від контексту." },
+          { pt: "Ainda não acabaste?", uk: "Ти ще не закінчив/закінчила?", variety: "PT", note: "Може передавати очікування, що дія вже мала завершитися; це не окрема граматична форма питання." },
+          { pt: "Já acabaste?", uk: "Ти вже закінчив/закінчила?", note: "Нейтральна перевірка факту можлива без виразного очікування щодо відповіді." }
+        ]
+      },
+      {
+        title: "Не плутайте з питальним хвостиком",
+        body: "Biased polar question не обов'язково має окремий хвостик. У конструкціях на кшталт não é? або pois não? є додатковий маркер підтвердження; звичайне негативне полярне питання може виражати очікування без нього."
+      }
+    ],
     mistakes: [
       {
         wrong: "Estás bem? Чи ти добре?",
         right: "Estás bem?",
         why: "Не калькуйте українське «чи» окремим словом у кожне загальне питання.",
       },
+    ],
+    sources: [
+      { label: "Mary A. Kato, Ana Maria Martins & Jairo Nunes — The Syntax of Portuguese, Chapter 7: Affirmation, Negation, and yes/no Questions and Answers", url: "https://www.cambridge.org/core/books/abs/syntax-of-portuguese/affirmation-negation-and-yesno-questions-and-answers/61259157C530EA23AD2B4869C1A8A044" }
     ],
 
   },
