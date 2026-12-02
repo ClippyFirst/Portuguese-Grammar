@@ -2,6 +2,48 @@ import type { GrammarPage } from "../types";
 import { ex, mistake } from "../helpers";
 const p=(id:string,slug:string,titleUk:string,titlePt:string,titleEn:string,summary:string,intro:string,teachingNote:string,examples:GrammarPage["examples"],related:string[]=[]):GrammarPage=>({id,slug,category:"nouns",titleUk,titlePt,titleEn,summary,aliases:[titleUk,slug],related,intro:teachingNote ? `${intro}\n\n${teachingNote}` : intro,examples,markers:[],mistakes:[]});
 export const pages:GrammarPage[]=[
+{
+  id: "abstract-nouns",
+  slug: "abstract-nouns",
+  category: "nouns",
+  titleUk: "Абстрактні іменники",
+  titlePt: "Nomes abstratos",
+  titleEn: "Abstract nouns",
+  summary: "Абстрактні й конкретні значення, типи абстрактних іменників та їхня злічуваність.",
+  aliases: ["абстрактні іменники", "abstract nouns", "nomes abstratos"],
+  related: ["articles-abstract-nouns", "noun-number", "mass-count-nouns", "nominalization"],
+  status: "draft",
+  origin: "handwritten",
+  depth: "high",
+  ukrainianContrast: "high",
+  intro: "Абстрактний іменник називає не фізичний предмет як такий, а поняття, властивість, стан, почуття, процес, подію або відношення: liberdade, coragem, medo, infância, chegada, amizade. Конкретний іменник зазвичай називає фізичний об'єкт чи істоту: mesa, árvore, criança. Це семантичне розрізнення, а не окрема граматична форма: воно не визначається лише закінченням слова.",
+  definition: "Абстрактність — спосіб концептуалізації референта. До абстрактних іменників належать назви якостей і властивостей (beleza, coragem), станів і почуттів (medo, alegria), процесів та подій (crescimento, chegada), понять і відношень (liberdade, amizade). Межа з конкретністю може залежати від контексту: одна лексема здатна позначати абстрактне поняття або його конкретний вияв.",
+  uses: [
+    { title: "Якість або властивість", body: "Іменник називає ознаку, яку можна приписати людині чи предмету, а не сам фізичний об'єкт.", examples: [ex("A coragem é importante.", "Сміливість важлива."), ex("A beleza da paisagem impressiona.", "Краса краєвиду вражає.")] },
+    { title: "Стан або почуття", body: "Назви емоцій і станів можуть уживатися як абстрактні поняття; їхня злічуваність залежить від значення та конструкції.", examples: [ex("Tenho medo.", "Мені страшно."), ex("A alegria durou pouco.", "Радість тривала недовго.")] },
+    { title: "Процес або подія", body: "Частина абстрактних іменників називає перебіг або факт дії. Деякі утворені від дієслів, але не кожен абстрактний іменник є результатом номіналізації.", examples: [ex("A chegada do comboio foi anunciada.", "Про прибуття потяга оголосили."), ex("O crescimento foi rápido.", "Зростання було швидким.")] },
+    { title: "Поняття, ідея або відношення", body: "Абстрактний референт може бути індивідуалізований і рахований: абстрактність не означає автоматично незлічуваність.", examples: [ex("Tenho duas ideias.", "У мене є дві ідеї."), ex("Foi uma surpresa.", "Це було несподіванкою.")] },
+    { title: "Абстрактність і злічуваність — різні осі", body: "Порівнюйте значення та конструкцію, а не виводьте count/mass із семантичної абстрактності. Поняття може подаватися як маса, окремий випадок або конкретний вияв.", examples: [ex("Preciso de paciência.", "Мені потрібне терпіння."), ex("Foi uma grande paciência da parte dela.", "З її боку це була велика витримка.")] }
+  ],
+  examples: [
+    ex("A liberdade exige responsabilidade.", "Свобода вимагає відповідальності."),
+    ex("A amizade deles começou na escola.", "Їхня дружба почалася в школі."),
+    ex("A chegada foi inesperada.", "Прибуття було несподіваним."),
+    ex("A mesa está junto à janela.", "Стіл стоїть біля вікна.")
+  ],
+  mistakes: [
+    mistake("вважати всі абстрактні іменники незлічуваними", "перевіряти, чи позначає іменник поняття, масу або окремий вияв", "Абстрактність і злічуваність описують різні властивості."),
+    mistake("вважати, що кожен абстрактний іменник утворено від прикметника або дієслова", "відрізняти семантичний клас від словотвірного походження", "Абстрактні іменники можуть бути непохідними або історично лексикалізованими.")
+  ],
+  ukrainian: "Українська також має абстрактні іменники на позначення якостей, станів, подій і понять. Важлива відмінність для україномовного учня — не переносити на португальську автоматичне уявлення, що абстрактне слово не потребує артикля: вибір детермінатива залежить від референції та конструкції.",
+  brPt: "Базове семантичне розрізнення абстрактних і конкретних іменників спільне для PT-BR та PT-PT. Регіональні відмінності в артиклі описуються окремо, а не виводяться з абстрактності.",
+  regional: "Абстрактність сама по собі не задає регіонального правила. Вибір артикля та конкретні лексичні читання перевіряйте в окремих сторінках про детермінацію.",
+  sources: [
+    { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. I", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-i/" },
+    { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-ii/" },
+    { label: "Camões — Referencial Camões PLE", url: "https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple" }
+  ]
+},
 p("noun-gender","noun-gender","Рід іменників","Género dos nomes","Noun gender","Чоловічий і жіночий рід.","Рід у португальській — граматична властивість іменника, від якої залежать артиклі та узгодження. Закінчення допомагають, але не гарантують рід: ` o problema `, ` a mão `.","Вивчайте іменник разом з артиклем, особливо для винятків.",[{pt:"o problema",uk:"проблема"},{pt:"a mão",uk:"рука"},{pt:"o mapa",uk:"карта"}],["gender-vs-ukrainian","articles-definite","adjective-agreement"]),
 p("gender-vs-ukrainian","gender-vs-ukrainian","Португальський рід vs український","Género e ucraniano","Gender vs Ukrainian","Розбіжності граматичного роду.","Рід португальського іменника не завжди збігається з українським. Це впливає на артикль, прикметник і займенник, а не лише на переклад.","Корисна стратегія — запам'ятовувати лексему як ` o/a + іменник `.",[{pt:"o problema é sério",uk:"проблема серйозна"},{pt:"a foto está pronta",uk:"фото готове"}],["noun-gender","agreement-na"]),
 {
