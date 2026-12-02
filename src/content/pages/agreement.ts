@@ -115,23 +115,24 @@ export const pages: GrammarPage[] = [
     titleUk: "Особливі випадки узгодження",
     titlePt: "Casos especiais",
     titleEn: "Special agreement",
-    summary: "todo, é / são, збірні іменники, смислове узгодження.",
-    aliases: ["особливе узгодження", "são", "é"],
-    related: ["agreement-sv", "existential", "dates-time", "indefinites"],
-    intro:
-      "`É` vs `são` з числівниками: `São duas horas.` (множина), але `É uma hora.` Колективні іменники на кшталт `a maioria`, `um grupo` можуть поєднуватися з одниною за формальним узгодженням, а в певних контекстах — із множиною за смисловим узгодженням; вибір залежить від конструкції та різновиду.\n\n`Tudo` — середній/нейтральний квантор: `Tudo bem.` `Todos` узгоджується: `Todos os dias`.",
+    summary: "todo, é / são, збірні іменники, смислове узгодження та silepse.",
+    aliases: ["особливе узгодження", "são", "é", "silepse", "сілепсис"],
+    related: ["agreement-sv", "existential", "dates-time", "indefinites", "syntactic-rhetorical-figures"],
+    intro: "É vs são з числівниками: São duas horas (множина), але É uma hora. Колективні іменники на кшталт a maioria, um grupo можуть поєднуватися з одниною за формальним узгодженням, а в певних контекстах — із множиною за смисловим узгодженням; вибір залежить від конструкції та різновиду.\n\nTudo — середній/нейтральний квантор: Tudo bem. Todos узгоджується: Todos os dias.\n\nСилепсис (silepse, смислове узгодження) — це узгодження з інтерпретацією або семантичним центром, а не просто випадкова невідповідність форм. У деяких контекстах воно може бути виразним стилістичним прийомом; не слід переносити його на будь-який іменник чи вважати автоматично нормативним у кожному регістрі.",
     examples: [
       { pt: "São três da tarde.", uk: "Третя година дня." },
-      { pt: "A maioria dos alunos chegou tarde.", uk: "Більшість учнів прийшла пізно." },
+      { pt: "A maioria dos alunos chegou tarde.", uk: "Більшість учнів прийшла пізно.", note: "Формальне узгодження з ядром a maioria." },
+      { pt: "Gotas de água pesadas e frias.", uk: "Важкі й холодні краплі води.", note: "Звичайне узгодження з ядром gotas." },
+      { pt: "Gotas de água pesada e fria.", uk: "Краплі важкої й холодної води.", note: "Силепсис із ближчим вкладеним іменником água; Ciberdúvidas пояснює, що зміщується фокус інтерпретації." },
       { pt: "Fui eu.", uk: "Це був/була я.", note: "Узгодження з 1sg, не з «це»." },
     ],
     mistakes: [
-      {
-        wrong: "É duas horas.",
-        right: "São duas horas.",
-        why: "Години в множині вимагають são — окрім uma hora.",
-      },
+      { wrong: "É duas horas.", right: "São duas horas.", why: "Години в множині вимагають são — окрім uma hora." }
     ],
+    sources: [
+      { label: "Ciberdúvidas — Sobre concordâncias", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/sobre-concordancias/30256" },
+      { label: "Ciberdúvidas — Uma concordância de silepse", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/ex-casal-nicole-kidman-e-tom-cruise-contracenam-juntos-ou-contracena-junto/11060" }
+    ]
 
   },
 ];
