@@ -284,11 +284,24 @@ export const pages: GrammarPage[] = [
     aliases: ["сурядність", "підрядність"],
     related: ["coordinating", "subordinating", "complement-clauses", "indicative-vs-subjunctive"],
     intro:
-      "Сурядність з'єднує рівноправні частини (`e`, `mas`, `ou`, `nem`). Підрядність вбудовує одну клаузу в іншу (`que`, `se`, `quando`, `embora`).\n\nСам по собі тип зв'язку не визначає спосіб дієслова механічно: вибір indicativo / conjuntivo залежить від семантики, лексичного предиката, заперечення, часової та модальної інтерпретації й конкретної конструкції. Підрядні конструкції справді часто створюють середовище для conjuntivo, але це не універсальне правило.",
+      "Сурядність з'єднує рівноправні одиниці на одному синтаксичному рівні; це можуть бути окремі слова, групи (синтагми) або цілі клаузи. Підрядність вбудовує одну клаузу в іншу (`que`, `se`, `quando`, `embora`).\n\nТому не кожне `e` з'єднує два речення: у `O João e o Pedro` координуються групи іменників, а в `O João saiu agora e o Rui está a descansar` — дві клаузи.\n\nСам по собі тип зв'язку не визначає спосіб дієслова механічно: вибір indicativo / conjuntivo залежить від семантики, лексичного предиката, заперечення, часової та модальної інтерпретації й конкретної конструкції. Підрядні конструкції справді часто створюють середовище для conjuntivo, але це не універсальне правило.",
+    uses: [
+      { title: "Координація груп", body: "Сполучник може поєднувати два компоненти всередині однієї синтаксичної функції: наприклад, два підмети, додатки або прикметникові частини присудка. Утворена група займає одну позицію в більшій конструкції.", examples: [{ pt: "O João e o Pedro foram ao cinema.", uk: "Жуан і Педру пішли в кіно." }, { pt: "O livro é interessante e completo.", uk: "Книжка цікава й повна." }] },
+      { title: "Координація клауз", body: "Коли координуються клаузи, кожен член має власну предикативну структуру; вони стоять на одному рівні й не є аргументом або модифікатором один одного, на відміну від підрядності.", examples: [{ pt: "O João saiu agora e o Rui está a descansar.", uk: "Жуан щойно вийшов, а Руй відпочиває." }] },
+      { title: "Як визначити рівень", body: "Знайдіть, які саме одиниці стоять по обидва боки сполучника, і перевірте їхню функцію в цілому. Якщо обидва іменникові компоненти разом утворюють один підмет чи додаток, це координація груп; якщо кожен член має власну клаузальну предикацію, це координація клауз." }
+    ],
     examples: [
       { pt: "Cheguei e sentei-me.", uk: "Я прийшов/прийшла й сів/сіла." },
+      { pt: "O João e o Pedro foram ao cinema.", uk: "Жуан і Педру пішли в кіно." },
+      { pt: "O livro é interessante e completo.", uk: "Книжка цікава й повна." },
+      { pt: "O João saiu agora e o Rui está a descansar.", uk: "Жуан щойно вийшов, а Руй відпочиває." },
       { pt: "Quero que tu venhas.", uk: "Хочу, щоб ти прийшов/прийшла." },
       { pt: "Nem comeu nem bebeu.", uk: "Не їв/їла і не пив/пила." },
+    ],
+    sources: [
+      { label: "Ciberdúvidas — Conjunções e coordenação de constituintes", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/null/35392" },
+      { label: "Ciberdúvidas — A repetição da conjunção e numa frase", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/a-repeticao-da-conjuncao-e-numa-frase/35331" },
+      { label: "Eckhard Bick — Portuguese Syntax, chapter on coordination", url: "https://www.linguateca.pt/Repositorio/Bick_Portuguese_Syntax3.pdf#page=82" }
     ],
     mistakes: [
       {
