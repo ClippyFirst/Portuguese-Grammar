@@ -235,3 +235,14 @@ Refined five existing draft owners in the AI sentence-type / polarity / illocuti
 Added five regression checks in `scripts/audit-grammar-content.test.mjs` and updated AI crosswalk rows 835, 836, 841, 852 and 853. The tests' target distinctions were checked against the fetched pre-change and post-change source text; the repository's node:test suite and CI have not yet been run on the resulting exact HEAD, because these GitHub contents-API commits did not create an Actions run. Treat this as content progress, not a verified green build.
 
 **Disposition remains conservative:** all five owners remain `draft`; the AI crosswalk still has 4 mapped/plausible units and 19 partial units overall. No catalog identity, slug, route, review status or `main` content changed. Claim-level linguistic review, complete PT-BR/PT-PT/PALOP coverage and review of the remaining AI partial units are still open.
+
+
+## Progress record — 2026-12-02: AI confirmation tags and echo questions — units 843–844
+
+Inspected and refined the existing draft owners `question-tags` and `echo-questions` in `src/content/pages/coverage-closure-production-3.ts`.
+
+- **Question tags (843):** added the PT-PT contrasts `A Joana saiu, não saiu?`, `A Joana saiu, não é?` and `A Joana não saiu, pois não?`; explained that the European Portuguese inventory does not simply copy English polarity reversal and that `pois não?` follows negative statements in the cited standard description. Added colloquial PT-BR `né?` with an explicit register label and a caution that Brazilian `pois não` can have other interactional uses. Added direct Ciberdúvidas and Linguagem.pt sources.
+- **Echo questions (844):** added partial wh-in-situ clarification alongside repeated-word echoes; contrasted a context-dependent `Moras onde?` with a fresh neutral `Onde é que moras?`; and compared PT-PT `Vais chegar a que horas?` with PT-BR `Você comeu o quê?`. The page explicitly notes that wh-in-situ has a broader distribution in PT-BR and must not always be labelled an echo. Added the European Portuguese IARI questionnaire and Figueiredo Silva & Grolla's study of Brazilian Portuguese.
+- Added two regression checks, updated crosswalk rows 843–844, and corrected the interim note so these draft page bodies are no longer described as unconfirmed.
+
+**Disposition remains conservative:** units 843 and 844 remain partial because both focused pages are still `draft`; claim-level prosody, register and PALOP review remain open. No catalog identity, slug, route, review status or `main` content changed.
