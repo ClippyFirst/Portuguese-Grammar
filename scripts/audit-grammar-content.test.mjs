@@ -293,7 +293,7 @@ test("grammaticalisation guide uses attested Portuguese pathways without treatin
   const source = fs.readFileSync("src/content/pages/sentence-types-production-2.ts", "utf8");
   const start = source.indexOf('id: "grammaticalisation-of-discourse-functions"');
   assert.notEqual(start, -1);
-  const end = source.indexOf("\n  }),", start);
+  const end = source.indexOf("\n  })", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
