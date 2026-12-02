@@ -2696,3 +2696,15 @@ A further source-level check of `src/content/pages/conjunctions.ts` and `src/con
 - The connective-adverbs owner still does not compare the same lexemes across syntactic integration, mobility, scope, punctuation and clause structure, nor distinguish each item's conjunctional, adverbial and discourse uses in matched contexts.
 
 **Revised disposition:** retain units 788, 790 and 802 as partial, but record `connective-adverbs` as an explicit adjacent owner for unit 802 and as a useful comparison source for 788/790. Do not describe these units as having no owner; the remaining gap is a contrastive diagnostic and lexical distribution, not basic topic presence. No learner-facing content, catalog ID, route or review status changed.
+
+
+## 2026-12-02 follow-up — connective inventory: lexical coverage versus diagnostics
+
+Re-read the live source entries for `coordinating` in `src/content/pages/conjunctions.ts` and `connective-adverbs` in `src/content/pages/adverbs-deep.ts`.
+
+- The coordinating page gives a genuine adversative contrast for `mas` and `porém` (including a worked `porém` example), but `contudo` and `todavia` are currently named in the class inventory rather than individually contrasted in matched clause contexts.
+- The same page lists `logo`, `portanto`, `por isso` and `pois` as conclusives. The worked `logo` example is the fixed maxim `Penso, logo existo`; there is no matched comparison of the other three forms, and `pois` is separately acknowledged as polyfunctional (conclusive, explanatory and, in PT-PT, interactional).
+- The connective-adverbs page supplies sentence examples for `portanto` and `contudo`, and distinguishes connective-adverb status from conjunctions and discourse markers. It does not establish that every item in the coordinating inventory has the same syntactic distribution.
+- The current source examples are not a controlled minimal-pair set. They do not compare clause integration, mobility, punctuation, scope and register for each lexeme. The source's `pois` note also deserves a separate editorial/example check before it is treated as a model sentence; this audit does not silently rewrite it.
+
+**Disposition:** retain units 788/790/802 as partial and preserve the existing owners. The evidence supports real lexical ownership, not a claim that all listed forms have been individually taught or syntactically distinguished. Next step is source-backed, matched-context review of `mas/porém/contudo/todavia` and `logo/portanto/por isso/pois`; do not add examples or change learner-facing content until the contrasts and the `pois` example are validated. No learner-facing page, catalog identity, route or review status changed.
