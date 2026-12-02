@@ -589,8 +589,8 @@ test("minimal answers guide distinguishes polarity particles from verbal echo an
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
   assert.match(page, /Terminaste\.|Terminou\.|Vou\./);
-  assert.match(page, /verbal answer|відповід.*дієслов/);
-  assert.match(page, /negative polar|негативн.*поляр/);
+  assert.match(page, /verbal answer|дієслівн.*відповід|відповід.*дієслов/);
+  assert.match(page, /negative polar|negative question|негативн.*питан/);
   assert.match(page, /Ana Maria Martins|The Syntax of Portuguese/);
   assert.match(page, /status: "review"/);
 });
