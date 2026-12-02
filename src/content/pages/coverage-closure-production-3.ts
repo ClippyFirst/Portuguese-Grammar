@@ -108,7 +108,7 @@ export const pages: GrammarPage[] = [
     ],
     ukrainian: "Українська також має короткі відповіді, заголовки та еліптичні конструкції. Тому головна пастка — не відсутність самої категорії, а спокуса вважати повне речення єдиною нейтральною моделлю.",
     regional: "Частотність фрагментів сильно залежить від жанру й каналу. Розмовне мовлення, повідомлення, заголовки та вивіски мають різні норми повноти.",
-    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: G2 }, { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Portuguese: A Linguistic Introduction — verbless and elliptical constructions", url: "https://elon.io/grammar/portuguese-portugal/sentences/sentence-fragments" }, { label: "Ciberdúvidas", url: CIB }]
+    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: G2 }, { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Elon.io — Sentence fragments and verbless responses in European Portuguese", url: "https://elon.io/grammar/portuguese-portugal/sentences/sentence-fragments" }, { label: "Ciberdúvidas", url: CIB }]
   }),
 
   page({
