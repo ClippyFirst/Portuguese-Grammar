@@ -230,6 +230,14 @@ export const pages: GrammarPage[] = [
         body: "`Ele sim veio.` — «він-то якраз прийшов» (на відміну від інших).",
         examples: [{ pt: "Café eu não bebo. Chá sim.", uk: "Каву не п'ю. Чай — так." }],
       },
+      {
+        title: "Підсилене ствердження у відповідь на заперечення",
+        body: "У PT-PT емфатичне ствердження може виражатися синтаксичним повтором особової форми дієслова наприкінці тієї самої інтонаційної фрази: O João vai vir, vai. Це не звичайне повторення двох речень: конструкція заперечує попереднє заперечення або негативне очікування. Така модель не є граматичною стратегією PT-BR; у бразильському різновиді використовуються інші способи підсилення, зокрема контрастивне sim.",
+        examples: [
+          { pt: "O João vai vir, vai.", uk: "Жуан таки прийде / Жуан точно прийде.", variety: "PT", note: "Емфатичне повторення дієслова після попереднього заперечення; не копіюйте цю конструкцію в PT-BR." },
+          { pt: "Ele sim veio.", uk: "Він-то якраз прийшов.", variety: "BR", note: "Контрастивне підсилення sim; не тотожне повторенню дієслова." }
+        ],
+      },
     ],
     examples: [
       { pt: "Isso não. Aquilo sim.", uk: "Ось це — ні. А те — так." },
@@ -244,6 +252,11 @@ export const pages: GrammarPage[] = [
       },
     ],
     ukrainian: "Українські частки «ж», «таки», «саме», «от» часто відповідають не окремому слову, а клівту чи `sim`.",
+    regional: "Емфатичне повторення дієслова є окремо засвідченою стратегією PT-PT, але не PT-BR. Не змішуйте його з нейтральною відповіддю sim, звичайним повторенням репліки або контрастивним фокусом. Вибір стратегії залежить від того, чи мовець погоджується, чи заперечує попереднє висловлення.",
+    sources: [
+      { label: "Mary A. Kato, Ana Maria Martins & Jairo Nunes — The Syntax of Portuguese, Chapter 7: Affirmation, Negation, and yes/no Questions and Answers", url: "https://www.cambridge.org/core/books/abs/syntax-of-portuguese/affirmation-negation-and-yesno-questions-and-answers/61259157C530EA23AD2B4869C1A8A044" },
+      { label: "Ana Maria Martins — Emphatic Verb Reduplication in European Portuguese", url: "https://www.meertens.knaw.nl/projecten/edisyn/Online_proceedings/Paper_Martins.pdf" }
+    ],
 
   },
   {
