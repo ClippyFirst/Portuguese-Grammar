@@ -282,3 +282,20 @@ Final AK HEAD: `3c4395b147ad3005c3a655e78619952239e1dcb9`.
 - Static validation [run 46983654896](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/46983654896): success; 229/229 Node tests and 60/60 additional checks passed, with typecheck, lint, static build, sitemap and artifact verification all green.
 - Reviewed the changed-file diff, catalogue identity, page-loader compatibility, crosswalk arithmetic and conservative draft/mapped dispositions. No dedicated reviewer subagent was available in this session; this was an inline self-review, not an independent second-party review.
 - PR #14 remains open/draft/unmerged and mergeable; the PR head and branch ref match the verified SHA. No changes to `main`.
+
+
+## Progress record — 2026-12-03: AL claim-level refinement (units 876–888)
+
+Continued the AL pass on the existing PR #14 branch. The current work is content-depth refinement, not a reclassification or publication step.
+
+- **876 — null direct objects:** clarified that object omission does not make a transitive predicate intransitive; distinguished anaphoric and situational recovery, generic readings, null-complement anaphora and DP/clitic alternatives. Added direct specialist references by Cyrino & Matos (2016) and related BP research.
+- **877 — null oblique arguments:** sharpened the selected-PP argument vs optional adjunct distinction and retained the governing preposition in lexical frames; cautioned against applying the narrower research term *null indirect object* to every missing PP.
+- **878 — null possessors:** separated internally unexpressed possessors, external possessor subjects and dative external possessors. Added the EP/BP contrast from Morais & Lima-Salles (2016): subject possessors occur in both varieties, while dative external possessors are not part of the core BP pattern.
+- **879 — VP ellipsis:** distinguished V-stranding VP ellipsis from null-object/DP ellipsis, null-complement anaphora and gapping; retained the reported EP/BP differences with verbal sequences.
+- **883 — bare nominals:** added kind/generic, weak existential, institutional/fixed and predicative readings; explicitly limited the number-neutral bare-singular discussion to the BP research context (Ferreira 2021), not a universal Portuguese rule.
+- **884 — Brazilian topic-subject:** corrected the example taxonomy. “Essa casa bate muito sol” is the sourced candidate; “Essa casa, bate muito sol nela” is left dislocation; “Esse livro eu já li” is topicalized object; “Essa cidade tem muitos problemas” is not a standalone diagnostic. Added USP and SciELO sources.
+- **885–887 — null-subject subtypes:** expanded the integrated null-and-expletive-subjects guide with the definite/indefinite/expletive distinction, generic null subjects, and the PT-BR/PT-PT contrast (“É assim que faz o doce” / “É assim que se faz o doce”). Corrected the crosswalk to the actual integrated page owner; did not infer separate page bodies from catalog labels.
+- **888 — secondary stress:** added a distinction between pretonic secondary prominence and written accent marks to stress-phonology, with Roy C. Major (2026) on Brazilian Portuguese rhythm. The crosswalk now records it as embedded coverage and leaves variety/style review open.
+- Updated AL crosswalk evidence for units 876–888. Structural counts remain **608 dedicated/plausible owners and 281 partial units** across 1–889; no unit was promoted to closed or published.
+
+Regression coverage: added eight tests in scripts/audit-grammar-content.test.mjs before the content edits. The GitHub contents API commits did not trigger Actions runs for the test-only commits, and this environment has no workflow-dispatch action or local checkout to execute npm test; therefore RED→GREEN and exact-HEAD CI are **not verified** in this pass. The assertions and source changes still require execution in the repository CI/local environment before merge. No reviewer subagent was available. PR #14 remains draft/open/unmerged; main is untouched.
