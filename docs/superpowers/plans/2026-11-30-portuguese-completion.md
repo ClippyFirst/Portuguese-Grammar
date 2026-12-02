@@ -39,7 +39,7 @@
 - [x] Port #15 catalog metadata correction, #16 null-argument/ellipsis refinements, #17 personal-infinitive correction, #18 clitic-placement sources, #19 future-subjunctive examples, and #20 proclisis-trigger precision onto one branch based on the current #14 head.
 - [x] Preserve each PR's focused scope; apply only the six changed files, with a one-row catalog patch for #15.
 - [x] Add/retain regression tests for unique catalog IDs and the corrected linguistic examples; add a connective-syntax regression test for AG.
-- [ ] Run Reference QA and Validate static site on the exact final integrated HEAD (pending after the AG content/test commits).
+- [x] Run Reference QA and Validate static site on the exact final integrated HEAD `46b3d43b8c669317d54d300cc5bb50562de6241b`; both workflows passed.
 - [ ] Keep the original PRs open/draft until the integration result is reviewed; do not merge or close them.
 
 ### Task 2: Complete the 889-unit structural crosswalk
@@ -197,3 +197,6 @@ Added regression tests for both inventory units in `scripts/noun-inventory-44-47
 The current PR #14 branch was advanced from its prior HEAD `9f6ed0a76c35ded73755efd6debe67596d73ed7d` by six focused commits carrying the content diffs from PRs #15–20. The integration preserved the newer PR #14 audit baseline and applied only the six changed files; the `comecar-a` metadata was patched as a single catalog row rather than copying the stale full catalog. The consolidated changes are on `audit/coverage-benchmark-2026-11-29`; `main` remains untouched. Exact-head Reference QA passed on the first integrated commit `b920c16babd32e45b72ed30f615de147baefdec4`, while Validate static site was still running at the time of this record. A subsequent AG content refinement and regression test advanced the branch again; both workflows must be checked on that final HEAD before the integration is called verified.
 
 The 889-unit crosswalk already contained section AG (units 782–813) and a source-backed review of the adversative and conclusive connective sets. The next work therefore was not to repeat the structural map, but to repair the learner-facing `coordinating` article: distinguish `mas` from mobile connective adverbs, add matched positional examples, scope `pois`, and remove an invalid explanatory example. Units 788–790 and 802 remain partial pending broader claim-level validation; the change does not mark them closed. Next section: AH (units 814–830).
+
+
+**Exact-head verification — 2026-12-02:** The final integrated HEAD `46b3d43b8c669317d54d300cc5bb50562de6241b` passed [Reference QA 46974691554](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/46974691554) and [Validate static site 46974691546](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/46974691546). Typecheck, lint, tests, static build, sitemap generation and static artifact verification all succeeded. PR #14 remains draft/unmerged; `main` was not changed. The six source PRs #15–20 remain open/draft pending the maintainer's decision on their administrative closure; their content diffs are included in #14.
