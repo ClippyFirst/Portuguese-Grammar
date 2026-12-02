@@ -242,7 +242,9 @@ test("optative guide distinguishes wish constructions from the subjunctive mood 
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
-  assert.match(page, /Quem me dera/);
+  assert.match(page, /Quem me dera ter mais tempo/);
+  assert.match(page, /Quem me dera que fosses feliz/);
+  assert.match(page, /Ciberdúvidas — «Quem me dera que fosses feliz»/);
   assert.match(page, /Oxalá/);
   assert.match(page, /Tomara que/);
   assert.match(page, /не.*тотож|не є.*тотож|не зводиться/);
