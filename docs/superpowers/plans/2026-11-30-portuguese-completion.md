@@ -200,3 +200,12 @@ The 889-unit crosswalk already contained section AG (units 782–813) and a sour
 
 
 **Exact-head verification — 2026-12-02:** The final integrated HEAD `46b3d43b8c669317d54d300cc5bb50562de6241b` passed [Reference QA 46974691554](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/46974691554) and [Validate static site 46974691546](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/46974691546). Typecheck, lint, tests, static build, sitemap generation and static artifact verification all succeeded. PR #14 remains draft/unmerged; `main` was not changed. The six source PRs #15–20 remain open/draft pending the maintainer's decision on their administrative closure; their content diffs are included in #14.
+
+
+## Progress record — 2026-12-02: AH interjection refinement (units 815–818, 820, 825–827)
+
+Reviewed the actual draft owner in `src/content/pages/fundamentals-production.ts` and refined its learner-facing account. Added a qualified primary/secondary distinction (without presenting it as a universal taxonomy), interjectional locutions, lexical items used interjectionally, and contrasts among autonomous interjections, pragmatic particles and discourse markers. Added attention-getter/vocative examples distinguishing `Olá, João!` from `Ó João, espera!`, with source-backed punctuation notes and PT-BR `ô` variation. Added direct dictionary and Ciberdúvidas sources plus a regression test.
+
+The page remains `draft`; units 815–818, 820, 825–827 remain partial — draft candidates. Units 819, 821–824 and 828–830 retain their gaps. No catalog identity, slug, route, review status or `main` content changed. This is not closure of section AH.
+
+Implementation commits: page refinement `588bc65bca9b37cf7c89bf738c17231517478afa`; regression test `2c686990d5a7f2c0137044133662acb1e1851af9`; wording polish `d58e5e17974ab78236c51e2d2498af6d2b999f96`; crosswalk update `427cc4ef42ce2622b7fe0725f39fe5aa5bab43b4`. Exact final HEAD verification is required after this plan update.
