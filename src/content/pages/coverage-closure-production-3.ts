@@ -131,13 +131,14 @@ export const pages: GrammarPage[] = [
       { title: "Побажання", body: "Мовець виражає бажану ситуацію без подання її як установленого факту.", examples: [ex("Que tudo corra bem!", "Нехай усе пройде добре!")] },
       { title: "Сильне бажання", body: "Oxalá та tomara que прямо маркують бажання або надію.", examples: [ex("Oxalá ele chegue a tempo.", "Хотілося б, щоб він вчасно приїхав.")] },
       { title: "Експресивне побажання", body: "Формула може бути короткою й інтонаційно самодостатньою.", examples: [ex("Que seja feliz!", "Нехай буде щасливий!")] },
-      { title: "Бажання про себе", body: "Формула Quem me dera може вводити бажаний стан або дію; з інфінітивом вона не потребує окремого підрядного que: Quem me dera ter mais tempo! Не переносіть цю модель автоматично на всі конструкції з дієсловами бажання.", examples: [ex("Quem me dera ter mais tempo!", "От би мені мати більше часу!")] }
+      { title: "Бажання про себе або про іншу особу", body: "Формула Quem me dera може поєднуватися з інфінітивом, коли бажана дія стосується самого мовця: Quem me dera ter mais tempo! Якщо названо іншу особу, можливе підрядне речення з que: Quem me dera que fosses feliz! У випадку однакового суб'єкта інфінітив часто простіший і природніший, хоча варіант із que не слід оголошувати автоматично неграматичним.", examples: [ex("Quem me dera ter mais tempo!", "От би мені мати більше часу!"), ex("Quem me dera que fosses feliz!", "От би ти був/була щасливий/щаслива!")] }
     ],
     examples: [
       ex("Que tudo corra bem!", "Нехай усе пройде добре!", { purpose: "production" }),
       ex("Oxalá ele chegue a tempo.", "Хотілося б, щоб він вчасно приїхав.", { purpose: "comprehension" }),
       ex("Tomara que não chova.", "Сподіваюся, що не буде дощу.", { purpose: "contrast" }),
-      ex("Quem me dera ter mais tempo!", "От би мені мати більше часу!", { purpose: "contrast" })
+      ex("Quem me dera ter mais tempo!", "От би мені мати більше часу!", { purpose: "contrast" }),
+      ex("Quem me dera que fosses feliz!", "От би ти був/була щасливий/щаслива!", { purpose: "comprehension" })
     ],
     mistakes: [
       mistake("вважати conjuntivo автоматично «способом бажання»", "визначати тригер і комунікативну функцію конструкції", "Conjuntivo має ширший спектр модальних і синтаксичних уживань."),
@@ -146,7 +147,7 @@ export const pages: GrammarPage[] = [
     ],
     ukrainian: "Українська має «нехай», «хай», «хотілося б», «сподіваюся, що» та інші засоби побажання. Тому корисно порівнювати функції, але не шукати прямого морфологічного відповідника conjuntivo.",
     regional: "Побажальні формули мають різну частотність і стилістичне забарвлення. Розмовні моделі не слід переносити як нейтральні у всі жанри; PT-BR/PT-PT відмінності треба описувати для конкретної формули.",
-    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: G2 }, { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Universidade de Coimbra — Actos Ilocutórios Expressivos em Português (frases optativas)", url: "https://www.uc.pt/uid/celga/recursosonline/dissertacoes/dissertacoesdemestrado/silveriamariaramospalrilha" }, { label: "Azevedo — Portuguese: A Linguistic Introduction, subjunctive in independent clauses", url: "https://studylib.net/doc/27882112/portuguese-a-linguistic-introduction-azevedo--milton-m.-2005" }, { label: "Camões — Referencial Camões PLE", url: CAMOES }]
+    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: G2 }, { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Ciberdúvidas — «Quem me dera que fosses feliz» (frases optativas)", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/quem-me-dera-que-fosses-feliz/34970" }, { label: "Ciberdúvidas — «Quem me dera» + infinitivo vs. conjuntivo", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/quem-me-dera--infinitivo-vs-conjuntivosubjuntivo/19256" }, { label: "Universidade de Coimbra — Actos Ilocutórios Expressivos em Português (frases optativas)", url: "https://www.uc.pt/uid/celga/recursosonline/dissertacoes/dissertacoesdemestrado/silveriamariaramospalrilha" }, { label: "Camões — Referencial Camões PLE", url: CAMOES }]
   }),
 
   page({
@@ -184,7 +185,7 @@ export const pages: GrammarPage[] = [
     ],
     ukrainian: "Українська має «давайте почнемо», «почнімо», «ходімо» та інші спонукальні моделі. Аналогія особливо корисна для поняття спільної дії, але португальські конструкції не слід класифікувати лише за українським перекладом.",
     regional: "Частотність і стилістика моделей типу vamos та vejamos залежать від жанру, регіону й ситуації. Одна конструкція може мати директивне, пропозитивне або дискурсивне прочитання.",
-    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: G2 }, { label: "Travis & Silveira — Hortative constructions in spoken Portuguese", url: "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e8011a61-5541-4b53-a5cf-7da712ea6f33/content" }, { label: "Camões — Referencial Camões PLE", url: CAMOES }, { label: "Ciberdúvidas", url: CIB }]
+    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: G2 }, { label: "Travis & Silveira — The Role of Frequency in First-Person Plural Variation in Brazilian Portuguese (hortative constructions in Fortaleza speech)", url: "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e8011a61-5541-4b53-a5cf-7da712ea6f33/content" }, { label: "Camões — Referencial Camões PLE", url: CAMOES }, { label: "Ciberdúvidas", url: CIB }]
   }),
 
   page({
