@@ -13,6 +13,8 @@ test("inventory unit 44 has a semantic abstract-noun owner distinct from article
   assert.match(page, /злічуван|незлічуван|рахуван/i);
   assert.match(page, /articles-abstract-nouns/);
   assert.match(page, /номіналізац/i);
+  const articleOwner = fs.readFileSync("src/content/pages/core-production-2.ts", "utf8");
+  assert.match(articleOwner, /related: \["abstract-nouns"/);
 });
 
 test("catalog owns the abstract-nouns page exactly once", () => {
@@ -35,4 +37,6 @@ test("inventory unit 47 has an integrated nominal-inflection and agreement expla
   assert.match(page, /займенник/i);
   assert.match(page, /agreement-sv|узгодження підмета з дієсловом/i);
   assert.match(page, /articles-abstract-nouns|determiners-agreement/);
+  const overview = fs.readFileSync("src/content/pages/fundamentals.ts", "utf8");
+  assert.match(overview, /related: \[[^\]]*"agreement-na"/s);
 });
