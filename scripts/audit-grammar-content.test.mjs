@@ -457,7 +457,7 @@ test("AL null-object guide distinguishes null objects from intransitivity and cl
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
-  assert.match(page, /intransitiv/);
+  assert.match(page, /intransitiv|неперехід/);
   assert.match(page, /clitic|клітич/);
   assert.match(page, /genéricos|generic|узагальнен/);
   assert.match(page, /anaphoric|анафорич/);
