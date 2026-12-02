@@ -89,7 +89,7 @@ test("audit:content runs strict identity audit before rich content audit", () =>
 test("word-formation page distinguishes morphemes, inflection and derivation", () => {
   const source = fs.readFileSync("src/content/pages/word-formation.ts", "utf8");
   const start = source.indexOf('id: "word-formation-affixes"');
-  const end = source.indexOf("\\n  },", start);
+  const end = source.indexOf("\n  },", start);
   const page = source.slice(start, end < 0 ? undefined : end);
   assert.match(page, /морфем/i);
   assert.match(page, /словозмін/i);
@@ -340,7 +340,7 @@ test("echo-question guide distinguishes echo wh-in-situ from a fresh information
 test("ellipsis guide distinguishes general ellipsis from zeugma", () => {
   const source = fs.readFileSync("src/content/pages/discourse.ts", "utf8");
   const start = source.indexOf('id: "ellipsis"');
-  const end = source.indexOf("\\n  },", start);
+  const end = source.indexOf("\n  },", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
@@ -353,7 +353,7 @@ test("ellipsis guide distinguishes general ellipsis from zeugma", () => {
 test("coordination guide distinguishes phrase-level from clause-level coordination", () => {
   const source = fs.readFileSync("src/content/pages/syntax.ts", "utf8");
   const start = source.indexOf('id: "coordination"');
-  const end = source.indexOf("\\n  },", start);
+  const end = source.indexOf("\n  },", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
