@@ -22,17 +22,26 @@ export const pages: GrammarPage[] = [
     formulas: [
       { pattern: "Declaração + pergunta de confirmação", note: "Спочатку твердження або припущення, потім окреме питання для перевірки." },
       { pattern: "É verdade que ...?", note: "Лексична модель, що прямо кодує перевірку істинності." },
-      { pattern: "..., não é?", note: "Короткий апендикс можливий у відповідних контекстах; його не слід прирівнювати до одного фіксованого англійського шаблону." }
+      { pattern: "..., não é?", note: "Короткий апендикс можливий у відповідних контекстах; його не слід прирівнювати до одного фіксованого англійського шаблону." },
+      { pattern: "Afirmativa + não + verbo", note: "У PT-PT після ствердження можливий повтор дієслова з não: A Joana saiu, não saiu?; це не англійська модель зі зміною полярності." },
+      { pattern: "Negativa + pois não?", note: "У стандартному PT-PT pois não? уживається після заперечного твердження: A Joana não saiu, pois não?; після ствердження ця модель не підходить." },
+      { pattern: "..., né?", note: "У розмовному PT-BR né? — поширений скорочений маркер підтвердження, пов'язаний із não é?; позначайте його регістр." }
     ],
     uses: [
       { title: "Перевірка припущення", body: "Мовець очікує певної відповіді, але залишає співрозмовникові можливість її підтвердити або заперечити.", examples: [ex("Você vem amanhã, não é?", "Ти прийдеш завтра, правда?")] },
       { title: "Уточнення спільного знання", body: "Питання може перевіряти факт, який мовець вважає ймовірним або вже частково відомим обом учасникам.", examples: [ex("A reunião é às três, não é?", "Зустріч о третій, правда?")] },
-      { title: "Обережне підтвердження", body: "Питальна форма може бути способом не нав'язувати твердження як безумовно правильне.", examples: [ex("Ele já saiu, não foi?", "Він уже пішов, чи не так?")] }
+      { title: "Обережне підтвердження", body: "Питальна форма може бути способом не нав'язувати твердження як безумовно правильне.", examples: [ex("Ele já saiu, não foi?", "Він уже пішов, чи не так?")] },
+      { title: "Після ствердження в PT-PT", body: "Можливий як незмінний апендикс não é?, так і повтор дієслова з não. У цій системі не треба механічно копіювати англійське правило про зміну полярності хвостика.", examples: [ex("A Joana saiu, não saiu?", "Жуана пішла, чи не так?"), ex("A Joana saiu, não é?", "Жуана пішла, правда?")] },
+      { title: "Після заперечення в PT-PT", body: "Pois não? може підтверджувати заперечне твердження; у нормативному описі це не універсальний хвостик після будь-якої фрази.", examples: [ex("A Joana não saiu, pois não?", "Жуана не пішла, чи не так?")] },
+      { title: "Розмовне підтвердження в PT-BR", body: "Né? (пов'язане з não é?) дуже поширене в усному бразильському мовленні. Не варто автоматично переносити його в нейтральний формальний текст або плутати з усіма функціями європейського pois não.", examples: [ex("Você vem amanhã, né?", "Ти завтра прийдеш, так?")] }
     ],
     examples: [
       ex("Você vem amanhã, não é?", "Ти прийдеш завтра, правда?", { purpose: "production" }),
       ex("A reunião é às três, não é?", "Зустріч о третій, правда?", { purpose: "comprehension" }),
-      ex("É verdade que ele já saiu?", "Правда, що він уже пішов?", { purpose: "contrast" })
+      ex("É verdade que ele já saiu?", "Правда, що він уже пішов?", { purpose: "contrast" }),
+      ex("A Joana saiu, não saiu?", "Жуана пішла, чи не так?", { purpose: "contrast", variety: "PT" }),
+      ex("A Joana não saiu, pois não?", "Жуана не пішла, чи не так?", { purpose: "comprehension", variety: "PT" }),
+      ex("Você vem amanhã, né?", "Ти завтра прийдеш, так?", { purpose: "production", variety: "BR" })
     ],
     mistakes: [
       mistake("шукати один португальський аналог англійського tag question", "визначати, чи йдеться про підтвердження, уточнення або звичайне полярне питання", "Португальська використовує кілька конструкцій, і їхня природність залежить від контексту."),
@@ -40,8 +49,8 @@ export const pages: GrammarPage[] = [
       mistake("механічно перекладати українське «правда?» однією часткою в усіх ситуаціях", "обирати конструкцію за типом взаємодії зі співрозмовником", "Формули підтвердження мають різну стилістичну та дискурсивну поведінку.")
     ],
     ukrainian: "Українське «правда?», «так?», «чи не так?» також може перевіряти вже висловлене припущення. Корисно переносити саме функцію підтвердження, а не припускати повну тотожність набору форм.",
-    regional: "Апендикси й частки підтвердження чутливі до регіону, регістру та усного/писемного каналу. Не слід подавати одну модель як єдиний стандарт для всього португаломовного простору.",
-    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Camões — Referencial Camões PLE", url: CAMOES }, { label: "Ciberdúvidas", url: CIB }]
+    regional: "У PT-PT нормативний опис розрізняє кілька апендиксів, зокрема повтор дієслова з não та pois não? після заперечення. У PT-BR розмовне né? дуже поширене; pois não має також окремі прагматичні вживання як відповідь на звернення. Регіональне pois gostas? не слід подавати як загальну норму PT-PT: джерело описує його як обмежене групою або регіоном.",
+    sources: [{ label: "Ciberdúvidas — As interrogativas tag em português (PT-PT)", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/as-interrogativas-tag-em-portugues/31569" }, { label: "Linguagem.pt — Negation and interrogation (PT-BR né?)", url: "https://linguagem.pt/en/gramatica/negacao-e-interrogacao/" }, { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Camões — Referencial Camões PLE", url: CAMOES }, { label: "Ciberdúvidas", url: CIB }]
   }),
 
   page({
@@ -58,12 +67,16 @@ export const pages: GrammarPage[] = [
     uses: [
       { title: "Нерозчуте слово", body: "Повтор може виділяти компонент, який мовець не почув або не розпізнав.", examples: [ex("— Encontro às oito. — Às oito?", "— Зустріч о восьмій. — О восьмій?")] },
       { title: "Здивування", body: "Ехо-питання може сигналізувати, що почута інформація суперечить очікуванню мовця.", examples: [ex("— Ele saiu ontem. — Ontem?", "— Він пішов учора. — Учора?")] },
-      { title: "Уточнення референта або числа", body: "Повторений компонент може бути тим, щодо чого потрібна конкретизація.", examples: [ex("— Comprei três. — Três?", "— Я купив три. — Три?")] }
+      { title: "Уточнення референта або числа", body: "Повторений компонент може бути тим, щодо чого потрібна конкретизація.", examples: [ex("— Comprei três. — Três?", "— Я купив три. — Три?")] },
+      { title: "Wh-компонент на місці пропуску", body: "Якщо співрозмовник уже назвав подію, можна перепитати лише невідомий компонент, залишивши wh-слово в позиції відповідного члена. У PT-PT така wh-in-situ модель особливо пов'язана з попереднім контекстом і ехо-інтерпретацією; у PT-BR розподіл ширший, тому вирішальними є також інтонація й дискурс.", examples: [ex("— Vou chegar às três. — Vais chegar a que horas?", "— Я прибуду о третій. — О котрій ти прибудеш?"), ex("— Eu comi... — Você comeu o quê?", "— Я їв... — Ти їв що?")] },
+      { title: "Ехо чи нове інформаційне питання", body: "Порівняйте реактивне Moras onde? після попередньої репліки з нейтральним початковим Onde é que moras? У PT-PT wh-in-situ без попереднього контексту не є нейтральною моделлю; у PT-BR wh-in-situ має ширше вживання і не завжди означає ехо-питання.", examples: [ex("Onde é que moras?", "Де ти живеш?")] }
     ],
     examples: [
       ex("— Encontro às oito. — Às oito?", "— Зустріч о восьмій. — О восьмій?", { purpose: "comprehension" }),
       ex("— Ele saiu ontem. — Ontem?", "— Він пішов учора. — Учора?", { purpose: "production" }),
-      ex("— Comprei três. — Três?", "— Я купив три. — Три?", { purpose: "contrast" })
+      ex("— Comprei três. — Três?", "— Я купив три. — Три?", { purpose: "contrast" }),
+      ex("— Vou chegar às três. — Vais chegar a que horas?", "— Я прибуду о третій. — О котрій ти прибудеш?", { purpose: "comprehension", variety: "PT" }),
+      ex("— Eu comi... — Você comeu o quê?", "— Я їв... — Ти їв що?", { purpose: "contrast", variety: "BR" })
     ],
     mistakes: [
       mistake("вважати ехо-питання просто повторенням без граматичної функції", "розглядати повтор як реактивне питання з конкретною дискурсивною метою", "Інтонація та контекст визначають, що саме перепитується."),
@@ -71,8 +84,8 @@ export const pages: GrammarPage[] = [
       mistake("плутати ехо-питання з риторичним питанням", "визначати, чи мовець справді очікує уточнення", "Риторичне питання може не вимагати відповіді; ехо-питання зазвичай має реактивну інформаційну мету.")
     ],
     ukrainian: "Українська також активно використовує повторення: «— О восьмій. — О восьмій?». Тому функція добре переноситься. Водночас конкретна інтонація та порядок компонентів у португальській мають аналізуватися окремо.",
-    regional: "Ехо-питання особливо чутливі до усної інтонації. Письмовий приклад передає лише частину реактивного значення, тому переклад без контексту може бути неоднозначним.",
-    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Camões — Referencial Camões PLE", url: CAMOES }]
+    regional: "У PT-PT wh-слово в кінцевій позиції зазвичай потребує попереднього мовленнєвого контексту й часто має ехо-функцію. У PT-BR wh-in-situ можливе і в ширшому наборі питальних контекстів; не можна класифікувати кожен такий приклад як ехо. Інтонація допомагає, але її слід аналізувати разом зі структурою та попередньою реплікою.",
+    sources: [{ label: "Universitat Pompeu Fabra — Portuguese Questionnaire: European Portuguese echo questions", url: "https://prosodia.upf.edu/iari/documents/questionnaires/portuguese.pdf" }, { label: "Figueiredo Silva & Grolla — Obligatory WH in situ in Brazilian Portuguese", url: "https://www2.iel.unicamp.br/webdocs/iel/romanianova/abstracts%202010/Definitivos/FIGUEIREDO%20SILVA%20Maria%20Cristina%20%26%20GROLLA%20Elaine.pdf" }, { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Camões — Referencial Camões PLE", url: CAMOES }]
   }),
 
   page({
