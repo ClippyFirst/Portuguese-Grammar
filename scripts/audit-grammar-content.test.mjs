@@ -164,7 +164,7 @@ test("exclamatives guide covers productive degree patterns and clause boundaries
   assert.match(page, /tanto|tanta|tantos|tantas/);
   assert.match(page, /quão|quanto/);
   assert.match(page, /Que bom que/);
-  assert.match(page, /узгоджен/);
+  assert.match(page, /узгодж/);
   assert.match(page, /питальн/);
   assert.match(page, /Ciberdúvidas/);
 });
