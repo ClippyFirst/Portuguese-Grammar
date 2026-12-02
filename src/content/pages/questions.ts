@@ -50,8 +50,6 @@ export const pages: GrammarPage[] = [
 
   },
   {
-
-  {
     id: "biased-polar-questions",
     slug: "biased-polar-questions",
     category: "syntax",
@@ -106,6 +104,7 @@ export const pages: GrammarPage[] = [
       { label: "Mary A. Kato, Ana Maria Martins & Jairo Nunes — The Syntax of Portuguese, Chapter 7: Affirmation, Negation, and yes/no Questions and Answers", url: "https://www.cambridge.org/core/books/abs/syntax-of-portuguese/affirmation-negation-and-yesno-questions-and-answers/61259157C530EA23AD2B4869C1A8A044" }
     ]
   },
+  {
     id: "wh-questions",
     slug: "wh",
     category: "questions",
