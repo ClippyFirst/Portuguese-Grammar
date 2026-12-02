@@ -62,7 +62,9 @@ export const pages: GrammarPage[] = [
       { label: "Ciberdúvidas — Interjeição ó", url: "https://ciberduvidas.iscte-iul.pt/artigos/rubricas/idioma/interjeicao-o/6085", note: "Пунктуаційна інтеграція ó та vocativo в європейському португальському." },
       { label: "Ciberdúvidas — As interjeições ô e ó", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/as-interjeicoes-o-e-o/35892", note: "Бразильське ô та регіональна варіація форми звертання." },
       { label: "Ciberdúvidas — A locução coloquial «Ah, tá!»", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/a-expressao-coloquial-ah-ta/34742", note: "Приклад того, що вираз із вигуком не обов'язково є цілісною вигуковою сполукою: tá має окремий статус і функцію згоди." },
-      { label: "SciELO — As construções [que x o que] e [que x que nada] no português brasileiro", url: "https://www.scielo.br/j/delta/a/8F47vFKjj597PyqzztY4y5g/?lang=pt", note: "Дослідження розмовних конструкцій незгоди та interjetive функцій у PT-BR; не узагальнювати на всі різновиди." }
+      { label: "SciELO — As construções [que x o que] e [que x que nada] no português brasileiro", url: "https://www.scielo.br/j/delta/a/8F47vFKjj597PyqzztY4y5g/?lang=pt", note: "Дослідження розмовних конструкцій незгоди та interjetivas функцій у PT-BR; не узагальнювати на всі різновиди." },
+      { label: "Ciberdúvidas — «Ó pá!»", url: "https://ciberduvidas.iscte-iul.pt/artigos/rubricas/idioma/o-pa-a-interjeicao-portuguesa-que-conquistou-asterix/5973", note: "Розмовна формула ó pá у PT-PT; розрізнення нормативної графіки та стилістичних записів epá/opá." },
+      { label: "Universidade Aberta — Bo, tu e você", url: "https://repositorioaberto.uab.pt/bitstreams/fd6fcbf1-2178-4f79-98be-7758f9ad56d7/download#page=164", note: "Порівняльний корпусний опис бразильських interjeições nossa та ué відносно європейського португальського." }
     ],
   }
 ];
