@@ -458,7 +458,7 @@ test("AL null-object guide distinguishes null objects from intransitivity and cl
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
   assert.match(page, /intransitiv/);
-  assert.match(page, /clitic|клітик/);
+  assert.match(page, /clitic|клітич/);
   assert.match(page, /genéricos|generic|узагальнен/);
   assert.match(page, /anaphoric|анафорич/);
 });
@@ -548,6 +548,6 @@ test("AL secondary stress guide distinguishes phonological prominence from writt
   assert.notEqual(start, -1);
   const page = source.slice(start, source.indexOf("\\n  }),", start));
   assert.match(page, /secondary stress|вторинн.*наголос/i);
-  assert.match(page, /pretonic|переднаголосн/);
+  assert.match(page, /pretonic|переднаголош/);
   assert.match(page, /written accent|графічн.*наголос|акцентуац/);
 });
