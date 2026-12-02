@@ -363,3 +363,75 @@ test("coordination guide distinguishes phrase-level from clause-level coordinati
   assert.match(page, /Ciberdúvidas — Conjunções e coordenação de constituintes/);
   assert.match(page, /синтаксичному рівні|same syntactic level|same level|mesmo plano sintático/);
 });
+
+
+test("syntactic figures guide separates grammar from marked stylistic construction", () => {
+  const source = fs.readFileSync("src/content/pages/syntax.ts", "utf8");
+  const start = source.indexOf('id: "syntactic-rhetorical-figures"');
+  assert.notEqual(start, -1);
+  const end = source.indexOf("\\n  },", start);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /pleonasmo/i);
+  assert.match(page, /assíndeto/i);
+  assert.match(page, /polissíndeto/i);
+  assert.match(page, /hipérbato/i);
+  assert.match(page, /anástrofe/i);
+  assert.match(page, /anacoluto/i);
+  assert.match(page, /não.*erro|не.*помилк/);
+  assert.match(page, /Ciberdúvidas — Redundância, tautologia e pleonasmo/);
+  assert.match(page, /Ciberdúvidas — Assíndeto \/ polissíndeto/);
+  assert.match(page, /Ciberdúvidas — Dúvida sobre anacoluto e hipérbato/);
+});
+
+test("topicalization guide distinguishes syntactic fronting from narrative prolepsis", () => {
+  const source = fs.readFileSync("src/content/pages/syntax.ts", "utf8");
+  const start = source.indexOf('id: "topicalization"');
+  const end = source.indexOf('id: "inversion"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /prolepse/);
+  assert.match(page, /left dislocation|ліва дислокац|винесенн.*теми/);
+  assert.match(page, /narrative|наративн/);
+  assert.match(page, /Ciberdúvidas — As figuras de estilo em A Cidade e as Serras/);
+});
+
+test("special agreement guide treats silepsis as marked semantic agreement", () => {
+  const source = fs.readFileSync("src/content/pages/agreement.ts", "utf8");
+  const start = source.indexOf('id: "agreement-special"');
+  const end = source.indexOf("\\n  },", start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /silepse/i);
+  assert.match(page, /Gotas de água pesada e fria/);
+  assert.match(page, /Gotas de água pesadas e frias/);
+  assert.match(page, /Ciberdúvidas — Sobre concordâncias/);
+});
+
+test("cohesion guide distinguishes rhetorical anaphora from referential anaphora", () => {
+  const source = fs.readFileSync("src/content/pages/discourse.ts", "utf8");
+  const start = source.indexOf('id: "cohesion-reference"');
+  const end = source.indexOf("\\n  },", start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /anáfora retórica|риторичн.*анафор/);
+  assert.match(page, /referential|референц.*анафор/);
+  assert.match(page, /tão leve, tão fresca, tão feliz/);
+  assert.match(page, /Ciberdúvidas — Anáfora/);
+});
+
+test("compound prepositions guide distinguishes lexicalised frames from uniform syntactic compounds", () => {
+  const source = fs.readFileSync("src/content/pages/prepositions.ts", "utf8");
+  const start = source.indexOf('id:"compound-prepositions"');
+  assert.notEqual(start, -1);
+  const end = source.indexOf('depth:"high"', start);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /lexicaliza|лексикаліз|цілісн/);
+  assert.match(page, /semântic|семантич/);
+  assert.match(page, /regência|керуван/);
+  assert.match(page, /USP|Universidade de São Paulo/);
+});
