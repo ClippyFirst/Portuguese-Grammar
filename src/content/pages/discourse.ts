@@ -66,7 +66,7 @@ export const pages: GrammarPage[] = [
     ],
     mistakes: [mistake("називати будь-який еліпсис зевгмою","перевіряти, чи пропущений компонент уже був виражений раніше","Зевгма — підтип еліпсису; якщо компонент лише відновлюється із ситуації, але не був названий, це не зевгма.")],
     ukrainian: "Українська також часто пропускає підмет і повтори. Відмінність — у тому, скільки граматичної інформації можна відновити з дієслівної форми та попереднього контексту.",
-    sources: [{ label: "Ciberdúvidas — Um caso de zeugma", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/um-caso-de-zeugma/35430" }, { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-ii/" }]
+    sources: [{ label: "Ciberdúvidas — Um caso de zeugma", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/um-caso-de-zeugma/35430" }]
   },
   {
     id: "cohesion-reference", slug: "cohesion", category: "discourse",
