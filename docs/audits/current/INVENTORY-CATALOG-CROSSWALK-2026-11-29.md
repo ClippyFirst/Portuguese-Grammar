@@ -2480,7 +2480,7 @@ This final batch checks the explicit closure identities added to the canonical i
 | 886 | indefinite null subjects | indefinite-null-subjects | partial — draft candidate | A substantive page exists but is status: draft. The distinction from definite referents and subjectless impersonal constructions needs specialist review. |
 | 887 | expletive null subjects | expletive-null-subjects | partial — draft candidate | A substantive page exists but is status: draft. Weather, existential and impersonal examples need construction-specific diagnostics; do not conflate all subjectless clauses. |
 | 888 | secondary stress | secondary-stress | partial — draft candidate | A substantive page exists but is status: draft. It correctly separates phonetic secondary stress from written accent marks, but needs phonetic-source review and stronger evidence/examples. |
-| 889 | discourse markers and discourse-marker functions | discourse-markers | mapped — dedicated/embedded | The published page gives core markers (então, afinal, aliás, enfim), multiple discourse functions and a warning against one-to-one translation. It is a strong introductory owner, though not an exhaustive functional/register inventory. |
+| 889 | discourse markers and discourse-marker functions | discourse-markers | mapped — dedicated (introductory; depth review open) | The dedicated owner gives four core markers and several discourse functions; adjacent discourse-overview, information-structure and cohesion-reference owners add context but do not supply a complete functional/register taxonomy. Keep mapped structurally; claim-level closure remains open. |
 
 ### Section AL interim result
 
@@ -2660,3 +2660,14 @@ Re-read the live draft bodies in `src/content/pages/core-production-3.ts`.
 - **Unit 884 — Brazilian topic-subject constructions: retain partial.** The draft correctly warns against equating topic-subject constructions with ordinary topicalisation and identifies agreement, semantic roles and predication as diagnostics. But its example set needs stricter classification: `Esse livro eu já li` is a topicalized object/topic-comment pattern, not by itself evidence of a topic-subject construction; `Essa casa bate muito sol` is the clearer candidate for a topic-subject pattern. `Essa cidade tem muitos problemas` is not a safe standalone diagnostic without an explicit syntactic analysis, since its surface form can be read as an ordinary subject-predicate clause. Keep PT-BR scope explicit and require source-backed analysis for each example before teaching it as a construction type.
 
 **Disposition:** both units remain partial and draft. No page body, catalog identity, route or review status changed. The immediate content-quality task is not to add more examples indiscriminately, but to source and classify minimal contrasts that separate bare-NP readings and topic-subject from ordinary topicalisation/canonical subject clauses.
+
+
+## Focused claim-level follow-up — discourse markers (unit 889; 2026-12-02)
+
+Re-read the live `discourse-markers` and adjacent `discourse-overview`, `information-structure` and `cohesion-reference` owners in `src/content/pages/discourse.ts`.
+
+- **Unit 889 — discourse markers:** the dedicated owner explicitly defines discourse markers as organizing relations between turns or text segments, cautions that one form may have conjunctional, temporal or discourse functions, and gives examples for `então`, `afinal`, `aliás` and `enfim`. This is substantive introductory coverage, not a mere keyword match.
+- **Functional depth remains limited:** the four entries cover consequence/conclusion/transition, return to an issue, clarification/correction/addition, and closure/summary. The page does not yet give a systematic functional taxonomy or minimal contrasts across interactional, textual, epistemic, reformulative and turn-management uses; its regional note is general rather than evidence-backed by individual form/register.
+- **Adjacent owners do not close the gap automatically:** `discourse-overview` gives anaphora and a causal link; `information-structure` covers topic/focus; `cohesion-reference` covers anaphora, repetition and reference chains. These are useful neighbouring modules, but not a full discourse-marker inventory.
+
+**Disposition:** keep unit 889 mapped to its dedicated owner, but treat it as introductory coverage rather than claim-level closure. The structural crosswalk classification remains valid; the remaining work is a bounded content-depth and source audit, not a new overview page. No learner-facing page, catalog identity, route or review status changed.
