@@ -55,7 +55,8 @@ export const pages: GrammarPage[] = [
       { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: GULBENKIAN_III },
       { label: "Camões — Referencial Camões PLE", url: CAMOES_PLE },
       { label: "Ciberdúvidas — Pontuação e interjeições", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/pontuacao-e-interjeicoes/18421" },
-      { label: "Ciberdúvidas — A pontuação nas interjeições", url: "https://ciberduvidas-ql.iscte-iul.pt/consultorio/perguntas/a-pontuacao-nas-interjeicoes/30793" }
+      { label: "Ciberdúvidas — A pontuação nas interjeições", url: "https://ciberduvidas-ql.iscte-iul.pt/consultorio/perguntas/a-pontuacao-nas-interjeicoes/30793" },
+      { label: "Ciberdúvidas — Maiúscula ou minúscula após interjeição?", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/maiuscula-ou-minuscula-apos-interjeicao/31377" }
     ]
   }),
   page({
