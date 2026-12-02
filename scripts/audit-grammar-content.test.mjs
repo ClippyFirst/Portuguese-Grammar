@@ -254,7 +254,7 @@ test("optative guide distinguishes wish constructions from the subjunctive mood 
 test("hortative guide contrasts inclusive joint action with literal motion", () => {
   const source = fs.readFileSync("src/content/pages/coverage-closure-production-3.ts", "utf8");
   const start = source.indexOf('id: "hortative-exhortative-constructions"');
-  const end = source.indexOf("\\n  }),", start);
+  const end = source.indexOf("\n  }),", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
@@ -268,7 +268,7 @@ test("sentence fragments distinguish recoverable ellipsis from verbless predicat
   const source = fs.readFileSync("src/content/pages/coverage-closure-production-3.ts", "utf8");
   const start = source.indexOf('id: "sentence-fragments"');
   assert.notEqual(start, -1);
-  const end = source.indexOf("\\n  }),", start);
+  const end = source.indexOf("\n  }),", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
@@ -293,7 +293,7 @@ test("grammaticalisation guide uses attested Portuguese pathways without treatin
   const source = fs.readFileSync("src/content/pages/sentence-types-production-2.ts", "utf8");
   const start = source.indexOf('id: "grammaticalisation-of-discourse-functions"');
   assert.notEqual(start, -1);
-  const end = source.indexOf("\\n  }),", start);
+  const end = source.indexOf("\n  }),", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
