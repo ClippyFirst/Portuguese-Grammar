@@ -39,6 +39,8 @@ export const pages: GrammarPage[] = [
           ex("Queria ir, mas estava cansado.", "Хотів піти, але був утомлений."),
           ex("Queria ir; contudo, estava cansado.", "Хотів піти; проте був утомлений."),
           ex("Queria ir; estava, contudo, cansado.", "Хотів піти; був, однак, утомлений."),
+          ex("Queria ir; não tinha, porém, tempo.", "Хотів піти; однак, не мав часу."),
+          ex("A proposta parece simples; todavia, exige cuidado.", "Пропозиція здається простою; однак, вона потребує уваги."),
         ],
       },
       {
@@ -53,6 +55,7 @@ export const pages: GrammarPage[] = [
         title: "Висновок і пояснення: logo / portanto / por isso / pois",
         body: "Традиційна класифікація називає частину цих форм висновковими або пояснювальними сполучниками, але вони не утворюють одного однорідного синтаксичного класу. portanto і logo часто функціонують як зв'язкові прислівники; por isso — як зв'язкова сполука; pois змінює функцію та позиційні властивості залежно від ужитку. Порівняйте пояснювальне Leva um casaco, pois está frio з висновковим, формальнішим Estava doente; não veio, pois, à reunião.",
         examples: [
+          ex("Estava doente; logo, ficou em casa.", "Він захворів; отже, залишився вдома.", { variety: "PT", register: "formal" }),
           ex("Estava doente; portanto, ficou em casa.", "Він захворів; отже, залишився вдома."),
           ex("Estava doente; por isso, ficou em casa.", "Він захворів, тому залишився вдома."),
           ex("Leva um casaco, pois está frio.", "Візьми пальто, бо холодно."),
