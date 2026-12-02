@@ -151,7 +151,7 @@ export const pages: GrammarPage[] = [
     titleUk: "Рід, число, особа", titlePt: "Género, número, pessoa", titleEn: "Gender, number, person",
     summary: "Три базові граматичні категорії: як рід і число узгоджують іменну групу, а особа й число — дієслово.",
     aliases: ["рід", "число", "особа", "género", "gênero", "número", "pessoa"],
-    related: ["noun-gender", "adjective-agreement", "agreement-sv", "subject-pronouns", "null-subject"],
+    related: ["noun-gender", "adjective-agreement", "agreement-na", "determiners-agreement", "agreement-sv", "subject-pronouns", "null-subject"],
     intro: "У португальській іменна група організована навколо роду та числа, а особова форма дієслова — навколо особи та числа. Рід іменника зазвичай чоловічий або жіночий; число — однина або множина; особа — перша, друга або третя.\n\nУзгодження означає, що залежний елемент набуває потрібних ознак: a casa branca, os livros brancos. Для дієслова діє інша вісь: eu falo, nós falamos, você fala, vocês falam.\n\nОсобливо важливо не плутати семантичну особу з граматичною: você звертається до співрозмовника, але узгоджується як третя особа. Тому você fala, а не você falas.",
     formulas: [
       { label: "Іменна група", pattern: "ART + N + ADJ → рід і число узгоджуються", note: "o livro novo / a casa nova / os livros novos / as casas novas." },
