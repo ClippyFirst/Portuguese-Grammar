@@ -599,9 +599,9 @@ test("minimal answers guide distinguishes polarity particles from verbal echo an
 
 
 test("emphatic affirmation has an independently discoverable canonical page with variety-scoped strategies", () => {
-  const source = fs.readFileSync("src/content/pages/syntax.ts", "utf8");
+  const source = fs.readFileSync("src/content/pages/reference-production-2.ts", "utf8");
   const start = source.indexOf('id: "emphatic-affirmation"');
-  const end = source.indexOf('id: "reported-speech"', start);
+  const end = source.indexOf('id: "biased-polar-questions"', start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
@@ -613,9 +613,9 @@ test("emphatic affirmation has an independently discoverable canonical page with
 });
 
 test("biased polar questions have an independently discoverable page distinct from neutral yes-no questions and tags", () => {
-  const source = fs.readFileSync("src/content/pages/questions.ts", "utf8");
+  const source = fs.readFileSync("src/content/pages/reference-production-2.ts", "utf8");
   const start = source.indexOf('id: "biased-polar-questions"');
-  const end = source.indexOf('id: "wh-questions"', start);
+  const end = source.indexOf('id: "minimal-yes-no-answers"', start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
@@ -625,4 +625,17 @@ test("biased polar questions have an independently discoverable page distinct fr
   assert.match(page, /context|контекст/);
   assert.match(page, /question-tags/);
   assert.match(page, /The Syntax of Portuguese/);
+});
+
+
+test("minimal yes-no answer catalog entry redirects conceptually to the review-status canonical owner", () => {
+  const source = fs.readFileSync("src/content/pages/reference-production-2.ts", "utf8");
+  const start = source.indexOf('id: "minimal-yes-no-answers"');
+  const end = source.indexOf('id: "definite-null-subjects"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /minimal-answers/);
+  assert.match(page, /canonical|основн.*довідник|єдин.*основн/);
+  assert.match(page, /status: "draft"/);
 });
