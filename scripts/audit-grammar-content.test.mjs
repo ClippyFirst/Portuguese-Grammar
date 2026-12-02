@@ -136,6 +136,64 @@ test("crise is treated as an ordinary plural, not an invariant noun", () => {
   );
 });
 
+test("interjections guide covers response functions, register and false-equivalent cautions", () => {
+  const source = fs.readFileSync("src/content/pages/fundamentals-production.ts", "utf8");
+  const start = source.indexOf('id: "interjections"');
+  assert.notEqual(start, -1);
+  const page = source.slice(start, source.indexOf("\\n  }", start));
+  assert.match(page, /Прощання/);
+  assert.match(page, /Adeus!/);
+  assert.match(page, /страху|переляк/);
+  assert.match(page, /Hum/);
+  assert.match(page, /Que nada!/);
+  assert.match(page, /Enfim/);
+  assert.match(page, /PT-BR/);
+  assert.match(page, /PT-PT/);
+  assert.match(page, /хибн|нееквівалент/);
+  assert.match(page, /Ciberdúvidas/);
+});
+
+test("exclamatives guide covers productive degree patterns and clause boundaries", () => {
+  const source = fs.readFileSync("src/content/pages/syntax-production.ts", "utf8");
+  const start = source.indexOf('id: "exclamatives"');
+  assert.notEqual(start, -1);
+  const end = source.indexOf("\\n  }", start);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /tão \+ прикметник/);
+  assert.match(page, /tanto|tanta|tantos|tantas/);
+  assert.match(page, /quão|quanto/);
+  assert.match(page, /Que bom que/);
+  assert.match(page, /узгоджен/);
+  assert.match(page, /питальн/);
+  assert.match(page, /Ciberdúvidas/);
+});
+
+test("exclamative word-order guide rejects obligatory inversion", () => {
+  const source = fs.readFileSync("src/content/pages/sentence-types-production-2.ts", "utf8");
+  const start = source.indexOf('id: "exclamative-word-order"');
+  const end = source.indexOf('id: "imperative-softening-intensification"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /не.*обов'язков/);
+  assert.match(page, /Que dia tão bonito!/);
+  assert.match(page, /Que bom que estás aqui!/);
+});
+
+test("punctuation guide distinguishes interjection boundaries from sentence punctuation", () => {
+  const source = fs.readFileSync("src/content/pages/sentence-types-production-2.ts", "utf8");
+  const start = source.indexOf('id: "sentence-type-vs-punctuation"');
+  const end = source.indexOf('id: "illocutionary-force-and-grammatical-form"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /інтер'єкц|вигук/);
+  assert.match(page, /Ah,/);
+  assert.match(page, /Ah!/);
+  assert.match(page, /пунктуац/);
+});
+
 test("interjections guide distinguishes autonomous reactions, interjectional locutions and vocatives", () => {
   const source = fs.readFileSync("src/content/pages/fundamentals-production.ts", "utf8");
   const start = source.indexOf('id: "interjections"');
