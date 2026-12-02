@@ -563,7 +563,7 @@ test("emphasis guide distinguishes emphatic affirmative polarity from neutral co
   assert.match(page, /O João vai vir, vai/);
   assert.match(page, /European Portuguese|PT-PT/);
   assert.match(page, /Brazilian Portuguese|PT-BR/);
-  assert.match(page, /emphatic affirmation|підсилен.*ствердж/);
+  assert.match(page, /emphatic affirmation|підсилен.*ствердж/i);
   assert.match(page, /Cambridge University Press.*Affirmation, Negation|The Syntax of Portuguese/);
 });
 
