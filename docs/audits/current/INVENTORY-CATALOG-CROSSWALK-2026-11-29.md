@@ -2728,3 +2728,18 @@ Reviewed the existing `coordinating` and `connective-adverbs` owners against spe
 - The current worked `Penso, logo existo` is a familiar fixed maxim, not a matched comparison of `logo` with `portanto`, `por isso` and `pois`. No new learner examples are proposed in this audit.
 
 **Disposition:** the specialist evidence supports a real diagnostic gap in the existing owner, not a missing topic. Keep units 788, 790 and 802 partial; retain the current owners and do not rewrite learner-facing examples in this pass. A future content change should contrast syntactic status, positional mobility, punctuation and textual context, and should separately validate the existing `pois` example. No catalog ID, route, learner-facing page or review status changed.
+
+
+## 2026-12-02 AG learner-content implementation follow-up — units 788–790 and 802
+
+After the source-backed review above, the canonical `coordinating` article was revised on the live audit branch.
+
+- It now distinguishes `mas` as the prototypical adversative coordinating conjunction from the more mobile connective-adverb uses of `porém`, `contudo` and `todavia`.
+- It adds matched examples showing initial and medial placement, including comma delimitation, rather than presenting these forms as interchangeable members of one conjunction class.
+- It separates the traditional conclusive label from syntactic status: `logo` and `portanto` are treated as connective adverbials in the illustrated uses; `por isso` as a connective expression; and `pois` by its explanatory vs postposed conclusive uses.
+- The earlier malformed/semantically opaque example `Está frio, pois fecha a janela` was removed. The page now uses the explicit explanatory example `Leva um casaco, pois está frio` and the formal postposed conclusive example `Estava doente; não veio, pois, à reunião`.
+- The article adds direct specialist source locators and cross-links to the connective-adverbs and discourse-markers owners. A regression test guards the core distinctions and examples.
+
+**Disposition remains conservative:** units 788, 790 and 802 remain partial pending a full claim-level review of the lexical distribution and the interaction of syntactic position, punctuation, scope and register. Unit 789 also remains partial because the explanatory uses of `pois`, `que` and `porque` still need a complete contrast with causal subordination. This implementation closes a concrete diagnostic/example defect; it does not close the entire AG inventory or certify every connective as interchangeable.
+
+No catalog identity, slug or route changed. The next unreviewed inventory section is AH, interjections and exclamative expressions (units 814–830).
