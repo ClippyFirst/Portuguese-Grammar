@@ -2708,3 +2708,23 @@ Re-read the live source entries for `coordinating` in `src/content/pages/conjunc
 - The current source examples are not a controlled minimal-pair set. They do not compare clause integration, mobility, punctuation, scope and register for each lexeme. The source's `pois` note also deserves a separate editorial/example check before it is treated as a model sentence; this audit does not silently rewrite it.
 
 **Disposition:** retain units 788/790/802 as partial and preserve the existing owners. The evidence supports real lexical ownership, not a claim that all listed forms have been individually taught or syntactically distinguished. Next step is source-backed, matched-context review of `mas/porém/contudo/todavia` and `logo/portanto/por isso/pois`; do not add examples or change learner-facing content until the contrasts and the `pois` example are validated. No learner-facing page, catalog identity, route or review status changed.
+
+
+## 2026-12-02 source-backed connective contrast review
+
+Reviewed the existing `coordinating` and `connective-adverbs` owners against specialist descriptions and research on Portuguese connective syntax and use. This is a claim-level source review, not a corpus frequency study of the repository's own examples.
+
+### Adversative set: `mas / porém / contudo / todavia`
+
+- The distinction between `mas` and the other three forms is not merely register. Specialist descriptions treat `mas` as the prototypical adversative coordinating conjunction, while `porém`, `contudo` and `todavia` behave as connective adverbials with greater positional mobility. The Portuguese grammar-text reference reproduces this distinction and shows medial placement and comma delimitation for the adverbial connectors (Universidade Nova de Lisboa, *Gramática Textual do Português*, https://cadeiras.fcsh.unl.pt/texto/Organizadores%20textuais.pdf, p. 8; Iva Svobodová, *Sintaxe da Língua Portuguesa*, https://falaminhalingua.com/wp-content/uploads/2018/09/sintaxe_da_lingua_portuguesa.pdf, p. 73).
+- A recent corpus-based study of scientific abstracts likewise reports `mas` in a fixed anchor position between discourse segments, while `contudo`, `entretanto`, `no entanto` and `todavia` occur in initial and medial positions. This is evidence from a defined academic-abstract corpus, not a universal distributional rule (Gonçalves, 2025, https://periodicos.ufes.br/contextoslinguisticos/pt_BR/article/download/45138/33379/173355).
+- The current learner page's grouping is a useful traditional-semantic inventory, but it risks implying that all four items have the same syntactic status. The page should preserve the functional contrast while making the conjunction/connective distinction explicit if a later learner-facing revision is approved.
+
+### Conclusive set: `logo / portanto / por isso / pois`
+
+- The four forms share a broad conclusion/consequence function but should not be taught as freely interchangeable synonyms. A diachronic and textual-sequence study treats `portanto`, `por isso`, `logo` and `então` as distinct constructions and finds that broader textual sequence conditions selection (Floret, 2024, https://periodicos.pucminas.br/scripta/article/view/32796).
+- `por isso` is best described as a connective locution/adverbial expression rather than simply another conjunction. The *Gramática do Português* account quoted by Ciberdúvidas lists it among conclusive-value connectors and analyses it as a peripheral prepositional adverbial adjunct (https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/a-clasificacao-gramatical-de-por-isso/33811).
+- `pois` needs separate treatment by position and discourse function: it can be explanatory, conclusive (notably postposed in traditional descriptions), and interactional in PT-PT. A broad label in a class table is not enough to teach these distributions.
+- The current worked `Penso, logo existo` is a familiar fixed maxim, not a matched comparison of `logo` with `portanto`, `por isso` and `pois`. No new learner examples are proposed in this audit.
+
+**Disposition:** the specialist evidence supports a real diagnostic gap in the existing owner, not a missing topic. Keep units 788, 790 and 802 partial; retain the current owners and do not rewrite learner-facing examples in this pass. A future content change should contrast syntactic status, positional mobility, punctuation and textual context, and should separately validate the existing `pois` example. No catalog ID, route, learner-facing page or review status changed.
