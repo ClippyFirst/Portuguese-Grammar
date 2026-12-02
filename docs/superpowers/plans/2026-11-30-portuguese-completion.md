@@ -178,3 +178,12 @@ The live `agreement-special` page already contains real but narrow collective-no
 ## Progress record — 2026-12-01: noun classes and multi-noun phrases (units 45–48)
 
 Completed a bounded live-body audit of units 45, 46 and 48. Unit 45 remains partial: the proper-name article page teaches article distribution, not the general proper/common noun-class distinction. Unit 46 has a substantive dedicated compound-nouns owner with structure-sensitive plural patterns. Unit 48 remains partial: compound morphology does not teach syntactic multi-noun phrases (coordination, apposition, noun complements or stacked nominal groups). Unit 47 was not reclassified. Evidence and scope boundaries are recorded in `INVENTORY-CATALOG-CROSSWALK-2026-11-29.md`. No content, catalog ID or review status changed.
+
+
+## Progress record — 2026-12-02: inventory units 44 and 47
+
+Added a dedicated `nouns/abstract-nouns` page for inventory unit 44 and registered it in the canonical catalog. It defines abstract vs concrete reference, distinguishes qualities/states/feelings/processes/events/concepts/relations, explains why abstractness does not determine countability, and cross-links to the existing `articles/abstract-nouns` page. That existing article remains the separate owner for article selection; the two scopes are not conflated. The new page remains `draft`.
+
+Expanded the existing `agreement-na` page for unit 47 into an integrated nominal-agreement map: noun gender/number vs dependent determiner/adjective forms; mixed-noun agreement; pronoun reference as a separate anaphoric relation; and the boundary between internal NP agreement and subject–verb agreement. Existing specialist pages retain detailed determiner, adjective and noun-number paradigms.
+
+Added regression tests for both inventory units in `scripts/noun-inventory-44-47.test.mjs`. The crosswalk rows now identify the explicit owners and remaining review limits. This is one bounded content batch, not closure of all 285 partial units or linguistic sign-off. Exact-head Reference QA and Validate static site for the final integrated HEAD remain pending.
