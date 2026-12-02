@@ -272,3 +272,13 @@ Extended the advanced syntax/style pass with a deliberately conservative split b
 - Updated AK crosswalk rows and running structural counts: 4 mapped/dedicated-plausible owners and 8 partial units in AK; cumulative **608 dedicated/plausible embedded owners and 281 partial units** across units 1–889. These are structural dispositions, not linguistic closure or a quality score.
 
 The new rhetorical-figures page intentionally remains `draft`; its seven mapped units remain partial until editorial review and publication. Unit 869 also remains partial. No canonical IDs were renamed, no routes or review states were changed, and `main` remains untouched.
+
+
+**Exact-head verification and review — 2026-12-02**
+
+Final AK HEAD: `3c4395b147ad3005c3a655e78619952239e1dcb9`.
+
+- Reference QA [run 46983654935](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/46983654935): success (install, typecheck, lint, `audit:content`, build).
+- Static validation [run 46983654896](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/46983654896): success; 229/229 Node tests and 60/60 additional checks passed, with typecheck, lint, static build, sitemap and artifact verification all green.
+- Reviewed the changed-file diff, catalogue identity, page-loader compatibility, crosswalk arithmetic and conservative draft/mapped dispositions. No dedicated reviewer subagent was available in this session; this was an inline self-review, not an independent second-party review.
+- PR #14 remains open/draft/unmerged and mergeable; the PR head and branch ref match the verified SHA. No changes to `main`.
