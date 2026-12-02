@@ -335,3 +335,13 @@ Also resolved the unit 882 duplication conservatively: 'minimal-answers' in 'syn
 Added a regression test for the alias and updated the 880–881 canonical-page tests to inspect 'reference-production-2.ts'. The test file now contains 41 tests. The focused source assertion check on the post-repair branch returned 11/11 true across the selected AL content groups. Typecheck and lint passed on the pre-duplicate-cleanup head; content audit failed only on those duplicate IDs. The subsequent cleanup has not yet been validated by a new exact-head Actions run. Keep PR #14 draft until Reference QA and static-site workflows complete successfully.
 
 Current source/crosswalk head at this corrective record: 287a4c7356b100097d5229bc700063d5b0589892.
+
+## Canonical-owner reconciliation follow-up — 2026-12-03
+
+A broader page-module search found that 'emphatic-affirmation', 'biased-polar-questions' and 'minimal-yes-no-answers' already had page bodies in 'reference-production-2.ts'. This module was not included in the initial candidate-file search, which caused the earlier duplicate-ID audit failure.
+
+- Removed the accidental duplicate 'emphatic-affirmation' and 'biased-polar-questions' page objects from 'syntax.ts' and 'questions.ts'. Their concise parent-guide explanations remain.
+- Moved the expanded PT-PT/PT-BR emphatic affirmation coverage and the contextual biased-polar-question treatment into the original canonical pages in 'reference-production-2.ts'.
+- Kept 'minimal-answers' as the sole substantive review-status page and converted 'minimal-yes-no-answers' into a short draft alias that links conceptually to the canonical owner. Updated tests and crosswalk accordingly.
+- The earlier exact-head run at 'ee2ada5' confirmed typecheck and lint success, but content audit failed on the duplicate page IDs; static build then stopped at the same content-audit gate. The duplicate entries have since been removed.
+- Current branch HEAD: '811c11d72afafd5cc81bd69713f3381c8361616a'. Exact-head Reference QA run 46987626764 and static-site run 46987626687 are queued. Do not mark this pass complete or merge until both runs finish green.
