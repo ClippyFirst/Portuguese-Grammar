@@ -841,7 +841,7 @@ test("demonstrative guide separates spatial deixis and textual reference with va
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
   assert.match(page, /speaker/);
-  assert.match(page, /coenunciator/);
+  assert.match(page, /addressee/);
   assert.match(page, /PT-BR/);
   assert.match(page, /Esta é a questão/);
 });
@@ -854,5 +854,5 @@ test("determiner contrast guide distinguishes nenhum, cada, ambos, mesmo and pr�
   for (const term of ["Nenhum aluno", "Cada estudante", "Ambos os alunos", "o mesmo livro", "O próprio autor"]) {
     assert.ok(page.includes(term), "missing determiner contrast " + term);
   }
-  assert.match(page, /negative concord/);
+  assert.match(page, /Не \+ nenhum/);
 });
