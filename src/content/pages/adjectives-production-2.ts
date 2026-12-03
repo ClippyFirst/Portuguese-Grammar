@@ -72,30 +72,4 @@ export const pages: GrammarPage[] = [
     regional: "Описано загальні стандартні моделі; не всі інтенсифікатори мають однакову частотність у всіх країнах португаломовного простору.",
     sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. I", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-i/" }, { label: "Camões — Referencial Camões PLE", url: "https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple" }]
   }),
-  page({
-    id: "compound-adjectives", slug: "compound-adjectives", category: "adjectives",
-    titleUk: "Складні прикметники", titlePt: "Adjetivos compostos", titleEn: "Compound adjectives",
-    summary: "Структура складених прикметників, їхнє узгодження, написання через дефіс і лексикалізація.",
-    aliases: ["складні прикметники", "compound adjectives", "adjetivos compostos"],
-    related: ["word-formation-affixes", "adjective-agreement", "adjective-position", "adjective-substantivisation"],
-    status: "draft", origin: "handwritten", depth: "high", ukrainianContrast: "high",
-    intro: "Складений прикметник утворює одну лексичну або описову одиницю з двох чи більше компонентів. Компоненти можуть бути прикметниковими, іменниковими або іншими основами; написання разом, через дефіс чи окремо залежить від типу утворення та орфографічної конвенції. Не кожне сусідство двох прикметників є складним словом: uma casa grande e bonita — звичайна координація, а luso-brasileiro — складений прикметник.",
-    definition: "Складений прикметник — прикметникова одиниця, утворена поєднанням кількох основ або лексичних компонентів, що функціонують як одна характеристика.",
-    formation: "Розрізняйте координовані прикметники (claro e objetivo), лексикалізовані складення (luso-brasileiro) та колірні сполуки (azul-escuro, verde-garrafa). Узгодження не зводиться до правила «змінюються обидві частини»: воно залежить від внутрішньої структури й того, чи є другий компонент прикметником, іменником або невідмінюваною основою. У сумнівних випадках перевіряйте словникову фіксацію та чинні орфографічні правила.",
-    uses: [
-      { title: "Складення з двома прикметниковими компонентами", body: "У низці прозорих сполук обидва компоненти можуть узгоджуватися, але конкретну модель слід перевіряти для лексеми.", examples: [ex("acordo luso-brasileiro / relações luso-brasileiras","португальсько-бразильська угода / португальсько-бразильські відносини"),ex("criança surda-muda / crianças surdas-mudas","глухоніма дитина / глухонімі діти")] },
-      { title: "Колірні сполуки", body: "У складених назвах кольорів морфологічна поведінка залежить від структури: другий компонент може бути іменниковим і не змінюватися.", examples: [ex("tecido azul-escuro / tecidos azul-escuros","темно-синя тканина / темно-сині тканини"),ex("sapatos verde-garrafa","взуття пляшково-зеленого кольору")] },
-      { title: "Лексикалізовані та невідмінювані компоненти", body: "Окремі складені назви кольорів і термінологічні одиниці зберігають невідмінюваний компонент; не переносіть одну модель на всі сполуки.", examples: [ex("uma camisola cor-de-rosa / camisolas cor-de-rosa","рожева кофта / рожеві кофти")] },
-      { title: "Складення проти координації", body: "Координація з'єднує два самостійні прикметники; складений прикметник є однією лексичною одиницею та може мати дефіс.", examples: [ex("um relatório claro e objetivo","зрозумілий і чіткий звіт"),ex("um estudo luso-brasileiro","португальсько-бразильське дослідження")] }
-    ],
-    examples: [ex("um acordo luso-brasileiro","португальсько-бразильська угода"),ex("duas crianças surdas-mudas","дві глухонімі дитини"),ex("tecidos azul-escuros","темно-сині тканини"),ex("flores cor-de-rosa","рожеві квіти")],
-    mistakes: [
-      mistake("писати кожне поєднання прикметників через дефіс","відрізняти координацію від лексикалізованого складення","um livro claro e útil — координація, luso-brasileiro — складений прикметник."),
-      mistake("автоматично змінювати обидва компоненти кожного складеного прикметника","перевіряти структуру та словникову модель конкретної сполуки","Іменниковий компонент у назві кольору часто не відмінюється."),
-      mistake("вважати всі назви кольорів однаково відмінюваними","розрізняти azul-escuro та cor-de-rosa / verde-garrafa","Морфологічна поведінка залежить від структури.")
-    ],
-    ukrainian: "Українські складні прикметники мають власні моделі написання й узгодження. Не переносіть автоматично українське написання через дефіс на португальську; визначайте, чи це координація, словотвірне складення або стійка назва кольору.",
-    brPt: "Загальні принципи складення спільні для PT-BR і PT-PT, але орфографічну форму та продуктивність окремих сполук слід звіряти з актуальним словником і нормою.",
-    regional: "Приклади ілюструють типи структур, а не вичерпний список. Для рідкісних і термінологічних форм словникова перевірка обов'язкова.",
-    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. I", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-i/" }, { label: "Acordo Ortográfico da Língua Portuguesa — Base XV", url: "https://www.portaldalinguaportuguesa.org/acordo.php?action=acordo&version=1990" }]
   })];
