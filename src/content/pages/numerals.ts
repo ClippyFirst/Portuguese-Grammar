@@ -270,7 +270,6 @@ export const pages: GrammarPage[] = [
       },
     ],
   },
-,
 
   {
     id: "multiplicative-numerals", slug: "multiplicative-numerals", category: "numerals",
