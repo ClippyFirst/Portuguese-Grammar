@@ -594,7 +594,7 @@ Inspected `adverbs.ts`, `adverbs-deep.ts` and `determiners.ts` candidate owners.
 - **771 adverbial modification of the noun phrase:** the adverb pages distinguish degree modification from nominal quantification (e.g. `muito interessante` vs `muito trabalho`), but do not analyse adverb-like NP modifiers such as `quase`, `até` and `mesmo`, their attachment/scope or category diagnostics. Do not count determiners/quantifiers as adverbs.
 - **781 adverbial register variation:** adverb pages discuss position/scope and limited PT-BR/PT-PT naturalness differences, but no register-labelled inventory of adverbs/adverbial locutions across colloquial, neutral, formal and academic usage was found.
 
-No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 63 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
+No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 58 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
 
 
 ## Повний актуальний реєстр Partial (перевірено 2026-12-03)
@@ -692,11 +692,6 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ### Сполучники (5)
 
-- **798. conformative conjunctions** — *draft candidate*
-- **799. proportional conjunctions** — *draft candidate*
-- **800. modal conjunctions** — *draft candidate*
-- **801. locative conjunctions** — *draft candidate*
-- **812. false-equivalent conjunctions**
 
 ### Вигуки (1)
 
@@ -788,3 +783,8 @@ Units **712, 713, 715, 717 and 718** now have dedicated catalogued draft owners 
 ## 2026-12-03 sociolinguistic variation draft
 
 Units **729, 731, 737, 738, 740 and 742** now share the dedicated `sociolinguistic-variation` draft. Current unresolved Partial-family inventory: **63**. The framework is in place; empirical examples and generalisations still need scoped sources and specialist review.
+
+
+## 2026-12-03 specialized conjunction draft
+
+Units **798–801 and 812** now have a dedicated catalogued owner, `specialized-conjunctions`. Current unresolved Partial-family inventory: **58**. Review the classification of locative linkers and verify all examples against grammar references before publication.
