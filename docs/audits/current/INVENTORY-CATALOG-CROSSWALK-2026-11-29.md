@@ -1305,22 +1305,22 @@ This pass separates information structure within the sentence from cohesion acro
 | 683 | textual reference | cohesion-reference; reference-overview; articles-definite | mapped — dedicated/embedded | Dedicated cohesion page explains anaphoric chains and definite-NP/pronoun reference across sentences. |
 | 684 | ellipsis | ellipsis | mapped — dedicated | Dedicated page covers subject omission vs ellipsis, shared material in coordination, short answers and comparative ellipsis. |
 | 685 | discourse markers | discourse-markers; modal-particles; coordinating | mapped — dedicated | Dedicated page covers então, afinal, aliás and enfim as transition, conclusion, correction and closure markers. |
-| 686 | paragraph-level cohesion | cohesion-reference; discourse-overview | partial | The pages explain sentence-to-sentence reference and logical links, but do not provide a paragraph-level organisation model, paragraph transitions or topic-chain diagnostics. |
+| 686 | paragraph-level cohesion | `paragraph-cohesion` | mapped — dedicated (draft) | Added paragraph-level topic progression, reference chains, logical transitions and cohesion diagnostics. Draft requires source/claim review and editorial QA before publication. |
 | 687 | sequencing | discourse-markers; temporal-clauses; tenses | mapped — embedded | Então/enfim and temporal clauses provide sequence, transition and closure mechanisms; a dedicated narrative sequencing system remains a depth check. |
-| 688 | narrative discourse | discourse-overview; tenses; reported-speech | partial | Tense and reported-speech pages provide grammar useful in narratives, but no narrative text structure, event progression or narrative viewpoint system was identified. |
-| 689 | description | discourse-overview; adjectives; ser-estar | partial | Adjectives and copulas provide descriptive grammar, but no descriptive-text organisation, attribute sequencing or descriptive genre page was identified. |
-| 690 | exposition | discourse-overview; discourse-markers | partial | Discourse markers support explanation, but no expository text structure or expository genre conventions were identified. |
-| 691 | argumentation | discourse-markers; modality-overview | partial | Logical connectors and modality are present, but no argument structure, claim/evidence/counterargument or argumentative genre page was found. |
-| 692 | academic/formal prose | register-and-directness; politeness | partial | Register page distinguishes formal and written formulations, but no academic prose conventions, stance, citation language or academic genre system was identified. |
-| 693 | journalistic prose | discourse-markers; reported-speech | partial | Reported speech and discourse markers are relevant, but no journalistic genre conventions, attribution or news-report structure was found. |
-| 694 | spoken discourse | pragmatics-overview; speech-acts; modal-particles; discourse-markers | partial | The pages discuss conversational acts and particles, but no systematic spoken discourse organisation, turn-taking, repair, overlap or spoken-vs-written comparison was identified. |
+| 688 | narrative discourse | `discourse-modes` | mapped — dedicated (draft) | Added narrative macrostructure, event sequence and viewpoint as a text-sequence model. Draft requires source/claim review and editorial QA before publication. |
+| 689 | description | `discourse-modes` | mapped — dedicated (draft) | Added descriptive purpose, attribute selection and descriptive progression. Draft requires source/claim review and editorial QA before publication. |
+| 690 | exposition | `discourse-modes` | mapped — dedicated (draft) | Added exposition/explanation structure from phenomenon through cause/process to result. Draft requires source/claim review and editorial QA before publication. |
+| 691 | argumentation | `discourse-modes` | mapped — dedicated (draft) | Added argumentative structure with claim, reasons/evidence, counterargument and conclusion. Draft requires source/claim review and editorial QA before publication. |
+| 692 | academic/formal prose | `formal-journalistic-prose` | mapped — dedicated (draft) | Added academic/formal prose conventions for claims, evidence, stance and precise procedural language. Draft requires source/claim review and editorial QA before publication. |
+| 693 | journalistic prose | `formal-journalistic-prose` | mapped — dedicated (draft) | Added journalistic lead, verified detail, attribution and context structure. Draft requires source/claim review and editorial QA before publication. |
+| 694 | spoken discourse | `spoken-discourse` | mapped — dedicated (draft) | Added spoken interaction structure: turn-taking, backchannels, repair and contextually licensed fragments. Draft requires source/claim review and editorial QA before publication. |
 | 695 | direct speech | direct-speech; punctuation | mapped — dedicated candidate | Dedicated page defines direct quotation and gives declarative/question examples. It is handwritten and module-backed but marked status: draft. |
 | 696 | indirect speech | indirect-speech; reported-speech | mapped — dedicated candidate | Dedicated page defines syntactically integrated reporting and gives statement/question examples; it is marked status: draft. |
 | 697 | reported speech | reported-speech; sequence-of-tenses | mapped — dedicated | Syntax page covers reported statements, questions and directives with tense sequence, question embedding and infinitive/subjunctive directives. |
 | 698 | sequence of tense in reported speech | sequence-of-tenses; reported-speech | mapped — dedicated/embedded | Tense page and reported-speech page explicitly show backshift and no-backshift when the reported proposition remains current. |
 | 699 | deictic shift in reported speech | reported-speech; indirect-speech | mapped — embedded | Examples change amanhã to no dia seguinte and relocate the temporal viewpoint; the fuller indirect-speech module remains draft. |
 | 700 | pronoun shift in reported speech | reported-speech; indirect-speech | mapped — embedded | Reported questions/examples show the shift from the original addressee to the reporter's reference frame; the draft page states the person/deixis shift explicitly. |
-| 701 | paraphrase and grammatical reformulation | indirect-speech; reported-speech; speech-acts | partial | Direct-to-indirect conversion is a specific reformulation task, but no broader system of paraphrase, clause restructuring, register-preserving reformulation or grammatical recoding was identified. |
+| 701 | paraphrase and grammatical reformulation | `paraphrase-reformulation` | mapped — dedicated (draft) | Added lexical and grammatical paraphrase operations, including active/passive and verb/nominal recoding. Draft requires source/claim review and editorial QA before publication. |
 
 ### Section AC interim result
 
@@ -2103,22 +2103,22 @@ The repository has a useful discourse cluster for information structure, cohesio
 | 683 | textual reference | cohesion-reference; reference-overview | mapped — dedicated | Dedicated pages explain referential chains and how articles/pronouns identify the discourse referent. |
 | 684 | ellipsis | ellipsis | mapped — dedicated | Dedicated page treats recoverable omission, coordinated structures, null subjects and short answers as distinct ellipsis environments. |
 | 685 | discourse markers | discourse-markers; modal-particles | mapped — dedicated | Dedicated page covers então, afinal, aliás, enfim and related markers, with distinctions between discourse and lexical/temporal functions. |
-| 686 | paragraph-level cohesion | cohesion-reference; discourse-overview | partial | The cohesion page gives sentence-to-sentence reference chains, but no explicit paragraph-level progression, topic maintenance or paragraph-linking procedure was identified. |
+| 686 | paragraph-level cohesion | `paragraph-cohesion` | mapped — dedicated (draft) | Added paragraph-level topic progression, reference chains, logical transitions and cohesion diagnostics. Draft requires source/claim review and editorial QA before publication. |
 | 687 | sequencing | discourse-markers; sequence-of-tenses; discourse-overview | mapped — embedded | Discourse markers include sequencing and transition functions; tense sequencing provides temporal ordering. A full text-level sequencing framework remains a depth check. |
-| 688 | narrative discourse | discourse-overview; tenses; aspect-overview | partial | Narrative tense/aspect and discourse overview are available, but no dedicated narrative-text structure (orientation, complication, event sequence, resolution) was identified. |
-| 689 | description | discourse-overview; adjectives; ser-estar | partial | Descriptive grammar resources exist, but no text-genre account of descriptive discourse, spatial organization and descriptive progression was found. |
-| 690 | exposition | discourse-overview; information-structure | partial | Information structure and discourse overview provide adjacent concepts, but no expository text structure or explanatory sequencing article was identified. |
-| 691 | argumentation | discourse-overview; pragmatics-overview | partial | Pragmatics and discourse resources discuss stance and focus, but no argumentative-text structure, claim/evidence/counterargument organization or connector progression was identified. |
-| 692 | academic/formal prose | register-and-directness; politeness | partial | Register page distinguishes formal from neutral language, but no academic prose conventions, argument structure, citation/reporting style or genre-specific grammar account was found. |
-| 693 | journalistic prose | register-and-directness; discourse-markers | partial | General register and discourse markers are relevant, but no journalistic genre structure, headline/lead conventions or report style was identified. |
-| 694 | spoken discourse | discourse-overview; discourse-markers; pragmatics-overview | partial | Conversational markers and pragmatic context are covered, but no systematic spoken-discourse organization (turn-taking, repair, adjacency pairs, disfluency and overlap) was identified. |
+| 688 | narrative discourse | `discourse-modes` | mapped — dedicated (draft) | Added narrative macrostructure, event sequence and viewpoint as a text-sequence model. Draft requires source/claim review and editorial QA before publication. |
+| 689 | description | `discourse-modes` | mapped — dedicated (draft) | Added descriptive purpose, attribute selection and descriptive progression. Draft requires source/claim review and editorial QA before publication. |
+| 690 | exposition | `discourse-modes` | mapped — dedicated (draft) | Added exposition/explanation structure from phenomenon through cause/process to result. Draft requires source/claim review and editorial QA before publication. |
+| 691 | argumentation | `discourse-modes` | mapped — dedicated (draft) | Added argumentative structure with claim, reasons/evidence, counterargument and conclusion. Draft requires source/claim review and editorial QA before publication. |
+| 692 | academic/formal prose | `formal-journalistic-prose` | mapped — dedicated (draft) | Added academic/formal prose conventions for claims, evidence, stance and precise procedural language. Draft requires source/claim review and editorial QA before publication. |
+| 693 | journalistic prose | `formal-journalistic-prose` | mapped — dedicated (draft) | Added journalistic lead, verified detail, attribution and context structure. Draft requires source/claim review and editorial QA before publication. |
+| 694 | spoken discourse | `spoken-discourse` | mapped — dedicated (draft) | Added spoken interaction structure: turn-taking, backchannels, repair and contextually licensed fragments. Draft requires source/claim review and editorial QA before publication. |
 | 695 | direct speech | direct-speech | mapped — draft candidate | A dedicated direct-speech page exists in discourse-production.ts, but status=draft. It defines quotation as an independent utterance and gives statement/question examples; punctuation and speaker framing need completion. |
 | 696 | indirect speech | indirect-speech | mapped — draft candidate | A dedicated indirect-speech page exists with status=draft; it introduces embedding, pronoun/tense/deictic shifts and indirect questions. |
 | 697 | reported speech | indirect-speech; sequence-of-tenses | mapped — draft candidate | The draft indirect-speech page is the likely umbrella owner; it needs broader reported assertions, questions, directives, modality and register coverage before publication. |
 | 698 | sequence of tense in reported speech | sequence-of-tenses; indirect-speech | mapped — dedicated/embedded | Dedicated sequence-of-tenses page explains temporal reference in subordinate/reporting contexts; draft indirect-speech page provides reported-speech examples. |
 | 699 | deictic shift in reported speech | indirect-speech; reference-overview | mapped — draft candidate | Draft indirect-speech page explicitly says that time/place expressions can shift with the new reference point; no published focused owner was found. |
 | 700 | pronoun shift in reported speech | indirect-speech; pronouns | mapped — draft candidate | Draft indirect-speech page identifies person/pronoun changes; pronoun pages supply forms, but the reporting transformation is still draft. |
-| 701 | paraphrase and grammatical reformulation | indirect-speech; speech-acts | partial | Indirect-speech material covers one reformulation subtype, not a broader system of paraphrase, grammatical recoding, restructuring and register-preserving reformulation; retain Partial. |
+| 701 | paraphrase and grammatical reformulation | `paraphrase-reformulation` | mapped — dedicated (draft) | Added lexical and grammatical paraphrase operations, including active/passive and verb/nominal recoding. Draft requires source/claim review and editorial QA before publication. |
 
 ### Section AC interim result
 
@@ -3030,3 +3030,16 @@ Added five dedicated draft pages in `src/content/pages/semantics.ts` and registe
 - **645–646** → `ambiguity-diagnostics`: lexical/scope ambiguity vs structural attachment ambiguity and interpretation procedure.
 
 All repeated Partial rows for these 11 IDs were reconciled in place to `mapped — dedicated (draft)`. These are substantive draft owners, not claim-level or publication-ready closure; specialist/source review and CI remain required. Remaining Partial-family inventory decreases from 129 to **118**.
+
+
+## 2026-12-03 discourse and text-type implementation — units 686, 688–694 and 701
+
+Added five dedicated draft pages in `src/content/pages/discourse.ts` and registered them in `src/content/catalog.ts`:
+
+- **686** → `paragraph-cohesion`: topic progression, reference chains, connective relations and paragraph diagnostics.
+- **688–691** → `discourse-modes`: narrative, descriptive, expository and argumentative text sequences.
+- **692–693** → `formal-journalistic-prose`: academic/formal prose and journalistic structure, attribution and evidence.
+- **694** → `spoken-discourse`: turn-taking, backchannels, repair, ellipsis and spoken interaction.
+- **701** → `paraphrase-reformulation`: lexical and grammatical paraphrase, voice changes and nominal recoding.
+
+All repeated Partial rows for these nine units were reconciled in place to `mapped — dedicated (draft)`. The new material is draft-level, not publication-ready; sources, claim-level review and CI remain open. Partial-family inventory decreases from 118 to **109**.
