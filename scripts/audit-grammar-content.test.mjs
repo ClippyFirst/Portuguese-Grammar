@@ -709,7 +709,7 @@ test("vocative guide distinguishes direct address from subject and scopes comma 
 test("sentence type overview separates grammatical form, polarity, intonation and speech act", () => {
   const source = fs.readFileSync("src/content/pages/fundamentals.ts", "utf8");
   const start = source.indexOf('id: "sentence-types-overview"');
-  const end = source.indexOf("\n  },\n];", start);
+  const end = source.indexOf("\n  }\n];", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
