@@ -594,7 +594,7 @@ Inspected `adverbs.ts`, `adverbs-deep.ts` and `determiners.ts` candidate owners.
 - **771 adverbial modification of the noun phrase:** the adverb pages distinguish degree modification from nominal quantification (e.g. `muito interessante` vs `muito trabalho`), but do not analyse adverb-like NP modifiers such as `quase`, `até` and `mesmo`, their attachment/scope or category diagnostics. Do not count determiners/quantifiers as adverbs.
 - **781 adverbial register variation:** adverb pages discuss position/scope and limited PT-BR/PT-PT naturalness differences, but no register-labelled inventory of adverbs/adverbial locutions across colloquial, neutral, formal and academic usage was found.
 
-No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 109 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
+No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 92 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
 
 
 ## Повний актуальний реєстр Partial (перевірено 2026-12-03)
@@ -668,23 +668,6 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ### Фонетика й фонологія (18)
 
-- **551. phoneme vs allophone**
-- **557. oral diphthongs**
-- **558. triphthongs**
-- **559. semivowels/glides**
-- **560. consonant system**
-- **568. syllable structure**
-- **569. syllabification**
-- **572. prosody**
-- **573. intonation**
-- **574. rhythm**
-- **575. connected speech**
-- **576. reduction and deletion in connected speech**
-- **577. elision**
-- **578. linking phenomena where relevant**
-- **579. IPA transcription**
-- **580. pronunciation lookup methodology**
-- **581. pronunciation of unfamiliar words**
 - **583. regional pronunciation variation**
 
 ### Орфографія та пунктуація (8)
@@ -804,3 +787,8 @@ Units **616, 619–624, 628–629, 645–646** now have dedicated catalogued dra
 ## 2026-12-03 discourse drafts
 
 Units **686, 688–694 and 701** now have dedicated catalogued draft owners in `discourse.ts`. The crosswalk reconciles all repeated Partial rows for these IDs. Current unresolved Partial-family inventory: **109**. Drafts still need source/claim review, editorial QA and successful CI.
+
+
+## 2026-12-03 phonetics drafts
+
+Units **551, 557–560, 568–569 and 572–581** now have six dedicated catalogued draft owners in `phonetics.ts`. The crosswalk reconciles all repeated Partial rows. Current unresolved Partial-family inventory: **92**. Specialist review and variety-labelled source/audio verification remain mandatory; these drafts are not publication-ready.
