@@ -769,6 +769,6 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 
 ### Sentence-type and directive implementation — six units (2026-12-03)
 
-- Added drafts for hortative/exhortative constructions, direct/indirect directives, affirmative polarity/marked declaratives and PT-BR/PT-PT sentence-type variation; linked the existing imperative-softening draft to unit 847.
+- Added drafts for hortative/exhortative constructions, direct/indirect directives and affirmative polarity/marked declaratives; expanded the existing regional sentence-type comparison page for PT-BR/PT-PT and linked the existing imperative-softening draft to unit 847.
 - Reconciled all repeated crosswalk rows for units 836, 837, 838, 840, 847 and 851.
 - Remaining Partial-family count is 83. Drafts need specialist source/variety review, editorial QA and CI.
