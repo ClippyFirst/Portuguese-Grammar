@@ -561,3 +561,16 @@ Inspected the actual canonical bodies for `punctuation` (`spelling.ts`), `aspect
 | 646 — structural ambiguity | Word-order, relative-clause and scope pages show local alternative readings. | **Keep Partial.** No competing-parse presentation with constituency/attachment diagnostics, structural bracketing and tests to resolve ambiguity. |
 
 **Disposition:** all 20 units remain Partial. This confirms specific gaps rather than absence of adjacent teaching material. No learner-facing page, catalog identity, route or publication status changed. Aggregate crosswalk figures remain **1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**.
+
+
+## 2026-12-03 lexical variation and multiword-expression Partial adjudication — units 712–713, 715, 717–718
+
+Inspected canonical bodies in `lexical-grammar.ts`, `pragmatics.ts`, `discourse.ts` and `regional.ts`. All five units remain Partial:
+
+- **712 multiword expressions:** collocations are present, but idioms, compounds, routines and fixed expressions are not covered by one taxonomy.
+- **713 formulaic sequences:** requests/invitations, discourse markers and collocations supply examples, not a function-labelled, register/variety-aware inventory or productive retrieval progression.
+- **715 lexical calques:** selected false friends and unnatural collocations do not amount to a calque taxonomy or a reusable transfer-detection method.
+- **717 lexical variation by register:** a few address/directness contrasts do not establish lexical choices across colloquial, formal, administrative, academic and journalistic registers.
+- **718 lexical variation by region:** the regional overview is primarily grammatical/sociolinguistic; no sourced PT-BR/PT-PT/PALOP lexical atlas or bounded lexical comparison is present.
+
+No mapped subtype was changed and no learner-facing page/catalog/route/publication status was edited. The existing aggregate crosswalk baseline is unchanged: 1,379 rows, 889 unique IDs, 145 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
