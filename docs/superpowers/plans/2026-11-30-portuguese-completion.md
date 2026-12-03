@@ -678,3 +678,12 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Explicitly distinguished grammatical/orthographic contractions and clitic placement from phonetic connected-speech processes. Neither can substitute for a sound-level account.
 - No learner-facing content, catalog IDs, routes, page statuses or crosswalk dispositions changed. This is a conservative scope audit, not a claim that the existing phonetics guides lack value.
 - Aggregate crosswalk figures remain 1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
+
+
+### Orthography and semantics Partial body audit (2026-12-03)
+
+- Inspected `punctuation` in `spelling.ts`, `aspect-overview` and `reference-overview` in `semantics.ts`, `adverb-scope` in `adverbs-deep.ts`, and adjacent direct-speech, reading-rule, relative-clause and tense/aspect material.
+- Kept 20 units Partial: punctuation marks and information structure (601–605, 609–610, 612); lexical/grammatical meaning and lexical event structure (616, 619–624, 628–629); and reference/ambiguity diagnostics (642, 645–646).
+- Explicitly distinguished syntactic ellipsis from ellipsis points, orthographic contractions from phonetic processes, broad aspect examples from lexical-aspect class diagnostics, and scope examples from a general semantic ambiguity framework.
+- No learner-facing content, catalog identities, routes, publication states or crosswalk dispositions changed. This is a conservative body audit, not a finding that the related pages lack useful coverage.
+- Aggregate crosswalk figures remain 1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
