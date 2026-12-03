@@ -465,3 +465,22 @@ Inspected the actual canonical bodies in `core-production-3.ts`, `reference-prod
 - **888 — secondary stress:** the `stress-phonology` body has a single Major (2026) source and a specific BP rhythmic-hierarchy claim. PT-PT and style-specific evidence is absent, and the catalog's secondary-stress unit remains only embedded coverage; retain Partial pending claim-level validation and clearer canonical ownership.
 
 After this batch the crosswalk has **1,379 data rows / 889 unique IDs / 97 repeated-status conflicts / 0 mapped-vs-Partial conflicts / 161 Partial-family IDs**. The 97 remaining conflicts are mapped subtype/label differences.
+
+
+## Interjection system Partial adjudication — 16 structural owner mappings (2026-12-03)
+
+Inspected the full `interjections` body in `fundamentals-production.ts` (13,351 characters, 12 use cases, 49 examples and 10 sources) and the `sentence-type-vs-punctuation` body in `sentence-types-production-2.ts` (4 use cases, 14 examples and 2 references). Sixteen units now have a real dedicated or embedded structural owner and are marked mapped candidate in the crosswalk. The `interjections` page remains `status: "draft"`; no unit is approved for publication or claim-level closure.
+
+| Unit | Mapping | Evidence / remaining scope |
+|---:|---|---|
+| 814 | mapped — dedicated candidate | Overview groups reactions, greetings/farewells, attention calls, response tokens and discourse-management uses; distinguishes interjections, particles and discourse markers. Full taxonomy review remains. |
+| 815–822 | mapped — embedded candidate | The body covers typical primary forms, secondary/interjectional lexical uses, locutions, vocal/written reactions, greetings/farewells, attention-getters, surprise/admiration, and pain/fear/relief. Inventories, phonetic transcription, prosody and regional acceptability remain incomplete. |
+| 823–824 | mapped — embedded candidate | Claro/pois/exato, PT-BR que nada, hum/hã and bem/ora/então appear with contextual notes. This is not a comprehensive response-token or discourse-marker taxonomy; category boundaries remain context-sensitive. |
+| 825–827 | mapped — embedded candidate | Interjection + vocative, particles vs autonomous reactions, and lexical items used interjectionally are explicitly contrasted. Construction coverage and syntactic diagnostics remain selective. |
+| 828 | mapped — embedded candidate | The punctuation draft explicitly treats Ah, que bom... vs Ah! Que bom..., capitalization, vocative commas, ó + vocative and ?!; the whole punctuation system remains open. |
+| 829 | mapped — dedicated candidate | Regional/register section distinguishes PT-PT ó pá!/epá/opá from PT-BR ué/nossa and Priberam's fixe/legal labels, supported by 10 sources. PALOP coverage and claim-level review remain absent. |
+
+**Retained Partial:**
+- **830 — Ukrainian-Portuguese false equivalents of interjections:** the current page gives functional correspondences (ой → ai/ah/oh, гей → ei, хм → hum), but there is no learner-evidence ledger and no basis for treating these as stable one-to-one false friends. Keep Partial until learner evidence and context-specific boundaries are documented.
+
+The crosswalk now totals **1,379 data rows / 889 unique IDs / 97 repeated-status conflicts / 0 mapped-vs-Partial conflicts / 145 Partial-family IDs**. The 97 remaining conflicts concern mapped subtype/label variants.
