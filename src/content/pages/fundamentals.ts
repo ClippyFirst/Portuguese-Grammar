@@ -1059,7 +1059,7 @@ markers: [
     titleUk: "Граматичні категорії португальської", titlePt: "Categorias gramaticais", titleEn: "Portuguese grammatical categories",
     summary: "Карта категорій і місць їх вираження: рід, число, особа, час, аспект, спосіб, визначеність та узгодження.",
     aliases: ["граматичні категорії", "grammatical categories", "categorias gramaticais", "gender", "number", "person", "tense", "aspect", "mood"],
-    related: ["gender-number-person", "verb-system", "tense-aspect-mood", "aspect-overview", "modality-overview", "lexeme-word-and-word-form", "lemma-stem-ending", "noun-phrase", "agreement"],
+    related: ["gender-number-person", "verb-system", "tense-aspect", "aspect-overview", "modality-overview", "lexeme-word-and-word-form", "lemma-stem-ending", "noun-phrase", "adjective-agreement", "agreement-sv"],
     intro: "Граматична категорія — система взаємопов'язаних значень (наприклад, однина/множина), які регулярно виражаються формами або конструкціями. Категорія має значення, формальний засіб і сферу дії (іменник, займенник, дієслово, словосполучення або клауза). Не всі значення виражаються закінченням: час і аспект можуть бути синтетичними або аналітичними, а визначеність — артиклем і контекстом.",
     formulas: [
       { label: "Номінальна сфера", pattern: "GENDER + NUMBER → узгодження в NP", note: "Іменник задає лексичний рід; число і форми залежних слів можуть бути словозмінними." },
