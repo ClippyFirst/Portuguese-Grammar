@@ -434,3 +434,16 @@ Crosswalk Section A moves from 14 mapped / 11 partial to **20 mapped / 5 partial
 
 
 **Exact-HEAD verification — six clause/predicate guides (2026-12-03):** after both test-selector corrections, HEAD `2e7dc18178281dd7b363ae7e6aa5a10abee7c2a3` passed both required workflows. Reference QA [47116232796](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47116232796) passed install, typecheck, lint, `audit:content` and production build. Static-site validation [47116232758](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47116232758) passed install, typecheck, lint, all 249 tests, static build, sitemap generation and artifact verification. The two earlier static test failures were corrected and are superseded; no failure remains on this verified HEAD. The plan update itself is documentation-only and will require fresh exact-head CI before the PR is considered fully current.
+
+
+## 2026-12-03 implementation — lexical morphology and grammatical categories (units 2, 3, 6)
+
+Added three canonical draft pages to `src/content/pages/fundamentals.ts`, registered in the catalog:
+
+- `lexeme-word-and-word-form`: lexeme vs word-form vs dictionary lemma, lexical vs grammatical/function words, inflection vs derivation, and the ambiguity of the term “grammatical word”.
+- `lemma-stem-ending`: lemma, stem, theme vowel and ending, with regular `fal-a-mos`, `com-e-mos`, `part-i-mos` analyses and caveats for irregular stems and alternative segmentation.
+- `grammatical-categories`: gender, number, person, tense, aspect, mood, definiteness and agreement across nominal/verbal domains; synthetic vs analytic expression; no imported Ukrainian noun-case paradigm.
+
+Primary grounding: Bassani (2026), *Oxford Handbook of the Portuguese Language*; Bick, *Portuguese Syntax*; VISL Portuguese syntax/morphology manual; PortiLexicon-UD; Mateus & d'Andrade, *Portuguese Morphology: Inflection*. Source links are embedded in the pages.
+
+Three regression tests were added. Catalog is now 367 rows / 367 unique IDs with no duplicate category/slug paths. All related IDs on these three new pages resolve. Section A is structurally mapped **25/25, 0 partial**; cumulative structural dispositions are **621 mapped/dedicated-plausible and 268 partial**. This is a structural inventory result, not claim-level review or publication closure. All three pages remain drafts. Strict TDD RED was not captured before implementation and is not claimed. Exact-head CI is pending.
