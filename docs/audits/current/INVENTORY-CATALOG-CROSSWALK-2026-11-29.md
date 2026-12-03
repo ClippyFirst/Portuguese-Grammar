@@ -3,7 +3,7 @@
 **Baseline:** main SHA a0ddc6db8580aa93e8d14bcf1154d23d3788013b  
 **Audit branch:** audit/coverage-benchmark-2026-11-29  
 **Scope source:** docs/CANONICAL-GRAMMAR-INVENTORY.md (889 numbered units)  
-**Implementation source:** src/content/catalog.ts (367 unique IDs after the latest morphology batch)
+**Implementation source:** src/content/catalog.ts (368 unique IDs after the latest noun-gender batch)
 
 ## 1. Method and interpretation
 
@@ -86,10 +86,10 @@ The authoritative inventory remains docs/CANONICAL-GRAMMAR-INVENTORY.md. Do not 
 | Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
 |---:|---|---|---|---|
 | 26 | noun gender | noun-gender | mapped — dedicated | Dedicated topic exists. Verify gender assignment patterns, exceptions, lexical gender and PT-BR/PT-PT variation. |
-| 27 | grammatical gender vs natural sex | common-epicene, professions-gender, noun-gender | partial — distinction not explicit | Inspected the live `common-epicene` and `professions-gender` owners in `src/content/pages/nouns.ts`. `common-epicene` explains that forms such as `o/a estudante` and `o/a artista` share one noun form while the article marks grammatical gender; `professions-gender` distinguishes paired and common-gender profession names. Neither defines grammatical gender as an agreement class separately from the sex/gender of the referent, nor gives a clear epicene contrast (one grammatical gender regardless of referent sex). The page title alone does not close the inventory unit. Smallest adequate follow-up: define both dimensions and contrast common-gender `o/a estudante` with an epicene such as `a criança` or `a vítima`, with careful notes on lexical gender and agreement. Keep partial pending sourced examples. |
+| 27 | grammatical gender vs natural sex | `noun-gender-classes` — `nouns.ts`; supporting: `common-epicene`, `professions-gender`, `noun-gender` | mapped — dedicated (draft) | Added explicit grammatical gender vs referent sex distinction and contrasts among common-gender (`o/a estudante`), overcommon (`a vítima`, `a criança`) and epicene (`a cobra macho/fêmea`) nouns. Sourced in Linguagem.pt and peer-reviewed Portuguese gender research. |
 | 28 | gender of professions and personal nouns | professions-gender, common-epicene | mapped — dedicated/embedded | Dedicated professions topic exists; verify current inclusive/feminine forms and sociolinguistic/register variation. |
-| 29 | gender of borrowed nouns | noun-gender, gender-vs-ukrainian | partial | Plausible owner is noun-gender; no separate catalog identity. Check loanword adaptation and gender assignment rules/examples. |
-| 30 | gender of proper names | noun-gender, articles-proper-names | partial | Article with proper names is not equivalent to grammatical gender of proper names. Verify personal/place-name gender and agreement. |
+| 29 | gender of borrowed nouns | `noun-gender-classes` — `nouns.ts`; supporting: `noun-gender`, `gender-vs-ukrainian` | mapped — dedicated (draft) | Added examples of established borrowings (`o software`, `a internet`, `o hambúrguer`) and cautions against transferring donor-language gender; gender is shown by Portuguese agreement and dictionary convention. Includes corpus-based PT-BR research on nominal anglicisms. |
+| 30 | gender of proper names | `noun-gender-classes` — `nouns.ts`; supporting: `articles-proper-names` | mapped — dedicated (draft) | Added person-name agreement (`o João ... cansado`, `a Maria ... cansada`) and place-name examples (`o Porto`, `a Madeira`), while qualifying article use before personal names as regional/style-sensitive. |
 | 31 | Portuguese gender vs Ukrainian gender | gender-vs-ukrainian | mapped — dedicated | Dedicated contrastive topic exists; verify high-frequency false equivalences and lexical examples. |
 | 32 | noun number | noun-number | mapped — dedicated | Dedicated page in nouns.ts; inspected intro distinguishes noun form, NP agreement and verb agreement. |
 | 33 | regular plural formation | plural-formation | mapped — dedicated | Dedicated topic exists; verify rule coverage by final segment and orthographic pattern. |
@@ -2796,4 +2796,13 @@ Source grounding: Bassani's 2026 Oxford Handbook chapter on Portuguese morpholog
 
 Added three regression tests for lexeme/function-word distinctions, lemma/stem/theme-vowel segmentation and the distribution of grammatical categories. Catalog now has **367 rows / 367 unique IDs**, no duplicate category/slug routes, and all related IDs on the three new pages resolve.
 
-Section A units 1–25 are now **25 structurally mapped / 0 partial**. Cumulative structural dispositions move from 618/271 to **621 mapped/dedicated-plausible and 268 partial**. Structural mapping does not mean claim-level review or publication closure; all three pages remain draft. The previous two partial units in Section A are resolved as structural identities, not as reviewed content. Strict TDD RED was not captured before implementation; no strict TDD claim is made. PR #14 remains draft and unmerged; `main` is untouched. Exact-HEAD CI is pending.
+Section A units 1–25 are now **25 structurally mapped / 0 partial**. Cumulative structural dispositions move from 621/268 to **624 mapped/dedicated-plausible and 265 partial**. Structural mapping does not mean claim-level review or publication closure; all three pages remain draft. The previous two partial units in Section A are resolved as structural identities, not as reviewed content. Strict TDD RED was not captured before implementation; no strict TDD claim is made. PR #14 remains draft and unmerged; `main` is untouched. Exact-HEAD CI is pending.
+
+
+## 2026-12-03 implementation follow-up — grammatical gender classes (units 27, 29, 30)
+
+Added the canonical draft guide `noun-gender-classes` in `src/content/pages/nouns.ts` and registered it in the catalog. It distinguishes grammatical gender from referent sex; common-gender, overcommon and epicene nouns; gender assignment to established borrowings; and gender/agreement in personal and place names. It explicitly qualifies personal-name article use by region/register and treats -o/-a as tendencies rather than deterministic rules.
+
+Evidence links include Linguagem.pt's noun/gender taxonomy; the peer-reviewed study on grammatical gender in European Portuguese; and Skahill's corpus-based study of nominal Anglicisms in Brazilian Portuguese. Added one regression test for the core class distinctions and examples.
+
+Section B units 26–48 now have **16 mapped / 7 partial** (the three new structural mappings are 27, 29 and 30; partial units 38, 39, 40, 41, 43, 45 and 48 remain). Cumulative structural dispositions move from 621/268 to **624 mapped/dedicated-plausible and 265 partial**. Catalog now has **368 rows / 368 unique IDs**. This is structural mapping, not claim-level review; the new page remains draft. Exact-head CI pending.
