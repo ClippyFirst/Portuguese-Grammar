@@ -193,12 +193,4 @@ export const pages: GrammarPage[] = [
     markers:["sim","mesmo","de facto","foi X que","esse livro"],mistakes:[mistake("Treating emphasis as a separate polarity value","Separate polarity from focus and emphasis","Підсилене ствердження лишається ствердженням."),mistake("Calling every non-SVO order an error","Check topic/focus and discourse context","Маркований порядок може бути граматичним і прагматично мотивованим.")],
     ukrainian:"Українська має вільніший порядок слів і часто маркує тему інтонацією. У португальській винесення компонента має специфічні синтаксичні й дискурсивні умови."
   },
-  {
-    id:"sentence-type-variation-pt-br-pt-pt",slug:"sentence-type-variation-pt-br-pt-pt",category:"syntax",titleUk:"Типи речень у PT-BR та PT-PT",titlePt:"Variação dos tipos de frase no PT-BR e no PT-PT",titleEn:"Sentence-type variation across varieties",summary:"Порівняння питань, директив, займенникового порядку й просодії.",aliases:["PT-BR PT-PT типи речень","sentence type variation"],related:["pt-br-pt-pt","questions-br-pt","imperative-affirmative","sentence-type-vs-speech-act"],depth: "high",status:"draft",
-    intro:"Типи речень мають спільні функції в PT-BR і PT-PT, але відрізняються частотність конструкцій, порядок займенників, формули звертання та просодична реалізація. Порівнюйте конкретні конструкції, а не робіть висновок, що кожен різновид однорідний. Регіон, соціальна група, жанр і темп мовлення можуть змінювати картину.",
-    formulas:[{label:"Порівняння",pattern:"same function + variety-labelled form",note:"Порівнюйте синтаксис, звертання, клитики й інтонацію."}],
-    examples:[ex("Tu vais amanhã?","Ти йдеш завтра?",{variety:"PT"}),ex("Você vai amanhã?","Ти йдеш завтра?",{variety:"BR"}),ex("Diz-me a verdade.","Скажи мені правду.",{variety:"PT"}),ex("Me diz a verdade.","Скажи мені правду.",{variety:"BR",register:"spoken"})],
-    markers:["tu","você","vocês","clitic placement","question contour"],mistakes:[mistake("Treating PT-BR and PT-PT as internally uniform","Label region, register and channel","Обидва різновиди мають внутрішню варіативність."),mistake("Using one example to claim a categorical regional rule","Require multiple sources and usage evidence","Один приклад не доводить абсолютної межі.")],
-    ukrainian:"Українська не має прямого відповідника соціальному розподілу tu/você та регіональним моделям клитиків. Фіксуйте функцію, форму звертання й різновид разом."
-  },
 ];
