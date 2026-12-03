@@ -49,7 +49,7 @@
 - [x] Reconcile all 889 benchmark units with the current 352 catalog entries and current page owners.
 - [x] Continue from the next unreviewed section after AG; verify section boundaries and unit counts.
 - [x] Give each unit a disposition: dedicated, embedded, partial, absent, duplicate, out of scope, or research required.
-- [ ] Resolve the **current 74 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
+- [ ] Resolve the **current 69 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
 - [ ] Verify the reverse mapping so every content page has a justified canonical/support/deprecated disposition.
 - [ ] Do not claim completion from the 889/889 structural mapping alone.
 
@@ -780,3 +780,10 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Expanded anaphora/cataphora with forward-reference diagnostics and coreferential vs associative distinctions.
 - Reconciled units 601–605, 609–610, 612 and 642. Remaining Partial-family count: 74.
 - Source/claim review and editorial QA remain open.
+
+
+### Lexical coverage implementation — five units (2026-12-03)
+
+- Added and catalogued five pages for multiword expressions, formulaic sequences, lexical calques, lexical register variation and regional lexical variation.
+- Reconciled all repeated crosswalk rows for units 712, 713, 715, 717 and 718.
+- Remaining Partial-family count is 69. These drafts need dictionary/corpus evidence, lexical specialist review and editorial QA.
