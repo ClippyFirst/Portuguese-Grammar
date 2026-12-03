@@ -69,7 +69,6 @@ export const pages: GrammarPage[] = [
     ukrainian: "Для українськомовного довідника false friends мають подаватися разом із типовим керуванням і прикладом, інакше список швидко стає ненадійним.",
     regional: "Хибні друзі особливо чутливі до лексики різновидів; регіональну різницю треба маркувати за словником або корпусом.",
   },
-,
 
   {
     id:"multiword-expressions",slug:"multiword-expressions",category:"lexical-grammar",titleUk:"Багатослівні лексичні одиниці",titlePt:"Expressões pluriverbais",titleEn:"Multiword expressions",summary:"Колокації, ідіоми, сталі сполуки, формули й складені лексеми.",aliases:["багатослівні одиниці","multiword expressions","expressões pluriverbais"],related:["collocations-overview","verb-noun-collocations","formulaic-sequences"],depth:"high",status:"draft",
