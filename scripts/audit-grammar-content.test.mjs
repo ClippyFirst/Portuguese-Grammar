@@ -662,3 +662,59 @@ test("discourse markers distinguish pragmatic functions and connective syntax", 
   assert.match(page, /O que, afinal, significa afinal/);
   assert.match(page, /Competição entre afinal e enfim/);
 });
+
+
+test("clause guide distinguishes clause from sentence and finite from non-finite subordination", () => {
+  const source = fs.readFileSync("src/content/pages/fundamentals.ts", "utf8");
+  const start = source.indexOf('id: "clause-structure"');
+  const end = source.indexOf('id: "predicate-structure"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /frase/);
+  assert.match(page, /oração/);
+  assert.match(page, /неособов/);
+  assert.match(page, /syntaxmanual_7/);
+});
+
+test("predicate guide separates predicate and predicator; complement guides cover oblique and predicative functions", () => {
+  const fundamentals = fs.readFileSync("src/content/pages/fundamentals.ts", "utf8");
+  const predicateStart = fundamentals.indexOf('id: "predicate-structure"');
+  const vocativeStart = fundamentals.indexOf('id: "vocative-structure"', predicateStart);
+  assert.notEqual(predicateStart, -1);
+  assert.notEqual(vocativeStart, -1);
+  const predicate = fundamentals.slice(predicateStart, vocativeStart);
+  assert.match(predicate, /predicador/);
+  assert.match(predicate, /predicado/);
+  const valency = fs.readFileSync("src/content/pages/valency.ts", "utf8");
+  assert.match(valency, /id: "oblique-complements"/);
+  assert.match(valency, /id: "predicative-complements"/);
+  assert.match(valency, /complemento oblíquo/);
+  assert.match(valency, /complemento predicativo/);
+});
+
+test("vocative guide distinguishes direct address from subject and scopes comma placement", () => {
+  const source = fs.readFileSync("src/content/pages/fundamentals.ts", "utf8");
+  const start = source.indexOf('id: "vocative-structure"');
+  const end = source.indexOf('id: "sentence-types-overview"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /O Rui chegou/);
+  assert.match(page, /Rui, vem cá/);
+  assert.match(page, /Carvalho/);
+  assert.match(page, /vírgula/);
+});
+
+test("sentence type overview separates grammatical form, polarity, intonation and speech act", () => {
+  const source = fs.readFileSync("src/content/pages/fundamentals.ts", "utf8");
+  const start = source.indexOf('id: "sentence-types-overview"');
+  const end = source.indexOf("\n  },\n];", start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /declarativa/);
+  assert.match(page, /interrogativa/);
+  assert.match(page, /ato de fala/);
+  assert.match(page, /полярност/);
+});
