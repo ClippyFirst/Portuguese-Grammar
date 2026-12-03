@@ -539,3 +539,11 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Expanded `negation-ninguem` in `src/content/pages/negation.ts` to distinguish independent pronouns from determiners, add `Nenhum deles respondeu` and `Não vi nenhum`, and clarify the preverbal/postverbal negative-concord pattern. Added Ciberdúvidas references. Unit 125 now maps to this dedicated owner; claim-level review remains open.
 - Added a regression test for the independent-pronoun vs determiner distinction. The test-first check failed before the content change on the missing `Nenhum deles respondeu` example; the page was then expanded to satisfy the contract.
 - With units 119, 125 and 139 structurally mapped, the provisional last-occurrence Partial-family count is **229** (173 exact `partial`, 56 qualified variants). This is still not a canonical total because the crosswalk has 1,320 rows for 889 IDs and 141 conflicting repeated IDs, including 44 mapped-vs-Partial conflicts.
+
+
+### Crosswalk conflict register — 2026-12-03
+
+- Recomputed repeated-row conflicts directly from the crosswalk Status column (not the candidate-owner column). Confirmed **141 IDs with conflicting statuses**, of which **44 are mapped-vs-Partial conflicts**. The remaining 97 differ among mapped subtypes/labels.
+- Added `docs/audits/current/PARTIAL-CROSSWALK-CONFLICT-REGISTER-2026-12-03.md`, listing all 141 IDs, distinct statuses and source row numbers, with the 44 mapped-vs-Partial cases prioritised separately.
+- This register is intentionally diagnostic: it does not auto-resolve a row pair, promote a status, or treat later rows as inherently authoritative. It specifies a page-first adjudication protocol.
+- Corrected an important audit pitfall: the crosswalk's columns are Unit | Inventory unit | Candidate catalog ID/page | Status | Evidence. Conflict calculations must read the fourth data cell (Status), not the third (candidate ID). The 141/44 figures are confirmed using the correct column.
