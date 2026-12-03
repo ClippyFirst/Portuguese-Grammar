@@ -594,7 +594,7 @@ Inspected `adverbs.ts`, `adverbs-deep.ts` and `determiners.ts` candidate owners.
 - **771 adverbial modification of the noun phrase:** the adverb pages distinguish degree modification from nominal quantification (e.g. `muito interessante` vs `muito trabalho`), but do not analyse adverb-like NP modifiers such as `quase`, `até` and `mesmo`, their attachment/scope or category diagnostics. Do not count determiners/quantifiers as adverbs.
 - **781 adverbial register variation:** adverb pages discuss position/scope and limited PT-BR/PT-PT naturalness differences, but no register-labelled inventory of adverbs/adverbial locutions across colloquial, neutral, formal and academic usage was found.
 
-No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 92 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
+No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 89 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
 
 
 ## Повний актуальний реєстр Partial (перевірено 2026-12-03)
@@ -603,9 +603,6 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ### Займенники й відносні конструкції (3)
 
-- **120. pronoun omission**
-- **134. o que**
-- **135. free relative constructions**
 
 ### Числівники, кількості та вимірювання (10)
 
@@ -792,3 +789,8 @@ Units **686, 688–694 and 701** now have dedicated catalogued draft owners in `
 ## 2026-12-03 phonetics drafts
 
 Units **551, 557–560, 568–569 and 572–581** now have six dedicated catalogued draft owners in `phonetics.ts`. The crosswalk reconciles all repeated Partial rows. Current unresolved Partial-family inventory: **92**. Specialist review and variety-labelled source/audio verification remain mandatory; these drafts are not publication-ready.
+
+
+## 2026-12-03 pronoun/relative drafts
+
+Units **120, 134 and 135** now have dedicated catalogued draft owners in `pronouns.ts`; all repeated Partial rows were reconciled. Current unresolved Partial-family inventory: **89**. Drafts require source verification and editorial QA.
