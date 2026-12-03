@@ -758,6 +758,6 @@ test("grammatical category guide scopes categories to word classes and analytic 
     assert.ok(page.includes(term), "missing category: " + term);
   }
   assert.match(page, /продуктивної відмінкової словозміни/);
-  assert.match(page, /estar a estudar/);
-  assert.match(page, /estar estudando/);
+  assert.match(page, /Estou a estudar/);
+  assert.match(page, /Estou estudando/);
 });
