@@ -68,4 +68,38 @@ export const pages: GrammarPage[] = [
     brPt: "Система узгодження спільна; розмовні скорочення не слід переносити в формальне письмо.",
     regional: "Для PT-PT та PT-BR стандартні форми узгодження переважно збігаються.",
   },
+
+  {
+    id: "demonstrative-discourse-reference", slug: "demonstrative-discourse-reference", category: "determiners",
+    titleUk: "Вказівні слова: просторова й текстова референція", titlePt: "Demonstrativos: referência espacial e textual", titleEn: "Demonstratives: spatial and discourse reference",
+    summary: "Як este, esse, aquele та neuter demonstratives указують на простір, час, попередній текст і зміст, який буде пояснено далі.",
+    aliases: ["текстова дейксис", "вказівні займенники", "demonstrative reference", "dêixis", "anáfora demonstrativa"],
+    related: ["demonstratives", "anaphora-cataphora", "discourse-overview", "cohesion-reference", "articles-definite", "determiners-overview"],
+    intro: "Вказівні форми можуть бути детермінативами перед іменником (este livro), займенниками (isto, isso, aquilo) або елементами текстової референції. У просторовій дейксисі традиційна система PT-PT розрізняє близькість до мовця (este), до співрозмовника (esse) і віддаленість від обох (aquele). Але в дискурсі ці форми можуть відсилати до попереднього фрагмента, спільного знання або змісту, який ще буде подано.\n\nНе перетворюйте тричленну просторову схему на універсальне правило всіх живих різновидів: у PT-BR у багатьох розмовних контекстах esse-серія ширше витісняє este-серію, а вибір залежить від регіону, жанру й перспективи мовця.",
+    formulas: [
+      { label: "Просторова дейксис", pattern: "este (speaker) / esse (addressee) / aquele (distant)", note: "Традиційна тричленна схема; фактичне вживання варіює." },
+      { label: "Текстова анафора", pattern: "previous discourse → esse / este / aquele + N", note: "Демонстратив підхоплює вже згаданий об'єкт або пропозицію." },
+      { label: "Текстова катафора", pattern: "este / isto → following explanation", note: "Демонстратив анонсує те, що буде розкрито далі." },
+    ],
+    uses: [
+      { title: "Просторова близькість і віддаленість", body: "Вибір залежить від координат мовця та співрозмовника.", examples: [ex("Este livro está comigo; esse livro está contigo; aquele livro está na outra sala.", "Традиційний контраст: біля мовця, біля адресата, далеко від обох.")] },
+      { title: "Анафора: підхоплення попереднього змісту", body: "Демонстративна група може підсумувати попередню подію або тезу.", examples: [ex("O bacalhau vive no Atlântico. Este peixe desloca-se em cardumes.", "Este peixe підхоплює раніше введений bacalhau."), ex("Disseste que o filme era mau. Essa opinião não é partilhada por todos.", "Essa opinião відсилає до попереднього висловлювання адресата.")] },
+      { title: "Катафора: анонс наступного змісту", body: "Neuter demonstrative або іменна група може вказати на пояснення після двокрапки.", examples: [ex("Só te peço isto: não chegues tarde.", "Isto анонсує зміст прохання."), ex("Esta é a questão: como vamos resolver o problema?", "Esta questão ідентифікується наступним поясненням.")] },
+      { title: "Este vs esse vs aquele у тексті", body: "У формальному письмі демонстративи можуть розрізняти останній і попередній елемент переліку; це стилістично маркована система.", examples: [ex("Conheço o João e o Pedro. Este é médico; aquele, professor.", "Este підхоплює найближче згадане ім'я, aquele — віддаленіше; конструкція формальна.")] },
+    ],
+    examples: [ex("Esta ideia parece-me correta.", "Може вказувати на ідею мовця або на актуальну тему."), ex("Essa ideia é interessante.", "Може відсилати до ідеї співрозмовника або щойно згаданої тези."), ex("Aquela hipótese foi rejeitada.", "Може віддаляти референт у просторі, дискурсі або оцінці.")],
+    mistakes: [
+      mistake("перекладати este/esse/aquele завжди як цей/той без контексту", "визначити просторовий або текстовий центр дейксису", "Демонстративи залежать від ситуації мовлення та дискурсивної перспективи."),
+      mistake("вважати, що PT-BR завжди суворо зберігає просторову відмінність este/esse", "враховувати фактичне розмовне вживання й регістр", "У багатьох бразильських контекстах esse-серія має ширше поле."),
+      mistake("змішувати анафоричне esse з означеним артиклем", "розрізняти повторну ідентифікацію та демонстративне підкреслення", "O livro відсилає до відомого об'єкта; esse livro додає дейктичну/контрастну перспективу."),
+    ],
+    ukrainian: "Українські цей/той мають власну систему просторової та текстової відстані. Не перекладайте португальську тричленну модель механічно: спершу визначте центр дейксису, а потім — чи йдеться про простір, час або попередній/наступний текст.",
+    brPt: "У PT-PT традиційна просторова тричленна опозиція este/esse/aquele виразніша. У PT-BR розмовне esse часто вживається в ситуаціях, де формальна тричленна схема передбачала б este; це не означає, що este зникло з письма чи формального стилю.",
+    regional: "Вибір демонстратива залежить від жанру, формальності, регіону та дискурсивної перспективи. Уникайте універсальних тверджень про всіх мовців Бразилії або Португалії.",
+    sources: [
+      { label: "Helena Topa Valentim — Manual of Deixis in Romance Languages: European Portuguese", url: "https://novaresearch.unl.pt/files/5632009/HTV_Deixis_in_European_Portuguese.pdf#page=21", note: "Просторова дейксис і перехід до суб'єктивних/текстових значень." },
+      { label: "Direção-Geral da Educação — Referência deítica e anafórica", url: "https://estudoautonomo.dge.mec.pt/sites/default/files/2025-05/gta-30_portugues.o-ano_tema-6_referencia-deitica-e-referencia-anaforica.pdf#page=5", note: "Текстова дейксис, анафора та катафора." },
+      { label: "Fragoso (2018) — Aspetos dos demonstrativos em português europeu", url: "https://ojs.letras.up.pt/index.php/elingUP/article/view/4206", note: "Корпусне дослідження анафоричних ланцюгів este/esse/aquele." },
+    ],
+  },
 ];
