@@ -651,3 +651,12 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Retained Partial for 882 because its canonical `minimal-answers` owner is still review-status, and for 888 because secondary stress is embedded in the general stress page with only a BP-specific source and no PT-PT/style-specific evidence.
 - All mapped candidate owners remain draft. This records structural ownership only, not claim-level closure or publication approval.
 - Recalculated crosswalk: 1,379 data rows, 889 unique IDs, 97 repeated-status conflicts, zero mapped-vs-Partial conflicts and 161 unique Partial-family IDs.
+
+
+### Interjection system Partial adjudication — 16 structural owner mappings (2026-12-03)
+
+- Inspected the full `interjections` body (12 use cases, 49 examples, 10 sources) and the punctuation owner (4 use cases, 14 examples, 2 references).
+- Changed 16 units to mapped candidates: 814–829. ID 814 has the dedicated interjection-system owner; IDs 815–827 and 829 are embedded in the interjections guide; ID 828 is embedded in the sentence-type/punctuation draft. The interjections page remains `status: "draft"`; these are structural mappings only.
+- Retained Partial for 830 because Ukrainian-Portuguese correspondences are functional/contextual, not demonstrated one-to-one false friends, and there is no learner-evidence ledger.
+- Open gaps remain in full inventories, transcription/prosody, regional/register boundaries (especially PALOP), response-token/discourse-marker taxonomy and complete punctuation coverage.
+- Recalculated crosswalk: 1,379 data rows, 889 unique IDs, 97 repeated-status conflicts, zero mapped-vs-Partial conflicts and 145 unique Partial-family IDs.
