@@ -49,7 +49,7 @@
 - [x] Reconcile all 889 benchmark units with the current 352 catalog entries and current page owners.
 - [x] Continue from the next unreviewed section after AG; verify section boundaries and unit counts.
 - [x] Give each unit a disposition: dedicated, embedded, partial, absent, duplicate, out of scope, or research required.
-- [ ] Resolve the **current 89 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
+- [ ] Resolve the **current 83 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
 - [ ] Verify the reverse mapping so every content page has a justified canonical/support/deprecated disposition.
 - [ ] Do not claim completion from the 889/889 structural mapping alone.
 
@@ -765,3 +765,10 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Added catalogued draft pages for null subject omission, o que constructions and free relatives.
 - Reconciled all crosswalk rows for units 120, 134 and 135; remaining Partial-family count is 89.
 - Corrected the example metadata in pronouns.ts before proceeding; source review, editorial QA and CI remain open.
+
+
+### Sentence-type and directive implementation — six units (2026-12-03)
+
+- Added drafts for hortative/exhortative constructions, direct/indirect directives, affirmative polarity/marked declaratives and PT-BR/PT-PT sentence-type variation; linked the existing imperative-softening draft to unit 847.
+- Reconciled all repeated crosswalk rows for units 836, 837, 838, 840, 847 and 851.
+- Remaining Partial-family count is 83. Drafts need specialist source/variety review, editorial QA and CI.
