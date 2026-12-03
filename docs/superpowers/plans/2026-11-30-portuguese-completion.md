@@ -616,3 +616,11 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Evidence spans pronoun object contrast and tonic/emphatic forms; discourse anaphora; relative-clause/clitic triggers; PT-BR/PT-PT clitic register; cardinal determiners and large-number scale; temporal/directional/causal/purpose/instrumental/source/manner prepositions; preposition + infinitive; PP complements; verbal derivation; habitual/generic present; tense relations; relative mood; independent subjunctive; epistemic and volitional modality; infinitive choice; constituent and contrastive negation.
 - Kept caveats for all broader inventories (e.g. colloquial object strategies, full numerical classes, spatial/temporal preposition systems, full tense reference model, evidential scales and scope diagnostics). Mapping does not mean exhaustive teaching.
 - The canonical crosswalk still has 1,320 data rows and 889 unique IDs; there are 97 repeated-status conflicts, zero mapped-vs-Partial conflicts, and 196 unique Partial-family IDs remaining.
+
+
+### Further Partial page-owner audit — 12 structural mappings (2026-12-03)
+
+- Mapped 494 (relative-clause mood) to future-subjunctive and trigger pages, retaining the full clause-type selection matrix as a depth check.
+- Mapped 647 (lexical ambiguity) to the false-friends page's explicit context-dependent polysemy examples; a full homonymy/polysemy taxonomy remains open.
+- Mapped 10 conjunction units: 782, 785, 788, 789, 790, 802, 803, 806, 808 and 813. The coordinating/subordinating pages explicitly distinguish core conjunction classes, connective adverbs, explanatory/conclusive uses, correlatives and selected fixed locutions. Consolidated diagnostics and full inventories remain open.
+- Current crosswalk totals: 1,320 data rows, 889 unique IDs, 97 repeated-status conflicts, zero mapped-vs-Partial conflicts, and 184 unique Partial-family IDs remaining.
