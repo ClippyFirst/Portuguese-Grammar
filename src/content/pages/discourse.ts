@@ -113,7 +113,7 @@ export const pages: GrammarPage[] = [
     titleUk: "Анафора й катафора: референція в тексті", titlePt: "Anáfora e catáfora", titleEn: "Anaphora and cataphora",
     summary: "Як займенники, артиклі та описові групи повертають до попереднього референта або випереджають його появу в тексті.",
     aliases: ["анафора", "катафора", "anaphora", "cataphora", "referência anafórica", "referência catafórica"],
-    related: ["discourse-overview", "cohesion-reference", "reference-overview", "articles-definite", "demonstrative-discourse-reference", "relative-que"],
+    related: ["discourse-overview", "cohesion-reference", "reference-overview", "articles-definite", "demonstrative-discourse-reference", "relative-pronouns"],
     intro: "Анафора (anáfora) — вираз, чию інтерпретацію пов'язують із уже введеним референтом або змістом. Катафора (catáfora) — вираз, який випереджає повнішу ідентифікацію, подану далі. Це напрямок текстового зв'язку, а не окремий клас займенників: анафоричними й катафоричними можуть бути займенники, артиклеві групи, демонстративи та інші вирази.\n\nВідрізняйте повторну референцію до того самого об'єкта від асоціативного зв'язку: після «будинку» згадка «дах» може бути зрозумілою через знання про частини будинку, але не є кореферентною анафорою.",
     formulas: [
       { label: "Анафоричний ланцюг", pattern: "introducer → pronoun / definite NP / demonstrative", note: "Перший вираз вводить референт; наступний відсилає до нього." },
