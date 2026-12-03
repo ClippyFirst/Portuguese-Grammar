@@ -687,3 +687,11 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Explicitly distinguished syntactic ellipsis from ellipsis points, orthographic contractions from phonetic processes, broad aspect examples from lexical-aspect class diagnostics, and scope examples from a general semantic ambiguity framework.
 - No learner-facing content, catalog identities, routes, publication states or crosswalk dispositions changed. This is a conservative body audit, not a finding that the related pages lack useful coverage.
 - Aggregate crosswalk figures remain 1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
+
+
+### Lexical variation and multiword-expression Partial body audit — five units (2026-12-03)
+
+- Inspected the actual bodies for collocations-overview, verb-noun-collocations and false-friends in lexical-grammar.ts; speech-acts and register-and-directness in pragmatics.ts; discourse-markers in discourse.ts; and PT-BR/PT-PT plus PALOP regional pages in regional.ts.
+- Kept units 712, 713, 715, 717 and 718 Partial. The repository has real adjacent teaching content, but lacks (respectively) a broad multiword-expression taxonomy; a function/register/variety-aware formulaic-sequence inventory and productive retrieval progression; a lexical-calque taxonomy and transfer-detection method; systematic lexical register sets; and a source-scoped PT-BR/PT-PT/PALOP lexical comparison.
+- No learner-facing page, catalog identity, route, publication status or crosswalk status changed. This is a conservative scope adjudication, not a finding that the existing pages are empty or unusable.
+- Aggregate crosswalk figures remain 1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
