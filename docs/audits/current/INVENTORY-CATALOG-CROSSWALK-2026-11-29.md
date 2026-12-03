@@ -2836,3 +2836,12 @@ Section C units 49–88 now have **40 mapped / 0 partial** (units 56, 57, 65, 66
 
 
 **Section D cumulative update (2026-12-03):** the two former partial units (102 and 106) now have explicit owners. Cumulative structural dispositions move from **641 mapped/dedicated-plausible and 248 partial** to **643 mapped/dedicated-plausible and 246 partial** across the 889-unit inventory. Catalog is **375 rows / 375 unique IDs**. This is a structural count only; new and expanded pages remain draft and claim-level validation is still open.
+
+
+## Partial reconciliation diagnostic (2026-12-03)
+
+A row-level reconciliation pass found that this crosswalk currently contains **1,320 data rows for 889 distinct inventory unit IDs**. There are **431 rows beyond one row per unit**, so historical totals must not be read as if every row represented a unique unit. A provisional last-occurrence normalization yields **240 Partial-family units**: 183 with the exact status `partial` and 57 with qualified Partial statuses (draft candidate(s), review candidate, review/alias candidate, integrated draft owner, embedded draft candidate, or inventory/terminology anomaly). The remaining 649 units have non-Partial labels; those labels do not imply claim-level validation or publication readiness.
+
+This 240 figure is a diagnostic count, not a final canonical crosswalk total: repeated rows are not yet reconciled semantically, and “last occurrence wins” is only a temporary counting rule. The earlier cumulative figure of 246 Partial (recorded after Section D) is historical and should not be used as the current normalized count. Do not bulk-change unit statuses on the basis of this diagnostic alone. In particular, draft owners remain Partial until their claims, examples, source support, and regional/register boundaries have been reviewed.
+
+The first focused content pass covered Sections AH (interjections, 814–830), AI (sentence types and speech acts, 831–853), and AL (late additions, 876–889). It confirmed substantial draft owners for most of these units, but also confirmed unresolved scope and claim-level review. No unit in these groups was promoted to mapped or marked claim-level closed in this pass.
