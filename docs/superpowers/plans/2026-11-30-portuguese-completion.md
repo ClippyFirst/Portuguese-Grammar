@@ -462,3 +462,6 @@ Added the canonical draft page `noun-gender-classes` in `src/content/pages/nouns
 Sources linked in the page: Linguagem.pt's Portuguese noun/gender taxonomy; peer-reviewed work on grammatical gender in European Portuguese; and Skahill's corpus-based study of Brazilian Portuguese nominal Anglicisms. Added a regression test for the class contrasts and examples.
 
 Section B units 26–48: 16 mapped / 7 partial (units 27, 29 and 30 moved from partial to dedicated draft owners; remaining partials are 38, 39, 40, 41, 43, 45 and 48). Catalog is 368 rows / 368 unique IDs. Cumulative structural dispositions are 624 mapped/dedicated-plausible and 265 partial. This is structural mapping only; the page remains draft and needs claim-level review. Exact-head CI pending.
+
+
+**Regression-test boundary correction — extending fundamentals module (2026-12-03):** static run `47124668923` on HEAD `340b9e1` passed typecheck and lint but failed one older sentence-type test (252/253). That test used the end of the entire `fundamentals.ts` array as its page boundary; appending the new morphology pages made that boundary stale. Changed it to stop at the next page ID, `lexeme-word-and-word-form`, in `c68a365`. The failure is a test selector issue, not a grammar-content or typecheck failure; the intermediate run is not counted as passing. Fresh exact-head CI is required.
