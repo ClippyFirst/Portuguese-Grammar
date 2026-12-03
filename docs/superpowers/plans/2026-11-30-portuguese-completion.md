@@ -594,3 +594,11 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Resolved unit 664 as `mapped — embedded`: `politeness` gives conditional indirect requests and `register-and-directness` contrasts styles; a full hedge inventory remains open.
 - Resolved unit 669 as `mapped — embedded`: `pragmatics-overview` explicitly treats corrective negation and `negation-nao` covers sentence/constituent negation; refusal, mitigation, disagreement and rhetorical negation remain open.
 - The repeated-status register now contains **125** conflicting IDs, including **28** mapped-vs-Partial conflicts. These are structural mappings, not claim-level closures.
+
+
+### Partial adjudication — conservative scope review (2026-12-03)
+
+- Resolved 24 repeated-row disagreements by retaining `partial` where the page evidence covers only a subset of the inventory unit: 320, 341, 343, 349, 357, 451, 541, 545, 583, 601, 609, 628, 701, 712, 713, 715, 717, 718, 729, 731, 737, 738, 740 and 742.
+- Resolved three more conflicts as page-backed mappings: 368 (anticausative `se`, explicitly defined in `se-middle`), 599 (semicolon rule in `punctuation`) and 743 (country/source scoping in `pluricentric`).
+- The only remaining mapped-vs-Partial disagreement is 581 (pronunciation of unfamiliar words): the crosswalk points to `reading-rules`, but the canonical module-backed page owner was not located. Leave it unresolved pending source verification.
+- Recalculation from the canonical Status column (not last-row-wins) gives 1,320 data rows, 889 unique inventory IDs, 98 IDs with any repeated-status conflict, and one mapped-vs-Partial conflict. These are structural adjudications only; publication readiness and claim-level completeness remain separate.
