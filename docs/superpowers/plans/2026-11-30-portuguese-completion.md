@@ -547,3 +547,14 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Added `docs/audits/current/PARTIAL-CROSSWALK-CONFLICT-REGISTER-2026-12-03.md`, listing all 141 IDs, distinct statuses and source row numbers, with the 44 mapped-vs-Partial cases prioritised separately.
 - This register is intentionally diagnostic: it does not auto-resolve a row pair, promote a status, or treat later rows as inherently authoritative. It specifies a page-first adjudication protocol.
 - Corrected an important audit pitfall: the crosswalk's columns are Unit | Inventory unit | Candidate catalog ID/page | Status | Evidence. Conflict calculations must read the fourth data cell (Status), not the third (candidate ID). The 141/44 figures are confirmed using the correct column.
+
+
+### Partial conflict adjudication — first page-level pass (2026-12-03)
+
+- Re-opened the canonical page bodies for infinitival and gerundial constructions and compared them with both repeated crosswalk rows.
+- Resolved unit 322 (`ver/ouvir/sentir` perception-verb infinitives) as **mapped — embedded**: `impersonal-infinitive` explicitly covers a separate perceived participant and supplies `Vi-os chegar` / `Ouvi a porta fechar-se`. Finite-complement and regional checks remain open.
+- Resolved unit 324 (`ao + infinitivo`) as **mapped — embedded**: `infinitive-prepositions` explicitly defines its temporal use and gives personal-infinitive examples; the reduced-infinitive page independently corroborates it.
+- Resolved unit 329 (gerundial clauses) as **mapped — dedicated**: the dedicated `gerundial-reduced-clauses` owner covers independent gerundial predication, simultaneity, manner, contextual causal/conditional readings, subject identification and distinction from the progressive.
+- Retained Partial for 320 (no integrated infinitival-clause typology), 341 (no usable overview of the full aspectual phase system), 343/349 (continuative class and `continuar a` are named but not explained), 357 (PT-BR `ter que` lacks paired construction-specific treatment), and 368 (middle vs anticausative scope is not separately diagnosed).
+- Updated the crosswalk dispositions and conflict register. The repeated-status baseline is now 138 conflicting IDs, including 41 mapped-vs-Partial conflicts; the other 97 remain mapped-subtype/label conflicts.
+- These are structural dispositions only. No draft page was published, and no claim-level closure was asserted.
