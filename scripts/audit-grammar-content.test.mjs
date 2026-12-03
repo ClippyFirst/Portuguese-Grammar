@@ -988,7 +988,7 @@ test("other prepositions distinguish spatial, temporal, scalar and formal uses",
     "desde a infância", "desde Lisboa até ao Porto",
     "contra a proposta", "contra a parede", "perante o tribunal",
     "sob pressão", "sob a mesa", "por trás da casa",
-    "advérbio de inclusão", "entre ... e ...", "não é sinónimo automático",
+    "прислівником включення", "entre X e Y", "не означає повної взаємозамінності",
     "Direção-Geral da Educação", "Ciberdúvidas"
   ]) {
     assert.ok(source.includes(term), "missing other-preposition contrast: " + term);
