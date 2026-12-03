@@ -41,7 +41,104 @@ p("por-para","por-para","por чи para","Por ou para","por vs para","Контр�
  sources:[{label:"Camões — Referencial Camões PLE",url:"https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple"}],
  depth:"high"
 },
-p("prep-other","other","Інші прийменники","Outras preposições","Other prepositions","sobre, entre, até, desde, contra, perante та інші.","Другорядні прийменники мають конкретні просторові, часові та абстрактні значення. Частина з них входить до складених прийменників.","Вчіть їх через приклади, а не через довгий список перекладів.",[{pt:"entre amigos",uk:"між друзями"},{pt:"desde ontem",uk:"від учора"},{pt:"até amanhã",uk:"до завтра"}],["compound-prepositions","prepositions-overview"]),
+{
+  id: "prep-other",
+  slug: "other",
+  category: "prepositions",
+  titleUk: "Інші прийменники",
+  titlePt: "Outras preposições",
+  titleEn: "Other prepositions",
+  summary: "sobre, entre, até, desde, contra, perante, sob і вживання trás: просторові, часові та абстрактні відношення.",
+  aliases: ["sobre", "entre", "até", "desde", "contra", "perante", "sob", "trás", "інші прийменники"],
+  related: ["compound-prepositions", "prepositions-overview", "prep-a", "prep-de", "prep-em", "prep-por", "prep-para"],
+  status: "draft",
+  depth: "high",
+  intro: "Прийменник не має одного незмінного українського відповідника: його внесок залежить від типу відношення, комплемента й конструкції. Ця сторінка розбирає сім частотних простих прийменників та окремо уточнює статус trás. Вона доповнює, а не замінює окремі сторінки про a, de, em, por, para і складені прийменникові сполуки. Не плутайте простий прийменник із прислівником або багатослівною locução prepositiva.",
+  definition: "Прийменник — незмінна службова одиниця, яка встановлює відношення між компонентами та вводить комплемент: іменникову групу, займенник, прислівник або клаузу. Одне слово може виражати просторові, часові, тематичні, скалярні чи абстрактні відношення; конкретне прочитання визначає контекст.",
+  uses: [
+    { title: "sobre: положення й тема", body: "sobre позначає розташування вище/на поверхні або тему, щодо якої говорять, читають чи пишуть. Просторове значення не слід змішувати з sob («під»). У тематичному значенні sobre часто відповідає українському «про».", examples: [
+      { pt: "O livro está sobre a mesa.", uk: "Книжка лежить на столі." },
+      { pt: "Lemos um artigo sobre política.", uk: "Ми прочитали статтю про політику." }
+    ] },
+    { title: "entre: проміжок, інтервал і вибір", body: "entre вводить просторовий або абстрактний проміжок, часовий інтервал чи множину альтернатив. У парній конструкції нормативна модель — entre X e Y; не змішуйте її з моделлю de X a Y.", examples: [
+      { pt: "A farmácia fica entre o banco e a escola.", uk: "Аптека розташована між банком і школою." },
+      { pt: "A reunião será entre janeiro e março.", uk: "Зустріч відбудеться між січнем і березнем." },
+      { pt: "Temos de escolher entre A e B.", uk: "Маємо вибрати між A і B." }
+    ] },
+    { title: "até: межа й включення", body: "Як прийменник até задає просторову, часову або кількісну межу. Водночас até може бути прислівником включення («навіть»). Відрізняйте прийменникове até amanhã від прислівникового até o computador: у другому випадку воно не вводить кінцевої точки.", examples: [
+      { pt: "Caminhámos até ao Gerês.", uk: "Ми йшли аж до Жереша.", variety: "PT" },
+      { pt: "O prazo termina até amanhã.", uk: "Кінцевий строк — до завтра." },
+      { pt: "Todos participaram, até o computador entrou na brincadeira.", uk: "Усі взяли участь — навіть комп’ютер долучився до гри." }
+    ] },
+    { title: "desde: початкова точка", body: "desde позначає точку, від якої починається часовий або просторовий відлік. У парі desde ... até ... воно задає початок, а até — кінець. Не ототожнюйте його автоматично з de, яке має ширший спектр значень походження, належності, матеріалу й керування.", examples: [
+      { pt: "Moro aqui desde a infância.", uk: "Я живу тут із дитинства." },
+      { pt: "A estrada segue desde Lisboa até ao Porto.", uk: "Дорога простягається від Лісабона до Порту." },
+      { pt: "Não nos vemos desde segunda-feira.", uk: "Ми не бачилися від понеділка." }
+    ] },
+    { title: "contra: опозиція й контакт", body: "contra виражає опозицію або фізичний контакт із поверхнею чи перешкодою. Переклад залежить від контексту: «проти», «об», «до».", examples: [
+      { pt: "Votaram contra a proposta.", uk: "Вони проголосували проти пропозиції." },
+      { pt: "Encostou a bicicleta contra a parede.", uk: "Він/вона притулив/притулила велосипед до стіни." }
+    ] },
+    { title: "perante: офіційна присутність", body: "perante часто має формальніший або інституційний відтінок і вводить особу, орган чи обставину, перед якими хтось постає або відповідає. У частині контекстів можливе diante de, але це не означає повної взаємозамінності.", examples: [
+      { pt: "A testemunha falou perante o tribunal.", uk: "Свідок виступив перед судом." },
+      { pt: "Manteve a calma perante a dificuldade.", uk: "Він/вона зберіг/зберегла спокій перед труднощами." }
+    ] },
+    { title: "sob: нижче й під впливом", body: "sob позначає нижче розташування або стан, умову, владу чи вплив. Порівняйте sob a mesa з sob pressão. У базовій просторовій парі sob означає «під», а sobre — «над/на поверхні».", examples: [
+      { pt: "O gato dorme sob a mesa.", uk: "Кіт спить під столом." },
+      { pt: "Trabalha sob pressão.", uk: "Він/вона працює під тиском." }
+    ] },
+    { title: "trás: інвентар і сучасні конструкції", body: "trás фігурує в традиційних переліках прийменників, але в сучасному вжитку часто трапляється в сполуках por trás de («позаду, за») або в прислівниковій конструкції para trás («назад»). Не аналізуйте ці рамки однаково: por trás de вводить залежний компонент, а para trás указує напрямок як прислівникова група.", examples: [
+      { pt: "Há um jardim por trás da casa.", uk: "Позаду будинку є сад." },
+      { pt: "Deu dois passos para trás.", uk: "Він/вона зробив/зробила два кроки назад." }
+    ] }
+  ],
+  examples: [
+    { pt: "O livro está sobre a mesa.", uk: "Книжка лежить на столі." },
+    { pt: "A decisão será tomada entre hoje e amanhã.", uk: "Рішення ухвалять між сьогодні й завтра." },
+    { pt: "Ficaremos aqui até sexta-feira.", uk: "Ми залишимося тут до п’ятниці." },
+    { pt: "Trabalho nesta empresa desde 2020.", uk: "Я працюю в цій компанії з 2020 року." },
+    { pt: "A manifestação foi contra a medida.", uk: "Демонстрація була спрямована проти цього заходу." },
+    { pt: "Compareceu perante a comissão.", uk: "Він/вона з’явився/з’явилася перед комісією." },
+    { pt: "O documento ficou sob sigilo.", uk: "Документ залишився під грифом таємності." }
+  ],
+  formulas: [
+    { label: "Просторові межі", pattern: "desde + origem ... até + destino", note: "desde Lisboa até ao Porto; até ao Gerês." },
+    { label: "Інтервал", pattern: "entre X e Y", note: "entre janeiro e março; entre Lisboa e Porto." },
+    { label: "Тема", pattern: "sobre + assunto", note: "um artigo sobre política." },
+    { label: "Опозиція", pattern: "contra + alvo", note: "votar contra a proposta." }
+  ],
+  mistakes: [
+    { wrong: "вживати entre X a Y", right: "вживати entre X e Y", why: "Модель de X a Y має іншу структуру й підкреслює початкову та кінцеву точки." },
+    { wrong: "вважати até лише прийменником", right: "розрізняти прийменник межі й прислівник включення", why: "У até amanhã є кінцева точка; у até o computador — значення «навіть»." },
+    { wrong: "змішувати sob і sobre", right: "sob = під; sobre = над/на поверхні або про тему", why: "Ці форми мають протилежні просторові прочитання в базовій парі." },
+    { wrong: "вважати perante і diante de повними синонімами", right: "перевіряти регістр і тип контексту", why: "perante особливо природне в офіційних та інституційних контекстах." },
+    { wrong: "аналізувати para trás і por trás de як одну конструкцію", right: "відрізняти прислівниковий напрямок від прийменникової сполуки", why: "У para trás немає комплемента після trás; por trás de вводить залежну групу." }
+  ],
+  ukrainian: "Українська часто використовує відмінок або інший прийменник там, де португальська обирає конкретну прийменникову рамку. Вивчайте приклад разом із типом комплемента: «працювати під тиском» — sob pressão, але «стаття про політику» — artigo sobre política.",
+  brPt: "Базові просторові й абстрактні значення зрозумілі в обох основних стандартах. Приклади з até ao відображають європейську форму; класифікація até як прислівника включення залежить від функції в конкретному реченні.",
+  regional: "Сторінка описує спільне семантичне ядро й не претендує на повний регіональний атлас. Для відмінностей у частотності, скороченнях і синтаксичному статусі потрібні джерела, прив’язані до конкретного різновиду та регістру.",
+  tables: [{
+    caption: "Семантичні групи й контрастні рамки",
+    headers: ["Відношення", "Форма", "Приклад", "Що перевірити"],
+    rows: [
+      ["Положення / тема", "sobre", "sobre a mesa; sobre política", "просторове чи тематичне прочитання"],
+      ["Проміжок / вибір", "entre", "entre janeiro e março; entre A e B", "парна модель entre X e Y"],
+      ["Кінцева межа", "até", "até ao Gerês; até sexta-feira", "прийменник чи прислівник включення"],
+      ["Початкова межа", "desde", "desde a infância", "початок відліку, а не загальне походження"],
+      ["Опозиція / контакт", "contra", "contra a proposta; contra a parede", "абстрактна чи фізична рамка"],
+      ["Офіційна присутність", "perante", "perante o tribunal", "регістр та інституційний контекст"],
+      ["Нижнє положення / умова", "sob", "sob a mesa; sob pressão", "просторове чи абстрактне прочитання"]
+    ]
+  }],
+  sources: [
+    { label: "Direção-Geral da Educação — Dicionário Terminológico: Preposição", url: "https://dt.dge.mec.pt/index.php?id=n269", note: "Визначення прийменника, типи комплементів і традиційний інвентар." },
+    { label: "Ciberdúvidas — Até, preposição e advérbio", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/ate-preposicao-e-adverbio/34095", note: "Розмежування прийменникового значення межі та прислівникового значення включення." },
+    { label: "Ciberdúvidas — O uso de entre com a em vez de e", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/o-uso-de-entre-com-a-em-vez-de-e/29013", note: "Нормативна парна модель entre X e Y на відміну від de X a Y." },
+    { label: "Ciberdúvidas — Sobre as preposições", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/sobre-as-preposicoes/13899", note: "Інвентар простих і контекстуальних прийменників." },
+    { label: "Infopédia — Preposições", url: "https://www.infopedia.pt/topicos/dominio-da-lingua/preposicoes", note: "Інвентар простих прийменників і locuções prepositivas." }
+  ]
+},
+
 p("verb-preposition","verb-preposition","Дієслово + прийменник","Verbo e preposição","Verb + preposition","Керування дієслів.","Деякі дієслова вибирають прийменник як частину своєї валентної моделі: gostar de, assistir a у нормативній моделі, precisar de. Український переклад не гарантує той самий прийменник.","Запам'ятовуйте дієслово разом із його моделлю.",[{pt:"Gosto de música.",uk:"Я люблю музику."},{pt:"Preciso de ajuda.",uk:"Мені потрібна допомога."}],["government-overview","valency-overview"]),
 {
   id:"compound-prepositions",
