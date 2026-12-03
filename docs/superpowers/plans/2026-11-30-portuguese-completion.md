@@ -624,3 +624,11 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Mapped 647 (lexical ambiguity) to the false-friends page's explicit context-dependent polysemy examples; a full homonymy/polysemy taxonomy remains open.
 - Mapped 10 conjunction units: 782, 785, 788, 789, 790, 802, 803, 806, 808 and 813. The coordinating/subordinating pages explicitly distinguish core conjunction classes, connective adverbs, explanatory/conclusive uses, correlatives and selected fixed locutions. Consolidated diagnostics and full inventories remain open.
 - Current crosswalk totals: 1,320 data rows, 889 unique IDs, 97 repeated-status conflicts, zero mapped-vs-Partial conflicts, and 184 unique Partial-family IDs remaining.
+
+
+### Additional Partial review — interaction and text genres (2026-12-03)
+
+- Re-read canonical page bodies in `pragmatics.ts` and `discourse.ts` for units 654, 658, 661, 673 and 686, 688–694.
+- Kept all 11 units Partial. Existing pages provide adjacent coverage (requests/invitations, pragmatic particles, indirect requests, anaphora, discourse markers, tense/aspect and reported speech), but do not demonstrate the requested full scope: offer/refusal sequences, agreement/disagreement mitigation, implicature diagnostics, paragraph-level progression, narrative/descriptive/expository/argumentative structures, academic/journalistic conventions, or spoken turn-taking/repair.
+- This was a page-body negative adjudication pass; no page content, catalog entries or crosswalk statuses were changed. Do not promote a unit merely because a related page contains useful examples.
+- The crosswalk baseline at this pass remains 1,320 data rows, 889 unique IDs, 97 repeated-status conflicts, zero mapped-vs-Partial conflicts and 184 Partial-family IDs; no new crosswalk calculation was performed.
