@@ -189,19 +189,20 @@ The authoritative inventory remains docs/CANONICAL-GRAMMAR-INVENTORY.md. Do not 
 | 99 | comparative equality | comparatives | mapped — embedded candidate | Verify tão…como/tanto…quanto and agreement/ellipsis patterns. |
 | 100 | comparative superiority | comparatives | mapped — embedded candidate | Verify mais…do que/que and irregular forms. |
 | 101 | comparative inferiority | comparatives | mapped — embedded candidate | Verify menos…do que/que and scope/ellipsis patterns. |
-| 102 | irregular comparatives | irregular-adjectives, comparatives | partial | Check whether melhor/pior/maior/menor and analytic alternatives are explicitly treated as comparative forms. |
+| 102 | irregular comparatives | irregular-adjectives, comparatives | mapped — dedicated | Expanded the live irregular-adjectives guide to distinguish melhor/pior/maior/menor from analytic alternatives, including the broader use of mais pequeno and the restricted contrastive use of mais grande; neutral substitution is explicitly rejected for mais bom/mais mau. |
 | 103 | relative superlative | superlatives | mapped — dedicated | Dedicated relative superlative topic exists; verify article + mais/menos + adjective + de structure. |
 | 104 | absolute superlative | absolute-superlative | mapped — dedicated | Dedicated absolute superlative topic exists; verify synthetic and analytic forms. |
 | 105 | -íssimo | absolute-superlative | mapped — embedded candidate | Verify suffix formation, spelling/stem changes, register and restrictions. |
-| 106 | analytic degree | comparatives, superlatives, adjective-intensification | partial | Candidate homes exist; verify systematic coverage of analytic intensifiers and degree constructions beyond comparison. |
+| 106 | analytic degree | analytic-adjective-degree | mapped — dedicated (draft) | Added a dedicated guide for comparative superiority/inferiority/equality, intensity, excess, sufficiency and semantic gradability; distinguishes tão + adjective from tanto + quantitative phrase and includes PT-BR/PT-PT scope. |
 | 107 | adjective intensification | adjective-intensification | mapped — dedicated | Dedicated intensification topic exists; verify intensifier classes and register. |
-| 108 | compound adjectives | compound-adjectives | mapped — dedicated | Dedicated topic exists; verify formation, agreement and orthography. |
+| 108 | compound adjectives | compound-adjectives | mapped — dedicated (draft) | Added a module-backed guide distinguishing compounds from adjective coordination; covers adjectival compounds, colour compounds, agreement variation and spelling, with an explicit dictionary/orthography caveat. |
 | 109 | adjective substantivisation | adjective-substantivisation | mapped — dedicated | Dedicated topic exists; verify article/determiner, number and lexicalized vs productive uses. |
 
 ### Section D interim result
 
-- 21 units mapped to dedicated or candidate embedded owners.
-- 2 units remain partial pending a precise section-level check: irregular comparatives (102) and analytic degree (106).
+- All **21/21 units** in Section D now have a dedicated or explicit embedded structural owner.
+- Units 102 and 106 moved from partial after the live page bodies were expanded; unit 108's existing catalog scaffold now has a substantive module-backed page.
+- All three new/expanded owners remain draft; this is structural mapping, not claim-level closure or publication sign-off.
 - This is a structural map, not proof that all examples, PT-BR/PT-PT differences and Ukrainian contrasts satisfy the inventory closure rule.
 
 
