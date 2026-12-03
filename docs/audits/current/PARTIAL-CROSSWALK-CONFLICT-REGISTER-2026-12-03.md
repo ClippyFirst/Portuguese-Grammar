@@ -387,3 +387,27 @@ Twelve additional Partial-only units were mapped to existing page content. These
 | 813 — fixed conjunctive expressions | **mapped — embedded** | `coordinating`, `subordinating` and subordinate pages contain several fixed expressions. | Consolidated inventory separating conjunctional locutions from prepositional locutions and adverbial connectives. |
 
 The crosswalk still contains **97** repeated-status conflicts, all among mapped subtypes/candidate labels; none are mapped-vs-Partial. The Partial-family count is now **184** unique IDs.
+
+
+## Additional Partial page-body audit — interaction and text genres (2026-12-03)
+
+Reviewed the canonical bodies in `src/content/pages/pragmatics.ts` and `src/content/pages/discourse.ts`, rather than relying on catalog titles or related links. No status promotions were justified in this batch; the existing Partial dispositions remain conservative and evidence-backed.
+
+| Unit | Scope checked | Page evidence | Decision / remaining gap |
+|---:|---|---|---|
+| 654 | Offers | `speech-acts` gives requests, advice and invitations; its overview mentions proposals. | **Keep partial.** No explicit offer formulas, offer–acceptance/rejection sequences or register/variety contrasts. |
+| 658 | Agreement and disagreement | `speech-acts`, `modal-particles` and `discourse-markers` supply adjacent interactional resources. | **Keep partial.** No systematic agreement scale, disagreement mitigation, response-token inventory or commitment distinctions. |
+| 661 | Refusal | `speech-acts` and `politeness` cover requests/directness; `negation-nao` covers polarity/correction. | **Keep partial.** Refusal is not developed as a speech-act family with mitigation, reasons, alternatives or response sequences. |
+| 673 | Conversational implicature | `pragmatics-overview` explains context-dependent indirect requests and utterance force. | **Keep partial.** No explicit inference model, cancellability, conversational maxims or worked implicature diagnostics. |
+| 686 | Paragraph-level cohesion | `discourse-overview` gives anaphora and logical links; `cohesion-reference` covers reference chains. | **Keep partial.** Sentence-level cohesion does not establish paragraph progression, topic-chain maintenance or paragraph transitions. |
+| 688 | Narrative discourse | Tense/aspect and reported-speech pages provide relevant grammatical resources; discourse overview is generic. | **Keep partial.** No narrative macrostructure, event progression, viewpoint or orientation/complication/resolution model. |
+| 689 | Description | Adjective, copula and noun-phrase pages provide descriptive grammar. | **Keep partial.** No descriptive-text organization, spatial sequencing or attribute-ordering framework. |
+| 690 | Exposition | Discourse markers and information structure provide adjacent connective tools. | **Keep partial.** No expository genre structure, explanatory sequencing or definition–example–conclusion pattern. |
+| 691 | Argumentation | Modality, focus and discourse markers provide stance and logical links. | **Keep partial.** No claim/evidence/warrant/counterargument model or argumentative progression. |
+| 692 | Academic/formal prose | `register-and-directness` contrasts neutral, conversational, formal and written formulations. | **Keep partial.** No academic stance, hedging/reporting conventions, citation language or genre-level organization. |
+| 693 | Journalistic prose | Reported speech and discourse markers are relevant resources. | **Keep partial.** No news structure, headline/lead conventions, attribution practices or journalistic register account. |
+| 694 | Spoken discourse | Discourse markers include conversational continuation prompts; pragmatics covers contextual interaction. | **Keep partial.** No systematic turn-taking, adjacency pairs, repair, overlap, disfluency or spoken/written comparison. |
+
+This is a negative adjudication pass, not a claim that the topics lack all supporting material. Related grammar pages are not promoted to structural owners when they only supply adjacent examples or tools. No catalog/page content or status was changed in this pass.
+
+Current crosswalk baseline remains **1,320 data rows / 889 unique IDs / 97 repeated-status conflicts / 0 mapped-vs-Partial conflicts / 184 Partial-family IDs**. These counts were not recalculated from a new crosswalk edit in this pass.
