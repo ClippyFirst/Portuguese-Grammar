@@ -407,3 +407,21 @@ Process note: the strict TDD RED phase was not captured before authoring this ba
 
 
 **CI correction — shared helper imports (2026-12-03):** first exact-head Reference QA run 47110978654 failed at TypeScript because the existing `syntax.ts` module imported only the `GrammarPage` type and the new entries also called shared `ex` and `mistake` helpers. Added the missing import from `../helpers` in commit `e8f42d5f61a9159e10e9c0aa9112f69591b168fa`. This was a real code issue caught by CI; the previous run is not a pass. The static-site workflow on the preceding head was still running at the time of correction. Fresh exact-head Reference QA and static-site workflows are required before completion.
+
+
+## 2026-12-03 implementation — clause and predicate architecture (units 12, 15, 18, 19, 22, 25)
+
+Added six canonical draft guides and registered them in the catalog:
+
+- **12 — `clause-structure`:** distinguishes `oração` from `frase`, finite/non-finite clauses, main/subordinate clauses and predication; retains the framework caveat around one-word predications.
+- **15 — `predicate-structure`:** distinguishes `predicado` from `predicador`, with intransitive, copular and object-related predication.
+- **18 — `oblique-complements`:** defines selected PP arguments, governed prepositions and argument/adjunct contrasts; warns that optionality alone is not a reliable diagnostic.
+- **19 — `predicative-complements`:** distinguishes subject and object predicative complements, copular and complex-transitive frames, and manner adjuncts.
+- **22 — `vocative-structure`:** separates vocative from subject and forms of address; covers initial/medial/final and standalone positions, comma placement, and scopes `ó` to PT-PT evidence.
+- **25 — `sentence-types-overview`:** maps declarative, interrogative, exclamative, imperative and optative forms; separates grammatical type, polarity, intonation, punctuation and illocutionary force.
+
+Primary source grounding: Eckhard Bick / VISL Portuguese Syntax chapters on clause types, verbal constituents and argument/adjunct structure; Ana Sofia Carvalho's research abstract on the European Portuguese vocative; ISCTE Cadernos de Língua Portuguesa on comma use. Source links are embedded in the corresponding pages.
+
+Added four regression tests covering clause/sentence distinction, predicate/predicator terminology, oblique and predicative complement owners, vocative punctuation and sentence-type vs speech-act distinctions. Strict TDD RED was not captured before implementation; no claim of strict TDD completion is made.
+
+Crosswalk Section A moves from 14 mapped / 11 partial to **20 mapped / 5 partial**. Cumulative structural dispositions move from 612/277 to **618 mapped/dedicated-plausible and 271 partial**. Catalog gains six rows (expected 364 unique IDs). These are structural mappings only: all six new pages remain drafts and require claim-level review. PR #14 remains draft and unmerged; `main` is untouched. Exact-head CI is required after the documentation and test commits.
