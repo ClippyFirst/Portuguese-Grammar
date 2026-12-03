@@ -71,5 +71,4 @@ export const pages: GrammarPage[] = [
     brPt: "Основні моделі спільні для PT-BR і PT-PT. Вибір como/quanto, do que/que, позиція окремих прислівників та їхня частотність залежать від конструкції, регістру й різновиду.",
     regional: "Описано загальні стандартні моделі; не всі інтенсифікатори мають однакову частотність у всіх країнах португаломовного простору.",
     sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. I", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-i/" }, { label: "Camões — Referencial Camões PLE", url: "https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple" }]
-  }),
   })];
