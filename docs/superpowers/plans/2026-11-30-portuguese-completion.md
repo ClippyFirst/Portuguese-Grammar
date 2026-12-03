@@ -477,3 +477,17 @@ Added two canonical draft pages in `src/content/pages/nouns.ts` and registered t
 Sources linked in-page: *Fundamentos de Gramática do Português* on number inflection; a USP study documenting variation with `óculos/férias`; Linguagem.pt on agreement; and Ciberdúvidas on `um grupo de` / `a maioria de`.
 
 Added two regression tests. Section B units 26–48 now have 23 mapped / 0 partial; cumulative structural dispositions are 631 mapped/dedicated-plausible and 258 partial. Catalog is 370 rows / 370 unique IDs. These are structural mappings only, not claim-level review or publication closure; both new pages remain drafts. Exact-head CI pending.
+
+
+## 2026-12-03 implementation — articles, discourse reference and determiner contrasts (units 56–57, 65–66, 68–69, 73, 75, 82, 84–85)
+
+Added four canonical draft guides:
+
+- `anaphora-cataphora`: backward vs forward reference, article/pronoun/demonstrative chains, antecedent accessibility, ambiguity and associative bridging.
+- `article-prepositions-fixed-expressions`: four definite-article contraction series, demonstrative contractions, non-contraction where an article is the subject of an infinitive clause, and fixed expressions with/without articles.
+- `demonstrative-discourse-reference`: speaker/addressee/distant spatial deixis, textual anaphora/cataphora, proposition reference and PT-BR/PT-PT caveats.
+- `determiner-contrasts-negative-distributive`: nenhum, cada, ambos, mesmo and próprio with scope, agreement, distribution and register distinctions.
+
+Added four regression tests. Sources linked in-page include Ciberdúvidas and DGE on anaphora/cataphora; Linguagem.pt on contractions; Valentim's *Manual of Deixis in Romance Languages* and Fragoso (2018) on demonstratives; and Portuguese reference grammar/research on ambos, mesmo and próprio.
+
+Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69, 73, 75, 82, 84 and 85 moved from partial; unit 68 upgraded from embedded candidate to dedicated draft owner. Cumulative structural dispositions are 641 mapped/dedicated-plausible and 248 partial. Catalog is 374 rows / 374 unique IDs, no duplicate category/slug paths; all related IDs on the four new pages resolve. Structural mapping is not claim-level review or publication closure; all four pages remain drafts. Exact-head CI pending.
