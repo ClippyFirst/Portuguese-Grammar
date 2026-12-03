@@ -49,7 +49,7 @@
 - [x] Reconcile all 889 benchmark units with the current 352 catalog entries and current page owners.
 - [x] Continue from the next unreviewed section after AG; verify section boundaries and unit counts.
 - [x] Give each unit a disposition: dedicated, embedded, partial, absent, duplicate, out of scope, or research required.
-- [ ] Resolve the **current 83 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
+- [ ] Resolve the **current 74 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
 - [ ] Verify the reverse mapping so every content page has a justified canonical/support/deprecated disposition.
 - [ ] Do not claim completion from the 889/889 structural mapping alone.
 
@@ -772,3 +772,11 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Added drafts for hortative/exhortative constructions, direct/indirect directives and affirmative polarity/marked declaratives; expanded the existing regional sentence-type comparison page for PT-BR/PT-PT and linked the existing imperative-softening draft to unit 847.
 - Reconciled all repeated crosswalk rows for units 836, 837, 838, 840, 847 and 851.
 - Remaining Partial-family count is 83. Drafts need specialist source/variety review, editorial QA and CI.
+
+
+### Punctuation and cataphora implementation — nine units (2026-12-03)
+
+- Expanded the punctuation page with dash/dialogue, quotation/nesting, parentheses/brackets, question/exclamation marks, ellipsis points, information structure, direct speech and end-of-line word division.
+- Expanded anaphora/cataphora with forward-reference diagnostics and coreferential vs associative distinctions.
+- Reconciled units 601–605, 609–610, 612 and 642. Remaining Partial-family count: 74.
+- Source/claim review and editorial QA remain open.
