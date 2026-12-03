@@ -68,7 +68,6 @@ export const pages: GrammarPage[] = [
     brPt: "Вибір між означеним і нульовим артиклем у родових висловах має стилістичні та частотні відмінності, але не зводиться до BR/PT правила.",
     regional: "Родові конструкції є спільною семантичною системою.",
   },
-,
 
   {
     id: "lexical-vs-grammatical-meaning", slug: "lexical-vs-grammatical-meaning", category: "semantics",
@@ -100,7 +99,7 @@ export const pages: GrammarPage[] = [
     titleUk: "Класи лексичного аспекту", titlePt: "Classes aspetuais lexicais", titleEn: "Lexical aspect classes",
     summary: "Стани, діяльності, досягнення й завершувані процеси: як класифікувати предикати.",
     aliases: ["лексичний аспект", "акціональний клас", "states activities accomplishments achievements", "aktionsart"],
-    related: ["aspect-overview", "event-structure", "tense-aspect", "duration-adverbs"], depth: "advanced", status: "draft",
+    related: ["aspect-overview", "event-structure", "tense-aspect", "duration-adverbs"], depth: "high", status: "draft",
     intro: "Лексичний аспект (акціональний клас) описує часову структуру предиката незалежно від конкретної форми минулого чи теперішнього часу. Для навчальної діагностики корисні чотири широкі класи: **стани** (знати, належати), **діяльності** (бігати, працювати), **завершувані процеси** (будувати будинок, написати звіт) і **досягнення** (помітити, впасти). Класи — це діагностична модель, а не незмінні ярлики для кожного дієслова: аргументи й контекст можуть змінити прочитання.",
     formulas: [
       { label: "Стан", pattern: "state predicate", note: "тривалий, без внутрішньої цільової межі; saber, conhecer, pertencer." },
@@ -127,7 +126,7 @@ export const pages: GrammarPage[] = [
     titleUk: "Структура події", titlePt: "Estrutura do evento", titleEn: "Event structure",
     summary: "Початок, процес, межа, кульмінація та результат події.",
     aliases: ["структура події", "event structure", "estrutura eventiva", "телічність"],
-    related: ["lexical-aspect-classes", "aspect-overview", "continuation-termination"], depth: "advanced", status: "draft",
+    related: ["lexical-aspect-classes", "aspect-overview", "continuation-termination"], depth: "high", status: "draft",
     intro: "Структура події описує, з яких часових і логічних частин складається ситуація. Залежно від предиката можна виділити початок, процес, внутрішню межу, кульмінацію та стан-результат. Не кожна подія має всі частини: стан може не мати динамічного початку чи кульмінації; досягнення може зосереджуватися на зміні стану; завершуваний процес поєднує процес із природною кінцевою точкою.",
     formulas: [
       { label: "Процес із результатом", pattern: "process → culmination → result state", note: "construir a casa → terminar a construção → a casa está construída." },
@@ -182,7 +181,7 @@ export const pages: GrammarPage[] = [
     titleUk: "Семантична й структурна неоднозначність", titlePt: "Ambiguidade semântica e estrutural", titleEn: "Semantic and structural ambiguity",
     summary: "Як відрізняти багатозначність слова від кількох можливих синтаксичних структур.",
     aliases: ["семантична неоднозначність", "структурна неоднозначність", "ambiguidade", "attachment ambiguity"],
-    related: ["semantic-ambiguity", "adverb-scope", "scope-and-reference", "syntax-overview"], depth: "advanced", status: "draft",
+    related: ["semantic-ambiguity", "adverb-scope", "scope-and-reference", "syntax-overview"], depth: "high", status: "draft",
     intro: "Неоднозначність виникає, коли висловлення допускає більше одного прочитання. **Семантична неоднозначність** може походити від багатозначності слова або сфери дії операторів; **структурна неоднозначність** — від кількох можливих синтаксичних групувань або прикріплення залежного компонента. Для аналізу сформулюйте два прочитання, побудуйте для кожного парафраз і перевірте, чи різниця зникає після зміни порядку або контексту.",
     formulas: [
       { label: "Семантична", pattern: "one form / lexical item → multiple meanings", note: "banco може означати фінансову установу або лаву." },
