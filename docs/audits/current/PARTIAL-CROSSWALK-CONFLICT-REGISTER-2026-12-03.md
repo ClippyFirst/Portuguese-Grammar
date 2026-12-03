@@ -585,3 +585,13 @@ Re-opened the actual canonical bodies in `syntax.ts` and `conjunctions.ts`:
 - **812 false-equivalent conjunctions:** the conjunction guides teach Portuguese classes but no contrastive Ukrainian–Portuguese false-equivalent inventory. Keep Partial.
 
 The two Partial rows were reconciled in place rather than duplicated, so this creates no mapped-vs-Partial conflict. Current aggregate: 1,379 rows, 889 unique IDs, 97 mapped-subtype conflicts, zero mapped-vs-Partial conflicts and 143 unique Partial-family IDs. No learner-facing content or publication state changed.
+
+
+## 2026-12-03 adverbial modification/register adjudication — units 771 and 781
+
+Inspected `adverbs.ts`, `adverbs-deep.ts` and `determiners.ts` candidate owners. Both units remain Partial:
+
+- **771 adverbial modification of the noun phrase:** the adverb pages distinguish degree modification from nominal quantification (e.g. `muito interessante` vs `muito trabalho`), but do not analyse adverb-like NP modifiers such as `quase`, `até` and `mesmo`, their attachment/scope or category diagnostics. Do not count determiners/quantifiers as adverbs.
+- **781 adverbial register variation:** adverb pages discuss position/scope and limited PT-BR/PT-PT naturalness differences, but no register-labelled inventory of adverbs/adverbial locutions across colloquial, neutral, formal and academic usage was found.
+
+No mapping or publication status changed. Aggregate remains 1,379 rows, 889 unique IDs, 143 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
