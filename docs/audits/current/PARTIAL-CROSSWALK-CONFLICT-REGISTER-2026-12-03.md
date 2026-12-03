@@ -6,7 +6,7 @@
 
 ## Purpose
 
-The crosswalk has 1,379 data rows for 889 distinct inventory IDs. Repeated rows represent successive audit passes, but some later rows changed candidate owners or dispositions without explicitly reconciling the earlier evidence. This register began as a diagnostic baseline. Its adjudication sections now record page-first decisions, align the corresponding repeated rows in the canonical crosswalk, and preserve unresolved scope caveats. A `mapped` disposition means a structural owner is evidenced; it does not close claim-level review or imply publication readiness.
+The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows represent successive audit passes, but some later rows changed candidate owners or dispositions without explicitly reconciling the earlier evidence. This register began as a diagnostic baseline. Its adjudication sections now record page-first decisions, align the corresponding repeated rows in the canonical crosswalk, and preserve unresolved scope caveats. A `mapped` disposition means a structural owner is evidenced; it does not close claim-level review or imply publication readiness.
 
 ## Findings
 
@@ -441,7 +441,7 @@ Re-read the actual page bodies and source lists in `syntax-production.ts`, `cove
 - **847 — imperative softening/intensification:** the draft has only two broad use cases and examples; notably, three of its listed Ciberdúvidas sources concern punctuation/interjections rather than imperative mitigation. The source mismatch and missing particle/intonation inventory make promotion premature.
 - **851 — PT-BR/PT-PT sentence-type variation:** individual question/imperative contrasts exist, but no consolidated cross-type comparison.
 
-The crosswalk was recalculated after the 12 status changes: **1,379 data rows / 889 unique IDs / 97 repeated-status conflicts / 0 mapped-vs-Partial conflicts / 172 Partial-family IDs**. The 97 remaining conflicts are mapped subtype/label disagreements, not mapped-vs-Partial disagreements.
+The crosswalk was recalculated after the 12 status changes: **1,320 data rows / 889 unique IDs / 97 repeated-status conflicts / 0 mapped-vs-Partial conflicts / 172 Partial-family IDs**. The 97 remaining conflicts are mapped subtype/label disagreements, not mapped-vs-Partial disagreements.
 
 
 ## Null arguments, ellipsis and related reference structures — 11 owner mappings (2026-12-03)
@@ -464,7 +464,7 @@ Inspected the actual canonical bodies in `core-production-3.ts`, `reference-prod
 - **882 — minimal answers to yes/no questions:** the substantive `minimal-answers` owner is still `review`; its alias is not a second content owner. Review must verify answer types and response conditions before mapping.
 - **888 — secondary stress:** the `stress-phonology` body has a single Major (2026) source and a specific BP rhythmic-hierarchy claim. PT-PT and style-specific evidence is absent, and the catalog's secondary-stress unit remains only embedded coverage; retain Partial pending claim-level validation and clearer canonical ownership.
 
-After this batch the crosswalk has **1,379 data rows / 889 unique IDs / 97 repeated-status conflicts / 0 mapped-vs-Partial conflicts / 161 Partial-family IDs**. The 97 remaining conflicts are mapped subtype/label differences.
+After this batch the crosswalk has **1,320 data rows / 889 unique IDs / 97 repeated-status conflicts / 0 mapped-vs-Partial conflicts / 161 Partial-family IDs**. The 97 remaining conflicts are mapped subtype/label differences.
 
 
 ## Interjection system Partial adjudication — 16 structural owner mappings (2026-12-03)
@@ -483,7 +483,7 @@ Inspected the full `interjections` body in `fundamentals-production.ts` (13,351 
 **Retained Partial:**
 - **830 — Ukrainian-Portuguese false equivalents of interjections:** the current page gives functional correspondences (ой → ai/ah/oh, гей → ei, хм → hum), but there is no learner-evidence ledger and no basis for treating these as stable one-to-one false friends. Keep Partial until learner evidence and context-specific boundaries are documented.
 
-The crosswalk now totals **1,379 data rows / 889 unique IDs / 97 repeated-status conflicts / 0 mapped-vs-Partial conflicts / 145 Partial-family IDs**. The 97 remaining conflicts concern mapped subtype/label variants.
+The crosswalk now totals **1,320 data rows / 889 unique IDs / 97 repeated-status conflicts / 0 mapped-vs-Partial conflicts / 145 Partial-family IDs**. The 97 remaining conflicts concern mapped subtype/label variants.
 
 
 ## 2026-12-03 AJ follow-up — phrase-internal and discourse owner recheck (units 854–863)
@@ -503,7 +503,7 @@ Re-read the loaded canonical page bodies rather than relying on catalog titles o
 
 Units **860** and **861** remain plausible embedded mappings, not newly closed topics: `coordination` explicitly contrasts phrase vs clause coordination; `ellipsis` distinguishes general recoverable omission from zeugma. Their broader inventories remain depth checks.
 
-**Result:** 854–859 and 862–863 remain Partial; no catalog identity, page, route, learner-facing content or publication status changed. This pass confirms why nearby examples are insufficient evidence for a full structural owner. The crosswalk's existing aggregate count is unchanged: **1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**. Structural mapping remains distinct from claim-level validation and publication readiness.
+**Result:** 854–859 and 862–863 remain Partial; no catalog identity, page, route, learner-facing content or publication status changed. This pass confirms why nearby examples are insufficient evidence for a full structural owner. The crosswalk's existing aggregate count is unchanged: **1,320 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**. Structural mapping remains distinct from claim-level validation and publication readiness.
 
 
 ## 2026-12-03 phonetics Partial body audit — units 551, 557–560, 568–581
@@ -530,7 +530,7 @@ Inspected the actual five canonical bodies in `src/content/pages/phonetics.ts` (
 | 580 — pronunciation lookup methodology | Reading rules and overview offer general decoding context. | **Keep Partial.** No learner workflow for selecting a variety, consulting dictionary audio, reading IPA, comparing variants and recording uncertainty. |
 | 581 — pronunciation of unfamiliar words | Reading rules cover selected grapheme patterns; overview warns spelling is not one-to-one with sound. | **Keep Partial.** No morphology-aware decoding strategy for loans/names/unfamiliar lexemes, exception handling or evidence hierarchy. |
 
-**Disposition:** all 16 inspected units remain Partial. The five phonetics pages provide a useful foundation, but no status change is warranted for a topic whose required inventory, diagnostics or learner procedure is missing. No learner-facing page, catalog identity, route or editorial status changed. Aggregate crosswalk figures remain **1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**.
+**Disposition:** all 16 inspected units remain Partial. The five phonetics pages provide a useful foundation, but no status change is warranted for a topic whose required inventory, diagnostics or learner procedure is missing. No learner-facing page, catalog identity, route or editorial status changed. Aggregate crosswalk figures remain **1,320 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**.
 
 
 ## 2026-12-03 orthography and semantics Partial body audit — units 601–605, 609–610, 612, 616, 619–624, 628–629, 642, 645–646
@@ -560,7 +560,7 @@ Inspected the actual canonical bodies for `punctuation` (`spelling.ts`), `aspect
 | 645 — semantic ambiguity | Adverb-scope page gives local vs wide scope examples; scope-and-reference pages handle selected quantifier/adverb ambiguity. | **Keep Partial.** No general semantic ambiguity taxonomy or systematic interpretation/diagnostic procedure across lexical, scope and pragmatic ambiguity. |
 | 646 — structural ambiguity | Word-order, relative-clause and scope pages show local alternative readings. | **Keep Partial.** No competing-parse presentation with constituency/attachment diagnostics, structural bracketing and tests to resolve ambiguity. |
 
-**Disposition:** all 20 units remain Partial. This confirms specific gaps rather than absence of adjacent teaching material. No learner-facing page, catalog identity, route or publication status changed. Aggregate crosswalk figures remain **1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**.
+**Disposition:** all 20 units remain Partial. This confirms specific gaps rather than absence of adjacent teaching material. No learner-facing page, catalog identity, route or publication status changed. Aggregate crosswalk figures remain **1,320 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**.
 
 
 ## 2026-12-03 lexical variation and multiword-expression Partial adjudication — units 712–713, 715, 717–718
@@ -573,7 +573,7 @@ Inspected canonical bodies in `lexical-grammar.ts`, `pragmatics.ts`, `discourse.
 - **717 lexical variation by register:** a few address/directness contrasts do not establish lexical choices across colloquial, formal, administrative, academic and journalistic registers.
 - **718 lexical variation by region:** the regional overview is primarily grammatical/sociolinguistic; no sourced PT-BR/PT-PT/PALOP lexical atlas or bounded lexical comparison is present.
 
-No mapped subtype was changed and no learner-facing page/catalog/route/publication status was edited. The existing aggregate crosswalk baseline is unchanged: 1,379 rows, 889 unique IDs, 145 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
+No mapped subtype was changed and no learner-facing page/catalog/route/publication status was edited. The existing aggregate crosswalk baseline is unchanged: 1,320 rows, 889 unique IDs, 145 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
 
 
 ## 2026-12-03 coordination figures adjudication — units 804–805 and 812
@@ -584,7 +584,7 @@ Re-opened the actual canonical bodies in `syntax.ts` and `conjunctions.ts`:
 - **805 coordination with multiple conjunctions:** the same dedicated draft explicitly defines polissíndeto; `coordinating` supplies paired coordinators. Reconciled the crosswalk row to **mapped — dedicated (draft)**. The page remains draft; claim-level review is open.
 - **812 false-equivalent conjunctions:** the conjunction guides teach Portuguese classes but no contrastive Ukrainian–Portuguese false-equivalent inventory. Keep Partial.
 
-The two Partial rows were reconciled in place rather than duplicated, so this creates no mapped-vs-Partial conflict. Current aggregate: 1,379 rows, 889 unique IDs, 97 mapped-subtype conflicts, zero mapped-vs-Partial conflicts and 143 unique Partial-family IDs. No learner-facing content or publication state changed.
+The two Partial rows were reconciled in place rather than duplicated, so this creates no mapped-vs-Partial conflict. Current aggregate: 1,320 rows, 889 unique IDs, 97 mapped-subtype conflicts, zero mapped-vs-Partial conflicts and 143 unique Partial-family IDs. No learner-facing content or publication state changed.
 
 
 ## 2026-12-03 adverbial modification/register adjudication — units 771 and 781
@@ -594,4 +594,227 @@ Inspected `adverbs.ts`, `adverbs-deep.ts` and `determiners.ts` candidate owners.
 - **771 adverbial modification of the noun phrase:** the adverb pages distinguish degree modification from nominal quantification (e.g. `muito interessante` vs `muito trabalho`), but do not analyse adverb-like NP modifiers such as `quase`, `até` and `mesmo`, their attachment/scope or category diagnostics. Do not count determiners/quantifiers as adverbs.
 - **781 adverbial register variation:** adverb pages discuss position/scope and limited PT-BR/PT-PT naturalness differences, but no register-labelled inventory of adverbs/adverbial locutions across colloquial, neutral, formal and academic usage was found.
 
-No mapping or publication status changed. Aggregate remains 1,379 rows, 889 unique IDs, 143 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
+No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 143 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
+
+
+## Повний актуальний реєстр Partial (перевірено 2026-12-03)
+
+Цей перелік перераховано безпосередньо з канонічної таблиці crosswalk: для кожного з 889 ID взято всі його рядки, перевірено повтори та зафіксовано узгоджений поточний статус. **Зараз Partial-family мають 143 унікальні одиниці: 123 зі статусом `partial` і 20 із кваліфікованими статусами** (15 draft candidate, 1 review candidate, 1 review/alias candidate, 1 embedded draft candidate, 1 inventory anomaly, 1 unmapped candidate). Це не означає, що кожній одиниці потрібна окрема сторінка: частина потребує поглиблення, прикладів, джерел, варіантного розмежування або редакційного перегляду.
+
+### Займенники й відносні конструкції (3)
+
+- **120. pronoun omission**
+- **134. o que**
+- **135. free relative constructions**
+
+### Числівники, кількості та вимірювання (10)
+
+- **163. multiplicative numerals**
+- **164. fractional numerals**
+- **165. collective numerals**
+- **166. decimal numbers**
+- **167. percentages**
+- **171. durations**
+- **172. money amounts**
+- **173. measurements and units**
+- **174. ranges and intervals**
+- **178. numerals as noun phrases**
+
+### Прийменники й керування (5)
+
+- **198. `sobre` (second occurrence in the inventory)** — *inventory anomaly*
+- **200. spatial prepositions**
+- **208. comparison**
+- **213. noun government** — *unmapped candidate*
+- **215. preposition choice as a meaning contrast**
+
+### Дієслівні форми, час і аспект (14)
+
+- **243. suppletive/irregular paradigms**
+- **252. fazer**
+- **253. dizer**
+- **263. lexical aspect**
+- **288. tense interpretation with temporal adverbials**
+- **289. indicative overview**
+- **320. infinitival clauses**
+- **333. regular participles**
+- **341. aspectual periphrases overview**
+- **343. continuative constructions**
+- **344. terminative constructions**
+- **349. continuar a**
+- **350. deixar de**
+- **357. ter de / ter que**
+
+### Заперечення й типи питань (2)
+
+- **390. pragmatic uses of negation**
+- **408. alternative questions**
+
+### Синтаксис і координація (5)
+
+- **421. predicative complement**
+- **428. right dislocation**
+- **442. constituent tests**
+- **443. ambiguity and attachment**
+- **451. coordinated adjectives**
+
+### Підрядні конструкції (2)
+
+- **458. subject clauses**
+- **460. predicative clauses**
+
+### Пасивні та безособові конструкції (2)
+
+- **497. por vs other agent expressions**
+- **505. meteorological predicates**
+
+### Словотвір (5)
+
+- **541. compounding**
+- **543. compound adjectives**
+- **544. compound verbs**
+- **545. lexicalisation**
+- **547. neologism formation**
+
+### Фонетика й фонологія (18)
+
+- **551. phoneme vs allophone**
+- **557. oral diphthongs**
+- **558. triphthongs**
+- **559. semivowels/glides**
+- **560. consonant system**
+- **568. syllable structure**
+- **569. syllabification**
+- **572. prosody**
+- **573. intonation**
+- **574. rhythm**
+- **575. connected speech**
+- **576. reduction and deletion in connected speech**
+- **577. elision**
+- **578. linking phenomena where relevant**
+- **579. IPA transcription**
+- **580. pronunciation lookup methodology**
+- **581. pronunciation of unfamiliar words**
+- **583. regional pronunciation variation**
+
+### Орфографія та пунктуація (8)
+
+- **601. dash**
+- **602. quotation marks**
+- **603. parentheses and brackets**
+- **604. question mark and exclamation mark**
+- **605. ellipsis points / reticências**
+- **609. punctuation and information structure**
+- **610. punctuation and direct speech**
+- **612. word division**
+
+### Семантика й інтерпретація (12)
+
+- **616. lexical vs grammatical meaning**
+- **619. lexical aspect**
+- **620. event structure**
+- **621. states**
+- **622. activities**
+- **623. accomplishments**
+- **624. achievements**
+- **628. continuation**
+- **629. termination**
+- **642. cataphora**
+- **645. semantic ambiguity**
+- **646. structural ambiguity**
+
+### Прагматика (4)
+
+- **654. offers**
+- **658. agreement and disagreement**
+- **661. refusal**
+- **673. conversational implicature**
+
+### Дискурс і текст (9)
+
+- **686. paragraph-level cohesion**
+- **688. narrative discourse**
+- **689. description**
+- **690. exposition**
+- **691. argumentation**
+- **692. academic/formal prose**
+- **693. journalistic prose**
+- **694. spoken discourse**
+- **701. paraphrase and grammatical reformulation**
+
+### Лексична граматика (5)
+
+- **712. multiword expressions**
+- **713. formulaic sequences**
+- **715. lexical calques**
+- **717. lexical variation by register**
+- **718. lexical variation by region**
+
+### Варіативність і регістри (6)
+
+- **729. social variation**
+- **731. spoken vs written variation**
+- **737. pronunciation variation**
+- **738. lexical variation**
+- **740. variation in agreement**
+- **742. variation in discourse/pragmatics**
+
+### Прислівники (2)
+
+- **771. adverbial modification of the noun phrase**
+- **781. adverbial register variation**
+
+### Сполучники (5)
+
+- **798. conformative conjunctions** — *draft candidate*
+- **799. proportional conjunctions** — *draft candidate*
+- **800. modal conjunctions** — *draft candidate*
+- **801. locative conjunctions** — *draft candidate*
+- **812. false-equivalent conjunctions**
+
+### Вигуки (1)
+
+- **830. Ukrainian-Portuguese false equivalents of interjections** — *draft candidate*
+
+### Типи речень і мовленнєві акти (7)
+
+- **836. hortative and exhortative constructions** — *draft candidate*
+- **837. direct vs indirect directive constructions** — *draft candidate*
+- **838. affirmative polarity**
+- **840. marked declaratives**
+- **842. answer fragments and elliptical responses** — *review candidate*
+- **847. imperative softening and intensification** — *draft candidate*
+- **851. sentence-type variation across PT-BR/PT-PT**
+
+### Структура фрази й дискурсу (8)
+
+- **854. adjectival phrase structure**
+- **855. adverbial phrase structure**
+- **856. complement of the noun**
+- **857. modifier of the noun**
+- **858. apposition**
+- **859. complement of the adjective**
+- **862. free indirect discourse**
+- **863. denotative words and particles**
+
+### Риторичний синтаксис (8)
+
+- **866. rhetorical/syntactic construction devices overview** — *draft candidate*
+- **867. pleonasm and pleonastic constructions** — *draft candidate*
+- **868. hyperbaton and anastrophe** — *draft candidate*
+- **869. prolepsis as syntactic fronting**
+- **870. anacoluthon** — *draft candidate*
+- **872. asyndeton as a marked coordination pattern** — *draft candidate*
+- **873. polysyndeton as a marked coordination pattern** — *draft candidate*
+- **875. distinction between grammatical construction and stylistic figure** — *draft candidate*
+
+### Додатковий синтаксис і референція (2)
+
+- **882. minimal answers to yes/no questions** — *review/alias candidate*
+- **888. secondary stress** — *embedded draft candidate*
+
+**Окрема примітка про unit 198:** `sobre` вдруге з’являється в інвентарі (unit 191 має той самий елемент). Це позначено як inventory anomaly; спершу треба виправити або підтвердити сам інвентарний запис, а не створювати дубль навчального матеріалу.
+
+**Одиниці 804 і 805 не входять до цього списку:** після повторного перегляду їх зіставлено з `syntactic-rhetorical-figures` як `mapped — dedicated (draft)`. Це лише структурне зіставлення з чернеткою, не claim-level closure і не готовність до публікації. Unit 812 залишається Partial.
+
+**Перераховані показники канонічної таблиці:** 1,320 рядків / 889 унікальних ID / 97 ID з різними повторними статусами / 0 конфліктів mapped-vs-Partial / 143 Partial-family ID. Попередні нотатки з числом 145 — історичний знімок до узгодження units 804–805; актуальне число — 143.
