@@ -222,7 +222,7 @@ This pass inspected the handwritten pronoun page, the clitic overview, the relat
 | 117 | prepositional pronouns | prepositional-pronouns, prep-pronoun-contr | mapped — dedicated | Dedicated page explicitly covers mim, ti, ele/ela, nós and comigo/contigo forms; verify exceptions and infinitival complements. |
 | 118 | reflexive pronouns | reflexive-pronouns, se-reflexive | mapped — dedicated/embedded | The reflexive page distinguishes reflexive se from reciprocal, impersonal, passive and lexicalized uses; verify full person paradigm and clitic placement. |
 | 119 | reciprocal pronouns | se-reciprocal, reflexive-pronouns | mapped — dedicated | The canonical `se-reciprocal` page distinguishes symmetric A↔B action from reflexive self-action; covers plural/coordinate subjects, BR `a gente se`, disambiguators (`um ao outro`, `uns aos outros`, `mutuamente`, `entre si`), and ambiguous `mataram-se`. Structural coverage confirmed; specialist source/claim review remains open. |
-| 120 | pronoun omission | null-subject, null-direct-objects, null-oblique-objects | partial | Subject omission and null-object topics exist, but they are structurally distinct. Verify subject vs object omission, recoverability, discourse constraints and PT-BR/PT-PT differences. |
+| 120 | pronoun omission | `pronoun-omission` | mapped — dedicated (draft) | Added a dedicated subject-pronoun omission page distinguishing null subjects from null objects, with discourse and contrast conditions. Draft requires source/claim review and editorial QA before publication. |
 | 121 | emphatic pronouns | prepositional-pronouns, personal-pronouns | mapped — embedded | `subject-pronouns` explicitly teaches contrastive/emphatic subject use (`Eu é que fiz`), while `prepositional-pronouns` teaches tonic forms after prepositions (`para mim`, `de ti`, `com ele`). A unified inventory of all emphatic/contrastive environments remains a depth check. |
 | 122 | demonstrative pronouns | demonstratives | mapped — dedicated | Dedicated demonstratives page covers este/esse/aquele and deixis/discourse reference; verify the determiner vs independent-pronoun distinction and inflected forms. |
 | 123 | possessive pronouns | possessives | mapped — embedded candidate | Possessives page covers forms and agreement, but its emphasis is possessive determiners. Verify independent/pronominal uses and article behaviour before closing this unit. |
@@ -236,8 +236,8 @@ This pass inspected the handwritten pronoun page, the clitic overview, the relat
 | 131 | o qual / a qual | relative-o-qual | mapped — dedicated | Dedicated page exists for the inflected forms; verify agreement with antecedent and formal/register distribution. |
 | 132 | cujo | relative-cujo | mapped — dedicated | Dedicated page exists; verify agreement with possessed noun, prohibition of article after cujo and prepositional forms. |
 | 133 | onde | relative-onde | mapped — dedicated | Dedicated page exists; verify locative antecedent restrictions and alternatives with em que/no qual. |
-| 134 | o que | relative-que, advanced-relatives | partial | The relative-que and advanced-relative topics are plausible homes, but the exact free/nominal relative construction o que needs explicit section-level confirmation. |
-| 135 | free relative constructions | relative-quem, advanced-relatives, relative-que | partial | The relative-quem page explicitly includes quem quiser; verify free relatives with quem, o que, quanto and where applicable quem/o que forms without antecedent. |
+| 134 | o que | `o-que-constructions` | mapped — dedicated (draft) | Added a dedicated o que page distinguishing direct questions, cleft-like o que é que, embedded questions and relative uses. Draft requires source/claim review and editorial QA before publication. |
+| 135 | free relative constructions | `free-relative-constructions` | mapped — dedicated (draft) | Added free relatives with quem, o que and onde, explicitly contrasting them with headed relative clauses. Draft requires source/claim review and editorial QA before publication. |
 | 136 | a gente | nos-a-gente | mapped — dedicated | Dedicated page explains a gente as a third-person singular agreement construction with plural reference, especially in PT-BR. Verify register and subject/object behaviour. |
 | 137 | nós vs a gente | nos-a-gente | mapped — embedded candidate | The same page explicitly contrasts nós and a gente; verify pragmatic, regional and agreement differences rather than treating them as freely interchangeable. |
 | 138 | tu, você, vocês, vós | tu-voce, voces-vos, forms-of-address, tu-voce-regional | mapped — dedicated/embedded | Dedicated pages cover tu/você and vocês/vós, address forms and regional variation. Verify full agreement paradigms and clitic combinations by variety. |
@@ -3057,3 +3057,14 @@ Added six dedicated draft pages in `src/content/pages/phonetics.ts` and register
 - **579–581** → `ipa-pronunciation-workflow`: IPA conventions, dictionary/audio lookup and unfamiliar-word decoding workflow.
 
 All repeated Partial rows for these 17 units were reconciled in place to `mapped — dedicated (draft)`. Because these topics are specialist and variety-sensitive, phonetics specialist review and verified variety-labelled audio/source examples are mandatory before publication. Partial-family inventory decreases from 109 to **92**.
+
+
+## 2026-12-03 pronoun and relative-construction implementation — units 120, 134–135
+
+Added three dedicated draft owners in `src/content/pages/pronouns.ts` and registered them in `src/content/catalog.ts`:
+
+- **120** → `pronoun-omission`: null subject conditions, contrastive overt subjects, recoverability and variety notes; explicitly distinguishes subject omission from null objects.
+- **134** → `o-que-constructions`: direct/embedded questions, o que é que and relative uses.
+- **135** → `free-relative-constructions`: quem/o que/onde free relatives contrasted with headed relative clauses.
+
+All repeated Partial rows for these IDs were reconciled to `mapped — dedicated (draft)`. Remaining Partial-family count decreases from 92 to **89**. These are draft pages and still require source/claim review and editorial QA.
