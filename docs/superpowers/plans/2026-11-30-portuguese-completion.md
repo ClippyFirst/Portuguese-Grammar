@@ -704,3 +704,11 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Kept unit 812 (false-equivalent conjunctions) Partial: no conjunction-specific Ukrainian–Portuguese contrastive inventory or context-sensitive diagnostics were found.
 - Updated the crosswalk in place (no duplicate status rows) and refreshed the aggregate: 1,379 rows / 889 unique IDs / 143 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
 - No learner-facing page content, route or publication status changed.
+
+
+### Adverbial noun-phrase modification and register Partial body audit — two units (2026-12-03)
+
+- Inspected the actual adverb and quantifier page bodies in `adverbs.ts`, `adverbs-deep.ts` and `determiners.ts`.
+- Kept unit 771 Partial: existing material correctly separates degree adverbs from nominal quantifiers but does not analyse adverb-like NP modifiers, their attachment/scope or category diagnostics.
+- Kept unit 781 Partial: adverb position/scope and limited variety notes do not amount to register-labelled adverb/adverbial-locution inventories.
+- No learner-facing page, catalog identity, route, publication status or crosswalk mapping changed. Aggregate remains 1,379 rows / 889 unique IDs / 143 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
