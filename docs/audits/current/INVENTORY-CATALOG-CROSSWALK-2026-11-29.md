@@ -930,7 +930,7 @@ This pass maps the main relative forms by syntactic function, preposition govern
 | 491 | restrictive vs explanatory interpretation | relative-restrictive; advanced-relatives | mapped — dedicated | Dedicated page explains subset identification vs additional comment, antecedent identifiability and the role of commas/information structure. |
 | 492 | relative-clause punctuation | relative-restrictive; subordinate-clause-punctuation | mapped — embedded candidate | Restrictive/explanatory page gives the core comma distinction; the broader subordinate-punctuation page adds initial/medial/final placement but remains status: draft. |
 | 493 | antecedent selection | relative-que; relative-quem; relative-o-qual; relative-cujo; relative-onde; advanced-relatives | mapped — embedded | The form-specific pages repeatedly tie the relative element to an antecedent and its syntactic role. The catalog-only relative-antecedent row is a generated scaffold, not an independent substantive owner. |
-| 494 | relative-clause mood | subjunctive-triggers; subjunctive-logic; futuro-subjuntivo | partial | The mood pages mention non-specific/searched-for antecedents and future relative readings, but no systematic account of mood choice across restrictive/explanatory, specific/non-specific, affirmative/negative and temporal contexts was identified. |
+| 494 | relative-clause mood | subjunctive-triggers; subjunctive-logic; futuro-subjuntivo | mapped — embedded | `futuro-subjuntivo` explicitly includes free relatives with future reference (`quem`, `o que`, `onde`); `subjunctive-triggers` covers non-specific/search antecedents. A full selection matrix across restrictive/explanatory, specific/non-specific, affirmative/negative and temporal contexts remains a depth check. |
 
 ### Section U interim result
 
@@ -1758,7 +1758,7 @@ The repository has dedicated pages for the principal relative forms and a broade
 | 491 | restrictive vs explanatory interpretation | relative-restrictive; advanced-relatives | mapped — dedicated | Dedicated page distinguishes referent-identifying relatives from appositive/explanatory relatives and links interpretation to information structure. |
 | 492 | relative-clause punctuation | relative-restrictive; punctuation | mapped — dedicated/embedded | Relative-restrictive page treats commas as a structural signal; general punctuation page supplies the wider syntactic system. |
 | 493 | antecedent selection | relative-que; relative-quem; relative-o-qual; relative-cujo; relative-onde | mapped — embedded | The focused pages differentiate human, locative, possessive and ambiguous antecedents; o qual is explicitly used to disambiguate multiple possible antecedents. |
-| 494 | relative-clause mood | futuro-subjuntivo; subjunctive-triggers; advanced-relatives | partial | Future subjunctive page mentions free relatives with future reference, and trigger logic covers non-specific/search contexts, but a systematic account of mood selection across restrictive/non-restrictive, specific/non-specific and free relatives was not established. |
+| 494 | relative-clause mood | futuro-subjuntivo; subjunctive-triggers; advanced-relatives | mapped — embedded | `futuro-subjuntivo` explicitly includes free relatives with future reference (`quem`, `o que`, `onde`); `subjunctive-triggers` covers non-specific/search antecedents. A full selection matrix across restrictive/explanatory, specific/non-specific, affirmative/negative and temporal contexts remains a depth check. |
 
 ### Section U interim result
 
