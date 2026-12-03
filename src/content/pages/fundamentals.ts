@@ -978,7 +978,7 @@ markers: [
       "ato de fala",
       "polaridade"
     ]
-  }
+  },
 
   {
     id: "lexeme-word-and-word-form", slug: "lexeme-word-and-word-form", category: "fundamentals",
