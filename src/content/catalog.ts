@@ -228,6 +228,7 @@ const ROWS: Row[] = [
 
   ["coordinating", "conjunctions", "coordinating", "Сурядні сполучники", "Conjunções coordenativas", "Coordinating conjunctions", "e, nem, ou, mas, porém, portanto.", "сурядні,e,mas,ou,nem", "coordination", "high"],
   ["subordinating", "conjunctions", "subordinating", "Підрядні сполучники", "Conjunções subordinativas", "Subordinating conjunctions", "Огляд класів і вибір способу.", "підрядні сполучники", "subjunctive-triggers,conditional-clauses", "medium"],
+  ["specialized-conjunctions", "conjunctions", "specialized-conjunctions", "Спеціалізовані сполучники й зв’язувальні конструкції", "Conjunções e conectores especializados", "Specialized conjunctions and linkers", "Відповідність, пропорція, спосіб, локативні зв’язки та контрастивні пастки.", "спеціалізовані сполучники,conformative,proportional,modal,locative", "coordinating,subordinating,relative-pronouns", "high"],
   ["que-de-que", "conjunctions", "que-de-que", "que / de que", "que e de que", "que vs de que", "Гніздо дієслова: tenho certeza de que.", "de que,que,gnest", "complement-clauses,verb-preposition", "medium"],
 
   ["verb-system", "verbs", "system", "Дієслівна система", "Sistema verbal", "Verb system", "Час, спосіб, особа, аспект, стан.", "дієслово,sistema verbal,modos", "presente,subjunctive-overview,personal-infinitive", "high"],
