@@ -792,4 +792,4 @@ Units **120, 134 and 135** now have dedicated catalogued draft owners in `pronou
 
 ## 2026-12-03 sentence-type drafts
 
-Units **836–840, 847 and 851** now have dedicated catalogued draft owners; units 838/840 share the polarity/marked-declarative page. All repeated Partial rows were reconciled. Current unresolved Partial-family inventory: **83**. The drafts require source verification, variety review and editorial QA.
+Units **836–840, 847 and 851** now have dedicated catalogued draft owners; units 838/840 share the polarity/marked-declarative page, and 851 uses the expanded existing regional owner. All repeated Partial rows were reconciled. Current unresolved Partial-family inventory: **83**. The drafts require source verification, variety review and editorial QA.
