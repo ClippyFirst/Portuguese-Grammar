@@ -12,6 +12,7 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 - **97** inventory IDs have more than one distinct Status value after eight adjudication passes (141 in the original 2026-12-03 baseline).
 - **0** IDs remain with both `mapped — …` and Partial-family statuses (all 44 original mapped-vs-Partial conflicts have now been adjudicated).
+- **196** unique IDs still have a Partial-family disposition in the crosswalk; this count includes qualified Partial labels and does not imply 196 independent missing pages.
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -324,3 +325,43 @@ The following 24 repeated-row conflicts were resolved conservatively by aligning
 | 581 — pronunciation of unfamiliar words | **unresolved** | Crosswalk points to `reading-rules`, but the corresponding module-backed page body was not located in the inspected page modules. Do not promote or downgrade until the canonical page owner and content are verified. |
 
 After passes 6–7, the crosswalk still has 1,320 data rows and 889 unique IDs. **98** IDs retain differing statuses across repeated rows; only **one** is a mapped-vs-Partial conflict (unit 581). This adjudication changes crosswalk mapping statuses only; it does not change editorial publication status or certify full claim-level completeness.
+
+
+## Page-owner audit of additional Partial units — passes 9–12 (2026-12-03)
+
+A further 30 units were promoted from Partial-family to mapped after direct inspection of canonical page bodies. Each mapping is structural; the remaining scope caveats are deliberately retained.
+
+| Unit | Disposition | Verified page-level owner | Remaining depth check |
+|---:|---|---|---|
+| 116 — `lhe` vs `o/a` | **mapped — dedicated** | `lhe-vs-o` directly contrasts indirect-object `lhe` with direct-object `o/a/os/as`, with examples. | Lheísmo and colloquial PT-BR object strategies. |
+| 121 — emphatic pronouns | **mapped — embedded** | `subject-pronouns` covers contrastive subjects; `prepositional-pronouns` covers tonic forms after prepositions. | Unified inventory of emphatic/contrastive environments. |
+| 140 — pronouns in discourse | **mapped — embedded** | `cohesion-reference` teaches referential anaphora and pronoun reference chains in connected text. | Deixis and broader topic-continuity diagnostics. |
+| 151 — relative clauses and clitic placement | **mapped — embedded** | `proclisis` identifies relative operators as clitic triggers; `advanced-relatives` covers relative-clause structures. | Full interaction across clause types and registers. |
+| 160 — clitic placement and register | **mapped — embedded** | `clitic-placement` and `clitics-br-pt` contrast PT-PT written enclisis with PT-BR colloquial proclisis and formal/colloquial patterns. | Within-variety register and spoken/written continuum. |
+| 177 — numerals as determiners | **mapped — embedded** | `cardinals` contrasts bare quantity with `os dois irmãos`. | Full determiner/pronoun distribution. |
+| 181 — large-number syntax | **mapped — embedded** | `cardinals` teaches `milhão + de`, PT-PT long scale and PT-BR `bilhão`. | Arbitrarily large compound-number syntax. |
+| 201 — direction and destination | **mapped — embedded** | `prep-a`, `prep-para` and `por-para` teach destination, goal and path contrasts. | Fine-grained selection across motion predicates. |
+| 202 — temporal prepositions | **mapped — embedded** | `prep-a`, `prep-em` and `prep-other` teach time points, endpoints and starting points. | Full duration/deadline contrast. |
+| 203 — cause | **mapped — embedded** | `compound-prepositions` teaches `por causa de`; `prep-por` identifies cause. | Contrast with causal conjunctions. |
+| 204 — purpose | **mapped — embedded** | `prep-para` and `compound-prepositions` teach purpose, including `a fim de + infinitive`. | Contrast with finite `para que` clauses. |
+| 205 — means and instrument | **mapped — embedded** | `prep-com` has an explicit instrument/means section and examples. | Wider instrumental-adjunct inventory. |
+| 206 — origin/source | **mapped — embedded** | `prep-de` explicitly teaches origin. | Informational-source and source-type contrasts. |
+| 207 — manner | **mapped — embedded** | `prep-com` explicitly gives `com cuidado` as manner. | Wider manner-PP distribution. |
+| 210 — preposition + infinitive | **mapped — dedicated** | `infinitive-prepositions` teaches `PREP + INF` and core prepositions with examples. | Subject interpretation and finite alternatives. |
+| 214 — prepositional complements | **mapped — embedded** | `verb-complement-types` distinguishes PP arguments; `argument-vs-adjunct` supplies diagnostics. | Predicate-by-predicate valency. |
+| 265 — productive verbal morphology | **mapped — embedded** | `word-formation-affixes` teaches `-izar`, `-ecer`, `-ificar` with examples. | Inflection/derivation boundary and wider productivity restrictions. |
+| 268 — present with habitual meaning | **mapped — embedded** | `presente` explicitly lists habitual meaning. | Habitual/progressive contrast and frequency diagnostics. |
+| 269 — present with generic meaning | **mapped — embedded** | `presente` explicitly lists general-fact/generic use. | Representative generic statements and generic/habitual diagnostics. |
+| 281 — tense and discourse reference | **mapped — embedded** | `sequence-of-tenses` frames subordinate tense against the main clause and names the temporal relations. | Full speech-time/reference-time/event-time model. |
+| 283 — anteriority | **mapped — embedded** | `sequence-of-tenses` names anteriority; pluperfect/compound-tense pages supply forms. | Cross-construction paradigm. |
+| 284 — simultaneity | **mapped — embedded** | `sequence-of-tenses` gives a simultaneous reported-speech example; imperfect adds overlap/background. | Full mapping across reporting and subordinate types. |
+| 285 — posteriority | **mapped — embedded** | `sequence-of-tenses` gives `Disse que viria`; conditional teaches future-in-the-past. | Interaction with future and subordinate mood selection. |
+| 299 — relative clauses and mood | **mapped — embedded** | `futuro-subjuntivo` explicitly includes future-reference free relatives; `subjunctive-triggers` covers non-specific contexts. | Full specific/non-specific and restrictive/non-restrictive contrast. |
+| 303 — independent subjunctive | **mapped — embedded** | `subjunctive-overview` identifies rare independent uses and gives `Talvez venha`, `Oxalá corra bem`. | Optative/exhortative/concessive discourse distribution. |
+| 309 — epistemic modality | **mapped — embedded** | `modality-overview` defines possibility/supposition and gives epistemic `poder + infinitive`. | Graded epistemic/evidential scale and source contrasts. |
+| 311 — volitional modality | **mapped — embedded** | `subjunctive-triggers` groups querer/desejar/preferir/esperar under volition. | Desire/intention/willingness/directive-force distinctions. |
+| 313 — infinitive overview | **mapped — embedded** | `personal-vs-impersonal` integrates subject identity/control; personal, impersonal and finite/non-finite pages provide paradigms. | Clitics, full complement/adjunct range and regional distribution. |
+| 375 — constituent negation | **mapped — embedded** | `negation-nao` explicitly distinguishes constituent from sentence negation (`Quero café, não chá`). | Scope, focus, prosody and ambiguity diagnostics. |
+| 387 — contrastive negation | **mapped — embedded** | `negation-nao` gives constituent contrast and corrective negation; `information-structure` covers focus. | Full scope/contrastive-focus system. |
+
+These 30 decisions do not reduce the 97 remaining repeated-status conflicts, because they concern units whose rows were Partial-only rather than mapped-vs-Partial conflicts. The broader Partial-family inventory now contains **196** unique IDs; it remains a separate content-completeness workstream.
