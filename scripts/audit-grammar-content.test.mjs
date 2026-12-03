@@ -805,3 +805,54 @@ test("noun classes guide distinguishes collective agreement, proper/common nouns
   assert.match(page, /O escritor Machado de Assis/);
   assert.match(page, /Ciberdúvidas/);
 });
+
+
+test("anaphora and cataphora guide distinguishes backward, forward and associative reference", () => {
+  const source = fs.readFileSync("src/content/pages/discourse.ts", "utf8");
+  const start = source.indexOf('id: "anaphora-cataphora"');
+  assert.notEqual(start, -1);
+  const page = source.slice(start);
+  assert.match(page, /anáfora/);
+  assert.match(page, /catáfora/);
+  assert.match(page, /Vi uma casa/);
+  assert.match(page, /Só queria dizer-te isto/);
+  assert.match(page, /O telhado/);
+});
+
+test("article-preposition guide covers all four contractions and fixed zero-article frames", () => {
+  const source = fs.readFileSync("src/content/pages/articles.ts", "utf8");
+  const start = source.indexOf('id: "article-prepositions-fixed-expressions"');
+  assert.notEqual(start, -1);
+  const page = source.slice(start);
+  for (const form of ["do / da / dos / das", "no / na / nos / nas", "ao / à / aos / às", "pelo / pela / pelos / pelas"]) {
+    assert.ok(page.includes(form), "missing contraction series " + form);
+  }
+  assert.match(page, /em casa/);
+  assert.match(page, /a pé/);
+  assert.match(page, /de manhã/);
+  assert.match(page, /antes de o João chegar/);
+});
+
+test("demonstrative guide separates spatial deixis and textual reference with variety caveats", () => {
+  const source = fs.readFileSync("src/content/pages/determiners.ts", "utf8");
+  const start = source.indexOf('id: "demonstrative-discourse-reference"');
+  const end = source.indexOf('id: "determiner-contrasts-negative-distributive"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /speaker/);
+  assert.match(page, /coenunciator/);
+  assert.match(page, /PT-BR/);
+  assert.match(page, /Esta é a questão/);
+});
+
+test("determiner contrast guide distinguishes nenhum, cada, ambos, mesmo and próprio", () => {
+  const source = fs.readFileSync("src/content/pages/determiners.ts", "utf8");
+  const start = source.indexOf('id: "determiner-contrasts-negative-distributive"');
+  assert.notEqual(start, -1);
+  const page = source.slice(start);
+  for (const term of ["Nenhum aluno", "Cada estudante", "Ambos os alunos", "o mesmo livro", "O próprio autor"]) {
+    assert.ok(page.includes(term), "missing determiner contrast " + term);
+  }
+  assert.match(page, /negative concord/);
+});
