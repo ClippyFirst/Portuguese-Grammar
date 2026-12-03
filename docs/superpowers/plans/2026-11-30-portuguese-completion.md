@@ -660,3 +660,12 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Retained Partial for 830 because Ukrainian-Portuguese correspondences are functional/contextual, not demonstrated one-to-one false friends, and there is no learner-evidence ledger.
 - Open gaps remain in full inventories, transcription/prosody, regional/register boundaries (especially PALOP), response-token/discourse-marker taxonomy and complete punctuation coverage.
 - Recalculated crosswalk: 1,379 data rows, 889 unique IDs, 97 repeated-status conflicts, zero mapped-vs-Partial conflicts and 145 unique Partial-family IDs.
+
+
+### AJ Partial body audit — phrase-internal and discourse structures (2026-12-03)
+
+- Re-read actual loaded bodies for units 854–859 and 862–863 across `syntax.ts`, `coverage-closure-production-3.ts`, `adjectives-production-2.ts`, `nouns.ts` and `discourse.ts`; used the explicit phrase-level distinctions in `noun-phrase`, `prepositional-phrase`, `attributive-adjectives`, `predicative-adjectives`, `coordination` and `ellipsis` as evidence.
+- Kept all eight units Partial. Existing material is real but incomplete: no full AP/AdvP internal structure; no systematic noun/adjective complement taxonomy and selection diagnostics; no integrated nominal-modifier taxonomy; no apposition system; no free-indirect-discourse analysis; and no denotative-word/particle taxonomy.
+- Units 860 (phrase vs clause coordination) and 861 (ellipsis vs zeugma) remain plausible embedded mappings, with the wider construction inventories open.
+- No learner-facing content, catalog identity, route, publication status or crosswalk disposition changed. This is a conservative negative adjudication, not a claim that related pages contain no useful teaching material.
+- Aggregate crosswalk figures remain 1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
