@@ -10,8 +10,8 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 ## Findings
 
-- **125** inventory IDs have more than one distinct Status value after five adjudication passes (141 in the original 2026-12-03 baseline).
-- **28** IDs remain with at least one `mapped — …` status and at least one Partial-family status (16 have now been resolved from page-level evidence).
+- **98** inventory IDs have more than one distinct Status value after seven adjudication passes (141 in the original 2026-12-03 baseline).
+- **1** ID remains with at least one `mapped — …` status and at least one Partial-family status (43 have now been adjudicated from page-level evidence).
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -276,3 +276,51 @@ This pass resolves three repeated-row conflicts from direct page evidence. The r
 | 669 | **mapped — embedded** | `pragmatics-overview` explicitly treats corrective `Não`; `negation-nao` supplies sentence and constituent negation. | Refusal, mitigation, disagreement and rhetorical negation remain depth checks. |
 
 These four units now have page-backed embedded owners. Their broader pragmatic inventories remain open at claim level; no publication status was changed.
+
+
+## Adjudication pass 6 — retain Partial where evidence is narrower than the inventory unit (2026-12-03)
+
+The following 24 repeated-row conflicts were resolved conservatively by aligning the over-broad mapped row to `partial`. The existing page owner remains useful evidence, but it does not cover the full inventory scope.
+
+| Unit | Final disposition | Reason Partial is retained |
+|---:|---|---|
+| 320 — infinitival clauses | **partial** | The reduced-infinitive page covers important functions but not a complete typology, distribution and syntactic diagnostics. |
+| 341 — aspectual periphrases overview | **partial** | Aspect is explained and phase periphrases are named, but there is no usable inventory and contrastive map of the full system. |
+| 343 — continuative constructions | **partial** | `andar a` and `ficar a` are covered; the continuative class and contrasts remain incomplete, especially `continuar a`. |
+| 349 — `continuar a` | **partial** | It is named in a formula but has no focused construction-level explanation. |
+| 357 — `ter de / ter que` | **partial** | `ter de` is covered; the paired `ter que` pattern and regional/register boundaries are not established. |
+| 451 — coordinated adjectives | **partial** | No systematic coverage of attributive coordination, shared modification, ambiguity and agreement diagnostics. |
+| 541 — compounding | **partial** | Compound nouns are covered, but a general account across word classes and structures is absent. |
+| 545 — lexicalisation | **partial** | Lexicalisation is mentioned, but semantic opacity and productivity loss are not taught systematically. |
+| 583 — regional pronunciation variation | **partial** | Selected variation is acknowledged, but no structured regional map with conditioning and social/register distribution exists. |
+| 601 — dash | **partial** | The sign is listed, but dialogue, parenthetical/emphatic uses and dash/hyphen distinction are not systematically taught. |
+| 609 — punctuation and information structure | **partial** | The relationship is stated, but comma/dash placement is not mapped to topic, focus, dislocation and prosodic boundaries. |
+| 628 — continuation | **partial** | Continuation is named; `continuar a` lacks focused explanation and diagnostics. |
+| 701 — paraphrase and grammatical reformulation | **partial** | Indirect speech covers one subtype, not a general paraphrase/restructuring system. |
+| 712 — multiword expressions | **partial** | Collocations and prepositional locutions do not establish a taxonomy spanning idioms, compounds, routines and fixed expressions. |
+| 713 — formulaic sequences | **partial** | Examples exist, but no systematic inventory or retrieval/production progression. |
+| 715 — lexical calques | **partial** | Selected transfer errors are corrected, but no calque taxonomy or systematic correction strategy exists. |
+| 717 — lexical variation by register | **partial** | Address/directness contrasts do not establish lexical register pairs and genre-conditioned choices. |
+| 718 — lexical variation by region | **partial** | Regional variation is acknowledged, but no source-scoped lexical comparison across varieties is provided. |
+| 729 — social variation | **partial** | Address pages cover some social factors, not a broader map of age, class, community and urban/rural variation. |
+| 731 — spoken vs written variation | **partial** | Country pages note oral/written differences, but no systematic cross-domain comparison exists. |
+| 737 — pronunciation variation | **partial** | Selected contrasts are covered, not a conditioned regional/social/register map. |
+| 738 — lexical variation | **partial** | Selected cautions/examples do not form a structured lexical comparison across varieties and genres. |
+| 740 — variation in agreement | **partial** | Selected non-canonical patterns are covered, not a variety-by-variety account across constructions. |
+| 742 — variation in discourse/pragmatics | **partial** | Selected address/particle/formula differences do not form a country/community/genre map. |
+
+## Adjudication pass 7 — page-backed embedded/dedicated mappings (2026-12-03)
+
+| Unit | Final disposition | Page-level evidence | Remaining boundary |
+|---:|---|---|---|
+| 368 — anticausative `se` | **mapped — embedded** | `se-middle` explicitly calls the construction medial/anticausative, gives the patient-subject formula, causative alternations and contrasts with passive/reflexive readings. | Fine-grained diagnostics for borderline middle readings remain a depth check. |
+| 599 — semicolon | **mapped — embedded** | `punctuation` assigns the semicolon a stronger internal-boundary function and explicitly asks whether coordinated parts already contain commas. | A fuller taxonomy and worked multi-clause examples remain a depth check. |
+| 743 — evidence-scoped regional notes | **mapped — dedicated** | `pluricentric` explicitly requires country/source-scoped descriptions where there is sufficient descriptive basis and warns against generalising African Portuguese as one grammar. | Claim-by-claim bibliographic provenance remains a separate quality-control task. |
+
+### Remaining mapped-vs-Partial conflict
+
+| Unit | Status | Next verification |
+|---:|---|---|
+| 581 — pronunciation of unfamiliar words | **unresolved** | Crosswalk points to `reading-rules`, but the corresponding module-backed page body was not located in the inspected page modules. Do not promote or downgrade until the canonical page owner and content are verified. |
+
+After passes 6–7, the crosswalk still has 1,320 data rows and 889 unique IDs. **98** IDs retain differing statuses across repeated rows; only **one** is a mapped-vs-Partial conflict (unit 581). This adjudication changes crosswalk mapping statuses only; it does not change editorial publication status or certify full claim-level completeness.
