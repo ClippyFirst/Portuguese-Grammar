@@ -49,7 +49,7 @@
 - [x] Reconcile all 889 benchmark units with the current 352 catalog entries and current page owners.
 - [x] Continue from the next unreviewed section after AG; verify section boundaries and unit counts.
 - [x] Give each unit a disposition: dedicated, embedded, partial, absent, duplicate, out of scope, or research required.
-- [ ] Resolve the 285 partial units by distinguishing missing claims from insufficient depth, examples, source evidence, or navigation.
+- [ ] Resolve the **current 143 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
 - [ ] Verify the reverse mapping so every content page has a justified canonical/support/deprecated disposition.
 - [ ] Do not claim completion from the 889/889 structural mapping alone.
 
@@ -640,7 +640,7 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Changed 12 crosswalk units to **mapped — dedicated candidate**: 833, 835, 841, 843, 844, 845, 846, 848, 849, 850, 852 and 853. These are structural owner mappings only. All corresponding owners remain `status: "draft"`; no page was published and no unit was declared claim-level closed.
 - Retained Partial for 836, 837, 838, 840, 842, 847 and 851. Reasons: no dedicated hortative owner; adjacent rather than systematic directive taxonomy; no explicit affirmative polarity system; no marked-declarative taxonomy; minimal-answer owner remains review-status; imperative-softening draft has a thin body and three Ciberdúvidas citations on punctuation/interjections rather than mitigation; no consolidated PT-BR/PT-PT sentence-type comparison.
 - The imperative-softening source mismatch is a concrete reason not to map ID 847 yet. Do not treat a source list's presence as evidence that it supports the page's claims.
-- Recalculated crosswalk: **1,379 data rows, 889 unique IDs, 97 repeated-status conflicts, zero mapped-vs-Partial conflicts, 172 unique Partial-family IDs**.
+- Recalculated crosswalk: **1,320 data rows, 889 unique IDs, 97 repeated-status conflicts, zero mapped-vs-Partial conflicts, 172 unique Partial-family IDs**.
 - No catalog IDs, routes, publication states or `main` content changed. PR #14 remains draft.
 
 
@@ -650,7 +650,7 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Changed 11 units to mapped candidate: 876–881 and 883–887. Dedicated draft owners cover null direct/oblique objects, null possessors, VP ellipsis, emphatic affirmation, biased polar questions and bare nominals/topic-subject constructions. One integrated draft owner covers three separate null-subject inventory units (885–887); this is one page owner, not three duplicate pages.
 - Retained Partial for 882 because its canonical `minimal-answers` owner is still review-status, and for 888 because secondary stress is embedded in the general stress page with only a BP-specific source and no PT-PT/style-specific evidence.
 - All mapped candidate owners remain draft. This records structural ownership only, not claim-level closure or publication approval.
-- Recalculated crosswalk: 1,379 data rows, 889 unique IDs, 97 repeated-status conflicts, zero mapped-vs-Partial conflicts and 161 unique Partial-family IDs.
+- Recalculated crosswalk: 1,320 data rows, 889 unique IDs, 97 repeated-status conflicts, zero mapped-vs-Partial conflicts and 161 unique Partial-family IDs.
 
 
 ### Interjection system Partial adjudication — 16 structural owner mappings (2026-12-03)
@@ -659,7 +659,7 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Changed 16 units to mapped candidates: 814–829. ID 814 has the dedicated interjection-system owner; IDs 815–827 and 829 are embedded in the interjections guide; ID 828 is embedded in the sentence-type/punctuation draft. The interjections page remains `status: "draft"`; these are structural mappings only.
 - Retained Partial for 830 because Ukrainian-Portuguese correspondences are functional/contextual, not demonstrated one-to-one false friends, and there is no learner-evidence ledger.
 - Open gaps remain in full inventories, transcription/prosody, regional/register boundaries (especially PALOP), response-token/discourse-marker taxonomy and complete punctuation coverage.
-- Recalculated crosswalk: 1,379 data rows, 889 unique IDs, 97 repeated-status conflicts, zero mapped-vs-Partial conflicts and 145 unique Partial-family IDs.
+- Recalculated crosswalk: 1,320 data rows, 889 unique IDs, 97 repeated-status conflicts, zero mapped-vs-Partial conflicts and 145 unique Partial-family IDs.
 
 
 ### AJ Partial body audit — phrase-internal and discourse structures (2026-12-03)
@@ -668,7 +668,7 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Kept all eight units Partial. Existing material is real but incomplete: no full AP/AdvP internal structure; no systematic noun/adjective complement taxonomy and selection diagnostics; no integrated nominal-modifier taxonomy; no apposition system; no free-indirect-discourse analysis; and no denotative-word/particle taxonomy.
 - Units 860 (phrase vs clause coordination) and 861 (ellipsis vs zeugma) remain plausible embedded mappings, with the wider construction inventories open.
 - No learner-facing content, catalog identity, route, publication status or crosswalk disposition changed. This is a conservative negative adjudication, not a claim that related pages contain no useful teaching material.
-- Aggregate crosswalk figures remain 1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
+- Aggregate crosswalk figures remain 1,320 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
 
 
 ### Phonetics Partial body audit — units 551, 557–560 and 568–581 (2026-12-03)
@@ -677,7 +677,7 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Kept all 16 units Partial. Existing pages cover the graph/phoneme/realization distinction, selected vowel and consonant patterns, nasal diphthongs, stress and broad variety notes, but not the requested full inventories or diagnostics: allophony, oral diphthongs/triphthongs/glides, consonant inventory, syllable structure/syllabification, phrase prosody/intonation/rhythm, connected speech, phonetic elision/linking, IPA method or pronunciation lookup/unfamiliar-word workflow.
 - Explicitly distinguished grammatical/orthographic contractions and clitic placement from phonetic connected-speech processes. Neither can substitute for a sound-level account.
 - No learner-facing content, catalog IDs, routes, page statuses or crosswalk dispositions changed. This is a conservative scope audit, not a claim that the existing phonetics guides lack value.
-- Aggregate crosswalk figures remain 1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
+- Aggregate crosswalk figures remain 1,320 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
 
 
 ### Orthography and semantics Partial body audit (2026-12-03)
@@ -686,7 +686,7 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Kept 20 units Partial: punctuation marks and information structure (601–605, 609–610, 612); lexical/grammatical meaning and lexical event structure (616, 619–624, 628–629); and reference/ambiguity diagnostics (642, 645–646).
 - Explicitly distinguished syntactic ellipsis from ellipsis points, orthographic contractions from phonetic processes, broad aspect examples from lexical-aspect class diagnostics, and scope examples from a general semantic ambiguity framework.
 - No learner-facing content, catalog identities, routes, publication states or crosswalk dispositions changed. This is a conservative body audit, not a finding that the related pages lack useful coverage.
-- Aggregate crosswalk figures remain 1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
+- Aggregate crosswalk figures remain 1,320 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
 
 
 ### Lexical variation and multiword-expression Partial body audit — five units (2026-12-03)
@@ -694,7 +694,7 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Inspected the actual bodies for collocations-overview, verb-noun-collocations and false-friends in lexical-grammar.ts; speech-acts and register-and-directness in pragmatics.ts; discourse-markers in discourse.ts; and PT-BR/PT-PT plus PALOP regional pages in regional.ts.
 - Kept units 712, 713, 715, 717 and 718 Partial. The repository has real adjacent teaching content, but lacks (respectively) a broad multiword-expression taxonomy; a function/register/variety-aware formulaic-sequence inventory and productive retrieval progression; a lexical-calque taxonomy and transfer-detection method; systematic lexical register sets; and a source-scoped PT-BR/PT-PT/PALOP lexical comparison.
 - No learner-facing page, catalog identity, route, publication status or crosswalk status changed. This is a conservative scope adjudication, not a finding that the existing pages are empty or unusable.
-- Aggregate crosswalk figures remain 1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
+- Aggregate crosswalk figures remain 1,320 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
 
 
 ### Coordination figures and false-equivalent conjunctions — Partial adjudication (2026-12-03)
@@ -702,7 +702,7 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Inspected `coordination` and `syntactic-rhetorical-figures` in `syntax.ts`, plus `coordinating` and `subordinating` in `conjunctions.ts`.
 - Reconciled units 804 (asyndesis) and 805 (polysyndesis/repeated coordinators) from Partial to **mapped — dedicated (draft)** because the dedicated `syntactic-rhetorical-figures` draft explicitly defines, contrasts and exemplifies both patterns. The page remains draft; this is structural ownership only, not claim-level closure or publication approval.
 - Kept unit 812 (false-equivalent conjunctions) Partial: no conjunction-specific Ukrainian–Portuguese contrastive inventory or context-sensitive diagnostics were found.
-- Updated the crosswalk in place (no duplicate status rows) and refreshed the aggregate: 1,379 rows / 889 unique IDs / 143 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
+- Updated the crosswalk in place (no duplicate status rows) and refreshed the aggregate: 1,320 rows / 889 unique IDs / 143 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
 - No learner-facing page content, route or publication status changed.
 
 
@@ -711,4 +711,14 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Inspected the actual adverb and quantifier page bodies in `adverbs.ts`, `adverbs-deep.ts` and `determiners.ts`.
 - Kept unit 771 Partial: existing material correctly separates degree adverbs from nominal quantifiers but does not analyse adverb-like NP modifiers, their attachment/scope or category diagnostics.
 - Kept unit 781 Partial: adverb position/scope and limited variety notes do not amount to register-labelled adverb/adverbial-locution inventories.
-- No learner-facing page, catalog identity, route, publication status or crosswalk mapping changed. Aggregate remains 1,379 rows / 889 unique IDs / 143 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
+- No learner-facing page, catalog identity, route, publication status or crosswalk mapping changed. Aggregate remains 1,320 rows / 889 unique IDs / 143 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
+
+
+### Complete Partial inventory reconciliation — 2026-12-03
+
+- Re-parsed every row in the canonical crosswalk table (1,320 rows; 889 unique inventory IDs), grouped repeated rows by unit ID, and checked distinct status labels rather than applying a last-row-wins rule.
+- The current reconciled result is **143 unique Partial-family IDs**: 123 exact `partial` plus 20 qualified Partial labels (15 draft candidates, one review candidate, one review/alias candidate, one embedded draft candidate, one inventory anomaly and one unmapped candidate).
+- The table has 97 IDs with differing repeated status labels and **zero** mapped-vs-Partial conflicts. The full 143-unit index, grouped by domain and with qualified statuses preserved, is in `PARTIAL-CROSSWALK-CONFLICT-REGISTER-2026-12-03.md` under “Повний актуальний реєстр Partial”.
+- Historical notes that report 145 are a pre-reconciliation snapshot; units 804 and 805 have since been reconciled to `mapped — dedicated (draft)`. They are structurally assigned but not publication-ready. Unit 812 remains Partial.
+- Unit 198 (`sobre`) is an inventory duplicate anomaly and should not be treated as an independent missing content page until the canonical inventory is corrected.
+- These 143 are not all “missing pages”: they comprise depth, evidence, contrastive coverage, diagnostics, editorial review, draft ownership and one inventory anomaly. No blanket promotion or publication claim is justified.
