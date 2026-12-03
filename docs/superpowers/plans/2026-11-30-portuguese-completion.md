@@ -345,3 +345,30 @@ A broader page-module search found that 'emphatic-affirmation', 'biased-polar-qu
 - Kept 'minimal-answers' as the sole substantive review-status page and converted 'minimal-yes-no-answers' into a short draft alias that links conceptually to the canonical owner. Updated tests and crosswalk accordingly.
 - The earlier exact-head run at 'ee2ada5' confirmed typecheck and lint success, but content audit failed on the duplicate page IDs; static build then stopped at the same content-audit gate. The duplicate entries have since been removed.
 - Current branch HEAD: '811c11d72afafd5cc81bd69713f3381c8361616a'. Exact-head Reference QA run 46987626764 and static-site run 46987626687 are queued. Do not mark this pass complete or merge until both runs finish green.
+
+## Final AL verification and unit 889 depth pass — 2026-12-03
+
+### Exact-HEAD verification after canonical-owner reconciliation
+
+At HEAD '3e68e18c894e292c68e06fc0d14d70175489d21d', both required workflows completed successfully:
+
+- Reference QA run 46987748631: dependency install, typecheck, lint, content audit and production build all passed.
+- Static-site run 46987748585: dependency install, typecheck, lint, full test suite, static build, sitemap generation and static-artifact verification all passed.
+- The test file contained 41 tests at that HEAD. The exact-HEAD run is the verification evidence; prior source-string spot checks are supplemental only.
+- PR #14 remains open/draft/unmerged. Its branch is mergeable and is 341 commits ahead of main at this snapshot; main remains untouched.
+
+### Unit 889 — discourse markers and discourse-marker functions
+
+Refined the existing canonical 'discourse-markers' page in 'src/content/pages/discourse.ts'; preserved its ID, slug, route and draft status.
+
+- Expanded 'então' to distinguish temporal sequencing, inference/conclusion, transition and turn-management uses.
+- Clarified context-dependent functions of 'afinal', 'aliás' and 'enfim'; added a warning not to treat afinal and enfim as interchangeable.
+- Added 'portanto' as an inferential/conclusive connective and described its mobility and punctuation in PT-PT, while noting that grammatical classification differs across traditional, school and reference-grammar frameworks.
+- Added 'contudo' as a contrastive connective adverb with initial and medial positions, explicitly contrasting its mobility with conjunction 'mas'.
+- Added an explicit terminology caveat: PT-BR grammatical traditions may classify some items differently; use the broader term 'conector' where theoretical frameworks differ.
+- Added six direct sources: Ciberdúvidas on portanto, connective adverbs, and contudo/todavia/porém; two peer-reviewed studies on afinal/enfim; and a 2024 SciELO study of textual relations in interaction.
+- Added one regression test covering the functional distinctions, examples, variety qualification and source locators. The test file now contains 42 tests.
+
+Crosswalk row 889 remains structurally 'mapped — dedicated'; this pass improves the existing owner but does not close every discourse marker, register, prosodic or regional claim. No inventory unit is promoted to closed/published, and the structural totals remain 608 dedicated/plausible owners and 281 partial units pending the next verified recalculation.
+
+Current post-edit HEAD is expected to be validated by fresh exact-HEAD Reference QA and static-site workflows; do not use the green runs for the previous HEAD as verification of these new edits. PR #14 stays draft pending the new runs.
