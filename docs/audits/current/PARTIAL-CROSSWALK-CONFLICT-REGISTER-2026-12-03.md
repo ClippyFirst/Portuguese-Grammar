@@ -6,7 +6,7 @@
 
 ## Purpose
 
-The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows represent successive audit passes, but some later rows changed candidate owners or dispositions without explicitly reconciling the earlier evidence. This register makes those conflicts inspectable. It is diagnostic only: it does not decide which row is correct, and it does not promote any unit to mapped or close claim-level review.
+The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows represent successive audit passes, but some later rows changed candidate owners or dispositions without explicitly reconciling the earlier evidence. This register began as a diagnostic baseline. Its adjudication sections now record page-first decisions, align the corresponding repeated rows in the canonical crosswalk, and preserve unresolved scope caveats. A `mapped` disposition means a structural owner is evidenced; it does not close claim-level review or imply publication readiness.
 
 ## Findings
 
