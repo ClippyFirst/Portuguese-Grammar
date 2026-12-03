@@ -558,3 +558,14 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Retained Partial for 320 (no integrated infinitival-clause typology), 341 (no usable overview of the full aspectual phase system), 343/349 (continuative class and `continuar a` are named but not explained), 357 (PT-BR `ter que` lacks paired construction-specific treatment), and 368 (middle vs anticausative scope is not separately diagnosed).
 - Updated the crosswalk dispositions and conflict register. The repeated-status baseline is now 138 conflicting IDs, including 41 mapped-vs-Partial conflicts; the other 97 remain mapped-subtype/label conflicts.
 - These are structural dispositions only. No draft page was published, and no claim-level closure was asserted.
+
+
+### Partial conflict adjudication — questions and coordination punctuation (2026-12-03)
+
+- Resolved unit 407 as `mapped — dedicated`: the dedicated `echo-questions` page covers reactive repetition, surprise, clarification and contextual wh-in-situ; `sentence-type-vs-intonation` provides complementary prosodic framing.
+- Resolved unit 409 as `mapped — embedded`: the yes/no question page explicitly teaches negative/bias-oriented polar questions with PT-BR/PT-PT examples, a neutral comparison and context/prosody/discourse caveats. Response-polarity patterns remain a depth check.
+- Resolved unit 410 as `mapped — dedicated`: the rhetorical-question page distinguishes information-seeking from obvious-answer, evaluative and reproachful functions.
+- Resolved unit 411 as `mapped — embedded`: the sentence-type/intonation page covers interrogative prosody, echo/surprise and the difference between prosody and punctuation. A detailed contour inventory remains open.
+- Resolved unit 454 as `mapped — embedded`: the punctuation page contrasts comma use with `mas` and no comma with `e`; the conjunction page adds connector-placement notes.
+- Retained Partial for 451 because coordinated predicate adjectives are exemplified but coordinated attributive adjective phrases/shared modification/agreement diagnostics are not systematically taught. Retained 464 pending verification of a module-backed `relative-quem` owner; a crosswalk/catalog reference alone is insufficient.
+- The cumulative repeated-status conflict register now records **133** conflicting IDs, including **36** mapped-vs-Partial cases. These are structural adjudications only, not publication or claim-level closure.
