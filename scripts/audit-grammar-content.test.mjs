@@ -662,3 +662,27 @@ test("discourse markers distinguish pragmatic functions and connective syntax", 
   assert.match(page, /O que, afinal, significa afinal/);
   assert.match(page, /Competição entre afinal e enfim/);
 });
+
+
+test("phrase-constituents guide distinguishes heads, nested groups and clause functions", () => {
+  const source = fs.readFileSync("src/content/pages/fundamentals.ts", "utf8");
+  const start = source.indexOf('id: "phrase-constituents"');
+  assert.notEqual(start, -1);
+  const end = source.indexOf("\\n  },", start);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+
+  assert.match(page, /вершину/);
+  assert.match(page, /категорію/);
+  assert.match(page, /функцію/);
+  assert.match(page, /NP/);
+  assert.match(page, /PP/);
+  assert.match(page, /AdjP/);
+  assert.match(page, /AdvP/);
+  assert.match(page, /VP/);
+  assert.match(page, /вкладен/);
+  assert.match(page, /PT-PT/);
+  assert.match(page, /PT-BR/);
+  assert.match(page, /Portuguese Syntax/);
+  assert.match(page, /синтаксичн.*теор/);
+});
