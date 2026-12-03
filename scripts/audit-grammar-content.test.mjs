@@ -718,3 +718,46 @@ test("sentence type overview separates grammatical form, polarity, intonation an
   assert.match(page, /ato de fala/);
   assert.match(page, /полярн/);
 });
+
+
+test("lexeme guide separates lexemes, word-forms and grammatical function words", () => {
+  const source = fs.readFileSync("src/content/pages/fundamentals.ts", "utf8");
+  const start = source.indexOf('id: "lexeme-word-and-word-form"');
+  const end = source.indexOf('id: "lemma-stem-ending"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /FALAR/);
+  assert.match(page, /словоформ/);
+  assert.match(page, /службов/);
+  assert.match(page, /граматичне слово/);
+  assert.match(page, /do/);
+});
+
+test("lemma guide distinguishes lemma, stem, theme vowel and inflectional ending", () => {
+  const source = fs.readFileSync("src/content/pages/fundamentals.ts", "utf8");
+  const start = source.indexOf('id: "lemma-stem-ending"');
+  const end = source.indexOf('id: "grammatical-categories"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /lema/);
+  assert.match(page, /radical/);
+  assert.match(page, /desinência/);
+  assert.match(page, /vogal temática/);
+  assert.match(page, /fal-a-mos/);
+  assert.match(page, /faço/);
+});
+
+test("grammatical category guide scopes categories to word classes and analytic constructions", () => {
+  const source = fs.readFileSync("src/content/pages/fundamentals.ts", "utf8");
+  const start = source.indexOf('id: "grammatical-categories"');
+  assert.notEqual(start, -1);
+  const page = source.slice(start);
+  for (const term of ["género", "número", "pessoa", "tempo", "aspeto", "modo", "definitude", "concordância"]) {
+    assert.ok(page.includes(term), "missing category: " + term);
+  }
+  assert.match(page, /продуктивної відмінкової словозміни/);
+  assert.match(page, /estar a estudar/);
+  assert.match(page, /estar estudando/);
+});
