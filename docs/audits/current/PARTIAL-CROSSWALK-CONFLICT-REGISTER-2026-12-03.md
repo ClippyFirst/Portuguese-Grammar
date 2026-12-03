@@ -10,8 +10,8 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 ## Findings
 
-- **132** inventory IDs have more than one distinct Status value after three adjudication passes (141 in the original 2026-12-03 baseline).
-- **35** IDs remain with at least one `mapped — …` status and at least one Partial-family status (nine have now been resolved from page-level evidence).
+- **129** inventory IDs have more than one distinct Status value after four adjudication passes (141 in the original 2026-12-03 baseline).
+- **32** IDs remain with at least one `mapped — …` status and at least one Partial-family status (12 have now been resolved from page-level evidence).
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -27,10 +27,7 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 | 357 | `ter de / ter que` / ter de / ter que | mapped — dedicated; partial | 633, 1489 |
 | 368 | anticausative `se` / anticausative se | mapped — embedded; partial | 668, 1520 |
 | 451 | coordinated adjectives | partial; mapped — embedded | 846, 1679 |
-| 537 | adjectivisation | partial; mapped — embedded | 1036, 1861 |
-| 538 | verbal derivation | partial; mapped — embedded | 1037, 1862 |
 | 541 | compounding | mapped — embedded candidate; partial | 1040, 1865 |
-| 542 | compound nouns | mapped — dedicated; partial | 1041, 1866 |
 | 545 | lexicalisation | partial; mapped — embedded | 1044, 1869 |
 | 581 | pronunciation of unfamiliar words | mapped — embedded; partial | 1109, 1924 |
 | 583 | regional pronunciation variation | partial; mapped — embedded | 1111, 1926 |
@@ -122,11 +119,8 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 | 525 | agreement in complex noun phrases | mapped — embedded; mapped — dedicated/embedded | 1004, 1830 |
 | 526 | derivation vs inflection | mapped — dedicated/embedded; mapped — dedicated | 1025, 1850 |
 | 536 | nominalisation | mapped — dedicated/embedded; mapped — dedicated | 1035, 1860 |
-| 537 | adjectivisation | partial; mapped — embedded | 1036, 1861 |
-| 538 | verbal derivation | partial; mapped — embedded | 1037, 1862 |
 | 540 | conversion / zero derivation | mapped — embedded candidate; mapped — embedded | 1039, 1864 |
 | 541 | compounding | mapped — embedded candidate; partial | 1040, 1865 |
-| 542 | compound nouns | mapped — dedicated; partial | 1041, 1866 |
 | 545 | lexicalisation | partial; mapped — embedded | 1044, 1869 |
 | 546 | productive vs lexicalised derivation | mapped — embedded; mapped — dedicated | 1065, 1870 |
 | 554 | unstressed-vowel reduction | mapped — embedded; mapped — dedicated/embedded | 1082, 1897 |
@@ -259,3 +253,22 @@ No content-page editorial status was changed, and no claim-level closure was ass
 | 464 | **mapped — embedded** | The canonical `relative-quem` page is module-backed and marked `review`. It explicitly identifies `quem quiser` as a free-relative construction without an overt nominal antecedent and contrasts it with an antecedent-bearing relative clause. | The wider paradigm (`o que`, `quanto`, etc.) and diagnostics for nominal distribution remain depth checks. |
 
 This resolves the last repeated-row mapped-vs-Partial conflict in this pass without treating one example as proof of exhaustive coverage. The repeated-status register now contains **132** conflicting IDs, including **35** mapped-vs-Partial conflicts.
+
+
+## Adjudication pass 4 — derivation and compound nouns (2026-12-03)
+
+| Unit | Decision | Page-level evidence | Remaining boundary |
+|---:|---|---|---|
+| 537 | **mapped — embedded** | `word-formation-affixes` explicitly lists adjectival suffix families `-ável/-ível`, `-oso`, `-al`, with examples and category-change framing. | Base-class diagnostics and productivity restrictions need more depth. |
+| 538 | **mapped — embedded** | The same page explicitly lists verbal suffixes `-izar`, `-ecer`, `-ificar` and examples `organizar`, `anoitecer`, `simplificar`. | Base restrictions, semantic subclasses and productivity limits remain depth checks. |
+| 542 | **mapped — dedicated** | `compound-nouns` defines the class, distinguishes internal structures and teaches component-sensitive plural formation with several examples. | Lexical exceptions and orthographic edge cases remain claim-level checks. |
+
+### Partial-family cases retained after this pass
+
+| Unit | Decision | Why Partial remains |
+|---:|---|---|
+| 451 — coordinated adjectives | **retain Partial** | The syntax overview gives a predicative pair (`O livro é interessante e completo`), but does not systematically cover attributive adjective coordination, shared modification and agreement diagnostics. |
+| 541 — compounding | **retain Partial** | The dedicated compound-noun page is strong for one word class, but a general compounding overview across nouns, adjectives and other classes is not established by the affix page. |
+| 545 — lexicalisation | **retain Partial** | The affix page notes lexicalised derivations and restricted suffix choice, but does not systematically teach semantic opacity, productivity loss and the boundary between productive patterns and stored lexemes. |
+
+This pass resolves three repeated-row conflicts from direct page evidence. The register now contains **129** conflicting IDs, including **32** mapped-vs-Partial conflicts.
