@@ -6,13 +6,13 @@
 
 ## Purpose
 
-The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows represent successive audit passes, but some later rows changed candidate owners or dispositions without explicitly reconciling the earlier evidence. This register began as a diagnostic baseline. Its adjudication sections now record page-first decisions, align the corresponding repeated rows in the canonical crosswalk, and preserve unresolved scope caveats. A `mapped` disposition means a structural owner is evidenced; it does not close claim-level review or imply publication readiness.
+The crosswalk has 1,379 data rows for 889 distinct inventory IDs. Repeated rows represent successive audit passes, but some later rows changed candidate owners or dispositions without explicitly reconciling the earlier evidence. This register began as a diagnostic baseline. Its adjudication sections now record page-first decisions, align the corresponding repeated rows in the canonical crosswalk, and preserve unresolved scope caveats. A `mapped` disposition means a structural owner is evidenced; it does not close claim-level review or imply publication readiness.
 
 ## Findings
 
-- **97** inventory IDs have more than one distinct Status value after eight adjudication passes (141 in the original 2026-12-03 baseline).
+- **97** inventory IDs have more than one distinct Status value after the current page-first adjudication passes (141 in the original 2026-12-03 baseline).
 - **0** IDs remain with both `mapped — …` and Partial-family statuses (all 44 original mapped-vs-Partial conflicts have now been adjudicated).
-- **184** unique IDs still have a Partial-family disposition in the crosswalk; this count includes qualified Partial labels and does not imply 184 independent missing pages.
+- **143** unique IDs still have a Partial-family disposition in the crosswalk; this count includes qualified Partial labels and does not imply 184 independent missing pages.
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -574,3 +574,14 @@ Inspected canonical bodies in `lexical-grammar.ts`, `pragmatics.ts`, `discourse.
 - **718 lexical variation by region:** the regional overview is primarily grammatical/sociolinguistic; no sourced PT-BR/PT-PT/PALOP lexical atlas or bounded lexical comparison is present.
 
 No mapped subtype was changed and no learner-facing page/catalog/route/publication status was edited. The existing aggregate crosswalk baseline is unchanged: 1,379 rows, 889 unique IDs, 145 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
+
+
+## 2026-12-03 coordination figures adjudication — units 804–805 and 812
+
+Re-opened the actual canonical bodies in `syntax.ts` and `conjunctions.ts`:
+
+- **804 coordination with asyndesis:** `syntactic-rhetorical-figures` explicitly defines and exemplifies assíndeto, contrasts it with ordinary listing and polissíndeto, and supplies a diagnostic. Reconciled the crosswalk row to **mapped — dedicated (draft)**. The page remains draft; claim-level review is open.
+- **805 coordination with multiple conjunctions:** the same dedicated draft explicitly defines polissíndeto; `coordinating` supplies paired coordinators. Reconciled the crosswalk row to **mapped — dedicated (draft)**. The page remains draft; claim-level review is open.
+- **812 false-equivalent conjunctions:** the conjunction guides teach Portuguese classes but no contrastive Ukrainian–Portuguese false-equivalent inventory. Keep Partial.
+
+The two Partial rows were reconciled in place rather than duplicated, so this creates no mapped-vs-Partial conflict. Current aggregate: 1,379 rows, 889 unique IDs, 97 mapped-subtype conflicts, zero mapped-vs-Partial conflicts and 143 unique Partial-family IDs. No learner-facing content or publication state changed.
