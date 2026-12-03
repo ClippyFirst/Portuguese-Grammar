@@ -224,4 +224,19 @@ export const pages: GrammarPage[] = [
     regional:
       "Це контраст двох великих національних різновидів, а не тверда межа: усередині PT-BR і PT-PT є регіональна, соціальна та стилістична варіативність."
   },
+
+
+  {
+    id:"sociolinguistic-variation",slug:"sociolinguistic-variation",category:"regional",titleUk:"Соціолінгвістична й стилістична варіативність",titlePt:"Variação sociolinguística e estilística",titleEn:"Sociolinguistic and stylistic variation",
+    summary:"Як регіон, соціальна група, канал, жанр і ситуація впливають на вимову, лексику, граматику та прагматику.",
+    aliases:["соціолінгвістична варіативність","sociolinguistic variation","variação sociolinguística","spoken vs written"],
+    related:["pt-br-pt-pt","lexical-regional-variation","lexical-register-variation","pronunciation-variation"],depth:"high",status:"draft",
+    intro:"Варіативність португальської не зводиться до PT-PT проти PT-BR. Вибір форми може залежати від регіону, віку, соціальної мережі, формальності, жанру, каналу та ступеня планування мовлення. Для кожного прикладу фіксуйте параметр варіації й не перетворюйте тенденцію на абсолютне правило. Розрізняйте географічну, соціальну, стилістичну та ситуаційну варіативність.",
+    formulas:[{label:"Соціальна варіація",pattern:"form + speaker/community profile + context",note:"Враховуйте вік, соціальні мережі й локальну спільноту без стереотипізації."},{label:"Усне ↔ письмове",pattern:"same function + channel-specific realization",note:"Усне мовлення має планування в реальному часі, паузи, ремонти й інтеракційні маркери."},{label:"Варіантна картка",pattern:"variant + region + register + frequency + source",note:"Фіксуйте джерело та межі узагальнення."}],
+    examples:[ex("A gente vai amanhã.","Ми йдемо завтра.",{variety:"BR",register:"spoken",note:"Форма поширена в розмовному PT-BR; не є просто «неправильною» формою nós."}),ex("Nós vamos amanhã.","Ми йдемо завтра.",{register:"neutral",note:"Вибір залежить від регіону, жанру та стилю."}),ex("Está tudo bem?","Усе гаразд?",{note:"Просодія й контекст можуть змінити прагматичне прочитання."}),ex("O senhor poderia aguardar um momento?","Чи не могли б Ви зачекати хвилинку?",{register:"formal",note:"Формула звертання й умовна форма створюють офіційніший тон."})],
+    markers:["variedade","registo","fala espontânea","escrita formal","marcador social","estilo"],
+    mistakes:[mistake("Treating a socially marked form as universally incorrect","Describe distribution, register and context before judging appropriateness","Соціальна маркованість не дорівнює граматичній помилці."),mistake("Generalising from one city or speaker to a national variety","Require geographically and socially scoped evidence","Один мовний приклад не репрезентує цілу країну.")],
+    ukrainian:"Українськомовний довідник має нейтрально маркувати варіанти: «поширене в розмовному PT-BR», «характерне для певного регіону», «формальніше», а не «неправильне». Не приписуйте соціальним групам оцінних характеристик.",
+    tables:[{caption:"Виміри варіативності",headers:["Вимір","Що може змінюватися","Потрібна позначка"],rows:[["соціальний","вибір форм, частотність, вимова","спільнота/соціальний контекст"],["канал","редукція, ремонти, еліпсис","усне/письмове"],["вимова","голосні, приголосні, просодія","регіон/акцент"],["лексика","слова й значення","регіон/жанр"],["граматика","узгодження, займенники, клитики","різновид/регістр"],["прагматика","прямота, маркери, формули","ситуація/стосунки"]]}]
+  },
 ];
