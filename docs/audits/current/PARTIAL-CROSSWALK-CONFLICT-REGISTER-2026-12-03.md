@@ -1,0 +1,222 @@
+# Partial crosswalk repeated-row conflict register
+
+**Date:** 2026-12-03  
+**Branch:** `audit/coverage-benchmark-2026-11-29`  
+**Source:** `docs/audits/current/INVENTORY-CATALOG-CROSSWALK-2026-11-29.md`
+
+## Purpose
+
+The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows represent successive audit passes, but some later rows changed candidate owners or dispositions without explicitly reconciling the earlier evidence. This register makes those conflicts inspectable. It is diagnostic only: it does not decide which row is correct, and it does not promote any unit to mapped or close claim-level review.
+
+## Findings
+
+- **141** inventory IDs have more than one distinct Status value across repeated rows.
+- **44** IDs have at least one `mapped — …` status and at least one Partial-family status.
+- The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
+- Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
+- Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
+
+## Mapped-vs-Partial conflicts (highest priority)
+
+| Unit | Inventory topic | Distinct statuses | Source rows |
+|---:|---|---|---|
+| 320 | infinitival clauses | mapped — dedicated/embedded; partial | 572, 1433 |
+| 322 | infinitive with perception verbs | partial; mapped — embedded | 574, 1435 |
+| 324 | `ao + infinitivo` / ao + infinitivo | mapped — embedded; partial | 576, 1437 |
+| 329 | gerundial clauses | mapped — dedicated; partial | 581, 1442 |
+| 341 | aspectual periphrases overview | mapped — dedicated/embedded; partial | 617, 1473 |
+| 343 | continuative constructions | mapped — embedded candidate; partial | 619, 1475 |
+| 349 | `continuar a` / continuar a | mapped — embedded candidate; partial | 625, 1481 |
+| 357 | `ter de / ter que` / ter de / ter que | mapped — dedicated; partial | 633, 1489 |
+| 368 | anticausative `se` / anticausative se | mapped — embedded; partial | 668, 1520 |
+| 407 | echo questions | mapped — embedded candidate; partial | 748, 1597 |
+| 409 | negative questions | partial; mapped — embedded | 750, 1599 |
+| 410 | rhetorical questions | mapped — dedicated candidate; partial | 751, 1600 |
+| 411 | question intonation | mapped — embedded candidate; partial | 752, 1601 |
+| 451 | coordinated adjectives | partial; mapped — embedded | 846, 1679 |
+| 454 | coordination and punctuation | partial; mapped — embedded | 849, 1682 |
+| 464 | free relatives | partial; mapped — embedded | 879, 1711 |
+| 537 | adjectivisation | partial; mapped — embedded | 1036, 1861 |
+| 538 | verbal derivation | partial; mapped — embedded | 1037, 1862 |
+| 541 | compounding | mapped — embedded candidate; partial | 1040, 1865 |
+| 542 | compound nouns | mapped — dedicated; partial | 1041, 1866 |
+| 545 | lexicalisation | partial; mapped — embedded | 1044, 1869 |
+| 581 | pronunciation of unfamiliar words | mapped — embedded; partial | 1109, 1924 |
+| 583 | regional pronunciation variation | partial; mapped — embedded | 1111, 1926 |
+| 599 | semicolon | partial; mapped — embedded | 1147, 1961 |
+| 601 | dash | partial; mapped — embedded | 1149, 1963 |
+| 609 | punctuation and information structure | partial; mapped — embedded | 1157, 1971 |
+| 628 | continuation | mapped — embedded; partial | 1210, 2010 |
+| 636 | evidential/epistemic interpretation | mapped — embedded; partial | 1218, 2018 |
+| 660 | confirmation | mapped — embedded; partial | 1262, 2061 |
+| 664 | hedging | mapped — embedded; partial | 1266, 2065 |
+| 669 | pragmatic uses of negation | mapped — embedded; partial | 1271, 2070 |
+| 701 | paraphrase and grammatical reformulation | partial; mapped — draft candidate | 1323, 2121 |
+| 712 | multiword expressions | mapped — embedded; partial | 1354, 2152 |
+| 713 | formulaic sequences | mapped — embedded; partial | 1355, 2153 |
+| 715 | lexical calques | mapped — embedded; partial | 1357, 2155 |
+| 717 | lexical variation by register | partial; mapped — embedded | 1359, 2157 |
+| 718 | lexical variation by region | partial; mapped — embedded | 1360, 2158 |
+| 729 | social variation | mapped — embedded; partial | 1391, 2188 |
+| 731 | spoken vs written variation | mapped — embedded; partial | 1393, 2190 |
+| 737 | pronunciation variation | mapped — embedded; partial | 1399, 2196 |
+| 738 | lexical variation | partial; mapped — embedded | 1400, 2197 |
+| 740 | variation in agreement | mapped — embedded; partial | 1402, 2199 |
+| 742 | variation in discourse/pragmatics | mapped — embedded; partial | 1404, 2201 |
+| 743 | evidence-scoped regional notes | mapped — dedicated; partial | 1405, 2202 |
+
+## All repeated-row status conflicts
+
+| Unit | Inventory topic | Distinct statuses | Source rows |
+|---:|---|---|---|
+| 318 | infinitive control | mapped — dedicated; mapped — dedicated/embedded | 570, 1431 |
+| 320 | infinitival clauses | mapped — dedicated/embedded; partial | 572, 1433 |
+| 322 | infinitive with perception verbs | partial; mapped — embedded | 574, 1435 |
+| 324 | `ao + infinitivo` / ao + infinitivo | mapped — embedded; partial | 576, 1437 |
+| 329 | gerundial clauses | mapped — dedicated; partial | 581, 1442 |
+| 340 | participle agreement | mapped — embedded candidate; mapped — embedded | 592, 1453 |
+| 341 | aspectual periphrases overview | mapped — dedicated/embedded; partial | 617, 1473 |
+| 343 | continuative constructions | mapped — embedded candidate; partial | 619, 1475 |
+| 345 | repetitive constructions | mapped — dedicated/embedded; mapped — dedicated | 621, 1477 |
+| 349 | `continuar a` / continuar a | mapped — embedded candidate; partial | 625, 1481 |
+| 357 | `ter de / ter que` / ter de / ter que | mapped — dedicated; partial | 633, 1489 |
+| 359 | `poder / dever / querer` / poder / dever / querer | mapped — dedicated; mapped — embedded | 635, 1491 |
+| 360 | phase vs tense vs aspect | mapped — dedicated/embedded; mapped — embedded | 636, 1492 |
+| 368 | anticausative `se` / anticausative se | mapped — embedded; partial | 668, 1520 |
+| 369 | `se` in lexicalised constructions / se in lexicalised constructions | mapped — embedded; mapped — dedicated | 669, 1521 |
+| 377 | negative indefinites | mapped — embedded; mapped — dedicated | 698, 1548 |
+| 378 | `ninguém` / ninguém | mapped — dedicated; mapped — embedded | 699, 1549 |
+| 382 | `jamais` / jamais | mapped — dedicated; mapped — embedded | 703, 1553 |
+| 383 | `nem` / nem | mapped — dedicated; mapped — embedded | 704, 1554 |
+| 388 | negation and clitic placement | mapped — embedded; mapped — dedicated/embedded | 709, 1559 |
+| 389 | negation and mood | mapped — embedded; mapped — dedicated/embedded | 710, 1560 |
+| 393 | interrogative pronouns | mapped — dedicated/embedded; mapped — dedicated | 734, 1583 |
+| 405 | inversion | mapped — dedicated/embedded; mapped — dedicated | 746, 1595 |
+| 407 | echo questions | mapped — embedded candidate; partial | 748, 1597 |
+| 409 | negative questions | partial; mapped — embedded | 750, 1599 |
+| 410 | rhetorical questions | mapped — dedicated candidate; partial | 751, 1600 |
+| 411 | question intonation | mapped — embedded candidate; partial | 752, 1601 |
+| 416 | null-subject syntax | mapped — dedicated; mapped — embedded | 781, 1625 |
+| 417 | predicate structure | mapped — embedded; mapped — dedicated/embedded | 782, 1626 |
+| 422 | adjuncts | mapped — dedicated; mapped — dedicated/embedded | 787, 1631 |
+| 430 | pseudo-clefts | mapped — dedicated; mapped — embedded | 795, 1639 |
+| 431 | focus | mapped — dedicated/embedded; mapped — dedicated | 796, 1640 |
+| 436 | control | mapped — dedicated; mapped — dedicated/embedded | 801, 1645 |
+| 448 | explanatory coordination | mapped — embedded; mapped — dedicated | 843, 1676 |
+| 449 | conclusive coordination | mapped — embedded; mapped — dedicated | 844, 1677 |
+| 451 | coordinated adjectives | partial; mapped — embedded | 846, 1679 |
+| 454 | coordination and punctuation | partial; mapped — embedded | 849, 1682 |
+| 455 | discourse connectives | mapped — dedicated; mapped — dedicated/embedded | 850, 1683 |
+| 456 | subordinate clauses overview | mapped — embedded; mapped — dedicated/embedded | 871, 1703 |
+| 463 | non-restrictive relatives | mapped — dedicated; mapped — embedded | 878, 1710 |
+| 464 | free relatives | partial; mapped — embedded | 879, 1711 |
+| 472 | conformative clauses | mapped — dedicated candidate; mapped — draft candidate | 887, 1719 |
+| 473 | proportional clauses | mapped — dedicated candidate; mapped — draft candidate | 888, 1720 |
+| 474 | modal clauses | mapped — dedicated candidate; mapped — draft candidate | 889, 1721 |
+| 475 | locative clauses | mapped — dedicated candidate; mapped — draft candidate | 890, 1722 |
+| 476 | reduced clauses overview | mapped — dedicated candidate; mapped — draft candidate | 891, 1723 |
+| 477 | infinitival reduced clauses | mapped — dedicated candidate; mapped — draft candidate | 892, 1724 |
+| 478 | gerundial reduced clauses | mapped — dedicated candidate; mapped — draft candidate | 893, 1725 |
+| 479 | participial reduced clauses | mapped — dedicated candidate; mapped — draft candidate | 894, 1726 |
+| 480 | finite vs non-finite subordination | mapped — dedicated candidate; mapped — dedicated | 895, 1727 |
+| 481 | clause mood selection | mapped — embedded; mapped — dedicated/embedded | 896, 1728 |
+| 482 | subordinate-clause punctuation | mapped — dedicated candidate; mapped — dedicated | 897, 1729 |
+| 487 | relative onde | mapped — dedicated; mapped — dedicated/embedded | 926, 1754 |
+| 489 | preposition + relative | mapped — embedded; mapped — dedicated/embedded | 928, 1756 |
+| 492 | relative-clause punctuation | mapped — embedded candidate; mapped — dedicated/embedded | 931, 1759 |
+| 503 | existential ter in Brazilian usage | mapped — dedicated; mapped — dedicated/embedded | 962, 1789 |
+| 506 | temporal fazer | mapped — dedicated/embedded; mapped — embedded | 965, 1792 |
+| 507 | impersonal predicates | mapped — embedded; mapped — dedicated/embedded | 966, 1793 |
+| 510 | passive vs resultative | mapped — dedicated; mapped — dedicated/embedded | 969, 1796 |
+| 511 | nominal agreement overview | mapped — embedded; mapped — dedicated | 990, 1816 |
+| 513 | determiner agreement | mapped — dedicated; mapped — embedded | 992, 1818 |
+| 516 | mixed-gender agreement | mapped — embedded; mapped — dedicated/embedded | 995, 1821 |
+| 517 | coordinated subjects | mapped — dedicated/embedded; mapped — embedded | 996, 1822 |
+| 518 | collective nouns | mapped — embedded; mapped — dedicated/embedded | 997, 1823 |
+| 519 | a gente agreement | mapped — dedicated; mapped — dedicated/embedded | 998, 1824 |
+| 520 | haver agreement | mapped — dedicated; mapped — dedicated/embedded | 999, 1825 |
+| 522 | numeral agreement | mapped — embedded; mapped — dedicated/embedded | 1001, 1827 |
+| 524 | semantic vs grammatical agreement | mapped — embedded; mapped — dedicated/embedded | 1003, 1829 |
+| 525 | agreement in complex noun phrases | mapped — embedded; mapped — dedicated/embedded | 1004, 1830 |
+| 526 | derivation vs inflection | mapped — dedicated/embedded; mapped — dedicated | 1025, 1850 |
+| 536 | nominalisation | mapped — dedicated/embedded; mapped — dedicated | 1035, 1860 |
+| 537 | adjectivisation | partial; mapped — embedded | 1036, 1861 |
+| 538 | verbal derivation | partial; mapped — embedded | 1037, 1862 |
+| 540 | conversion / zero derivation | mapped — embedded candidate; mapped — embedded | 1039, 1864 |
+| 541 | compounding | mapped — embedded candidate; partial | 1040, 1865 |
+| 542 | compound nouns | mapped — dedicated; partial | 1041, 1866 |
+| 545 | lexicalisation | partial; mapped — embedded | 1044, 1869 |
+| 546 | productive vs lexicalised derivation | mapped — embedded; mapped — dedicated | 1065, 1870 |
+| 554 | unstressed-vowel reduction | mapped — embedded; mapped — dedicated/embedded | 1082, 1897 |
+| 561 | r/rr | mapped — dedicated; mapped — dedicated/embedded | 1089, 1904 |
+| 563 | x | mapped — dedicated; mapped — dedicated/embedded | 1091, 1906 |
+| 571 | word stress patterns | mapped — embedded; mapped — dedicated/embedded | 1099, 1914 |
+| 581 | pronunciation of unfamiliar words | mapped — embedded; partial | 1109, 1924 |
+| 583 | regional pronunciation variation | partial; mapped — embedded | 1111, 1926 |
+| 588 | accentuation | mapped — dedicated/embedded; mapped — dedicated/draft | 1136, 1950 |
+| 589 | oxytone/paroxytone/proparoxytone patterns | mapped — dedicated; mapped — dedicated/embedded | 1137, 1951 |
+| 593 | tilde | mapped — dedicated; mapped — dedicated/embedded | 1141, 1955 |
+| 598 | comma | mapped — embedded; mapped — dedicated | 1146, 1960 |
+| 599 | semicolon | partial; mapped — embedded | 1147, 1961 |
+| 601 | dash | partial; mapped — embedded | 1149, 1963 |
+| 606 | punctuation with coordination | mapped — embedded; mapped — dedicated/embedded | 1154, 1968 |
+| 607 | punctuation with subordination | mapped — embedded candidate; mapped — dedicated | 1155, 1969 |
+| 609 | punctuation and information structure | partial; mapped — embedded | 1157, 1971 |
+| 611 | hyphenation | mapped — dedicated candidate; mapped — draft candidate | 1179, 1973 |
+| 613 | compound spelling | mapped — embedded; mapped — draft candidate | 1181, 1975 |
+| 627 | inception | mapped — dedicated; mapped — dedicated/embedded | 1209, 2009 |
+| 628 | continuation | mapped — embedded; partial | 1210, 2010 |
+| 630 | resultative meaning | mapped — dedicated; mapped — dedicated/embedded | 1212, 2012 |
+| 632 | possibility | mapped — dedicated; mapped — embedded | 1214, 2014 |
+| 633 | necessity | mapped — dedicated; mapped — embedded | 1215, 2015 |
+| 636 | evidential/epistemic interpretation | mapped — embedded; partial | 1218, 2018 |
+| 637 | definiteness | mapped — dedicated; mapped — dedicated/embedded | 1219, 2019 |
+| 638 | specificity | mapped — embedded; mapped — dedicated | 1220, 2020 |
+| 640 | deixis | mapped — embedded; mapped — dedicated/embedded | 1222, 2022 |
+| 641 | anaphora | mapped — embedded; mapped — dedicated/embedded | 1223, 2023 |
+| 644 | scope | mapped — dedicated; mapped — dedicated/embedded | 1226, 2026 |
+| 660 | confirmation | mapped — embedded; partial | 1262, 2061 |
+| 664 | hedging | mapped — embedded; partial | 1266, 2065 |
+| 667 | pragmatic particles | mapped — dedicated/embedded; mapped — dedicated | 1269, 2068 |
+| 669 | pragmatic uses of negation | mapped — embedded; partial | 1271, 2070 |
+| 670 | pragmatic uses of diminutives | mapped — dedicated; mapped — dedicated/embedded | 1272, 2071 |
+| 674 | discourse-sensitive interpretation | mapped — embedded; mapped — dedicated/embedded | 1276, 2075 |
+| 677 | theme/rheme | mapped — dedicated; mapped — embedded | 1299, 2097 |
+| 679 | given/new information | mapped — dedicated; mapped — embedded | 1301, 2099 |
+| 680 | contrastive focus | mapped — dedicated; mapped — dedicated/embedded | 1302, 2100 |
+| 682 | lexical cohesion | mapped — embedded; mapped — dedicated | 1304, 2102 |
+| 683 | textual reference | mapped — dedicated/embedded; mapped — dedicated | 1305, 2103 |
+| 695 | direct speech | mapped — dedicated candidate; mapped — draft candidate | 1317, 2115 |
+| 696 | indirect speech | mapped — dedicated candidate; mapped — draft candidate | 1318, 2116 |
+| 697 | reported speech | mapped — dedicated; mapped — draft candidate | 1319, 2117 |
+| 699 | deictic shift in reported speech | mapped — embedded; mapped — draft candidate | 1321, 2119 |
+| 700 | pronoun shift in reported speech | mapped — embedded; mapped — draft candidate | 1322, 2120 |
+| 701 | paraphrase and grammatical reformulation | partial; mapped — draft candidate | 1323, 2121 |
+| 705 | verb–preposition collocations | mapped — dedicated; mapped — dedicated/embedded | 1347, 2145 |
+| 710 | semantic restrictions on lexical combinations | mapped — dedicated/embedded; mapped — embedded | 1352, 2150 |
+| 712 | multiword expressions | mapped — embedded; partial | 1354, 2152 |
+| 713 | formulaic sequences | mapped — embedded; partial | 1355, 2153 |
+| 715 | lexical calques | mapped — embedded; partial | 1357, 2155 |
+| 717 | lexical variation by register | partial; mapped — embedded | 1359, 2157 |
+| 718 | lexical variation by region | partial; mapped — embedded | 1360, 2158 |
+| 725 | standard vs descriptive variation / standard language vs descriptive variation | mapped — dedicated; mapped — dedicated/embedded | 1387, 2184 |
+| 729 | social variation | mapped — embedded; partial | 1391, 2188 |
+| 730 | register variation | mapped — dedicated; mapped — dedicated/embedded | 1392, 2189 |
+| 731 | spoken vs written variation | mapped — embedded; partial | 1393, 2190 |
+| 736 | article variation | mapped — dedicated; mapped — embedded | 1398, 2195 |
+| 737 | pronunciation variation | mapped — embedded; partial | 1399, 2196 |
+| 738 | lexical variation | partial; mapped — embedded | 1400, 2197 |
+| 740 | variation in agreement | mapped — embedded; partial | 1402, 2199 |
+| 741 | variation in syntax | mapped — dedicated/embedded; mapped — embedded | 1403, 2200 |
+| 742 | variation in discourse/pragmatics | mapped — embedded; partial | 1404, 2201 |
+| 743 | evidence-scoped regional notes | mapped — dedicated; partial | 1405, 2202 |
+
+## Resolution protocol
+
+1. Treat the current page body, catalog owner and editorial status as primary evidence; candidate IDs alone are not proof of coverage.
+2. Separate **structural ownership** from **claim-level validation**. A draft owner can justify a structural mapping only when the relevant distinction is actually present; it does not justify publication readiness.
+3. If the repeated rows refer to materially different scopes, split the inventory unit only through an explicit inventory change, not by silently choosing one row.
+4. If a row is obsolete, retain its line reference in the resolution note and explain why the newer disposition supersedes it.
+5. Update the canonical crosswalk only after the row pair/group has been adjudicated. Add a focused regression test when a closure depends on a specific distinction.
+6. Recompute Partial counts from one canonical disposition per unit only after reconciliation; until then, report provisional counts with the normalization method.
+
