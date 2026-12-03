@@ -996,3 +996,15 @@ test("other prepositions distinguish spatial, temporal, scalar and formal uses",
     assert.ok(source.includes(term), "missing other-preposition contrast: " + term);
   }
 });
+
+
+test("negative pronoun guide distinguishes independent pronouns from determiners and negative concord", () => {
+  const source = fs.readFileSync("src/content/pages/negation.ts", "utf8");
+  const start = source.indexOf('id: "negation-ninguem"');
+  assert.notEqual(start, -1);
+  const end = source.indexOf('\n  {', start + 8);
+  const page = source.slice(start, end > start ? end : undefined);
+  for (const term of ["Nenhum deles respondeu.", "самостійний займенник", "Ninguém veio.", "Não vi ninguém.", "Nenhuma resposta chegou."]) {
+    assert.ok(page.includes(term), "missing negative-pronoun distinction: " + term);
+  }
+});
