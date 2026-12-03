@@ -639,3 +639,26 @@ test("minimal yes-no answer catalog entry redirects conceptually to the review-s
   assert.match(page, /єдиний повний довідник|основний зміст/i);
   assert.match(page, /status: "draft"/);
 });
+
+
+test("discourse markers distinguish pragmatic functions and connective syntax", () => {
+  const source = fs.readFileSync("src/content/pages/discourse.ts", "utf8");
+  const start = source.indexOf('id: "discourse-markers"');
+  const end = source.indexOf('id: "information-structure"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+
+  assert.match(page, /часову послідовність|часов/);
+  assert.match(page, /Afinal, o que aconteceu\?/);
+  assert.match(page, /Enfim, chegámos a um acordo/);
+  assert.match(page, /Não estudei para o exame; não fui, portanto, aprovado/);
+  assert.match(page, /Estou constipado\. Vou, contudo, trabalhar/);
+  assert.match(page, /Estou constipado, mas vou trabalhar/);
+  assert.match(page, /зв'язковий прислівник|зв'язкові прислівники/);
+  assert.match(page, /PT-PT/);
+  assert.match(page, /PT-BR/);
+  assert.match(page, /A classe de palavras de portanto/);
+  assert.match(page, /O que, afinal, significa afinal/);
+  assert.match(page, /Competição entre afinal e enfim/);
+});
