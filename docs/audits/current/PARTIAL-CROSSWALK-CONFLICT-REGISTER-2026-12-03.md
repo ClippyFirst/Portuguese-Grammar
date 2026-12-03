@@ -594,7 +594,7 @@ Inspected `adverbs.ts`, `adverbs-deep.ts` and `determiners.ts` candidate owners.
 - **771 adverbial modification of the noun phrase:** the adverb pages distinguish degree modification from nominal quantification (e.g. `muito interessante` vs `muito trabalho`), but do not analyse adverb-like NP modifiers such as `quase`, `até` and `mesmo`, their attachment/scope or category diagnostics. Do not count determiners/quantifiers as adverbs.
 - **781 adverbial register variation:** adverb pages discuss position/scope and limited PT-BR/PT-PT naturalness differences, but no register-labelled inventory of adverbs/adverbial locutions across colloquial, neutral, formal and academic usage was found.
 
-No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 129 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
+No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 118 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
 
 
 ## Повний актуальний реєстр Partial (перевірено 2026-12-03)
@@ -700,18 +700,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ### Семантика й інтерпретація (12)
 
-- **616. lexical vs grammatical meaning**
-- **619. lexical aspect**
-- **620. event structure**
-- **621. states**
-- **622. activities**
-- **623. accomplishments**
-- **624. achievements**
-- **628. continuation**
-- **629. termination**
 - **642. cataphora**
-- **645. semantic ambiguity**
-- **646. structural ambiguity**
 
 ### Прагматика (4)
 
@@ -814,3 +803,8 @@ Units **163, 164, 165, 166, 167, 171, 172, 173, 174 and 178** were moved out of 
 ## 2026-12-03 pragmatic speech-act drafts
 
 Units **654, 658, 661 and 673** now have dedicated catalogued draft owners in `pragmatics.ts`: offers, agreement/disagreement, refusals and conversational implicature. The crosswalk’s repeated Partial rows for these IDs have been reconciled in place. Current unresolved Partial-family count: **129**. These are draft pages; source verification, editorial QA and CI validation remain open.
+
+
+## 2026-12-03 semantic drafts
+
+Units **616, 619–624, 628–629, 645–646** now have dedicated catalogued draft owners in `semantics.ts`. The crosswalk reconciles all repeated Partial rows for these IDs. Current unresolved Partial-family inventory: **118**. Drafts still need specialist/source verification, editorial QA and passing CI.
