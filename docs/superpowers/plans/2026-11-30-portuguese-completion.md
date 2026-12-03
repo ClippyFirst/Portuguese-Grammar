@@ -642,3 +642,12 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - The imperative-softening source mismatch is a concrete reason not to map ID 847 yet. Do not treat a source list's presence as evidence that it supports the page's claims.
 - Recalculated crosswalk: **1,379 data rows, 889 unique IDs, 97 repeated-status conflicts, zero mapped-vs-Partial conflicts, 172 unique Partial-family IDs**.
 - No catalog IDs, routes, publication states or `main` content changed. PR #14 remains draft.
+
+
+### Null arguments, ellipsis and related reference structures — 11 owner mappings (2026-12-03)
+
+- Inspected actual bodies in `core-production-3.ts`, `reference-production-2.ts`, `coverage-closure-production-2.ts` and `phonetics.ts`.
+- Changed 11 units to mapped candidate: 876–881 and 883–887. Dedicated draft owners cover null direct/oblique objects, null possessors, VP ellipsis, emphatic affirmation, biased polar questions and bare nominals/topic-subject constructions. One integrated draft owner covers three separate null-subject inventory units (885–887); this is one page owner, not three duplicate pages.
+- Retained Partial for 882 because its canonical `minimal-answers` owner is still review-status, and for 888 because secondary stress is embedded in the general stress page with only a BP-specific source and no PT-PT/style-specific evidence.
+- All mapped candidate owners remain draft. This records structural ownership only, not claim-level closure or publication approval.
+- Recalculated crosswalk: 1,379 data rows, 889 unique IDs, 97 repeated-status conflicts, zero mapped-vs-Partial conflicts and 161 unique Partial-family IDs.
