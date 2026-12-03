@@ -891,3 +891,90 @@ test("adjective degree and compound guides cover analytic patterns, irregular al
   assert.match(irregular, /melhor/);
   assert.match(irregular, /pior/);
 });
+
+
+test("partial interjection owner preserves pragmatic distinctions, regional labels and source trail", () => {
+  const source = fs.readFileSync("src/content/pages/fundamentals-production.ts", "utf8");
+  const start = source.indexOf('id: "interjections"');
+  assert.notEqual(start, -1);
+  const page = source.slice(start);
+  assert.match(page, /status: "draft"/);
+  for (const term of [
+    "первинні вигуки", "вторинне вигукове вживання", "Locuções interjetivas",
+    "Olá, João!", "Ó João, espera!", "que nada!", "Ué, já acabou?",
+    "дискурсивний маркер", "функціональні відповідності"
+  ]) {
+    assert.ok(page.includes(term), "missing interjection distinction: " + term);
+  }
+  for (const sourceName of ["Infopédia", "Ciberdúvidas", "SciELO", "Priberam", "Universidade Aberta"]) {
+    assert.ok(page.includes(sourceName), "missing interjection source: " + sourceName);
+  }
+  assert.match(page, /не робиться твердження про єдину норму всіх лузофонних країн/);
+});
+
+test("partial sentence-type owners distinguish syntax, prosody, punctuation and speech acts", () => {
+  const wordOrder = fs.readFileSync("src/content/pages/sentence-types-production-2.ts", "utf8");
+  const rhetorical = fs.readFileSync("src/content/pages/sentence-types-production.ts", "utf8");
+  const closure = fs.readFileSync("src/content/pages/coverage-closure-production-3.ts", "utf8");
+  const take = (source, id, nextId) => {
+    const start = source.indexOf('id: "' + id + '"');
+    assert.notEqual(start, -1, "missing page " + id);
+    const end = nextId ? source.indexOf('id: "' + nextId + '"', start + 8) : -1;
+    return source.slice(start, end > start ? end : undefined);
+  };
+  const intonation = take(wordOrder, "sentence-type-vs-intonation", "sentence-type-vs-punctuation");
+  const punctuation = take(wordOrder, "sentence-type-vs-punctuation", "illocutionary-force-and-grammatical-form");
+  const speechAct = take(wordOrder, "sentence-type-vs-speech-act", "sentence-type-vs-intonation");
+  const exclamativeOrder = take(wordOrder, "exclamative-word-order", "imperative-softening-intensification");
+  const illocution = take(wordOrder, "illocutionary-force-and-grammatical-form", "grammaticalisation-of-discourse-functions");
+  const grammaticalisation = take(wordOrder, "grammaticalisation-of-discourse-functions");
+  const rhetoricalPage = take(rhetorical, "rhetorical-questions");
+  const fragments = take(closure, "sentence-fragments", "optative-wish-constructions");
+  const optative = take(closure, "optative-wish-constructions", "hortative-exhortative-constructions");
+  const hortative = take(closure, "hortative-exhortative-constructions", "frequency-adverbs");
+  const tags = take(closure, "question-tags", "echo-questions");
+  const echo = take(closure, "echo-questions");
+  for (const page of [intonation, punctuation, speechAct, exclamativeOrder, illocution, grammaticalisation, rhetoricalPage, fragments, optative, hortative, tags, echo]) {
+    assert.match(page, /status: "draft"/);
+  }
+  assert.match(intonation, /Amanhã\?/);
+  assert.match(punctuation, /Ah! Que bom que vieste!/);
+  assert.match(speechAct, /Pode fechar a janela\?/);
+  assert.match(exclamativeOrder, /Como estas crianças crescem!/);
+  assert.match(illocution, /Está frio aqui/);
+  assert.match(grammaticalisation, /Olha, não sei/);
+  assert.match(rhetoricalPage, /Quem poderia acreditar nisso\?/);
+  assert.match(fragments, /Muito giro/);
+  assert.match(optative, /Oxalá/);
+  assert.match(hortative, /Vamos começar/);
+  assert.match(tags, /A Joana não saiu, pois não\?/);
+  assert.match(echo, /Você comeu o quê\?/);
+});
+
+test("late Partial syntax owners keep null arguments, topic-subject and ellipsis distinct", () => {
+  const core = fs.readFileSync("src/content/pages/core-production-3.ts", "utf8");
+  const nullSubjects = fs.readFileSync("src/content/pages/coverage-closure-production-2.ts", "utf8");
+  const reference = fs.readFileSync("src/content/pages/reference-production-2.ts", "utf8");
+  const phonetics = fs.readFileSync("src/content/pages/phonetics.ts", "utf8");
+  for (const id of ["null-direct-objects", "null-oblique-objects", "null-possessors", "vp-ellipsis", "bare-nominals", "brazilian-topic-subject"]) {
+    assert.ok(core.includes('id: "' + id + '"'), "missing late Partial page " + id);
+  }
+  for (const id of ["definite-null-subjects", "indefinite-null-subjects", "expletive-null-subjects"]) {
+    assert.ok(reference.includes('id: "' + id + '"'), "missing null-subject alias/catalog page " + id);
+  }
+  assert.match(nullSubjects, /referential pro/);
+  assert.match(nullSubjects, /PT-BR/);
+  assert.match(core, /Gostas de café\? — Gosto\./);
+  assert.match(core, /A Maria lavou as mãos/);
+  assert.match(core, /V-stranding VP ellipsis/);
+  assert.match(core, /Essa casa bate muito sol/);
+  assert.match(core, /left dislocation/);
+  assert.match(core, /bare singulars/);
+  assert.match(phonetics, /Вторинна виділеність може припадати на переднаголошені склади/);
+  assert.match(phonetics, /Major/);
+  const aliasStart = reference.indexOf('id: "minimal-yes-no-answers"');
+  assert.notEqual(aliasStart, -1);
+  const alias = reference.slice(aliasStart);
+  assert.match(alias, /Єдиний повний довідник/);
+  assert.match(alias, /minimal-answers/);
+});
