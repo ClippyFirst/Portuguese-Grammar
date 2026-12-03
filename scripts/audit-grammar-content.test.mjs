@@ -774,5 +774,5 @@ test("noun gender classes distinguish common-gender, epicene and overcommon noun
   assert.match(page, /macho\/fêmea/);
   assert.match(page, /O software/);
   assert.match(page, /O João/);
-  assert.match(page, /a Lisboa/);
+  assert.match(page, /a Madeira/);
 });
