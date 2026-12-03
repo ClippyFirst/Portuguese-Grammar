@@ -185,122 +185,122 @@ export const pages: GrammarPage[] = [
     learnerQuestions: ["Яке значення дієслова активне?", "Які аргументи воно вибирає в цьому значенні?", "Чи змінився прийменник або тип доповнення?", "Чи форма маркована різновидом або регістром?", "Чи альтернативна рамка справді синонімічна?"],
   },
   {
-    "id": "oblique-complements",
-    "slug": "oblique-complements",
-    "category": "valency",
-    "titleUk": "Облічні (прийменникові) комплементи",
-    "titlePt": "Complementos oblíquos",
-    "titleEn": "Oblique complements",
-    "summary": "Як відрізнити вибраний прийменниковий аргумент від вільної обставини й об'єктних комплементів.",
-    "aliases": [
+id: "oblique-complements",
+slug: "oblique-complements",
+category: "valency",
+titleUk: "Облічні (прийменникові) комплементи",
+titlePt: "Complementos oblíquos",
+titleEn: "Oblique complements",
+summary: "Як відрізнити вибраний прийменниковий аргумент від вільної обставини й об'єктних комплементів.",
+aliases: [
       "oblique complement",
       "complemento oblíquo",
       "прийменниковий аргумент"
     ],
-    "related": [
+related: [
       "verb-complement-types",
       "government-overview",
       "argument-vs-adjunct",
       "null-oblique-objects",
       "verb-valency-frames"
     ],
-    "status": "draft",
-    "depth": "high",
-    "ukrainianContrast": "high",
-    "intro": "**Oblique complement** (`complemento oblíquo`) — прийменниковий компонент, який у конкретному значенні предиката заповнює вибрану ним позицію. Він не тотожний прямому об'єкту, дативному непрямому об'єкту або будь-якій вільній обставині. Назви й межі функцій у граматиках можуть відрізнятися; для навчання показуйте селекцію предиката та форму реалізації.",
-    "uses": [
+status: "draft",
+depth: "high",
+ukrainianContrast: "high",
+intro: "**Oblique complement** (`complemento oblíquo`) — прийменниковий компонент, який у конкретному значенні предиката заповнює вибрану ним позицію. Він не тотожний прямому об'єкту, дативному непрямому об'єкту або будь-якій вільній обставині. Назви й межі функцій у граматиках можуть відрізнятися; для навчання показуйте селекцію предиката та форму реалізації.",
+uses: [
       {
-        "title": "Вибраний прийменниковий компонент",
-        "body": "Предикат відкриває локативну, тематичну або іншу PP-позицію.",
-        "examples": [
+title: "Вибраний прийменниковий компонент",
+body: "Предикат відкриває локативну, тематичну або іншу PP-позицію.",
+examples: [
           {
-            "pt": "A Ana mora em Lisboa.",
-            "uk": "Ана живе в Лісабоні."
+pt: "A Ana mora em Lisboa.",
+uk: "Ана живе в Лісабоні."
           },
           {
-            "pt": "O Rui gosta de música.",
-            "uk": "Руї любить музику."
+pt: "O Rui gosta de música.",
+uk: "Руї любить музику."
           },
           {
-            "pt": "Preciso de ajuda.",
-            "uk": "Мені потрібна допомога."
+pt: "Preciso de ajuda.",
+uk: "Мені потрібна допомога."
           }
         ]
       },
       {
-        "title": "Контраст із вільною обставиною",
-        "body": "Час або спосіб часто додається незалежно від валентності конкретного дієслова.",
-        "examples": [
+title: "Контраст із вільною обставиною",
+body: "Час або спосіб часто додається незалежно від валентності конкретного дієслова.",
+examples: [
           {
-            "pt": "A Ana trabalhou ontem.",
-            "uk": "Ана працювала вчора."
+pt: "A Ana trabalhou ontem.",
+uk: "Ана працювала вчора."
           },
           {
-            "pt": "A Ana trabalhou em Lisboa ontem.",
-            "uk": "Ана працювала в Лісабоні вчора."
+pt: "A Ana trabalhou em Lisboa ontem.",
+uk: "Ана працювала в Лісабоні вчора."
           }
         ]
       },
       {
-        "title": "PP не завжди є облічним комплементом",
-        "body": "PP може залежати від іменника/прикметника або бути вільним модифікатором.",
-        "examples": [
+title: "PP не завжди є облічним комплементом",
+body: "PP може залежати від іменника/прикметника або бути вільним модифікатором.",
+examples: [
           {
-            "pt": "Tenho orgulho de ti.",
-            "uk": "Я пишаюся тобою."
+pt: "Tenho orgulho de ti.",
+uk: "Я пишаюся тобою."
           },
           {
-            "pt": "O livro na mesa é meu.",
-            "uk": "Книжка на столі — моя."
+pt: "O livro na mesa é meu.",
+uk: "Книжка на столі — моя."
           }
         ]
       }
     ],
-    "examples": [
+examples: [
       {
-        "pt": "Ele depende dos pais.",
-        "uk": "Він залежить від батьків."
+pt: "Ele depende dos pais.",
+uk: "Він залежить від батьків."
       },
       {
-        "pt": "A Ana pôs o livro na mesa.",
-        "uk": "Ана поклала книжку на стіл."
+pt: "A Ana pôs o livro na mesa.",
+uk: "Ана поклала книжку на стіл."
       }
     ],
-    "exceptions": "Не визначайте аргумент лише за обов'язковістю: аргументи можуть опускатися в контексті, а деякі обставини потрібні для природної інтерпретації. Використовуйте разом селекцію, значення й контрастні рамки.",
-    "mistakes": [
+exceptions: "Не визначайте аргумент лише за обов'язковістю: аргументи можуть опускатися в контексті, а деякі обставини потрібні для природної інтерпретації. Використовуйте разом селекцію, значення й контрастні рамки.",
+mistakes: [
       {
-        "wrong": "вважати кожну PP після дієслова обставиною",
-        "right": "перевіряти, чи вибирає її конкретне значення предиката",
-        "why": "Лексична валентність може вимагати прийменникового аргументу."
+wrong: "вважати кожну PP після дієслова обставиною",
+right: "перевіряти, чи вибирає її конкретне значення предиката",
+why: "Лексична валентність може вимагати прийменникового аргументу."
       },
       {
-        "wrong": "вважати кожну PP аргументом",
-        "right": "перевіряти, чи це вільний модифікатор або залежний іншої вершини",
-        "why": "PP може модифікувати іменник, прикметник або всю клаузу."
+wrong: "вважати кожну PP аргументом",
+right: "перевіряти, чи це вільний модифікатор або залежний іншої вершини",
+why: "PP може модифікувати іменник, прикметник або всю клаузу."
       }
     ],
-    "ukrainian": "Українська часто кодує аналогічні відношення відмінком (`залежати від`, `пишатися кимось`), а португальська — прийменником і лексичною моделлю.",
-    "brPt": "Термінологія й окремі рамки можуть різнитися між PT-BR та PT-PT; не створюйте універсальної таблиці з одного різновиду.",
-    "regional": "Приклади ілюструють типи; конкретні лексичні рамки перевіряйте за словниками й корпусами.",
-    "sources": [
+ukrainian: "Українська часто кодує аналогічні відношення відмінком (`залежати від`, `пишатися кимось`), а португальська — прийменником і лексичною моделлю.",
+brPt: "Термінологія й окремі рамки можуть різнитися між PT-BR та PT-PT; не створюйте універсальної таблиці з одного різновиду.",
+regional: "Приклади ілюструють типи; конкретні лексичні рамки перевіряйте за словниками й корпусами.",
+sources: [
       {
-        "label": "VISL Portuguese Syntax — Syntax manual",
-        "url": "https://edu.visl.dk/visl/pt/info/syntaxmanual_2.html",
-        "note": "Clause constituents, valency and argument/adjunct distinction."
+label: "VISL Portuguese Syntax — Syntax manual",
+url: "https://edu.visl.dk/visl/pt/info/syntaxmanual_2.html",
+note: "Clause constituents, valency and argument/adjunct distinction."
       },
       {
-        "label": "VISL — Clause types and argument/adjunct distinction",
-        "url": "https://edu.visl.dk/visl/pt/info/syntaxmanual_2.html"
+label: "VISL — Clause types and argument/adjunct distinction",
+url: "https://edu.visl.dk/visl/pt/info/syntaxmanual_2.html"
       }
     ],
-    "formulas": [
+formulas: [
       {
-        "label": "Типова рамка",
-        "pattern": "V + P + NP / clause",
-        "note": "Прийменник може бути частиною лексичної моделі: gostar de, precisar de, morar em."
+label: "Типова рамка",
+pattern: "V + P + NP / clause",
+note: "Прийменник може бути частиною лексичної моделі: gostar de, precisar de, morar em."
       }
     ],
-    "markers": [
+markers: [
       "complemento oblíquo",
       "regência",
       "preposição",
@@ -309,128 +309,128 @@ export const pages: GrammarPage[] = [
     ]
   },
   {
-    "id": "predicative-complements",
-    "slug": "predicative-complements",
-    "category": "valency",
-    "titleUk": "Предикативний комплемент",
-    "titlePt": "Complemento predicativo",
-    "titleEn": "Predicative complements",
-    "summary": "Предикативна характеристика підмета або об'єкта після копульних і складних перехідних дієслів.",
-    "aliases": [
+id: "predicative-complements",
+slug: "predicative-complements",
+category: "valency",
+titleUk: "Предикативний комплемент",
+titlePt: "Complemento predicativo",
+titleEn: "Predicative complements",
+summary: "Предикативна характеристика підмета або об'єкта після копульних і складних перехідних дієслів.",
+aliases: [
       "predicative complement",
       "complemento predicativo",
       "subject complement",
       "object complement"
     ],
-    "related": [
+related: [
       "predicate-structure",
       "verb-complement-types",
       "predicative-adjectives",
       "complex-predicates",
       "verb-valency-frames"
     ],
-    "status": "draft",
-    "depth": "high",
-    "ukrainianContrast": "high",
-    "intro": "**Предикативний комплемент** (`complemento predicativo`) приписує властивість або ідентифікацію підмету чи об'єкту. У `A Ana está cansada` прикметник характеризує підмет; у `Considero a Ana competente` — об'єкт `a Ana`. Він відрізняється від звичайного об'єкта й від вільної обставини.",
-    "uses": [
+status: "draft",
+depth: "high",
+ukrainianContrast: "high",
+intro: "**Предикативний комплемент** (`complemento predicativo`) приписує властивість або ідентифікацію підмету чи об'єкту. У `A Ana está cansada` прикметник характеризує підмет; у `Considero a Ana competente` — об'єкт `a Ana`. Він відрізняється від звичайного об'єкта й від вільної обставини.",
+uses: [
       {
-        "title": "Комплемент підмета",
-        "body": "Копульне або напівкопульне дієслово поєднує підмет із прикметником чи іменною групою.",
-        "examples": [
+title: "Комплемент підмета",
+body: "Копульне або напівкопульне дієслово поєднує підмет із прикметником чи іменною групою.",
+examples: [
           {
-            "pt": "A Ana está cansada.",
-            "uk": "Ана стомлена."
+pt: "A Ana está cansada.",
+uk: "Ана стомлена."
           },
           {
-            "pt": "O Rui é médico.",
-            "uk": "Руї — лікар."
+pt: "O Rui é médico.",
+uk: "Руї — лікар."
           },
           {
-            "pt": "A situação ficou complicada.",
-            "uk": "Ситуація стала складною."
+pt: "A situação ficou complicada.",
+uk: "Ситуація стала складною."
           }
         ]
       },
       {
-        "title": "Комплемент об'єкта",
-        "body": "Деякі дієслова приписують об'єкту характеристику або статус.",
-        "examples": [
+title: "Комплемент об'єкта",
+body: "Деякі дієслова приписують об'єкту характеристику або статус.",
+examples: [
           {
-            "pt": "Considero a Ana competente.",
-            "uk": "Вважаю Ану компетентною."
+pt: "Considero a Ana competente.",
+uk: "Вважаю Ану компетентною."
           },
           {
-            "pt": "Ele deixou a porta aberta.",
-            "uk": "Він залишив двері відчиненими."
+pt: "Ele deixou a porta aberta.",
+uk: "Він залишив двері відчиненими."
           }
         ]
       },
       {
-        "title": "Контраст зі способом дії",
-        "body": "Порівнюйте характеристику учасника з описом способу.",
-        "examples": [
+title: "Контраст зі способом дії",
+body: "Порівнюйте характеристику учасника з описом способу.",
+examples: [
           {
-            "pt": "A Ana chegou cansada.",
-            "uk": "Ана приїхала стомлена."
+pt: "A Ana chegou cansada.",
+uk: "Ана приїхала стомлена."
           },
           {
-            "pt": "A Ana chegou rapidamente.",
-            "uk": "Ана приїхала швидко."
+pt: "A Ana chegou rapidamente.",
+uk: "Ана приїхала швидко."
           }
         ]
       }
     ],
-    "examples": [
+examples: [
       {
-        "pt": "Os alunos parecem preparados.",
-        "uk": "Учні здаються підготовленими."
+pt: "Os alunos parecem preparados.",
+uk: "Учні здаються підготовленими."
       },
       {
-        "pt": "Nomearam o Rui diretor.",
-        "uk": "Руї призначили директором."
+pt: "Nomearam o Rui diretor.",
+uk: "Руї призначили директором."
       }
     ],
-    "exceptions": "Не кожен прикметник після дієслова має однаковий аналіз: `chegou cansada` може трактуватися як вторинна предикація або обставинний компонент залежно від рамки й теорії. Дієслова `ser`, `estar`, `ficar`, `parecer`, `considerar`, `deixar` мають різні значення та рамки.",
-    "mistakes": [
+exceptions: "Не кожен прикметник після дієслова має однаковий аналіз: `chegou cansada` може трактуватися як вторинна предикація або обставинний компонент залежно від рамки й теорії. Дієслова `ser`, `estar`, `ficar`, `parecer`, `considerar`, `deixar` мають різні значення та рамки.",
+mistakes: [
       {
-        "wrong": "вважати cansada в A Ana está cansada звичайним об'єктом",
-        "right": "визначити, кого характеризує прикметник",
-        "why": "Предикативний компонент приписує властивість підмету."
+wrong: "вважати cansada в A Ana está cansada звичайним об'єктом",
+right: "визначити, кого характеризує прикметник",
+why: "Предикативний компонент приписує властивість підмету."
       },
       {
-        "wrong": "ототожнювати predicativo з прислівником способу",
-        "right": "перевіряти, чи описано стан учасника або спосіб дії",
-        "why": "`competente` характеризує Ana; `rapidamente` описує дію."
+wrong: "ототожнювати predicativo з прислівником способу",
+right: "перевіряти, чи описано стан учасника або спосіб дії",
+why: "`competente` характеризує Ana; `rapidamente` описує дію."
       }
     ],
-    "ukrainian": "Український складений іменний присудок і конструкції «вважаю її компетентною» дають паралелі, але функційні назви можуть відрізнятися.",
-    "brPt": "Базові моделі спільні; вибір `ser/estar/ficar` та окремі дієслівні рамки мають власні семантичні й регіональні нюанси.",
-    "regional": "Не узагальнюйте один функційний опис на всі граматичні школи.",
-    "sources": [
+ukrainian: "Український складений іменний присудок і конструкції «вважаю її компетентною» дають паралелі, але функційні назви можуть відрізнятися.",
+brPt: "Базові моделі спільні; вибір `ser/estar/ficar` та окремі дієслівні рамки мають власні семантичні й регіональні нюанси.",
+regional: "Не узагальнюйте один функційний опис на всі граматичні школи.",
+sources: [
       {
-        "label": "VISL Portuguese Syntax — Function of verbal constituents",
-        "url": "https://edu.visl.dk/visl/pt/info/syntaxmanual_5.html",
-        "note": "Predicator, arguments, objects and predicative complements."
+label: "VISL Portuguese Syntax — Function of verbal constituents",
+url: "https://edu.visl.dk/visl/pt/info/syntaxmanual_5.html",
+note: "Predicator, arguments, objects and predicative complements."
       },
       {
-        "label": "VISL Portuguese Syntax — Syntax manual",
-        "url": "https://edu.visl.dk/visl/pt/info/syntaxmanual_2.html",
-        "note": "Clause constituents, valency and argument/adjunct distinction."
+label: "VISL Portuguese Syntax — Syntax manual",
+url: "https://edu.visl.dk/visl/pt/info/syntaxmanual_2.html",
+note: "Clause constituents, valency and argument/adjunct distinction."
       }
     ],
-    "formulas": [
+formulas: [
       {
-        "label": "Комплемент підмета",
-        "pattern": "SUBJECT + ser/estar/ficar/parecer + PREDICATIVE"
+label: "Комплемент підмета",
+pattern: "SUBJECT + ser/estar/ficar/parecer + PREDICATIVE"
       },
       {
-        "label": "Комплемент об'єкта",
-        "pattern": "V + OBJECT + PREDICATIVE",
-        "note": "Об'єкт і предикативний компонент пов'язані відношенням приписування властивості."
+label: "Комплемент об'єкта",
+pattern: "V + OBJECT + PREDICATIVE",
+note: "Об'єкт і предикативний компонент пов'язані відношенням приписування властивості."
       }
     ],
-    "markers": [
+markers: [
       "complemento predicativo do sujeito",
       "complemento predicativo do objeto",
       "cópula",
