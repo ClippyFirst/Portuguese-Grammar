@@ -10,8 +10,8 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 ## Findings
 
-- **138** inventory IDs have more than one distinct Status value after this adjudication pass (141 in the original 2026-12-03 baseline).
-- **41** IDs remain with at least one `mapped — …` status and at least one Partial-family status (three were resolved from page-level evidence in this pass).
+- **133** inventory IDs have more than one distinct Status value after two adjudication passes (141 in the original 2026-12-03 baseline).
+- **36** IDs remain with at least one `mapped — …` status and at least one Partial-family status (eight have now been resolved from page-level evidence).
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -26,12 +26,7 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 | 349 | `continuar a` / continuar a | mapped — embedded candidate; partial | 625, 1481 |
 | 357 | `ter de / ter que` / ter de / ter que | mapped — dedicated; partial | 633, 1489 |
 | 368 | anticausative `se` / anticausative se | mapped — embedded; partial | 668, 1520 |
-| 407 | echo questions | mapped — embedded candidate; partial | 748, 1597 |
-| 409 | negative questions | partial; mapped — embedded | 750, 1599 |
-| 410 | rhetorical questions | mapped — dedicated candidate; partial | 751, 1600 |
-| 411 | question intonation | mapped — embedded candidate; partial | 752, 1601 |
 | 451 | coordinated adjectives | partial; mapped — embedded | 846, 1679 |
-| 454 | coordination and punctuation | partial; mapped — embedded | 849, 1682 |
 | 464 | free relatives | partial; mapped — embedded | 879, 1711 |
 | 537 | adjectivisation | partial; mapped — embedded | 1036, 1861 |
 | 538 | verbal derivation | partial; mapped — embedded | 1037, 1862 |
@@ -86,10 +81,6 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 | 389 | negation and mood | mapped — embedded; mapped — dedicated/embedded | 710, 1560 |
 | 393 | interrogative pronouns | mapped — dedicated/embedded; mapped — dedicated | 734, 1583 |
 | 405 | inversion | mapped — dedicated/embedded; mapped — dedicated | 746, 1595 |
-| 407 | echo questions | mapped — embedded candidate; partial | 748, 1597 |
-| 409 | negative questions | partial; mapped — embedded | 750, 1599 |
-| 410 | rhetorical questions | mapped — dedicated candidate; partial | 751, 1600 |
-| 411 | question intonation | mapped — embedded candidate; partial | 752, 1601 |
 | 416 | null-subject syntax | mapped — dedicated; mapped — embedded | 781, 1625 |
 | 417 | predicate structure | mapped — embedded; mapped — dedicated/embedded | 782, 1626 |
 | 422 | adjuncts | mapped — dedicated; mapped — dedicated/embedded | 787, 1631 |
@@ -99,7 +90,6 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 | 448 | explanatory coordination | mapped — embedded; mapped — dedicated | 843, 1676 |
 | 449 | conclusive coordination | mapped — embedded; mapped — dedicated | 844, 1677 |
 | 451 | coordinated adjectives | partial; mapped — embedded | 846, 1679 |
-| 454 | coordination and punctuation | partial; mapped — embedded | 849, 1682 |
 | 455 | discourse connectives | mapped — dedicated; mapped — dedicated/embedded | 850, 1683 |
 | 456 | subordinate clauses overview | mapped — embedded; mapped — dedicated/embedded | 871, 1703 |
 | 463 | non-restrictive relatives | mapped — dedicated; mapped — embedded | 878, 1710 |
@@ -240,3 +230,25 @@ The three Partial-family rows were updated to these evidence-backed structural d
 | 368 — anticausative `se` | **retain Partial** | `se-middle` explicitly labels itself middle/anticausative and gives causative alternations, but the inventory separately lists middle and anticausative; the page does not yet establish whether these are distinct intended units or overlapping labels with separate diagnostics. |
 
 These six cases were not promoted. Their Partial status is an evidence-based scope decision, not a claim that no related material exists.
+
+
+## Adjudication pass 2 — questions and coordination punctuation (2026-12-03)
+
+| Unit | Decision | Page-level evidence | Remaining boundary |
+|---:|---|---|---|
+| 407 | **mapped — dedicated** | Dedicated `echo-questions` page covers reactive repetition for unheard words, surprise, quantity/reference clarification and contextual wh-in-situ; `sentence-type-vs-intonation` adds prosodic interpretation. | Both pages remain draft; detailed prosodic variation still needs review. |
+| 409 | **mapped — embedded** | `questions-yesno` has a dedicated expected-answer/bias section with negative PT-BR and PT-PT examples, neutral comparison and explicit context/prosody/discourse caveats. | Response-polarity patterns and a fuller presupposition account remain depth checks. |
+| 410 | **mapped — dedicated** | Dedicated `rhetorical-questions` page distinguishes information-seeking from obvious-answer, evaluative and reproachful rhetorical uses. | Draft status and claim-level review remain open. |
+| 411 | **mapped — embedded** | `sentence-type-vs-intonation` explains prosodic contribution, yes/no question intonation, echo/surprise and the difference between prosody and punctuation. | No detailed contour inventory or perception/production progression. |
+| 454 | **mapped — embedded** | `punctuation` explicitly contrasts comma with `mas` and no comma with `e`; `coordinating` adds connector-placement punctuation notes. | Multi-member lists and coordination edge cases need further depth. |
+
+The corresponding repeated-row dispositions were aligned to these page-backed mappings. Together with pass 1, the original baseline of 141 conflicting IDs is now **133**, with **36** mapped-vs-Partial conflicts remaining.
+
+### Partial-family cases retained after this pass
+
+| Unit | Decision | Why Partial remains |
+|---:|---|---|
+| 451 — coordinated adjectives | **retain Partial** | `coordination` gives a predicative adjective pair (`O livro é interessante e completo`), but does not yet teach coordinated attributive adjective phrases, shared modification and agreement diagnostics as a system. |
+| 464 — free relatives | **retain Partial pending owner verification** | The newer row points to `relative-quem`, but no canonical page body with that ID was located in the inspected source modules. The catalog/crosswalk reference alone is not proof of a module-backed owner; verify the loader-selected page before promotion. |
+
+No content-page editorial status was changed, and no claim-level closure was asserted.
