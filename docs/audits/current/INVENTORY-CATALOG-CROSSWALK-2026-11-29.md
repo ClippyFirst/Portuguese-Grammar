@@ -3078,6 +3078,6 @@ Added four dedicated draft pages in `sentence-types-production-2.ts` and catalog
 - **837** → `directive-constructions`: direct imperatives, indirect questions and formal subjunctive/conditional requests.
 - **838 and 840** → `affirmative-marked-declaratives`: polarity, emphasis, topicalization and marked declarative focus.
 - **847** → existing `imperative-softening-intensification` draft owner; broader particle/intonation inventory remains open.
-- **851** → `sentence-type-variation-pt-br-pt-pt`: variety-labelled question/directive/clitic/prosody comparison with cautions against overgeneralisation.
+- **851** → existing regional page `sentence-type-variation-pt-br-pt-pt` in `regional.ts`, expanded with question, address and imperative/clitic examples plus a comparison table.
 
 All repeated Partial rows for these six units were reconciled to `mapped — dedicated (draft)`. These are draft owners only; specialist source review, variety-specific evidence and publication QA remain open. Remaining Partial-family inventory decreases from 89 to **83**.
