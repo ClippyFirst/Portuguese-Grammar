@@ -569,3 +569,10 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Resolved unit 454 as `mapped — embedded`: the punctuation page contrasts comma use with `mas` and no comma with `e`; the conjunction page adds connector-placement notes.
 - Retained Partial for 451 because coordinated predicate adjectives are exemplified but coordinated attributive adjective phrases/shared modification/agreement diagnostics are not systematically taught. Retained 464 pending verification of a module-backed `relative-quem` owner; a crosswalk/catalog reference alone is insufficient.
 - The cumulative repeated-status conflict register now records **133** conflicting IDs, including **36** mapped-vs-Partial cases. These are structural adjudications only, not publication or claim-level closure.
+
+
+### Partial conflict adjudication — free relatives (2026-12-03)
+
+- Resolved unit 464 as `mapped — embedded` after locating and reading the actual module-backed `relative-quem` page (editorial status `review`). It explicitly distinguishes `Quem quiser pode participar` as a free relative without an overt nominal antecedent from antecedent-bearing relative clauses.
+- Retained a depth caveat for the broader `o que` / `quanto` paradigm and diagnostics; one example does not certify exhaustive coverage.
+- The repeated-status register now contains **132** conflicting IDs, including **35** mapped-vs-Partial conflicts. The cumulative adjudication has resolved nine mapped-vs-Partial conflicts; this remains structural mapping, not publication or claim-level closure.
