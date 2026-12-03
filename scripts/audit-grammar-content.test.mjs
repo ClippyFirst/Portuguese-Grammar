@@ -962,7 +962,7 @@ test("late Partial syntax owners keep null arguments, topic-subject and ellipsis
   for (const id of ["definite-null-subjects", "indefinite-null-subjects", "expletive-null-subjects"]) {
     assert.ok(reference.includes('id: "' + id + '"'), "missing null-subject alias/catalog page " + id);
   }
-  assert.match(nullSubjects, /referential pro/);
+  assert.match(nullSubjects, /референтний pro/);
   assert.match(nullSubjects, /PT-BR/);
   assert.match(core, /Gostas de café\? — Gosto\./);
   assert.match(core, /A Maria lavou as mãos/);
