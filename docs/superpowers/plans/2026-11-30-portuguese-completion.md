@@ -453,3 +453,12 @@ Three regression tests were added. Catalog is now 367 rows / 367 unique IDs with
 
 
 **Static test selector correction — progressive examples (2026-12-03):** on source/test HEAD `3e0e7d2`, Reference QA passed typecheck, lint, content audit and production build. Static validation passed typecheck and lint but one new test failed because it expected lowercase infinitival phrases `estar a estudar` / `estar estudando`, while the examples are complete sentences `Estou a estudar` / `Estou estudando`. Corrected the assertions to match the actual examples in `09b0e4d`. The intermediate static run is not counted as passing; fresh exact-head CI is required.
+
+
+## 2026-12-03 implementation — grammatical gender classes (units 27, 29, 30)
+
+Added the canonical draft page `noun-gender-classes` in `src/content/pages/nouns.ts` and catalog. It separates grammatical gender from referent sex; contrasts common-gender, overcommon and epicene nouns; explains assignment of gender to loanwords; and treats gender/agreement in personal and place names with regional/style caveats around articles before personal names. It rejects -o/-a as deterministic assignment rules.
+
+Sources linked in the page: Linguagem.pt's Portuguese noun/gender taxonomy; peer-reviewed work on grammatical gender in European Portuguese; and Skahill's corpus-based study of Brazilian Portuguese nominal Anglicisms. Added a regression test for the class contrasts and examples.
+
+Section B units 26–48: 16 mapped / 7 partial (units 27, 29 and 30 moved from partial to dedicated draft owners; remaining partials are 38, 39, 40, 41, 43, 45 and 48). Catalog is 368 rows / 368 unique IDs. Cumulative structural dispositions are 624 mapped/dedicated-plausible and 265 partial. This is structural mapping only; the page remains draft and needs claim-level review. Exact-head CI pending.
