@@ -602,3 +602,9 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Resolved three more conflicts as page-backed mappings: 368 (anticausative `se`, explicitly defined in `se-middle`), 599 (semicolon rule in `punctuation`) and 743 (country/source scoping in `pluricentric`).
 - The only remaining mapped-vs-Partial disagreement is 581 (pronunciation of unfamiliar words): the crosswalk points to `reading-rules`, but the canonical module-backed page owner was not located. Leave it unresolved pending source verification.
 - Recalculation from the canonical Status column (not last-row-wins) gives 1,320 data rows, 889 unique inventory IDs, 98 IDs with any repeated-status conflict, and one mapped-vs-Partial conflict. These are structural adjudications only; publication readiness and claim-level completeness remain separate.
+
+
+### Partial adjudication — unfamiliar-word pronunciation (2026-12-03)
+
+- Resolved unit 581 conservatively as `partial`. The `reading-rules` page exists in `spelling.ts` as a compact helper-defined page and teaches selected grapheme correspondences (notably c/g before different vowels); `phonetics-overview` explains the influence of position, stress, lexeme and variety. Neither page establishes a general unfamiliar/loan-word strategy, morphology-aware decoding or exception handling.
+- The final mapped-vs-Partial conflict is now resolved. Recalculation of the canonical Status column gives 1,320 data rows, 889 unique IDs, 97 IDs with other repeated-status differences, and **zero mapped-vs-Partial conflicts**. The 97 mapped-subtype/candidate-label conflicts remain open for their own adjudication; no claim-level completeness or publication readiness is implied.
