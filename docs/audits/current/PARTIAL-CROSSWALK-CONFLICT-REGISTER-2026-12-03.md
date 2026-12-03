@@ -10,8 +10,8 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 ## Findings
 
-- **133** inventory IDs have more than one distinct Status value after two adjudication passes (141 in the original 2026-12-03 baseline).
-- **36** IDs remain with at least one `mapped — …` status and at least one Partial-family status (eight have now been resolved from page-level evidence).
+- **132** inventory IDs have more than one distinct Status value after three adjudication passes (141 in the original 2026-12-03 baseline).
+- **35** IDs remain with at least one `mapped — …` status and at least one Partial-family status (nine have now been resolved from page-level evidence).
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -27,7 +27,6 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 | 357 | `ter de / ter que` / ter de / ter que | mapped — dedicated; partial | 633, 1489 |
 | 368 | anticausative `se` / anticausative se | mapped — embedded; partial | 668, 1520 |
 | 451 | coordinated adjectives | partial; mapped — embedded | 846, 1679 |
-| 464 | free relatives | partial; mapped — embedded | 879, 1711 |
 | 537 | adjectivisation | partial; mapped — embedded | 1036, 1861 |
 | 538 | verbal derivation | partial; mapped — embedded | 1037, 1862 |
 | 541 | compounding | mapped — embedded candidate; partial | 1040, 1865 |
@@ -93,7 +92,6 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 | 455 | discourse connectives | mapped — dedicated; mapped — dedicated/embedded | 850, 1683 |
 | 456 | subordinate clauses overview | mapped — embedded; mapped — dedicated/embedded | 871, 1703 |
 | 463 | non-restrictive relatives | mapped — dedicated; mapped — embedded | 878, 1710 |
-| 464 | free relatives | partial; mapped — embedded | 879, 1711 |
 | 472 | conformative clauses | mapped — dedicated candidate; mapped — draft candidate | 887, 1719 |
 | 473 | proportional clauses | mapped — dedicated candidate; mapped — draft candidate | 888, 1720 |
 | 474 | modal clauses | mapped — dedicated candidate; mapped — draft candidate | 889, 1721 |
@@ -252,3 +250,12 @@ The corresponding repeated-row dispositions were aligned to these page-backed ma
 | 464 — free relatives | **retain Partial pending owner verification** | The newer row points to `relative-quem`, but no canonical page body with that ID was located in the inspected source modules. The catalog/crosswalk reference alone is not proof of a module-backed owner; verify the loader-selected page before promotion. |
 
 No content-page editorial status was changed, and no claim-level closure was asserted.
+
+
+## Adjudication pass 3 — free relatives (2026-12-03)
+
+| Unit | Decision | Page-level evidence | Remaining boundary |
+|---:|---|---|---|
+| 464 | **mapped — embedded** | The canonical `relative-quem` page is module-backed and marked `review`. It explicitly identifies `quem quiser` as a free-relative construction without an overt nominal antecedent and contrasts it with an antecedent-bearing relative clause. | The wider paradigm (`o que`, `quanto`, etc.) and diagnostics for nominal distribution remain depth checks. |
+
+This resolves the last repeated-row mapped-vs-Partial conflict in this pass without treating one example as proof of exhaustive coverage. The repeated-status register now contains **132** conflicting IDs, including **35** mapped-vs-Partial conflicts.
