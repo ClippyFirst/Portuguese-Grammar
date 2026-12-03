@@ -989,7 +989,9 @@ test("other prepositions distinguish spatial, temporal, scalar and formal uses",
     "contra a proposta", "contra a parede", "perante o tribunal",
     "sob pressão", "sob a mesa", "por trás da casa",
     "прислівником включення", "entre X e Y", "не означає повної взаємозамінності",
-    "Direção-Geral da Educação", "Ciberdúvidas"
+    "Direção-Geral da Educação", "Ciberdúvidas",
+    "taxa sobre a transação", "até 300 pessoas",
+    "Infopédia — sobre", "Infopédia — sob", "Infopédia — contra", "Infopédia — perante",
   ]) {
     assert.ok(source.includes(term), "missing other-preposition contrast: " + term);
   }
