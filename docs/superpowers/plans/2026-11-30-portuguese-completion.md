@@ -49,7 +49,7 @@
 - [x] Reconcile all 889 benchmark units with the current 352 catalog entries and current page owners.
 - [x] Continue from the next unreviewed section after AG; verify section boundaries and unit counts.
 - [x] Give each unit a disposition: dedicated, embedded, partial, absent, duplicate, out of scope, or research required.
-- [ ] Resolve the **current 109 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
+- [ ] Resolve the **current 92 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
 - [ ] Verify the reverse mapping so every content page has a justified canonical/support/deprecated disposition.
 - [ ] Do not claim completion from the 889/889 structural mapping alone.
 
@@ -751,3 +751,10 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Added five catalogued drafts for paragraph cohesion; narrative/description/exposition/argumentation; academic/formal and journalistic prose; spoken discourse; and paraphrase/reformulation.
 - Reconciled all repeated Partial rows for units 686, 688–694 and 701.
 - Current unresolved Partial-family count is 109. Drafts remain subject to source verification, editorial QA and CI.
+
+
+### Phonetics implementation — 17 units (2026-12-03)
+
+- Added six draft owners: phonological system; vowel/glide sequences; syllable structure; prosody/intonation/rhythm; connected-speech processes; IPA/pronunciation lookup.
+- Reconciled all repeated crosswalk rows for units 551, 557–560, 568–569 and 572–581.
+- Remaining Partial-family count is 92. These highly variety-sensitive drafts require phonetics specialist review, reliable PT-PT/PT-BR audio and source verification, editorial QA and passing CI.
