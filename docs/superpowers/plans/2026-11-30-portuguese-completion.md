@@ -49,7 +49,7 @@
 - [x] Reconcile all 889 benchmark units with the current 352 catalog entries and current page owners.
 - [x] Continue from the next unreviewed section after AG; verify section boundaries and unit counts.
 - [x] Give each unit a disposition: dedicated, embedded, partial, absent, duplicate, out of scope, or research required.
-- [ ] Resolve the **current 92 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
+- [ ] Resolve the **current 89 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
 - [ ] Verify the reverse mapping so every content page has a justified canonical/support/deprecated disposition.
 - [ ] Do not claim completion from the 889/889 structural mapping alone.
 
@@ -758,3 +758,10 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Added six draft owners: phonological system; vowel/glide sequences; syllable structure; prosody/intonation/rhythm; connected-speech processes; IPA/pronunciation lookup.
 - Reconciled all repeated crosswalk rows for units 551, 557–560, 568–569 and 572–581.
 - Remaining Partial-family count is 92. These highly variety-sensitive drafts require phonetics specialist review, reliable PT-PT/PT-BR audio and source verification, editorial QA and passing CI.
+
+
+### Pronoun and relative-construction implementation — three units (2026-12-03)
+
+- Added catalogued draft pages for null subject omission, o que constructions and free relatives.
+- Reconciled all crosswalk rows for units 120, 134 and 135; remaining Partial-family count is 89.
+- Corrected the example metadata in pronouns.ts before proceeding; source review, editorial QA and CI remain open.
