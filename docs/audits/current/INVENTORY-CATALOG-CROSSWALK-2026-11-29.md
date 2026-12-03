@@ -296,22 +296,22 @@ This pass inspected the clitic overview and the catalog's dedicated clitic modul
 |---:|---|---|---|---|
 | 161 | cardinal numbers | `cardinals` | mapped — dedicated | The article gives cardinal forms, gender agreement for `um/uma` and `dois/duas`, hundreds, compounds, examples and Ukrainian contrast. Check complete spelling/reading conventions and less common variants. |
 | 162 | ordinal numbers | `ordinals` | mapped — dedicated | Dedicated article explains ordinal forms, gender/number agreement, compounds, abbreviations and date usage. Check higher ordinals and formal document conventions. |
-| 163 | multiplicative numerals | `cardinals`, `quantifiers-overview` | partial | No dedicated multiplicative inventory was found in the inspected module; verify `dobro`, `triplo`, `duplo`, `vezes` and adjectival/adverbial constructions. |
-| 164 | fractional numerals | `cardinals`, `quantifiers-overview` | partial | The current cardinal article does not establish a fractional paradigm. Check `meio/metade`, denominators, agreement and fractional readings of ordinal forms. |
-| 165 | collective numerals | `cardinals`, `quantifiers-overview` | partial | No systematic collective numeral set is demonstrated. Check forms such as `dúzia`, `centena`, `milhar`, `par` and their syntax with `de`. |
-| 166 | decimal numbers | `cardinals` | partial | No explicit decimal-number section was visible in the inspected cardinal article. Check decimal separator conventions and spoken `vírgula` readings in PT-PT/PT-BR. |
-| 167 | percentages | `cardinals`, `quantifiers-overview` | partial | Percentage syntax and agreement are not established by the inspected page. Check `por cento`, article use, agreement controller and number formatting. |
+| 163 | multiplicative numerals | `multiplicative-numerals` | mapped — dedicated (draft) | Added a dedicated Ukrainian-facing draft covering the identified numeral pattern, core syntax, examples, contrast and common transfer risks. Draft still requires source/claim review and editorial QA before publication. |
+| 164 | fractional numerals | `fractional-numerals` | mapped — dedicated (draft) | Added a dedicated Ukrainian-facing draft covering the identified numeral pattern, core syntax, examples, contrast and common transfer risks. Draft still requires source/claim review and editorial QA before publication. |
+| 165 | collective numerals | `collective-numerals` | mapped — dedicated (draft) | Added a dedicated Ukrainian-facing draft covering the identified numeral pattern, core syntax, examples, contrast and common transfer risks. Draft still requires source/claim review and editorial QA before publication. |
+| 166 | decimal numbers | `decimals-and-percentages` | mapped — dedicated (draft) | Added a dedicated Ukrainian-facing draft covering the identified numeral pattern, core syntax, examples, contrast and common transfer risks. Draft still requires source/claim review and editorial QA before publication. |
+| 167 | percentages | `decimals-and-percentages` | mapped — dedicated (draft) | Added a dedicated Ukrainian-facing draft covering the identified numeral pattern, core syntax, examples, contrast and common transfer risks. Draft still requires source/claim review and editorial QA before publication. |
 | 168 | dates | `dates-time`, `ordinals` | mapped — dedicated/embedded | Dates article explains `no dia 3`, month/year prepositions and first-of-month ordinal usage; ordinal article gives the corresponding contrast. Check date ranges, numeric formats and regional conventions. |
 | 169 | years | `dates-time`, `cardinals` | mapped — embedded candidate | `dates-time` explicitly models `em 2024` and says years usually occur without an article; verify how years are read aloud and how decades/centuries are expressed. |
 | 170 | clock time | `dates-time` | mapped — dedicated | Article explains `é uma hora / são duas horas`, `que horas são?`, minutes, `às`, meio-dia/meia-noite and PT-PT/PT-BR variants. |
-| 171 | durations | `dates-time`, `cardinals` | partial | The inspected time article focuses on clock time, not elapsed duration. Check `durante`, `por`, `há`, `faz`, `leva` and duration measurement constructions. |
-| 172 | money amounts | `cardinals` | partial | Euro examples and large-number scale are present, but no systematic currency/amount syntax, decimal cents or currency-symbol conventions are established. |
-| 173 | measurements and units | `cardinals`, `quantifiers-overview` | partial | No dedicated measurement construction was verified. Check number + unit agreement, abbreviations, compound units and `de` after scale nouns. |
-| 174 | ranges and intervals | `cardinals`, preposition/range topics | partial | No exact range owner was established. Check `de… a…`, `entre… e…`, inclusive endpoints, dates, time and numerical intervals. |
+| 171 | durations | `durations` | mapped — dedicated (draft) | Added a dedicated Ukrainian-facing draft covering the identified numeral pattern, core syntax, examples, contrast and common transfer risks. Draft still requires source/claim review and editorial QA before publication. |
+| 172 | money amounts | `money-amounts` | mapped — dedicated (draft) | Added a dedicated Ukrainian-facing draft covering the identified numeral pattern, core syntax, examples, contrast and common transfer risks. Draft still requires source/claim review and editorial QA before publication. |
+| 173 | measurements and units | `measurements-units` | mapped — dedicated (draft) | Added a dedicated Ukrainian-facing draft covering the identified numeral pattern, core syntax, examples, contrast and common transfer risks. Draft still requires source/claim review and editorial QA before publication. |
+| 174 | ranges and intervals | `ranges-intervals` | mapped — dedicated (draft) | Added a dedicated Ukrainian-facing draft covering the identified numeral pattern, core syntax, examples, contrast and common transfer risks. Draft still requires source/claim review and editorial QA before publication. |
 | 175 | numbers in noun phrases | `cardinals`, `ordinals`, `dates-time` | mapped — embedded candidate | Examples include `os dois irmãos`, bare numeral + noun, ordinal + noun and date noun phrases. Verify determiner ordering and complex NP structures. |
 | 176 | numeral agreement | `cardinals`, `ordinals` | mapped — embedded candidate | Gender/number agreement is explicit for `um/uma`, `dois/duas`, hundreds and ordinals. Check agreement across collective, fractional, decimal and percentage expressions. |
 | 177 | numerals as determiners | `cardinals`, `quantifiers-overview` | mapped — embedded | The `cardinals` page explicitly contrasts bare quantity (`dois irmãos`) with the determiner phrase `os dois irmãos`, showing cardinal use inside an articulated noun phrase. The complete determiner/pronoun distribution remains a depth check. |
-| 178 | numerals as noun phrases | `cardinals`, `ordinals` | partial | `o primeiro` appears in classification contexts, but substantival cardinal/ordinal uses and their syntax are not systematically mapped. |
+| 178 | numerals as noun phrases | `numerals-as-noun-phrases` | mapped — dedicated (draft) | Added a dedicated Ukrainian-facing draft covering the identified numeral pattern, core syntax, examples, contrast and common transfer risks. Draft still requires source/claim review and editorial QA before publication. |
 | 179 | `mil` | `cardinals` | mapped — embedded | Dedicated explanation: `mil` is invariable, normally used without `um`, contrasted with `milhão`; includes PT-BR/PT-PT and legal/financial caveats. |
 | 180 | `milhão / milhões` | `cardinals` | mapped — embedded | Explicit noun-like behavior, `de` complement, examples and contrast with the long/short scales. Check agreement and article/quantifier combinations beyond the examples. |
 | 181 | large-number syntax | `cardinals` | mapped — embedded | The `cardinals` page explains `milhão/milhões + de + noun`, the long-scale PT-PT forms `mil milhões`/`bilião`, and the PT-BR `bilhão` convention. Reading and syntax of arbitrarily large compound numerals remain depth checks. |
@@ -2988,3 +2988,20 @@ Inspected the full adverb pages in `adverbs.ts` (overview, position, degree and 
 ## Поточний повний перелік Partial
 
 Повний перевірений перелік 143 унікальних Partial-family ID, згрупований за доменами й з позначенням draft/review/anomaly-кандидатів, міститься в `docs/audits/current/PARTIAL-CROSSWALK-CONFLICT-REGISTER-2026-12-03.md` у розділі **«Повний актуальний реєстр Partial»**. Перерахунок канонічної таблиці: **1,320 рядків / 889 унікальних ID / 97 різних повторних статусів / 0 mapped-vs-Partial / 143 Partial-family ID**. Попередні згадки 1,379 рядків були помилковим агрегатом і виправлені в актуальних підсумках.
+
+
+## 2026-12-03 numeral coverage implementation — units 163–178 (10 units)
+
+Created nine new learner-facing draft pages in `src/content/pages/numerals.ts` and registered them in `src/content/catalog.ts`:
+
+- **163 multiplicative numerals** → `multiplicative-numerals`
+- **164 fractional numerals** → `fractional-numerals`
+- **165 collective numerals** → `collective-numerals`
+- **166 decimal numbers** and **167 percentages** → `decimals-and-percentages`
+- **171 durations** → `durations`
+- **172 money amounts** → `money-amounts`
+- **173 measurements and units** → `measurements-units`
+- **174 ranges and intervals** → `ranges-intervals`
+- **178 numerals as noun phrases** → `numerals-as-noun-phrases`
+
+Each draft includes a Ukrainian explanation, productive patterns, examples and common errors; the pages distinguish PT/BR lexical and construction differences where relevant. Crosswalk status is reconciled to `mapped — dedicated (draft)` for structural ownership only. These ten units are not claim-level or publication-ready closures: sources, detailed fact-checking, editorial review and build/CI checks remain required. Aggregate Partial-family count decreases from 143 to **133**; total rows remain 1,320 and unique IDs 889. No base-branch changes.
