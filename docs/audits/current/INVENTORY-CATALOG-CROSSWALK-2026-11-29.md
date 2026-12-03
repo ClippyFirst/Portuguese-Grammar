@@ -278,7 +278,7 @@ This pass inspected the clitic overview and the catalog's dedicated clitic modul
 | 157 | fused clitic forms | clitic-combinations | mapped — embedded candidate | Combination page is the likely owner; verify contractions/allomorphs such as lho/lha/lhos/lhas and spelling/phonological conditioning. |
 | 158 | clitic placement in PT-BR | clitics-br-pt | mapped — dedicated | Dedicated regional comparison exists; overview explicitly notes broad colloquial proclisis and reduced third-person clitic use in PT-BR. Verify formal written BR norm separately. |
 | 159 | clitic placement in PT-PT | clitics-br-pt, clitic-placement, enclisis | mapped — embedded candidate | Overview explicitly states enclisis as the default in affirmative main clauses without triggers in written PT-PT; verify the full standard placement rules and colloquial variation. |
-| 160 | clitic placement and register | clitics-br-pt, clitic-placement | partial | Regional/register contrast is explicit at overview level, but register distinctions within each national variety and the written/spoken continuum need a dedicated evidence pass. |
+| 160 | clitic placement and register | clitics-br-pt, clitic-placement | mapped — embedded | `clitic-placement` and `clitics-br-pt` explicitly contrast PT-PT written enclisis with PT-BR colloquial proclisis, position after triggers, and formal vs colloquial distributions; the page gives parallel examples and a regional comparison table. Register distinctions within each variety and the full written/spoken continuum remain depth checks. |
 
 ### Section F interim result
 
