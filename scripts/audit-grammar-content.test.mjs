@@ -978,3 +978,19 @@ test("late Partial syntax owners keep null arguments, topic-subject and ellipsis
   assert.match(alias, /Єдиний повний довідник/);
   assert.match(alias, /minimal-answers/);
 });
+
+
+test("other prepositions distinguish spatial, temporal, scalar and formal uses", () => {
+  const source = fs.readFileSync("src/content/pages/prepositions.ts", "utf8");
+  for (const term of [
+    "sobre a mesa", "sobre política", "entre janeiro e março",
+    "entre A e B", "até ao Gerês", "até o computador",
+    "desde a infância", "desde Lisboa até ao Porto",
+    "contra a proposta", "contra a parede", "perante o tribunal",
+    "sob pressão", "sob a mesa", "por trás da casa",
+    "advérbio de inclusão", "entre ... e ...", "não é sinónimo automático",
+    "Direção-Geral da Educação", "Ciberdúvidas"
+  ]) {
+    assert.ok(source.includes(term), "missing other-preposition contrast: " + term);
+  }
+});
