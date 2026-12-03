@@ -107,4 +107,40 @@ export const pages: GrammarPage[] = [
       { label: "Ciberdúvidas — Referência catafórica / referência anafórica", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/referencia-cataforica--referencia-anaforica/7015" }
     ],
   },
+
+  {
+    id: "anaphora-cataphora", slug: "anaphora-cataphora", category: "discourse",
+    titleUk: "Анафора й катафора: референція в тексті", titlePt: "Anáfora e catáfora", titleEn: "Anaphora and cataphora",
+    summary: "Як займенники, артиклі та описові групи повертають до попереднього референта або випереджають його появу в тексті.",
+    aliases: ["анафора", "катафора", "anaphora", "cataphora", "referência anafórica", "referência catafórica"],
+    related: ["discourse-overview", "cohesion-reference", "reference-overview", "articles-definite", "demonstrative-discourse-reference", "relative-que"],
+    intro: "Анафора (anáfora) — вираз, чию інтерпретацію пов'язують із уже введеним референтом або змістом. Катафора (catáfora) — вираз, який випереджає повнішу ідентифікацію, подану далі. Це напрямок текстового зв'язку, а не окремий клас займенників: анафоричними й катафоричними можуть бути займенники, артиклеві групи, демонстративи та інші вирази.\n\nВідрізняйте повторну референцію до того самого об'єкта від асоціативного зв'язку: після «будинку» згадка «дах» може бути зрозумілою через знання про частини будинку, але не є кореферентною анафорою.",
+    formulas: [
+      { label: "Анафоричний ланцюг", pattern: "introducer → pronoun / definite NP / demonstrative", note: "Перший вираз вводить референт; наступний відсилає до нього." },
+      { label: "Катафорична конструкція", pattern: "cataphor → later antecedent / explanation", note: "Інтерпретація першого елемента уточнюється наступним фрагментом." },
+    ],
+    formation: "Типова анафора: неозначена група вводить новий референт, а означений артикль або займенник повертає до нього: Vi um cão. O cão estava molhado. / A Maria entrou. Ela estava cansada. Демонстратив може підхопити не лише іменник, а й цілу пропозицію: Ele cancelou a reunião. Essa decisão surpreendeu todos.\n\nКатафора часто трапляється перед цитатою, поясненням або розкриттям імені: Só então o percebi: o problema era mais grave. / Quando ela chegou, a Ana telefonou imediatamente. У конкретному контексті перевіряйте, чи це справді катафора, а не звичайна займенникова залежність.\n\nРеферент може бути не названий повторно тим самим словом. Ураховуйте число, рід, семантичну сумісність, тематичну доступність і конкуруючі попередні іменні групи. Не вважайте найближчий іменник автоматичним антецедентом.",
+    uses: [
+      { title: "Анафора через означений артикль", body: "Означена група повторно ідентифікує вже введений референт.", examples: [ex("Vi uma casa. A casa tinha um jardim.", "Будинок вводиться неозначено, а потім відновлюється означеною групою.")] },
+      { title: "Анафора через займенник", body: "Займенник продовжує ланцюг референції, якщо антецедент достатньо доступний.", examples: [ex("A Maria encontrou o Rui. Ele estava à espera.", "Ele відсилає до Rui; стать і число допомагають, але контекст усе одно потрібен.")] },
+      { title: "Катафора перед поясненням", body: "Вказівний або займенниковий елемент може анонсувати наступний зміст.", examples: [ex("Só queria dizer-te isto: precisamos de conversar.", "Isto передує змісту, який розкривається після двокрапки."), ex("Quando ela entrou, a professora pediu silêncio.", "Перевіряйте контекст, щоб ідентифікувати референта займенника ela.")] },
+      { title: "Асоціативний зв'язок, а не кореференція", body: "Другий іменник може бути пов'язаний із першим знанням про типову структуру, а не називати той самий об'єкт.", examples: [ex("Entrámos numa casa. O telhado precisava de obras.", "O telhado — частина будинку, а не той самий референт; це асоціативний зв'язок.")] },
+    ],
+    examples: [ex("Comprei um livro. Esse livro é sobre história.", "Анафоричний демонстратив підхоплює раніше введений об'єкт."), ex("Há uma coisa que quero explicar: a decisão foi difícil.", "Катафоричне очікування пояснення через наступну клаузу."), ex("A Ana viu a Beatriz quando ela saiu.", "Неоднозначний антецедент: ela може вимагати контексту, а не лише найближчого іменника.")],
+    markers: ["anáfora", "catáfora", "antecedente", "correferência", "coesão referencial", "dêixis textual"],
+    exceptions: "Анафора не завжди вимагає буквального повтору іменника; референт може бути відновлений через опис, синонім або асоціативний зв'язок. Катафора не обмежується займенником на початку речення. Терміни в різних теоріях можуть охоплювати різний набір текстових залежностей; у цьому довіднику кореференція й асоціативна анафора розділені.",
+    mistakes: [
+      mistake("вважати кожен повтор іменника анафорою", "перевірити, чи другий вираз відсилає до того самого референта", "Лексичний повтор може називати інший екземпляр або створювати контраст."),
+      mistake("вважати будь-який займенник однозначним за найближчим іменником", "перевірити рід, число, семантику та контекст", "Конкуруючі антецеденти можуть створювати неоднозначність."),
+      mistake("називати зв'язок «будинок — дах» кореференцією", "відрізняти асоціативний зв'язок від тотожності референта", "Дах є частиною будинку, але не тим самим об'єктом."),
+    ],
+    ukrainian: "Українська також має анафору й катафору, але в португальській вибір означеного артикля додає окремий сигнал статусу референта. Порівнюйте не лише займенник, а й перехід від um/uma до o/a та демонстративні групи.",
+    brPt: "Базові типи текстової референції спільні. Частотність займенників, демонстративів та означених груп залежить від регістру й дискурсивної структури; не зводьте відмінності до одного правила PT-BR/PT-PT.",
+    regional: "Описані механізми є спільними для різновидів португальської; конкретні корпусні частоти й стилістичні вподобання потребують окремого регіонального аналізу.",
+    sources: [
+      { label: "Ciberdúvidas — Referência catafórica / referência anafórica", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/referencia-cataforica--referencia-anaforica/7015", note: "Розрізнення катафоричної та анафоричної референції." },
+      { label: "Direção-Geral da Educação — Referência deítica e anafórica", url: "https://estudoautonomo.dge.mec.pt/sites/default/files/2025-05/gta-30_portugues.o-ano_tema-6_referencia-deitica-e-referencia-anaforica.pdf#page=5", note: "Текстова дейксис, анафора й катафора у португальській." },
+      { label: "Ciberdúvidas — Anáfora", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/anafora-tao-leve-tao-fresca-tao-feliz/38880", note: "Приклади анафоричних ланцюгів." },
+    ],
+  },
 ];
