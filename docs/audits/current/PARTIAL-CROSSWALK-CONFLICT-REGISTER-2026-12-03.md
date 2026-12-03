@@ -442,3 +442,26 @@ Re-read the actual page bodies and source lists in `syntax-production.ts`, `cove
 - **851 — PT-BR/PT-PT sentence-type variation:** individual question/imperative contrasts exist, but no consolidated cross-type comparison.
 
 The crosswalk was recalculated after the 12 status changes: **1,379 data rows / 889 unique IDs / 97 repeated-status conflicts / 0 mapped-vs-Partial conflicts / 172 Partial-family IDs**. The 97 remaining conflicts are mapped subtype/label disagreements, not mapped-vs-Partial disagreements.
+
+
+## Null arguments, ellipsis and related reference structures — 11 owner mappings (2026-12-03)
+
+Inspected the actual canonical bodies in `core-production-3.ts`, `reference-production-2.ts` and `coverage-closure-production-2.ts`, plus the phonology owner in `phonetics.ts`. Eleven units now have sufficiently substantive dedicated/integrated structural owners to change their crosswalk disposition to mapped candidate. This is **not** content approval: every dedicated owner remains draft, and the shared null-subject owner remains draft.
+
+| Unit | Owner | Body evidence | Remaining work |
+|---:|---|---|---|
+| 876 | `null-direct-objects` | 3 use cases, 5 examples, 3 sources; distinguishes transitivity/intransitivity, anaphoric/situational recovery, generic readings, null-complement anaphora and DP/clitic alternatives. | Licensing conditions and variety restrictions. |
+| 877 | `null-oblique-objects` | 2 use cases, 4 examples, 3 sources; distinguishes selected PP arguments from adjuncts and preserves lexical prepositions in frames such as `gostar de`. | Argument/adjunct diagnostics and variety licensing. |
+| 878 | `null-possessors` | 4 use cases, 7 examples, 3 sources; distinguishes internal null possessors, external possessor subjects and dative external possessors. | Construction taxonomy and regional claims. |
+| 879 | `vp-ellipsis` | 3 use cases, 4 examples, 2 research sources; distinguishes V-stranding VP ellipsis from null-object/DP ellipsis, null-complement anaphora and gapping. | Detailed licensing diagnostics and EP/BP scope. |
+| 880 | `emphatic-affirmation` | 3 use cases, 8 examples, 2 specialist sources; distinguishes contrastive `sim` from PT-PT finite-verb reduplication, without generalizing to PT-BR. | Claim-level, variety and register review. |
+| 881 | `biased-polar-questions` | 3 use cases, 7 examples and a specialist source; distinguishes neutral from contextually biased polar questions and warns that negation alone does not prove bias. | Prosody and discourse-context diagnostics. |
+| 883 | `bare-nominals` | 6 use cases, 10 examples, 3 sources; distinguishes kind/generic, weak existential, institutional/fixed and predicative readings, with a BP evidence caveat. | Matched minimal contrasts and regional review. |
+| 884 | `brazilian-topic-subject` | 3 use cases, 5 examples, 3 sources; distinguishes a sourced topic-subject candidate from left dislocation and topicalized objects; explicitly scopes to PT-BR. | Claim/source review and explicit PT-PT/PALOP boundaries. |
+| 885–887 | `null-and-expletive-subjects` | One integrated draft with 5 use cases, 14 examples and 3 sources distinguishes referential pro, indefinite 3PL agents, generic subjects, weather/existential/impersonal clauses and partial-null-subject variation. | Keep these as three inventory units but one shared page owner; subtype-specific licensing and specialist review remain open. |
+
+**Retained Partial:**
+- **882 — minimal answers to yes/no questions:** the substantive `minimal-answers` owner is still `review`; its alias is not a second content owner. Review must verify answer types and response conditions before mapping.
+- **888 — secondary stress:** the `stress-phonology` body has a single Major (2026) source and a specific BP rhythmic-hierarchy claim. PT-PT and style-specific evidence is absent, and the catalog's secondary-stress unit remains only embedded coverage; retain Partial pending claim-level validation and clearer canonical ownership.
+
+After this batch the crosswalk has **1,379 data rows / 889 unique IDs / 97 repeated-status conflicts / 0 mapped-vs-Partial conflicts / 161 Partial-family IDs**. The 97 remaining conflicts are mapped subtype/label differences.
