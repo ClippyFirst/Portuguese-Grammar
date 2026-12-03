@@ -594,7 +594,7 @@ Inspected `adverbs.ts`, `adverbs-deep.ts` and `determiners.ts` candidate owners.
 - **771 adverbial modification of the noun phrase:** the adverb pages distinguish degree modification from nominal quantification (e.g. `muito interessante` vs `muito trabalho`), but do not analyse adverb-like NP modifiers such as `quase`, `até` and `mesmo`, their attachment/scope or category diagnostics. Do not count determiners/quantifiers as adverbs.
 - **781 adverbial register variation:** adverb pages discuss position/scope and limited PT-BR/PT-PT naturalness differences, but no register-labelled inventory of adverbs/adverbial locutions across colloquial, neutral, formal and academic usage was found.
 
-No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 133 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
+No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 129 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
 
 
 ## Повний актуальний реєстр Partial (перевірено 2026-12-03)
@@ -715,10 +715,6 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ### Прагматика (4)
 
-- **654. offers**
-- **658. agreement and disagreement**
-- **661. refusal**
-- **673. conversational implicature**
 
 ### Дискурс і текст (9)
 
@@ -813,3 +809,8 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 ## 2026-12-03: numeral topics now have dedicated draft owners
 
 Units **163, 164, 165, 166, 167, 171, 172, 173, 174 and 178** were moved out of the unresolved Partial list after nine dedicated drafts were added and catalogued in the numerals section. This is a structural ownership change only. The new pages are draft content and still need source/claim verification, editorial review and CI validation before they can be considered complete or published. Current Partial-family inventory: **133 unique IDs** (down from 143); the full list above is the remaining unresolved set.
+
+
+## 2026-12-03 pragmatic speech-act drafts
+
+Units **654, 658, 661 and 673** now have dedicated catalogued draft owners in `pragmatics.ts`: offers, agreement/disagreement, refusals and conversational implicature. The crosswalk’s repeated Partial rows for these IDs have been reconciled in place. Current unresolved Partial-family count: **129**. These are draft pages; source verification, editorial QA and CI validation remain open.
