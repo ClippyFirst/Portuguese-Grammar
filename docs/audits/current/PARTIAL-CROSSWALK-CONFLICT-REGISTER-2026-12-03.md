@@ -594,7 +594,7 @@ Inspected `adverbs.ts`, `adverbs-deep.ts` and `determiners.ts` candidate owners.
 - **771 adverbial modification of the noun phrase:** the adverb pages distinguish degree modification from nominal quantification (e.g. `muito interessante` vs `muito trabalho`), but do not analyse adverb-like NP modifiers such as `quase`, `até` and `mesmo`, their attachment/scope or category diagnostics. Do not count determiners/quantifiers as adverbs.
 - **781 adverbial register variation:** adverb pages discuss position/scope and limited PT-BR/PT-PT naturalness differences, but no register-labelled inventory of adverbs/adverbial locutions across colloquial, neutral, formal and academic usage was found.
 
-No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 89 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
+No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 83 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
 
 
 ## Повний актуальний реєстр Partial (перевірено 2026-12-03)
@@ -724,13 +724,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ### Типи речень і мовленнєві акти (7)
 
-- **836. hortative and exhortative constructions** — *draft candidate*
-- **837. direct vs indirect directive constructions** — *draft candidate*
-- **838. affirmative polarity**
-- **840. marked declaratives**
 - **842. answer fragments and elliptical responses** — *review candidate*
-- **847. imperative softening and intensification** — *draft candidate*
-- **851. sentence-type variation across PT-BR/PT-PT**
 
 ### Структура фрази й дискурсу (8)
 
@@ -794,3 +788,8 @@ Units **551, 557–560, 568–569 and 572–581** now have six dedicated catalog
 ## 2026-12-03 pronoun/relative drafts
 
 Units **120, 134 and 135** now have dedicated catalogued draft owners in `pronouns.ts`; all repeated Partial rows were reconciled. Current unresolved Partial-family inventory: **89**. Drafts require source verification and editorial QA.
+
+
+## 2026-12-03 sentence-type drafts
+
+Units **836–840, 847 and 851** now have dedicated catalogued draft owners; units 838/840 share the polarity/marked-declarative page. All repeated Partial rows were reconciled. Current unresolved Partial-family inventory: **83**. The drafts require source verification, variety review and editorial QA.
