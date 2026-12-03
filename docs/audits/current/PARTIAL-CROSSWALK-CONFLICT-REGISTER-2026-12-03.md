@@ -10,8 +10,8 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 ## Findings
 
-- **141** inventory IDs have more than one distinct Status value across repeated rows.
-- **44** IDs have at least one `mapped — …` status and at least one Partial-family status.
+- **138** inventory IDs have more than one distinct Status value after this adjudication pass (141 in the original 2026-12-03 baseline).
+- **41** IDs remain with at least one `mapped — …` status and at least one Partial-family status (three were resolved from page-level evidence in this pass).
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -21,9 +21,6 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 | Unit | Inventory topic | Distinct statuses | Source rows |
 |---:|---|---|---|
 | 320 | infinitival clauses | mapped — dedicated/embedded; partial | 572, 1433 |
-| 322 | infinitive with perception verbs | partial; mapped — embedded | 574, 1435 |
-| 324 | `ao + infinitivo` / ao + infinitivo | mapped — embedded; partial | 576, 1437 |
-| 329 | gerundial clauses | mapped — dedicated; partial | 581, 1442 |
 | 341 | aspectual periphrases overview | mapped — dedicated/embedded; partial | 617, 1473 |
 | 343 | continuative constructions | mapped — embedded candidate; partial | 619, 1475 |
 | 349 | `continuar a` / continuar a | mapped — embedded candidate; partial | 625, 1481 |
@@ -71,9 +68,6 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 |---:|---|---|---|
 | 318 | infinitive control | mapped — dedicated; mapped — dedicated/embedded | 570, 1431 |
 | 320 | infinitival clauses | mapped — dedicated/embedded; partial | 572, 1433 |
-| 322 | infinitive with perception verbs | partial; mapped — embedded | 574, 1435 |
-| 324 | `ao + infinitivo` / ao + infinitivo | mapped — embedded; partial | 576, 1437 |
-| 329 | gerundial clauses | mapped — dedicated; partial | 581, 1442 |
 | 340 | participle agreement | mapped — embedded candidate; mapped — embedded | 592, 1453 |
 | 341 | aspectual periphrases overview | mapped — dedicated/embedded; partial | 617, 1473 |
 | 343 | continuative constructions | mapped — embedded candidate; partial | 619, 1475 |
@@ -220,3 +214,29 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 5. Update the canonical crosswalk only after the row pair/group has been adjudicated. Add a focused regression test when a closure depends on a specific distinction.
 6. Recompute Partial counts from one canonical disposition per unit only after reconciliation; until then, report provisional counts with the normalization method.
 
+
+
+## Adjudication pass 1 — infinitive and gerundial constructions (2026-12-03)
+
+The following repeated-row conflicts were resolved against the canonical page bodies, not by row recency:
+
+| Unit | Decision | Page-level evidence | Remaining boundary |
+|---:|---|---|---|
+| 322 | **mapped — embedded** | `impersonal-infinitive` explicitly treats perception verbs `ver`, `ouvir`, `sentir` with a separate perceived participant; examples include `Vi-os chegar` and `Ouvi a porta fechar-se`. | Finite complement alternatives and regional preferences still need claim-level review. |
+| 324 | **mapped — embedded** | `infinitive-prepositions` explicitly defines `ao + infinitivo` as temporal and gives `ao chegarmos` / `Ao entrares`; `infinitival-reduced-clauses` independently includes `Ao chegar`. | Contrast with finite `quando` clauses and aspectual readings remains a depth check. |
+| 329 | **mapped — dedicated** | The dedicated `gerundial-reduced-clauses` page covers independent gerundial predication, simultaneity, manner, context-dependent causal/conditional readings, subject identification and distinction from `estar + gerúndio`. | Fine-grained register and regional-frequency evidence remains open; the page remains draft. |
+
+The three Partial-family rows were updated to these evidence-backed structural dispositions. The corresponding earlier/later repeated rows now agree, reducing the baseline from 141 to **138** conflicting IDs and from 44 to **41** mapped-vs-Partial conflicts. No publication status was changed.
+
+### Partial-family cases retained after page review
+
+| Unit | Decision | Why Partial remains |
+|---:|---|---|
+| 320 — infinitival clauses | **retain Partial** | The dedicated reduced-infinitive page covers purpose, temporal clauses and separate subjects, but does not yet provide a complete typology across infinitival complements, clause functions and syntactic diagnostics. |
+| 341 — aspectual periphrases overview | **retain Partial** | `aspect-overview` gives a phase formula (`começar a / continuar a / acabar de`) but lacks an integrated map with explained examples and boundaries for the phase system. |
+| 343 — continuative constructions | **retain Partial** | `other-periphrases` covers `andar a` and `ficar a`, while `aspect-overview` merely names `continuar a`; no actual explanation/example of `continuar a` was found. |
+| 349 — `continuar a` | **retain Partial** | No construction-specific treatment was found in the periphrases module; a bare mention in the aspect formula is not substantive coverage. |
+| 357 — `ter de / ter que` | **retain Partial** | `ter-de` explains `ter de`; the regional note in `impersonal-infinitive` says PT-BR more often uses `ter que`, but no paired examples or register/usage comparison establishes the full inventory unit. |
+| 368 — anticausative `se` | **retain Partial** | `se-middle` explicitly labels itself middle/anticausative and gives causative alternations, but the inventory separately lists middle and anticausative; the page does not yet establish whether these are distinct intended units or overlapping labels with separate diagnostics. |
+
+These six cases were not promoted. Their Partial status is an evidence-based scope decision, not a claim that no related material exists.
