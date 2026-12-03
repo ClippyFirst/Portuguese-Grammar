@@ -856,3 +856,35 @@ test("determiner contrast guide distinguishes nenhum, cada, ambos, mesmo and pr�
   }
   assert.match(page, /Не \+ nenhum/);
 });
+
+
+test("adjective degree and compound guides cover analytic patterns, irregular alternatives and inflection", () => {
+  const production = fs.readFileSync("src/content/pages/adjectives-production-2.ts", "utf8");
+  const analyticStart = production.indexOf('id: "analytic-adjective-degree"');
+  const compoundStart = production.indexOf('id: "compound-adjectives"');
+  assert.notEqual(analyticStart, -1);
+  assert.notEqual(compoundStart, -1);
+  const analytic = production.slice(analyticStart, compoundStart);
+  const compound = production.slice(compoundStart);
+  assert.match(analytic, /tão \+ прикметник/);
+  assert.match(analytic, /tanto\/tanta\/tantos\/tantas/);
+  assert.match(analytic, /suficientemente/);
+  assert.match(analytic, /надмірн/);
+  assert.match(analytic, /градуйован/);
+  assert.match(analytic, /Camões/);
+  assert.match(compound, /luso-brasileiro/);
+  assert.match(compound, /surda-muda/);
+  assert.match(compound, /azul-escuro/);
+  assert.match(compound, /verde-garrafa/);
+  assert.match(compound, /cor-de-rosa/);
+  assert.match(compound, /Acordo Ortográfico/);
+
+  const irregularSource = fs.readFileSync("src/content/pages/adjectives.ts", "utf8");
+  const irregularStart = irregularSource.indexOf('id:"irregular-adjectives"');
+  assert.notEqual(irregularStart, -1);
+  const irregular = irregularSource.slice(irregularStart);
+  assert.match(irregular, /mais pequeno/);
+  assert.match(irregular, /mais grande/);
+  assert.match(irregular, /melhor/);
+  assert.match(irregular, /pior/);
+});
