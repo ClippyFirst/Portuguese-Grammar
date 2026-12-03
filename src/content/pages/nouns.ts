@@ -175,7 +175,7 @@ p("noun-number-classes","noun-number-classes","Класи числа іменн�
 {pt:"a fé, a sede, o ouro; as férias, as núpcias, os arredores.",uk:"Типові лексеми з переважно однинним або множинним уживанням; множина/однина може з'являтися в спеціалізованому значенні."},
 {pt:"Os meus óculos estão partidos. / Limpei meu óculos hoje.",uk:"Нормативне узгодження множини зіставлено з зафіксованим розмовним варіантом однини; не переносити його без позначки регістру."}
 ],
-["noun-number","plural-formation","irregular-plurals","ao-plurals","singularia-tantum","pluralia-tantum","noun-gender-classes"]),
+["noun-number","plural-formation","irregular-plurals","ao-plurals","noun-gender-classes"]),
 p("noun-classes-and-collectives","noun-classes-and-collectives","Колективні, загальні й власні іменники; групи з кількома іменниками","Nomes coletivos, comuns e próprios; grupos nominais","Collective, common and proper nouns; multi-noun phrases","Як розрізняти класи іменників, колективне значення, узгодження та структуру груп із кількома іменниками.","Загальний іменник називає клас або тип (cidade, livro); власний — індивідуалізовану назву (Lisboa, Ana, Portugal). Колективний іменник граматично стоїть в однині, але позначає множину учасників (a equipa, a família, a multidão). Не плутайте його з кількісною конструкцією на зразок a maioria dos alunos: у ній можливі синтаксичне узгодження з ядром однини та, в певних контекстах, смислове узгодження з множинним компонентом.","У групі з кількома іменниками з'ясуйте, чи маємо координацію (Portugal e Espanha), прикладку (o escritor Machado de Assis), іменниковий комплемент (o livro de história) чи складний іменник (guarda-chuva). Сам факт сусідства двох іменників не означає, що обидва є головами однієї групи. Джерела: [Linguagem.pt — verbal agreement and collectives](https://linguagem.pt/en/gramatica/concordancia-e-regencia/); [Ciberdúvidas — um grupo de / a maioria de](https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/concordancia-com-um-total-de-vs-um-grupo-de/36011).",
 [
 {pt:"A família chegou cedo. / A multidão gritava.",uk:"Колективне значення з граматичним ядром в однині; дієслово узгоджується з ядром."},
@@ -185,5 +185,5 @@ p("noun-classes-and-collectives","noun-classes-and-collectives","Колекти�
 {pt:"O livro de história da Ana está aqui.",uk:"Кілька іменників у вкладеній структурі: livro — голова; de história — комплемент; da Ana — залежний генітивний/прийменниковий компонент."},
 {pt:"O escritor Machado de Assis nasceu no Rio de Janeiro.",uk:"Власна назва може стояти в прикладці до загального іменника; це не складений іменник."}
 ],
-["noun-classes","noun-gender","compound-nouns","noun-phrase","apposition","noun-complements","agreement-special","articles-proper-names"])
+["parts-of-speech","noun-gender","compound-nouns","noun-phrase","agreement-special","articles-proper-names","noun-gender-classes"])
 ];
