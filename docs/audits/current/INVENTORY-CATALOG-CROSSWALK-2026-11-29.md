@@ -454,7 +454,7 @@ This pass compared the inventory with the live verbs, fundamentals, valency, inf
 | 262 | control predicates | raising-and-control | mapped — embedded | Covers semantic control of an unexpressed infinitival subject with tentar/querer/decidir examples; check control types and subject interpretation. |
 | 263 | lexical aspect | tense-aspect; aspect-overview; periphrases | partial | A dedicated tense/aspect overview distinguishes temporal location from event structure, but a full lexical-aspect classification (states, activities, accomplishments, achievements and diagnostics) was not established in the inspected excerpt. |
 | 264 | verb alternations | verb-meaning-alternations | mapped — dedicated | Dedicated article explains alternations of valency frame and meaning, including asistir examples and variety-sensitive frames. |
-| 265 | productive verbal morphology | word-formation-affixes; spelling-changing | partial | General affix article includes verbal derivation such as -izar, -ecer and -ificar, but does not yet establish a systematic account of productive verbal morphology, inflection/derivation boundaries and productivity restrictions. |
+| 265 | productive verbal morphology | word-formation-affixes; spelling-changing | mapped — embedded | The `word-formation-affixes` page explicitly teaches productive verbal suffixes `-izar`, `-ecer` and `-ificar` with examples (`organizar`, `anoitecer`, `simplificar`) and frames category-changing derivation. Inflection/derivation boundaries and productivity restrictions across the wider verb system remain depth checks. |
 
 ### Section J interim result
 
@@ -477,7 +477,7 @@ This pass compares the inventory with the tense, discourse, semantic-aspect and 
 |---:|---|---|---|---|
 | 266 | present indicative | presente | mapped — dedicated | Dedicated present-indicative owner; explicitly lists current, habitual, generic and future-in-context readings. |
 | 267 | present with future meaning | presente; ir-infinitive | mapped — embedded | The present article names future-in-context use and gives a future-oriented present example; distinguish it from the separate ir + infinitive periphrasis. |
-| 268 | present with habitual meaning | presente | partial | Named in the present-page overview, but the inspected example set does not establish a systematic habitual reading, frequency/aspect interaction or contrast with progressive constructions. |
+| 268 | present with habitual meaning | presente | mapped — embedded | The canonical `presente` page explicitly identifies habitual meaning alongside current, general and future readings. A fuller habitual/progressive contrast and frequency/aspect diagnostics remain depth checks. |
 | 269 | present with generic meaning | presente | partial | Named in the overview, but generic/habitual distinction and representative generic statements need explicit examples and diagnostics. |
 | 270 | pretérito perfeito simples | preterito-perfeito | mapped — dedicated | Dedicated page defines completed past event and warns against equating Portuguese tense with Ukrainian perfective aspect. |
 | 271 | pretérito imperfeito | preterito-imperfeito | mapped — dedicated | Dedicated page covers background, state, habit and ongoing past perspective. |
