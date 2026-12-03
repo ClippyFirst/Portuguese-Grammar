@@ -650,7 +650,7 @@ test("discourse markers distinguish pragmatic functions and connective syntax", 
   const page = source.slice(start, end);
 
   assert.match(page, /часову послідовність|часов/);
-  assert.match(page, /Afinal, o que aconteceu\?/);
+  assert.match(page, /Afinal, o que aconteceu[?]/);
   assert.match(page, /Enfim, chegámos a um acordo/);
   assert.match(page, /Não estudei para o exame; não fui, portanto, aprovado/);
   assert.match(page, /Estou constipado\. Vou, contudo, trabalhar/);
