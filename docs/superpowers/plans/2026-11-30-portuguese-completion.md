@@ -428,3 +428,6 @@ Crosswalk Section A moves from 14 mapped / 11 partial to **20 mapped / 5 partial
 
 
 **Static test correction — sentence-type page boundary (2026-12-03):** the first static-site run on HEAD `e7b1da3ff2124ad3a32f1ecae1c44dc313c3ce27` passed typecheck, lint and content audit, but its test step reported 248/249 passing. The only failure was the new sentence-type test's end-boundary selector: the page array ends with an object close without a trailing comma. Corrected the selector in `a9667ff58352c0e4082782438337b6a45006cce4`. This is a test-selector correction; the failing run is not counted as passing. Fresh exact-HEAD Reference QA and static-site validation are required.
+
+
+**Second static test correction — polarity assertion (2026-12-03):** after the page-boundary fix, the exact-head static run `47115985998` reached the full test step but reported 248/249 passing. The remaining assertion used the too-narrow Ukrainian substring `полярност`, while the guide correctly uses inflected forms such as `полярність/полярності`. Widened the assertion to `/полярн/` in commit `ac53be9d473bc485cadb869f913f2abaadc25bcd`. Typecheck and lint passed on the preceding head; fresh exact-head workflows are required.
