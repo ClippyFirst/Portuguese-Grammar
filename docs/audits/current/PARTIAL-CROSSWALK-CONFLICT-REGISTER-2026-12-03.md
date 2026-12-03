@@ -12,7 +12,7 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 - **97** inventory IDs have more than one distinct Status value after eight adjudication passes (141 in the original 2026-12-03 baseline).
 - **0** IDs remain with both `mapped — …` and Partial-family statuses (all 44 original mapped-vs-Partial conflicts have now been adjudicated).
-- **196** unique IDs still have a Partial-family disposition in the crosswalk; this count includes qualified Partial labels and does not imply 196 independent missing pages.
+- **184** unique IDs still have a Partial-family disposition in the crosswalk; this count includes qualified Partial labels and does not imply 184 independent missing pages.
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -365,3 +365,25 @@ A further 30 units were promoted from Partial-family to mapped after direct insp
 | 387 — contrastive negation | **mapped — embedded** | `negation-nao` gives constituent contrast and corrective negation; `information-structure` covers focus. | Full scope/contrastive-focus system. |
 
 These 30 decisions do not reduce the 97 remaining repeated-status conflicts, because they concern units whose rows were Partial-only rather than mapped-vs-Partial conflicts. The broader Partial-family inventory now contains **196** unique IDs; it remains a separate content-completeness workstream.
+
+
+## Further Partial page-owner audit — tense, lexical ambiguity and conjunctions (2026-12-03)
+
+Twelve additional Partial-only units were mapped to existing page content. These are embedded structural mappings with the remaining depth explicitly retained.
+
+| Unit | Disposition | Verified page-level owner | Remaining depth check |
+|---:|---|---|---|
+| 494 — relative-clause mood | **mapped — embedded** | `futuro-subjuntivo` includes future-reference free relatives; `subjunctive-triggers` covers non-specific/search antecedents. | Full restrictive/explanatory and specific/non-specific selection matrix. |
+| 647 — lexical ambiguity | **mapped — embedded** | `false-friends` teaches context-dependent polysemy/ambiguity with `pasta` and `eventualmente`. | Homonymy-vs-polysemy taxonomy and systematic disambiguation procedure. |
+| 782 — conjunction system overview | **mapped — embedded** | `coordinating` and `subordinating` provide the two core system overviews. | Unified cross-map of constituent/clause coordination, locutions, correlatives and connective adverbs. |
+| 785 — conjunctive locutions | **mapped — embedded** | `subordinating` and subordinate-clause pages give `ainda que`, `assim que`, `já que`, `para que`; `compound-prepositions` helps delimit adjacent categories. | Consolidated taxonomy of conjunctive vs prepositional vs adverbial connectives. |
+| 788 — adversative conjunctions | **mapped — embedded** | `coordinating` distinguishes conjunction `mas` from connective adverbs `porém/contudo/todavia`, with mobility/punctuation examples. | Full diagnostics across theoretical traditions. |
+| 789 — explanatory conjunctions | **mapped — embedded** | `coordinating` lists `pois`, `que`, `porque` in coordinating explanatory uses and contrasts causal subordination. | Detailed distributional diagnostics. |
+| 790 — conclusive conjunctions | **mapped — embedded** | `coordinating` lists `logo`, `portanto`, `pois` and distinguishes `por isso` as connective expression. | Full construction-by-construction syntactic diagnostics. |
+| 802 — conjunction vs discourse connective | **mapped — embedded** | `coordinating` distinguishes `mas` from mobile connective adverbs and `por isso`; `discourse-markers` gives discourse functions. | Complete mobility/co-occurrence/constituent-coordination diagnostic toolkit. |
+| 803 — conjunction selection and meaning | **mapped — embedded** | `coordinating` and `subordinating` classify semantic relations and warn that semantic labels do not guarantee syntactic category; subordinate pages connect meaning with mood. | Decision procedure for polyfunctionality, register, factuality and distribution. |
+| 806 — correlative conjunctions | **mapped — embedded** | `coordinating` includes `ou… ou`, `quer… quer` and negative `nem… nem`; table also lists additive correlation. | Full correlativity definition and parallelism/agreement diagnostics. |
+| 808 — additive correlative patterns | **mapped — embedded** | `coordinating` explicitly lists `não só… mas também`. | Wider pairs and full parallelism/agreement rules. |
+| 813 — fixed conjunctive expressions | **mapped — embedded** | `coordinating`, `subordinating` and subordinate pages contain several fixed expressions. | Consolidated inventory separating conjunctional locutions from prepositional locutions and adverbial connectives. |
+
+The crosswalk still contains **97** repeated-status conflicts, all among mapped subtypes/candidate labels; none are mapped-vs-Partial. The Partial-family count is now **184** unique IDs.
