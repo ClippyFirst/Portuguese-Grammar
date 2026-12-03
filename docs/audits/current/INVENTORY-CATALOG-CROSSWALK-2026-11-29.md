@@ -3,7 +3,7 @@
 **Baseline:** main SHA a0ddc6db8580aa93e8d14bcf1154d23d3788013b  
 **Audit branch:** audit/coverage-benchmark-2026-11-29  
 **Scope source:** docs/CANONICAL-GRAMMAR-INVENTORY.md (889 numbered units)  
-**Implementation source:** src/content/catalog.ts (370 unique IDs after the latest noun morphology batch)
+**Implementation source:** src/content/catalog.ts (374 unique IDs after the latest reference/determiner batch)
 
 ## 1. Method and interpretation
 
@@ -129,8 +129,8 @@ The authoritative inventory remains docs/CANONICAL-GRAMMAR-INVENTORY.md. Do not 
 | 53 | definiteness | specificity, scope-and-reference, articles-definite | mapped — embedded candidate | Verify definiteness as a semantic/discourse category, not only a form of article. |
 | 54 | specificity | specificity, scope-and-reference | mapped — dedicated/embedded | Dedicated specificity identity exists; check specific vs non-specific readings and interaction with article choice. |
 | 55 | generic reference | generic-reference-articles, articles-definite, articles-indefinite | mapped — dedicated/embedded | Dedicated generic-reference article exists; verify kind-level vs characterizing genericity. |
-| 56 | anaphoric reference | articles-definite, reference-overview, discourse-overview, cohesion-reference | partial | The definite-article page explicitly teaches first mention → definite re-mention (`um cão` → `o cão`); reference-overview repeats the article's anaphoric function, and discourse-overview generalizes anaphora to pronouns/definite NPs. This is substantive coverage, but it does not yet systematize antecedent accessibility, bridging/associative anaphora, competing antecedents or limits on definite re-mention. Keep partial for depth, not absence. |
-| 57 | cataphoric reference | discourse-overview, cohesion-reference, relative-que, relative-restrictive | partial | Live pages teach backward reference/anaphora, cohesion chains and antecedent-linked relative clauses, but none explicitly teaches cataphora/forward reference (e.g. a pronoun or definite expression anticipating a later full NP). These are adjacent concepts, not evidence of cataphoric coverage; unit remains a genuine content gap. |
+| 56 | anaphoric reference | `anaphora-cataphora` — `discourse.ts`; supporting: `articles-definite`, `reference-overview`, `cohesion-reference` | mapped — dedicated (draft) | Systematises article/pronoun/demonstrative anaphora, antecedent accessibility, competing antecedents and associative bridging; distinguishes coreference from part-whole association. Ciberdúvidas and DGE sources cited. |
+| 57 | cataphoric reference | `anaphora-cataphora` — `discourse.ts`; supporting: `cohesion-reference`, `discourse-overview` | mapped — dedicated (draft) | Defines forward reference and provides pronoun, neuter demonstrative and explanation/citation patterns; contrasts with backward reference and ordinary relative-clause antecedents. |
 | 58 | article with proper names | articles-proper-names | mapped — dedicated | Dedicated topic exists; check personal/place-name differences and regional article use. |
 | 59 | article with personal names | articles-proper-names, articles-regional | mapped — dedicated | The dedicated proper-names page has a full personal-name section with PT-PT neutral article use, neutral PT-BR bare names, marked/regional article use, vocatives, modifiers and prepositional contractions. Regional page cross-checks the same distribution. |
 | 60 | article with place names | articles-geography | mapped — dedicated | Dedicated geography topic exists; verify lexicalized and regional patterns. |
@@ -138,27 +138,27 @@ The authoritative inventory remains docs/CANONICAL-GRAMMAR-INVENTORY.md. Do not 
 | 62 | article with professions and roles | articles-professions-roles | mapped — dedicated | Dedicated page distinguishes bare classificatory profession after `ser` from definite identification and indefinite class membership, with contrastive examples. The page remains draft; do not treat mapping as editorial approval. |
 | 63 | article with abstract nouns | articles-abstract-nouns | mapped — dedicated | Dedicated page explicitly rejects abstractness as a deterministic article rule and contrasts zero-article predicates, definite conceptual reference and an indefinite manifestation. Countability is treated separately in the noun-class page; both pages remain draft. |
 | 64 | article with mass nouns | articles-mass-nouns | mapped — dedicated | Dedicated page distinguishes substance/class, contextually identified mass and portion/unit readings (`café`, `o café`, `um café`). Quantifier interaction is only signposted through related determiner material, not developed as a full mass-quantification paradigm; page remains draft. |
-| 65 | article after prepositions | contractions-overview, de-article, em-article, a-article, por-article, prep-demonstrative, prep-pronoun-contr | partial | Strong dedicated coverage exists: four pages explain de/em/a/por + definite article paradigms and obligatory forms (do/da, no/na, ao/à, pelo/pela), with zero-article exceptions and demonstrative contractions. Keep partial because the unit-level crosswalk still needs a consolidated contrastive map of when a preposition governs an article-bearing NP versus bare/idiomatic forms, and of combinations that remain separate rather than contract. |
-| 66 | article in fixed expressions | article-omission, articles-definite, de-article, em-article, a-article | partial | Existing coverage includes fixed zero-article frames such as `ter fome`, `em casa`, and `a pé`, plus article-bearing frames and contraction examples. The current pages treat these as scattered construction-specific cases rather than a systematic inventory of fixed expressions, institutional names and frozen prepositional patterns; partial is accurate. |
+| 65 | article after prepositions | `article-prepositions-fixed-expressions` — `articles.ts`; supporting: `de-article`, `em-article`, `a-article`, `por-article`, `prep-demonstrative` | mapped — dedicated (draft) | Consolidates the four obligatory definite-article contraction series; distinguishes article from demonstrative contractions and explains non-contraction where the article is subject of an infinitive clause. Linguagem.pt source cited. |
+| 66 | article in fixed expressions | `article-prepositions-fixed-expressions` — `articles.ts`; supporting: `article-omission`, `zero-article` | mapped — dedicated (draft) | Provides a contrastive inventory of fixed frames with zero article (`em casa`, `a pé`, `de manhã`, `ter fome`) and article-bearing frames (`à noite`, `ao mesmo tempo`); contrasts `em casa` with `na casa da Ana`. |
 | 67 | demonstratives | demonstratives | mapped — dedicated | Dedicated demonstrative topic exists; verify determinative vs pronominal use. |
-| 68 | demonstrative reference in space | demonstratives | mapped — embedded candidate | Verify distance/person-centered deixis and PT-BR/PT-PT differences. |
-| 69 | demonstrative reference in discourse | demonstratives, discourse-reference | partial | Verify anaphoric/cataphoric discourse deixis and neutral/marked register. |
+| 68 | demonstrative reference in space | `demonstrative-discourse-reference` — `determiners.ts`; supporting: `demonstratives` | mapped — dedicated (draft) | Explains the speaker/addressee/distant three-way model and explicitly qualifies the wider use of esse in spoken PT-BR. |
+| 69 | demonstrative reference in discourse | `demonstrative-discourse-reference` — `determiners.ts`; supporting: `anaphora-cataphora`, `discourse-overview` | mapped — dedicated (draft) | Covers demonstrative anaphora, reference to shared knowledge, textual cataphora, proposition-level reference and the formal este/aquele contrast for earlier/later mentions. |
 | 70 | possessives | possessives | mapped — dedicated | Dedicated possessive topic exists; verify forms, ambiguity and agreement. |
 | 71 | possessive + article | articles-possessives | mapped — dedicated | Dedicated article-plus-possessive topic exists; verify regional optionality and contrasts with determiner systems. |
 | 72 | indefinite determiners | determiners-overview, indefinites | mapped — embedded candidate | Verify determiners vs pronouns and forms such as algum, certo, qualquer, outro. |
-| 73 | negative determiners | determiners-overview, quantifiers-overview, indefinites | partial | Verify nenhum and negative scope/position; distinguish determiner from negative pronoun/adverb. |
+| 73 | negative determiners | `determiner-contrasts-negative-distributive` — `determiners.ts`; supporting: `quantifiers-overview`, `negation-ninguem` | mapped — dedicated (draft) | Defines nenhum as determiner and independent pronoun; covers pre-nominal, partitive and negative-concord contexts, with scope and agreement. |
 | 74 | universal determiners | quantifiers-overview | mapped — embedded candidate | Verify todo/todos, cada and distributive/generic readings. |
-| 75 | distributive determiners | quantifiers-overview | partial | Verify distributive vs collective readings and the grammar of cada/ambos. |
+| 75 | distributive determiners | `determiner-contrasts-negative-distributive` — `determiners.ts`; supporting: `quantifiers-overview` | mapped — dedicated (draft) | Distinguishes cada's singular distributive structure from ambos's plural paired reading and collective scope. |
 | 76 | quantifiers | quantifiers-overview, scope-and-reference | mapped — dedicated | Dedicated quantification overview exists; check quantifier classes and scope. |
 | 77 | todo | quantifiers-overview | mapped — embedded candidate | Verify agreement, article presence/absence and universal vs distributive readings. |
 | 78 | cada | quantifiers-overview | mapped — embedded candidate | Verify singular agreement and distributive interpretation. |
 | 79 | algum | quantifiers-overview, indefinites | mapped — embedded candidate | Verify polarity-sensitive and postnominal readings where relevant. |
 | 80 | nenhum | quantifiers-overview, indefinites, negative determiners | mapped — embedded candidate | Verify determiner/pronoun status and interaction with clause negation. |
 | 81 | qualquer | quantifiers-overview, indefinites | mapped — embedded candidate | Verify free-choice vs non-specific readings and singular/plural restrictions. |
-| 82 | ambos | quantifiers-overview | partial | Verify formal/register distribution and whether both members are explicitly covered. |
+| 82 | ambos | `determiner-contrasts-negative-distributive` — `determiners.ts`; supporting: `quantifiers-overview` | mapped — dedicated (draft) | Covers both forms, gender/number agreement, obligatory definite article before a modified noun, pronominal use and register alternatives os dois/as duas. |
 | 83 | outro | indefinites, quantifiers-overview | mapped — embedded candidate | Verify determiner/pronoun uses and agreement. |
-| 84 | mesmo | demonstratives, possessives, quantifiers-overview | partial | Highly polyfunctional; verify intensifier, identity, anaphoric and determiner uses are separated. |
-| 85 | próprio | possessives, quantifiers-overview | partial | Verify emphatic/reflexive identity uses and agreement; avoid collapsing with mesmo. |
+| 84 | mesmo | `determiner-contrasts-negative-distributive` — `determiners.ts`; supporting: `demonstratives`, `possessives` | mapped — dedicated (draft) | Separates identity ('the same') from emphatic use with personal pronouns and distinguishes the conjunction mesmo que. |
+| 85 | próprio | `determiner-contrasts-negative-distributive` — `determiners.ts`; supporting: `possessives` | mapped — dedicated (draft) | Explains own/very/self-emphatic uses, agreement and contrast with mesmo; does not collapse it with reflexive pronouns. |
 | 86 | determiner scope | scope-and-reference | mapped — dedicated | Dedicated scope/reference topic exists; inspect scope interactions with negation, quantification and specificity. |
 | 87 | determiner agreement | determiners-agreement | mapped — dedicated | Dedicated agreement topic exists; verify agreement across articles, demonstratives, possessives and quantifiers. |
 | 88 | determiner stacking and incompatibility | determiner-stacking | mapped — dedicated | Dedicated stacking topic exists; verify order, incompatibility and examples across PT-BR/PT-PT. |
@@ -2818,3 +2818,17 @@ Added two canonical draft guides in `src/content/pages/nouns.ts` and registered 
 Sources linked in-page include *Fundamentos de Gramática do Português* on number inflection; a USP study documenting variation with `óculos/férias`; Linguagem.pt on agreement; and Ciberdúvidas on `um grupo de` / `a maioria de`.
 
 Added two regression tests for number classes and nominal/collective structures. Section B units 26–48 now have **23 mapped / 0 partial**; cumulative structural dispositions move from 624/265 to **631 mapped/dedicated-plausible and 258 partial**. Catalog is now **370 rows / 370 unique IDs**. This remains structural mapping, not claim-level review; both new pages remain drafts. Exact-head CI pending.
+
+
+## 2026-12-03 implementation follow-up — articles, discourse reference and determiner contrasts (units 56–57, 65–66, 68–69, 73, 75, 82, 84–85)
+
+Added four canonical draft guides:
+
+- `anaphora-cataphora` in `discourse.ts`: backward vs forward reference, article/pronoun/demonstrative chains, antecedent accessibility, ambiguity and associative bridging.
+- `article-prepositions-fixed-expressions` in `articles.ts`: all four definite-article contraction series, demonstrative contractions, non-contraction with an infinitive-clause subject, and fixed frames with/without articles.
+- `demonstrative-discourse-reference` in `determiners.ts`: speaker/addressee/distant spatial deixis, textual anaphora/cataphora, proposition reference and PT-BR/PT-PT caveats.
+- `determiner-contrasts-negative-distributive` in `determiners.ts`: nenhum, cada, ambos, mesmo and próprio with scope, agreement, distribution and register distinctions.
+
+Added four regression tests. Sources linked in pages include Ciberdúvidas and DGE on anaphora/cataphora; Linguagem.pt on contractions; Valentim's *Manual of Deixis in Romance Languages* and Fragoso (2018) on demonstratives; and Portuguese reference grammar/research on ambos, mesmo and próprio.
+
+Section C units 49–88 now have **40 mapped / 0 partial** (units 56, 57, 65, 66, 69, 73, 75, 82, 84 and 85 moved from partial; unit 68 upgraded from embedded candidate to dedicated draft owner). Cumulative structural dispositions move from 631/258 to **641 mapped/dedicated-plausible and 248 partial**. Catalog is now **374 rows / 374 unique IDs**. Structural mapping is not claim-level review; all four pages remain drafts. Exact-head CI pending.
