@@ -594,7 +594,7 @@ Inspected `adverbs.ts`, `adverbs-deep.ts` and `determiners.ts` candidate owners.
 - **771 adverbial modification of the noun phrase:** the adverb pages distinguish degree modification from nominal quantification (e.g. `muito interessante` vs `muito trabalho`), but do not analyse adverb-like NP modifiers such as `quase`, `até` and `mesmo`, their attachment/scope or category diagnostics. Do not count determiners/quantifiers as adverbs.
 - **781 adverbial register variation:** adverb pages discuss position/scope and limited PT-BR/PT-PT naturalness differences, but no register-labelled inventory of adverbs/adverbial locutions across colloquial, neutral, formal and academic usage was found.
 
-No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 83 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
+No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 74 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
 
 
 ## Повний актуальний реєстр Partial (перевірено 2026-12-03)
@@ -669,18 +669,9 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ### Орфографія та пунктуація (8)
 
-- **601. dash**
-- **602. quotation marks**
-- **603. parentheses and brackets**
-- **604. question mark and exclamation mark**
-- **605. ellipsis points / reticências**
-- **609. punctuation and information structure**
-- **610. punctuation and direct speech**
-- **612. word division**
 
 ### Семантика й інтерпретація (12)
 
-- **642. cataphora**
 
 ### Прагматика (4)
 
@@ -793,3 +784,8 @@ Units **120, 134 and 135** now have dedicated catalogued draft owners in `pronou
 ## 2026-12-03 sentence-type drafts
 
 Units **836–840, 847 and 851** now have dedicated catalogued draft owners; units 838/840 share the polarity/marked-declarative page, and 851 uses the expanded existing regional owner. All repeated Partial rows were reconciled. Current unresolved Partial-family inventory: **83**. The drafts require source verification, variety review and editorial QA.
+
+
+## 2026-12-03 punctuation/cataphora expansion
+
+Units **601–605, 609–610, 612 and 642** now have expanded existing owners (`punctuation` and `anaphora-cataphora`); repeated Partial rows were reconciled. Current unresolved Partial-family inventory: **74**. Expanded material still needs source/claim verification and editorial QA.
