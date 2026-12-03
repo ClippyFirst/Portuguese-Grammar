@@ -576,3 +576,12 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Resolved unit 464 as `mapped — embedded` after locating and reading the actual module-backed `relative-quem` page (editorial status `review`). It explicitly distinguishes `Quem quiser pode participar` as a free relative without an overt nominal antecedent from antecedent-bearing relative clauses.
 - Retained a depth caveat for the broader `o que` / `quanto` paradigm and diagnostics; one example does not certify exhaustive coverage.
 - The repeated-status register now contains **132** conflicting IDs, including **35** mapped-vs-Partial conflicts. The cumulative adjudication has resolved nine mapped-vs-Partial conflicts; this remains structural mapping, not publication or claim-level closure.
+
+
+### Partial conflict adjudication — derivation and compound nouns (2026-12-03)
+
+- Resolved unit 537 (`adjectivisation`) as `mapped — embedded`: `word-formation-affixes` explicitly teaches `-ável/-ível`, `-oso` and `-al`, with examples and category-change framing. Base diagnostics/productivity remain depth checks.
+- Resolved unit 538 (`verbal derivation`) as `mapped — embedded`: the same page teaches `-izar`, `-ecer` and `-ificar` with examples; base restrictions and semantic subclasses remain open.
+- Resolved unit 542 (`compound nouns`) as `mapped — dedicated`: the `compound-nouns` page defines internal structures and component-sensitive plural formation with concrete examples.
+- Retained Partial for 451 (coordinated adjectives lacks systematic attributive/shared-modification and agreement coverage), 541 (compound nouns do not establish a general cross-class compounding system), and 545 (lexicalisation is mentioned but semantic opacity/productivity loss are not systematically taught).
+- The repeated-status register now contains **129** conflicting IDs, including **32** mapped-vs-Partial conflicts. No publication status or claim-level closure changed.
