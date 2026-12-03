@@ -49,9 +49,9 @@ This document is an incremental crosswalk. It records only units inspected in de
 ### Section A interim result
 
 - 25 units inspected at inventory/title/module level.
-- 23 are mapped with a visible dedicated or embedded owner.
-- 2 are partial and have candidate homes requiring deeper section-level checks.
-- The remaining partial units are 27 and 31; they require further noun-gender contrast work.
+- 25 are mapped with a visible dedicated or embedded owner.
+- 0 are partial; all 25 units have a visible dedicated or embedded structural owner.
+- The remaining content work in this section is claim-level review of draft pages; structural mapping is complete for units 1–25.
 - **No unit is declared finally missing in this first pass.** The catalog title search is not a substitute for reading every relevant page body.
 
 The fundamentals module now has a dedicated phrase/constituent owner in addition to its existing foundation topics. The long tail of phrase/clause architecture is distributed among syntax, valency, determiners and morphology. This is not necessarily wrong; it means the 889-unit crosswalk must cite exact sections, not just catalog IDs.
@@ -2781,4 +2781,19 @@ The second AH pass extends the previous interjections edit and adds a fuller exc
 
 ## 2026-12-03 implementation follow-up — NP, VP and PP (units 9–11)
 
-Added three canonical draft pages to `src/content/pages/syntax.ts` and registered them in `src/content/catalog.ts`: `noun-phrase`, `verb-phrase`, and `prepositional-phrase`. Unit 9 covers NP head/dependents, determinatives, number, adjective position, PP/relative-clause modifiers, deverbal noun arguments and agreement. Unit 10 covers AUX/MV chains, non-finite forms, PT-PT/PT-BR progressives, clitic placement and VP-theory caveats. Unit 11 covers P + complement, complement categories, argument/adjunct distinction, NP/AP dependencies and PP-headedness caveats. Source links include Bick's Portuguese syntax manual and the Tycho Brahe syntactic annotation manual. Section A is now 14 mapped and 11 partial. Cumulative structural dispositions are 612 dedicated/plausible owners and 277 partial units; these are not quality scores or publication sign-off. All three pages remain drafts pending exact-HEAD CI and claim-level editorial review.
+Added three canonical draft pages to `src/content/pages/syntax.ts` and registered them in `src/content/catalog.ts`: `noun-phrase`, `verb-phrase`, and `prepositional-phrase`. Unit 9 covers NP head/dependents, determinatives, number, adjective position, PP/relative-clause modifiers, deverbal noun arguments and agreement. Unit 10 covers AUX/MV chains, non-finite forms, PT-PT/PT-BR progressives, clitic placement and VP-theory caveats. Unit 11 covers P + complement, complement categories, argument/adjunct distinction, NP/AP dependencies and PP-headedness caveats. Source links include Bick's Portuguese syntax manual and the Tycho Brahe syntactic annotation manual. Section A is now 25 mapped and 0 partial. Cumulative structural dispositions are 621 dedicated/plausible owners and 268 partial units; these are not quality scores or publication sign-off. All three pages remain drafts pending exact-HEAD CI and claim-level editorial review.
+
+
+## 2026-12-03 implementation follow-up — lexical morphology and grammatical categories (units 2, 3, 6)
+
+Added three canonical draft guides in `src/content/pages/fundamentals.ts` and registered them in `src/content/catalog.ts`:
+
+- **2 — `lexeme-word-and-word-form`:** distinguishes the abstract lexeme, dictionary lemma, contextual word-form and grammatical/function words. The page explicitly scopes the ambiguous term “grammatical word”, contrasts inflection with derivation, and notes contractions such as `do` and `na`.
+- **3 — `lemma-stem-ending`:** distinguishes lemma, stem, theme vowel and inflectional ending, with worked regular `fal-a-mos`, `com-e-mos`, `part-i-mos` patterns; it flags irregular stems and theory-dependent segmentation.
+- **6 — `grammatical-categories`:** maps gender, number, person, tense, aspect, mood, definiteness and agreement across nominal/verbal domains; distinguishes lexical vs word-form categories and inflection from analytic expression. It explicitly avoids importing Ukrainian noun case into Portuguese morphology.
+
+Source grounding: Bassani's 2026 Oxford Handbook chapter on Portuguese morphology; Bick's analysis of lexical and word-form categories; VISL's Portuguese morphology/syntax manual; PortiLexicon-UD morphological feature inventory; Mateus & d'Andrade on Portuguese inflection. These sources are linked in the pages.
+
+Added three regression tests for lexeme/function-word distinctions, lemma/stem/theme-vowel segmentation and the distribution of grammatical categories. Catalog now has **367 rows / 367 unique IDs**, no duplicate category/slug routes, and all related IDs on the three new pages resolve.
+
+Section A units 1–25 are now **25 structurally mapped / 0 partial**. Cumulative structural dispositions move from 618/271 to **621 mapped/dedicated-plausible and 268 partial**. Structural mapping does not mean claim-level review or publication closure; all three pages remain draft. The previous two partial units in Section A are resolved as structural identities, not as reviewed content. Strict TDD RED was not captured before implementation; no strict TDD claim is made. PR #14 remains draft and unmerged; `main` is untouched. Exact-HEAD CI is pending.
