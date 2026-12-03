@@ -695,3 +695,12 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Kept units 712, 713, 715, 717 and 718 Partial. The repository has real adjacent teaching content, but lacks (respectively) a broad multiword-expression taxonomy; a function/register/variety-aware formulaic-sequence inventory and productive retrieval progression; a lexical-calque taxonomy and transfer-detection method; systematic lexical register sets; and a source-scoped PT-BR/PT-PT/PALOP lexical comparison.
 - No learner-facing page, catalog identity, route, publication status or crosswalk status changed. This is a conservative scope adjudication, not a finding that the existing pages are empty or unusable.
 - Aggregate crosswalk figures remain 1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
+
+
+### Coordination figures and false-equivalent conjunctions — Partial adjudication (2026-12-03)
+
+- Inspected `coordination` and `syntactic-rhetorical-figures` in `syntax.ts`, plus `coordinating` and `subordinating` in `conjunctions.ts`.
+- Reconciled units 804 (asyndesis) and 805 (polysyndesis/repeated coordinators) from Partial to **mapped — dedicated (draft)** because the dedicated `syntactic-rhetorical-figures` draft explicitly defines, contrasts and exemplifies both patterns. The page remains draft; this is structural ownership only, not claim-level closure or publication approval.
+- Kept unit 812 (false-equivalent conjunctions) Partial: no conjunction-specific Ukrainian–Portuguese contrastive inventory or context-sensitive diagnostics were found.
+- Updated the crosswalk in place (no duplicate status rows) and refreshed the aggregate: 1,379 rows / 889 unique IDs / 143 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
+- No learner-facing page content, route or publication status changed.
