@@ -776,3 +776,32 @@ test("noun gender classes distinguish common-gender, epicene and overcommon noun
   assert.match(page, /O João/);
   assert.match(page, /a Madeira/);
 });
+
+
+test("noun number classes distinguish stem alternation, invariant spelling and defective number", () => {
+  const source = fs.readFileSync("src/content/pages/nouns.ts", "utf8");
+  const start = source.indexOf('p("noun-number-classes"');
+  const end = source.indexOf('p("noun-classes-and-collectives"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /cão → cães/);
+  assert.match(page, /o lápis novo \/ os lápis novos/);
+  assert.match(page, /singularia tantum/);
+  assert.match(page, /pluralia tantum/);
+  assert.match(page, /óculos/);
+  assert.match(page, /USP study/);
+});
+
+test("noun classes guide distinguishes collective agreement, proper/common nouns and nominal relations", () => {
+  const source = fs.readFileSync("src/content/pages/nouns.ts", "utf8");
+  const start = source.indexOf('p("noun-classes-and-collectives"');
+  assert.notEqual(start, -1);
+  const page = source.slice(start);
+  assert.match(page, /A família chegou/);
+  assert.match(page, /A maioria dos alunos votou/);
+  assert.match(page, /Portugal e Espanha/);
+  assert.match(page, /O livro de história/);
+  assert.match(page, /O escritor Machado de Assis/);
+  assert.match(page, /Ciberdúvidas/);
+});
