@@ -49,7 +49,7 @@
 - [x] Reconcile all 889 benchmark units with the current 352 catalog entries and current page owners.
 - [x] Continue from the next unreviewed section after AG; verify section boundaries and unit counts.
 - [x] Give each unit a disposition: dedicated, embedded, partial, absent, duplicate, out of scope, or research required.
-- [ ] Resolve the **current 133 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
+- [ ] Resolve the **current 129 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
 - [ ] Verify the reverse mapping so every content page has a justified canonical/support/deprecated disposition.
 - [ ] Do not claim completion from the 889/889 structural mapping alone.
 
@@ -730,3 +730,10 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Coverage includes multiplicative/fractional/collective numerals, decimal numbers and percentages, durations, money amounts, measurements, ranges/intervals and numerals functioning as noun phrases.
 - Reconciled the ten crosswalk rows to `mapped — dedicated (draft)` and removed them from the unresolved Partial index. Current unresolved Partial-family count is 133.
 - These are draft teaching materials, not publication-ready resolutions. Source/claim verification, editorial QA, build and CI checks remain open. No base branch modified.
+
+
+### Pragmatic speech-act implementation — four units (2026-12-03)
+
+- Added dedicated draft pages and catalog entries for units 654 (offers), 658 (agreement/disagreement), 661 (refusals) and 673 (conversational implicature).
+- Updated all repeated Partial rows for these IDs in the crosswalk to `mapped — dedicated (draft)`, preventing stale Partial-vs-mapped conflicts.
+- Remaining Partial-family count is 129. The new drafts require source/claim verification, editorial QA and successful CI before publication readiness.
