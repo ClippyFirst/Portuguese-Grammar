@@ -9,7 +9,7 @@
 
 The 889 inventory units and 375 catalog IDs are not equal-grain counts. The inventory distinguishes independent articles, modules and cross-links. A single catalog topic may close several inventory units only when its article contains the relevant explanations, constraints, examples, Ukrainian contrasts and evidence metadata. A mention or related-link alone does not count.
 
-This crosswalk currently contains 1,320 data rows for 889 distinct inventory IDs. Repeated rows record successive audit passes; 141 IDs have conflicting statuses, including 44 mapped-vs-Partial conflicts. A provisional last-occurrence count yields 232 Partial-family units (176 exact `partial`, 56 qualified variants), but this is not yet a canonicalized total. Treat all mapped statuses as structural dispositions only: they do not certify claim-level accuracy, source sufficiency, or publication readiness. Statuses:
+This crosswalk currently contains 1,320 data rows for 889 distinct inventory IDs. Repeated rows record successive audit passes; 141 IDs have conflicting statuses, including 44 mapped-vs-Partial conflicts. A provisional last-occurrence count yields 229 Partial-family units (173 exact `partial`, 56 qualified variants), but this is not yet a canonicalized total. Treat all mapped statuses as structural dispositions only: they do not certify claim-level accuracy, source sufficiency, or publication readiness. Statuses:
 - **mapped — embedded:** a concrete existing article section visibly addresses the unit.
 - **mapped — dedicated:** a dedicated canonical catalog topic/page exists.
 - **partial:** a plausible owner exists, but the required distinctions or content depth are not yet demonstrated.
@@ -2859,3 +2859,10 @@ Units 191–197 now have a dedicated draft owner; unit 199 has an embedded draft
 A second pass over the 1,320 rows found **141 distinct IDs with conflicting repeated statuses**; **44 IDs specifically have both a mapped label and a Partial-family label**. The duplicates are not all harmless repeats, so no global last-row-wins rewrite is justified. The H pass above provides evidence for eight targeted status changes (191–197 and 199) only.
 
 After those targeted changes, provisional last-occurrence normalization is **232 Partial-family units**: 176 exact `partial` and 56 qualified Partial variants. This supersedes the earlier 240 diagnostic figure in the preceding note; the older 246 figure remains historical. The 232 count is still provisional until repeated rows are semantically reconciled. Draft owners are structural mappings, not claim-level validation.
+
+
+### Section E targeted review follow-up (2026-12-03)
+
+Three previously Partial units were reclassified after direct page inspection: 119 (the dedicated `se-reciprocal` page covers reciprocal/reflexive ambiguity, plural/coordinate subjects, BR `a gente se`, disambiguating markers and alternatives); 125 (the `negation-ninguem` page now distinguishes independent negative pronouns from determiners and documents preverbal/postverbal negative concord with Ciberdúvidas sources); and 139 (the `anaphora-cataphora` page covers competing antecedents, agreement/semantic/discourse accessibility and ambiguous `ela`, with DGE/Ciberdúvidas sources). These are structural mappings; claim-level review remains open. Units 116, 120, 121, 134, 135 and 140 remain Partial.
+
+After these three targeted dispositions, the provisional last-occurrence count is **229 Partial-family units** (173 exact `partial`, 56 qualified variants). This supersedes the prior 232 figure; the 141 conflicting repeated IDs and 44 mapped-vs-Partial conflicts remain unresolved.
