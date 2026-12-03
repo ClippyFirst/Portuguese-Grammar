@@ -372,3 +372,14 @@ Refined the existing canonical 'discourse-markers' page in 'src/content/pages/di
 Crosswalk row 889 remains structurally 'mapped — dedicated'; this pass improves the existing owner but does not close every discourse marker, register, prosodic or regional claim. No inventory unit is promoted to closed/published, and the structural totals remain 608 dedicated/plausible owners and 281 partial units pending the next verified recalculation.
 
 Current post-edit HEAD is expected to be validated by fresh exact-HEAD Reference QA and static-site workflows; do not use the green runs for the previous HEAD as verification of these new edits. PR #14 stays draft pending the new runs.
+
+### Exact-HEAD verification — discourse-marker refinement
+
+The first Reference QA attempt on the intermediate content commit exposed a missing opening object brace before the following 'information-structure' page in 'discourse.ts'. Restored the page-array boundary and reran both workflows on exact HEAD '62549dbda6b2525b28f19f8aa84434bc59a57a6d'.
+
+- Reference QA run 47101904495: **success** — dependency installation, typecheck, lint, content audit and production build.
+- Validate static site run 47101904720: **success** — dependency installation, typecheck, lint, complete test step (42 test definitions in the repository test file), static build, sitemap generation and static-artifact verification.
+- The corrected question-mark assertion uses a literal character class; the final test file contains 42 tests.
+- No workflow or test failure remains on the verified exact HEAD. Intermediate failed runs on c2b6da9/7fdcd0a/658004a are superseded by the successful run on 62549db.
+- PR #14 remains open/draft/unmerged; no merge or change to main.
+
