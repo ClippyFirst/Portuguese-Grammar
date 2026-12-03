@@ -632,3 +632,13 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Kept all 12 units Partial. Existing pages provide adjacent coverage (requests/invitations, pragmatic particles, indirect requests, anaphora, discourse markers, tense/aspect and reported speech), but do not demonstrate the requested full scope: offer/refusal sequences, agreement/disagreement mitigation, implicature diagnostics, paragraph-level progression, narrative/descriptive/expository/argumentative structures, academic/journalistic conventions, or spoken turn-taking/repair.
 - This was a page-body negative adjudication pass; no page content, catalog entries or crosswalk statuses were changed. Do not promote a unit merely because a related page contains useful examples.
 - The crosswalk baseline at this pass remains 1,320 data rows, 889 unique IDs, 97 repeated-status conflicts, zero mapped-vs-Partial conflicts and 184 Partial-family IDs; no new crosswalk calculation was performed.
+
+
+### Sentence-type and illocutionary-force Partial adjudication — 12 dedicated draft owners (2026-12-03)
+
+- Re-read actual page bodies and source lists in `syntax-production.ts`, `coverage-closure-production-3.ts`, `sentence-types-production.ts` and `sentence-types-production-2.ts`.
+- Changed 12 crosswalk units to **mapped — dedicated candidate**: 833, 835, 841, 843, 844, 845, 846, 848, 849, 850, 852 and 853. These are structural owner mappings only. All corresponding owners remain `status: "draft"`; no page was published and no unit was declared claim-level closed.
+- Retained Partial for 836, 837, 838, 840, 842, 847 and 851. Reasons: no dedicated hortative owner; adjacent rather than systematic directive taxonomy; no explicit affirmative polarity system; no marked-declarative taxonomy; minimal-answer owner remains review-status; imperative-softening draft has a thin body and three Ciberdúvidas citations on punctuation/interjections rather than mitigation; no consolidated PT-BR/PT-PT sentence-type comparison.
+- The imperative-softening source mismatch is a concrete reason not to map ID 847 yet. Do not treat a source list's presence as evidence that it supports the page's claims.
+- Recalculated crosswalk: **1,379 data rows, 889 unique IDs, 97 repeated-status conflicts, zero mapped-vs-Partial conflicts, 172 unique Partial-family IDs**.
+- No catalog IDs, routes, publication states or `main` content changed. PR #14 remains draft.
