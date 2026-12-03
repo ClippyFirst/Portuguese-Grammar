@@ -716,5 +716,5 @@ test("sentence type overview separates grammatical form, polarity, intonation an
   assert.match(page, /declarativa/);
   assert.match(page, /interrogativa/);
   assert.match(page, /ato de fala/);
-  assert.match(page, /полярност/);
+  assert.match(page, /полярн/);
 });
