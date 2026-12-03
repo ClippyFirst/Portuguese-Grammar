@@ -585,3 +585,12 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Resolved unit 542 (`compound nouns`) as `mapped — dedicated`: the `compound-nouns` page defines internal structures and component-sensitive plural formation with concrete examples.
 - Retained Partial for 451 (coordinated adjectives lacks systematic attributive/shared-modification and agreement coverage), 541 (compound nouns do not establish a general cross-class compounding system), and 545 (lexicalisation is mentioned but semantic opacity/productivity loss are not systematically taught).
 - The repeated-status register now contains **129** conflicting IDs, including **32** mapped-vs-Partial conflicts. No publication status or claim-level closure changed.
+
+
+### Partial conflict adjudication — epistemic and pragmatic functions (2026-12-03)
+
+- Resolved unit 636 as `mapped — embedded`: `modality-overview` explicitly covers epistemic possibility via `poder + infinitivo` and `Ele pode estar em casa`; evidential source types and inference-strength contrasts remain open.
+- Resolved unit 660 as `mapped — embedded`: the `question-tags` page teaches confirmation checks across PT-PT and PT-BR patterns (`não é?`, verb repetition, `pois não?`, `né?`); dialogue sequencing remains a depth check.
+- Resolved unit 664 as `mapped — embedded`: `politeness` gives conditional indirect requests and `register-and-directness` contrasts styles; a full hedge inventory remains open.
+- Resolved unit 669 as `mapped — embedded`: `pragmatics-overview` explicitly treats corrective negation and `negation-nao` covers sentence/constituent negation; refusal, mitigation, disagreement and rhetorical negation remain open.
+- The repeated-status register now contains **125** conflicting IDs, including **28** mapped-vs-Partial conflicts. These are structural mappings, not claim-level closures.
