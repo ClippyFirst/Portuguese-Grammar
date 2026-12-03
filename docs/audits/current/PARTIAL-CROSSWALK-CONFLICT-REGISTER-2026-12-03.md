@@ -410,4 +410,35 @@ Reviewed the canonical bodies in `src/content/pages/pragmatics.ts` and `src/cont
 
 This is a negative adjudication pass, not a claim that the topics lack all supporting material. Related grammar pages are not promoted to structural owners when they only supply adjacent examples or tools. No catalog/page content or status was changed in this pass.
 
-Current crosswalk baseline remains **1,320 data rows / 889 unique IDs / 97 repeated-status conflicts / 0 mapped-vs-Partial conflicts / 184 Partial-family IDs**. These counts were not recalculated from a new crosswalk edit in this pass.
+Historical baseline at the preceding pass: 1,320 data rows / 889 unique IDs / 97 repeated-status conflicts / 0 mapped-vs-Partial conflicts / 184 Partial-family IDs. A subsequent sentence-type adjudication pass recalculated the current totals below.
+
+
+## Sentence-type and illocutionary-force Partial adjudication — 12 dedicated draft owners (2026-12-03)
+
+Re-read the actual page bodies and source lists in `syntax-production.ts`, `coverage-closure-production-3.ts`, `sentence-types-production.ts` and `sentence-types-production-2.ts`. Twelve units now have substantive, topic-specific page owners. Their crosswalk disposition is **mapped — dedicated candidate**, not published or claim-level closed: every owner remains `status: "draft"` and still needs specialist review.
+
+| Unit | Page owner | Evidence in the actual body | Remaining qualification |
+|---:|---|---|---|
+| 833 | `exclamatives` | Que + NP/adjectival models, como + predicate, tão/tanto/quão/quanto, evaluative que…que clauses, ellipsis, negative evaluation, and explicit exclamative/question/interjection boundaries; four Ciberdúvidas sources. | Full prosodic and regional review; the focused word-order page is separately tracked under 846. |
+| 835 | `optative-wish-constructions` | Que + conjuntivo, Oxalá, Tomara que, Quem me dera + infinitive/que-clause; 4 use cases, 10 examples, 3 formulas and 6 sources including Ciberdúvidas and Universidade de Coimbra. | Mood selection, curse/wish subtypes and regional distribution. |
+| 841 | `sentence-fragments` | Recoverable ellipsis, nominal reactions, verbless adjectival answers, headings/signs and discourse fragments; 6 use cases, 11 examples and 4 sources. | Full taxonomy of verbless predication and genre-specific licensing. |
+| 843 | `question-tags` | Six formula patterns and six use cases; distinguishes PT-PT `não saiu?`, `não é?`, `pois não?` from colloquial PT-BR `né?`; six sources including a Brazilian study of `pois não`. | Claim-level verification and PALOP coverage. |
+| 844 | `echo-questions` | Repetition, clarification, surprise, referent/number repair and wh-in-situ; 5 use cases, 11 examples and 4 sources including IARI PT-PT and Figueiredo Silva & Grolla on PT-BR. | Prosody and broader regional distribution. |
+| 845 | `rhetorical-questions` | Dedicated definition and distinction between assumed answers, evaluation/reproach and context-dependent force; examples, error warning, regional caveat and 2 references. | Fuller subtype and prosodic diagnostics. |
+| 846 | `exclamative-word-order` | Five use cases and 14 examples: canonical order without obligatory inversion, que + NP, full evaluative clauses, focus/fronting and elliptical fragments; 3 sources. | Prosodic and regional claims. |
+| 848 | `sentence-type-vs-speech-act` | Explicitly distinguishes grammatical form from contextual action and illustrates interrogative requests and declarative directives; 2 use cases, 4 examples and 2 references. | Reviewed diagnostic framework and fuller speech-act inventory. |
+| 849 | `sentence-type-vs-intonation` | Explicit syntax/prosody distinction with interrogative and echo/surprise readings, written-example limitation and 2 references. | Actual contour inventories and PT-BR/PT-PT acoustic contrasts are not covered. |
+| 850 | `sentence-type-vs-punctuation` | Four use cases and 14 examples covering syntax vs terminal punctuation, question/exclamation marks, interjection boundaries, vocative commas and informal `?!`; 2 references. | Editorial and variety-specific punctuation review. |
+| 852 | `illocutionary-force-and-grammatical-form` | Directives, indirect requests and declaratives interpreted as information, complaint or hints according to shared context and intonation; 3 use cases, 6 examples and 2 references. | Complete assertive/directive/commissive/expressive/declaration taxonomy and diagnostics. |
+| 853 | `grammaticalisation-of-discourse-functions` | Lexical vs discourse-marker `olha`, `aliás` polyfunctionality and constructional specialization; 4 use cases, 8 examples and 5 sources including Fagard, Lopes, Mendes & Lejeune. | Keep diachronic claims construction-specific; no universal trajectory inferred from frequency. |
+
+**Retained Partial after body review:**
+- **836 — hortative/exhortative constructions:** relevant examples and a Fortaleza PT-BR study are mentioned in the earlier draft note, but no dedicated canonical page owner was confirmed; do not generalize the evidence to PT-PT/PALOP.
+- **837 — direct vs indirect directives:** `speech-acts` and `politeness` offer adjacent contrasts, but no complete directive taxonomy/diagnostic framework was found.
+- **838 — affirmative polarity:** affirmative declaratives occur implicitly; no explicit polarity system was mapped.
+- **840 — marked declaratives:** topic/focus pages are adjacent mechanisms, not a systematic taxonomy of marked declaratives.
+- **842 — answer fragments:** `minimal-answers` is still review-status; answer types and response conditions remain unreviewed.
+- **847 — imperative softening/intensification:** the draft has only two broad use cases and examples; notably, three of its listed Ciberdúvidas sources concern punctuation/interjections rather than imperative mitigation. The source mismatch and missing particle/intonation inventory make promotion premature.
+- **851 — PT-BR/PT-PT sentence-type variation:** individual question/imperative contrasts exist, but no consolidated cross-type comparison.
+
+The crosswalk was recalculated after the 12 status changes: **1,379 data rows / 889 unique IDs / 97 repeated-status conflicts / 0 mapped-vs-Partial conflicts / 172 Partial-family IDs**. The 97 remaining conflicts are mapped subtype/label disagreements, not mapped-vs-Partial disagreements.
