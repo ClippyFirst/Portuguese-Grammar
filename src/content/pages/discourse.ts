@@ -47,6 +47,7 @@ export const pages: GrammarPage[] = [
       { label: "Gustavo Ximenes Cunha — As relações textuais como procedimentos para a atribuição de ações na interação (2024)", url: "https://www.scielo.br/scielo.php?pid=S1981-57942024000100213&script=sci_arttext" }
     ],
   },
+  {
     id: "information-structure", slug: "information-structure", category: "discourse",
     titleUk: "Тема, рема і фокус", titlePt: "Estrutura informacional", titleEn: "Information structure",
     summary: "Дане, нове й контрастивне в португальському реченні.",
