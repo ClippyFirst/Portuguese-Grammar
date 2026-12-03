@@ -1351,13 +1351,13 @@ This pass maps lexical combinations where grammatical structure alone does not p
 | 709 | fixed prepositional frames | verb-preposition; adjective-government; compound-prepositions; government-overview | mapped — dedicated/embedded | Dedicated government pages cover verb/adjective selection and fixed multiword prepositions such as por causa de, de acordo com and apesar de. |
 | 710 | semantic restrictions on lexical combinations | collocations-overview; verb-meaning-alternations; false-friends | mapped — dedicated/embedded | Collocation page explains lexical selection restrictions; valency alternation and false-friends pages show that meaning changes the permitted frame and natural combination. |
 | 711 | support/light verbs | verb-noun-collocations; collocations-overview | mapped — embedded | Examples with fazer, dar, tomar, ter and prestar show light/support-verb choices (fazer uma pergunta, dar uma resposta, tomar uma decisão); no full support-verb taxonomy is implied. |
-| 712 | multiword expressions | collocations-overview; compound-prepositions; discourse-markers | partial | Collocations and prepositional locutions are multiword units, but the wider category (idioms, compounds, routines and fixed expressions) lacks a coherent taxonomy; retain Partial. |
-| 713 | formulaic sequences | speech-acts; politeness; collocations-overview; discourse-markers | partial | Speech-act formulas and discourse markers are exemplified, but there is no systematic formulaic-sequence inventory or retrieval/production progression; retain Partial. |
+| 712 | multiword expressions | `multiword-expressions` | mapped — dedicated (draft) | Added a taxonomy distinguishing collocations, idioms, lexicalized compounds and routine formulas. Draft requires lexical specialist review and dictionary/corpus evidence before publication closure. |
+| 713 | formulaic sequences | `formulaic-sequences` | mapped — dedicated (draft) | Added function-labelled social, discourse and text-organizing formulaic sequences with register/context labels. Draft requires lexical specialist review and dictionary/corpus evidence before publication closure. |
 | 714 | false friends for Ukrainian speakers | false-friends | mapped — dedicated | Dedicated page gives context-sensitive examples (pretender, assistir, eventualmente, pasta), lexical frames and explicit Ukrainian-interference warnings. |
-| 715 | lexical calques | false-friends; collocations-overview | partial | False-friend and collocation pages correct selected literal-transfer errors, but do not establish a lexical-calque taxonomy or systematic correction strategy; retain Partial. |
+| 715 | lexical calques | `lexical-calques` | mapped — dedicated (draft) | Added a transfer-diagnostic framework distinguishing calques, false friends, government errors and collocational interference. Draft requires lexical specialist review and dictionary/corpus evidence before publication closure. |
 | 716 | lexical choice constrained by grammar | collocations-overview; government-overview; verb-preposition; adjective-government | mapped — dedicated/embedded | Government and collocation pages explicitly connect lexical choice with complement type, preposition and naturalness. |
-| 717 | lexical variation by register | register-and-directness; collocations-overview | partial | Register page mainly contrasts grammatical forms of address/directness; collocations page mentions frequency differences but gives no systematic lexical register pairs or genre-conditioned lexical choices. |
-| 718 | lexical variation by region | pt-br-pt-pt; pluricentric; angola; mozambique; other-lusophone | partial | Regional pages establish pluricentricity and broad lexical variation, but no structured PT-BR/PT-PT/PALOP lexical contrast inventory or corpus-scoped examples were identified. |
+| 717 | lexical variation by register | `lexical-register-variation` | mapped — dedicated (draft) | Added neutral/formal/administrative/academic lexical contrasts and register-selection diagnostics. Draft requires lexical specialist review and dictionary/corpus evidence before publication closure. |
+| 718 | lexical variation by region | `lexical-regional-variation` | mapped — dedicated (draft) | Added a region-labelled lexical comparison framework with evidence, meaning, register and internal-variation cautions. Draft requires lexical specialist review and dictionary/corpus evidence before publication closure. |
 
 ### Section AD interim result
 
@@ -2149,13 +2149,13 @@ The repository has a focused lexical-grammar cluster with a collocations overvie
 | 709 | fixed prepositional frames | government-overview; verb-preposition; adjective-government; verb-government-infinitive | mapped — dedicated/embedded | Verb/adjective government pages explicitly teach preposition + lexical head frames; verb-infinitive government adds infinitival complements. |
 | 710 | semantic restrictions on lexical combinations | collocations-overview; verb-meaning-alternations | mapped — embedded | Collocation overview explains natural vs unnatural combinations; valency/meaning-alternation pages connect lexical choice with meaning and argument frame. |
 | 711 | support/light verbs | verb-noun-collocations; collocations-overview | mapped — embedded | The dedicated verb–noun page explicitly groups fazer, dar, tomar, ter and prestar with typical nouns; it functions as a practical light/support-verb owner, though a theoretical classification is absent. |
-| 712 | multiword expressions | collocations-overview; verb-noun-collocations | partial | Collocations are covered, but no broader multiword-expression taxonomy spanning idioms, compounds, routines and fixed expressions was identified. |
-| 713 | formulaic sequences | speech-acts; discourse-markers; collocations-overview | partial | Common speech-act formulas and discourse markers appear, but no systematic formulaic-sequence inventory or retrieval/production curriculum was found. |
+| 712 | multiword expressions | `multiword-expressions` | mapped — dedicated (draft) | Added a taxonomy distinguishing collocations, idioms, lexicalized compounds and routine formulas. Draft requires lexical specialist review and dictionary/corpus evidence before publication closure. |
+| 713 | formulaic sequences | `formulaic-sequences` | mapped — dedicated (draft) | Added function-labelled social, discourse and text-organizing formulaic sequences with register/context labels. Draft requires lexical specialist review and dictionary/corpus evidence before publication closure. |
 | 714 | false friends for Ukrainian speakers | false-friends | mapped — dedicated | Dedicated page gives context-sensitive false friends with valency and usage notes, including pretender, assistir, eventualmente and pasta. |
-| 715 | lexical calques | false-friends; collocations-overview | partial | The pages warn about Ukrainian/English transfer and unnatural literal combinations, but no explicit taxonomy of lexical calques and their correction strategies was established. |
+| 715 | lexical calques | `lexical-calques` | mapped — dedicated (draft) | Added a transfer-diagnostic framework distinguishing calques, false friends, government errors and collocational interference. Draft requires lexical specialist review and dictionary/corpus evidence before publication closure. |
 | 716 | lexical choice constrained by grammar | government-overview; verb-valency-frames; adjective-government; collocations-overview | mapped — dedicated/embedded | Government/valency pages explicitly connect lexical selection to complement type and preposition; collocation page adds lexically preferred word combinations. |
-| 717 | lexical variation by register | register-and-directness; collocations-overview; false-friends | partial | Register examples contrast address and indirectness, but systematic lexical register pairs and genre-conditioned lexical choices are not established; retain Partial. |
-| 718 | lexical variation by region | regional; pt-br-pt-pt; collocations-overview; false-friends | partial | Regional pages acknowledge lexical differences, but do not provide a structured, source-scoped lexical comparison across PT-BR, PT-PT and PALOP varieties; retain Partial. |
+| 717 | lexical variation by register | `lexical-register-variation` | mapped — dedicated (draft) | Added neutral/formal/administrative/academic lexical contrasts and register-selection diagnostics. Draft requires lexical specialist review and dictionary/corpus evidence before publication closure. |
+| 718 | lexical variation by region | `lexical-regional-variation` | mapped — dedicated (draft) | Added a region-labelled lexical comparison framework with evidence, meaning, register and internal-variation cautions. Draft requires lexical specialist review and dictionary/corpus evidence before publication closure. |
 
 ### Section AD interim result
 
@@ -3091,3 +3091,16 @@ Expanded existing owners rather than creating duplicate pages:
 - **642** → `anaphora-cataphora` in `discourse.ts`: forward-reference diagnostics, cataphoric examples, and distinction between coreference and associative links.
 
 All repeated Partial rows for these nine units were reconciled in place. Remaining Partial-family inventory decreases from 83 to **74**. Existing pages are expanded, but source/claim verification and editorial review remain open.
+
+
+## 2026-12-03 lexical coverage implementation — units 712, 713, 715, 717 and 718
+
+Added five dedicated draft pages in `src/content/pages/lexical-grammar.ts` and registered them in `src/content/catalog.ts`:
+
+- **712** → `multiword-expressions`: collocations, idioms, lexicalized compounds and routine formulas.
+- **713** → `formulaic-sequences`: social, discourse and text-organizing sequences with function and register labels.
+- **715** → `lexical-calques`: calques vs false friends, government errors and collocational interference, with a verification workflow.
+- **717** → `lexical-register-variation`: neutral/formal/administrative/academic lexical choices.
+- **718** → `lexical-regional-variation`: region-labelled lexical comparison and evidence requirements for PT-BR/PT-PT/PALOP claims.
+
+All repeated Partial rows for these five units were reconciled to `mapped — dedicated (draft)`. Lexical dictionary/corpus verification remains required. Partial-family inventory decreases from 74 to **69**.
