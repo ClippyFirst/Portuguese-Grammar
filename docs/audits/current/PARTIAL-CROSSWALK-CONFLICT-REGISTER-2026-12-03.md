@@ -594,7 +594,7 @@ Inspected `adverbs.ts`, `adverbs-deep.ts` and `determiners.ts` candidate owners.
 - **771 adverbial modification of the noun phrase:** the adverb pages distinguish degree modification from nominal quantification (e.g. `muito interessante` vs `muito trabalho`), but do not analyse adverb-like NP modifiers such as `quase`, `até` and `mesmo`, their attachment/scope or category diagnostics. Do not count determiners/quantifiers as adverbs.
 - **781 adverbial register variation:** adverb pages discuss position/scope and limited PT-BR/PT-PT naturalness differences, but no register-labelled inventory of adverbs/adverbial locutions across colloquial, neutral, formal and academic usage was found.
 
-No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 74 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
+No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 69 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
 
 
 ## Повний актуальний реєстр Partial (перевірено 2026-12-03)
@@ -681,11 +681,6 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ### Лексична граматика (5)
 
-- **712. multiword expressions**
-- **713. formulaic sequences**
-- **715. lexical calques**
-- **717. lexical variation by register**
-- **718. lexical variation by region**
 
 ### Варіативність і регістри (6)
 
@@ -789,3 +784,8 @@ Units **836–840, 847 and 851** now have dedicated catalogued draft owners; uni
 ## 2026-12-03 punctuation/cataphora expansion
 
 Units **601–605, 609–610, 612 and 642** now have expanded existing owners (`punctuation` and `anaphora-cataphora`); repeated Partial rows were reconciled. Current unresolved Partial-family inventory: **74**. Expanded material still needs source/claim verification and editorial QA.
+
+
+## 2026-12-03 lexical coverage drafts
+
+Units **712, 713, 715, 717 and 718** now have dedicated catalogued draft owners in `lexical-grammar.ts`; all repeated Partial rows were reconciled. Current unresolved Partial-family inventory: **69**. Dictionary/corpus verification and editorial QA remain open.
