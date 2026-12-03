@@ -465,3 +465,15 @@ Section B units 26–48: 16 mapped / 7 partial (units 27, 29 and 30 moved from p
 
 
 **Regression-test boundary correction — extending fundamentals module (2026-12-03):** static run `47124668923` on HEAD `340b9e1` passed typecheck and lint but failed one older sentence-type test (252/253). That test used the end of the entire `fundamentals.ts` array as its page boundary; appending the new morphology pages made that boundary stale. Changed it to stop at the next page ID, `lexeme-word-and-word-form`, in `c68a365`. The failure is a test selector issue, not a grammar-content or typecheck failure; the intermediate run is not counted as passing. Fresh exact-head CI is required.
+
+
+## 2026-12-03 implementation — noun number and nominal classes (units 38–41, 43, 45, 48)
+
+Added two canonical draft pages in `src/content/pages/nouns.ts` and registered them:
+
+- `noun-number-classes`: stem alternations and plural allomorphy (`cão/cães`, `anel/anéis`, `caráter/caracteres`); invariant spelling with agreement (`o lápis novo / os lápis novos)); singularia tantum and pluralia tantum; documented PT-BR agreement variation with `óculos/férias`.
+- `noun-classes-and-collectives`: common vs proper nouns; lexical collectives vs quantificational heads; syntactic vs notional agreement; coordination, apposition, noun complements and nested multi-noun phrases.
+
+Sources linked in-page: *Fundamentos de Gramática do Português* on number inflection; a USP study documenting variation with `óculos/férias`; Linguagem.pt on agreement; and Ciberdúvidas on `um grupo de` / `a maioria de`.
+
+Added two regression tests. Section B units 26–48 now have 23 mapped / 0 partial; cumulative structural dispositions are 631 mapped/dedicated-plausible and 258 partial. Catalog is 370 rows / 370 unique IDs. These are structural mappings only, not claim-level review or publication closure; both new pages remain drafts. Exact-head CI pending.
