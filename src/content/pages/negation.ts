@@ -43,7 +43,27 @@ export const pages: GrammarPage[] = [
     aliases: ["ninguém", "nada", "nenhum", "ніхто", "ніщо"],
     related: ["double-negation", "indefinites", "negation-nao"],
     intro:
-      "`Ninguém`, `nada`, `nenhum/nenhuma` — заперечні квантори. Якщо вони стоять **після** дієслова, речення все одно потребує `não`: `Não vi ninguém.`\n\nЯкщо заперечний елемент стоїть **перед** дієсловом, окреме `não` зазвичай не додається: `Ninguém veio.` Це одна з моделей negative concord, а не «подвійна помилка».",
+      "`Ninguém`, `nada` і `nenhum/nenhuma` виражають заперечну референцію або кількість. `Ninguém` і `nada` можуть бути самостійними займенниками; `nenhum/nenhuma` може бути детермінативом перед іменником або самостійним займенником із контекстно відновлюваним іменником: `Nenhum deles respondeu.`\n\nЯкщо заперечний займенник стоїть **після** дієслова, речення зазвичай потребує `não`: `Não vi ninguém.` Якщо він стоїть **перед** дієсловом як підмет або винесений заперечний компонент, окреме `não` зазвичай не додається: `Ninguém veio.` Це negative concord, а не «подвійна помилка».",
+    uses: [
+      {
+        title: "Самостійний займенник і детермінатив",
+        body: "`Nenhum/nenhuma` може супроводжувати іменник (`nenhuma resposta`) або функціонувати як самостійний займенник, часто з `de`-групою (`nenhum deles`). Не плутайте ці дві синтаксичні реалізації.",
+        examples: [
+          { pt: "Nenhuma resposta chegou.", uk: "Жодної відповіді не надійшло.", note: "Детермінатив перед іменником." },
+          { pt: "Nenhum deles respondeu.", uk: "Жоден із них не відповів.", note: "Самостійний займенник із de-групою." },
+          { pt: "Não vi nenhum.", uk: "Я не побачив/побачила жодного.", note: "Поствербальна займенникова форма в негативній клаузі." }
+        ]
+      },
+      {
+        title: "Ninguém і nada як заперечні займенники",
+        body: "`Ninguém` позначає відсутність особи, `nada` — речі або змісту. У позиції додатка після дієслова вони поєднуються з `não`; у препозиції можуть самі задавати заперечення.",
+        examples: [
+          { pt: "Ninguém veio.", uk: "Ніхто не прийшов." },
+          { pt: "Não disse nada.", uk: "Нічого не сказав/сказала." },
+          { pt: "Nada mudou.", uk: "Нічого не змінилося." }
+        ]
+      }
+    ],
     formulas: [
       { pattern: "NEG + V + ninguém/nada" },
       { pattern: "Ninguém/Nada + V", note: "Превербальна позиція замінює não." },
@@ -68,6 +88,11 @@ export const pages: GrammarPage[] = [
     ],
     ukrainian:
       "Українське «ніхто не прийшов» має і ніхто, і не. Португальська розкладає це за позицією: або `Ninguém veio`, або `Não veio ninguém`.",
+    sources: [
+      { label: "Ciberdúvidas — A concordância negativa", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/a-concordancia-negativa/10307", note: "Позиційна залежність між заперечним оператором і поствербальними ninguém/nada/nenhum." },
+      { label: "Ciberdúvidas — A dupla negativa", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/a-dupla-negativa/12980", note: "Поствербальні й превербальні заперечні займенники та negative concord." },
+      { label: "Ciberdúvidas — Ninguém, nem e coordenação", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/ninguem-era-saudavel-e-nao-tinha-uma-vida-normal/38554", note: "Розрізнення заперечного підмета й окремого não у координованих клаузах." }
+    ],
 
   },
   {
