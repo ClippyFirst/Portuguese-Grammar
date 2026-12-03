@@ -58,7 +58,8 @@ p("por-para","por-para","por чи para","Por ou para","por vs para","Контр�
   uses: [
     { title: "sobre: положення й тема", body: "sobre позначає розташування вище/на поверхні або тему, щодо якої говорять, читають чи пишуть. Просторове значення не слід змішувати з sob («під»). У тематичному значенні sobre часто відповідає українському «про».", examples: [
       { pt: "O livro está sobre a mesa.", uk: "Книжка лежить на столі." },
-      { pt: "Lemos um artigo sobre política.", uk: "Ми прочитали статтю про політику." }
+      { pt: "Lemos um artigo sobre política.", uk: "Ми прочитали статтю про політику." },
+      { pt: "Há uma taxa sobre a transação.", uk: "Існує збір із цієї транзакції." }
     ] },
     { title: "entre: проміжок, інтервал і вибір", body: "entre вводить просторовий або абстрактний проміжок, часовий інтервал чи множину альтернатив. У парній конструкції нормативна модель — entre X e Y; не змішуйте її з моделлю de X a Y.", examples: [
       { pt: "A farmácia fica entre o banco e a escola.", uk: "Аптека розташована між банком і школою." },
@@ -67,7 +68,8 @@ p("por-para","por-para","por чи para","Por ou para","por vs para","Контр�
     ] },
     { title: "até: межа й включення", body: "Як прийменник até задає просторову, часову або кількісну межу. Водночас até може бути прислівником включення («навіть»). Відрізняйте прийменникове até amanhã від прислівникового até o computador: у другому випадку воно не вводить кінцевої точки.", examples: [
       { pt: "Caminhámos até ao Gerês.", uk: "Ми йшли аж до Жереша.", variety: "PT" },
-      { pt: "O prazo termina até amanhã.", uk: "Кінцевий строк — до завтра." },
+      { pt: "A exposição fica aberta até amanhã.", uk: "Виставка відкрита до завтра." },
+      { pt: "O auditório recebe até 300 pessoas.", uk: "Аудиторія вміщує до 300 осіб." },
       { pt: "Todos participaram, até o computador entrou na brincadeira.", uk: "Усі взяли участь — навіть комп’ютер долучився до гри." }
     ] },
     { title: "desde: початкова точка", body: "desde позначає точку, від якої починається часовий або просторовий відлік. У парі desde ... até ... воно задає початок, а até — кінець. Не ототожнюйте його автоматично з de, яке має ширший спектр значень походження, належності, матеріалу й керування.", examples: [
@@ -135,7 +137,11 @@ p("por-para","por-para","por чи para","Por ou para","por vs para","Контр�
     { label: "Ciberdúvidas — Até, preposição e advérbio", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/ate-preposicao-e-adverbio/34095", note: "Розмежування прийменникового значення межі та прислівникового значення включення." },
     { label: "Ciberdúvidas — O uso de entre com a em vez de e", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/o-uso-de-entre-com-a-em-vez-de-e/29013", note: "Нормативна парна модель entre X e Y на відміну від de X a Y." },
     { label: "Ciberdúvidas — Sobre as preposições", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/sobre-as-preposicoes/13899", note: "Інвентар простих і контекстуальних прийменників." },
-    { label: "Infopédia — Preposições", url: "https://www.infopedia.pt/topicos/dominio-da-lingua/preposicoes", note: "Інвентар простих прийменників і locuções prepositivas." }
+    { label: "Infopédia — Preposições", url: "https://www.infopedia.pt/topicos/dominio-da-lingua/preposicoes", note: "Інвентар простих прийменників і locuções prepositivas." },
+    { label: "Infopédia — sobre", url: "https://www.infopedia.pt/dicionarios/lingua-portuguesa/sobre", note: "Просторові, тематичні, кількісні та інші значення sobre." },
+    { label: "Infopédia — sob", url: "https://www.infopedia.pt/dicionarios/lingua-portuguesa/sob", note: "Нижнє положення, часовий контекст і абстрактні відношення sob." },
+    { label: "Infopédia — contra", url: "https://www.infopedia.pt/dicionarios/lingua-portuguesa/contra", note: "Опозиція, контакт, суміжність і значення обміну." },
+    { label: "Infopédia — perante", url: "https://www.infopedia.pt/dicionarios/lingua-portuguesa/perante", note: "Значення diante de / na presença de." }
   ]
 },
 
