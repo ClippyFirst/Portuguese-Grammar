@@ -900,7 +900,7 @@ test("partial interjection owner preserves pragmatic distinctions, regional labe
   const page = source.slice(start);
   assert.match(page, /status: "draft"/);
   for (const term of [
-    "первинні вигуки", "вторинне вигукове вживання", "Locuções interjetivas",
+    "первинні вигуки", "Вторинне вигукове вживання", "Locuções interjetivas",
     "Olá, João!", "Ó João, espera!", "que nada!", "Ué, já acabou?",
     "дискурсивний маркер", "функціональні відповідності"
   ]) {
@@ -970,7 +970,7 @@ test("late Partial syntax owners keep null arguments, topic-subject and ellipsis
   assert.match(core, /Essa casa bate muito sol/);
   assert.match(core, /left dislocation/);
   assert.match(core, /bare singulars/);
-  assert.match(phonetics, /Вторинна виділеність може припадати на переднаголошені склади/);
+  assert.match(phonetics, /вторинна виділеність може припадати на переднаголошені склади/);
   assert.match(phonetics, /Major/);
   const aliasStart = reference.indexOf('id: "minimal-yes-no-answers"');
   assert.notEqual(aliasStart, -1);
