@@ -143,7 +143,6 @@ export const pages: GrammarPage[] = [
       { label: "Ciberdúvidas — Anáfora", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/anafora-tao-leve-tao-fresca-tao-feliz/38880", note: "Приклади анафоричних ланцюгів." },
     ],
   },
-,
 
   {
     id:"paragraph-cohesion",slug:"paragraph-cohesion",category:"discourse",titleUk:"Зв’язність абзацу",titlePt:"Coesão entre frases e parágrafos",titleEn:"Paragraph cohesion",
