@@ -562,7 +562,7 @@ This pass separates the three non-finite forms and their syntactic uses. The rep
 
 | Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
 |---:|---|---|---|---|
-| 313 | infinitive overview | personal-vs-impersonal; impersonal-infinitive; personal-infinitive; finite-vs-nonfinite-subordination | partial | The core form contrast is explicit, and finite/non-finite subordination has an overview, but no single infinitive map integrates form, subject, control, complement/adjunct clauses, clitics and regional usage. |
+| 313 | infinitive overview | personal-vs-impersonal; impersonal-infinitive; personal-infinitive; finite-vs-nonfinite-subordination | mapped — embedded | `personal-vs-impersonal` explicitly integrates the choice according to subject identity, control and recoverability, with minimal pairs; `personal-infinitive`, `impersonal-infinitive` and `finite-vs-nonfinite-subordination` supply the paradigms and clause contrast. Clitic placement, full complement/adjunct range and regional distribution remain depth checks. |
 | 314 | personal infinitive | personal-infinitive | mapped — dedicated | Dedicated page explains personal endings, subject expression, overlap with future subjunctive in regular forms and contrasts for irregular verbs. |
 | 315 | impersonal infinitive | impersonal-infinitive | mapped — dedicated | Dedicated page explains the invariant infinitive, shared/implicit subject contexts and ordinary modal/periphrastic patterns. |
 | 316 | personal vs impersonal infinitive | personal-vs-impersonal; personal-infinitive | mapped — dedicated | Dedicated contrast page explains subject identity, explicit subject, ambiguity avoidance and the structural choice between forms. |
@@ -1423,7 +1423,7 @@ This pass treats the three non-finite forms as distinct morphological and syntac
 
 | Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
 |---:|---|---|---|---|
-| 313 | infinitive overview | impersonal-infinitive; personal-infinitive; personal-vs-impersonal | partial | Both forms and their contrast are taught in separate pages, but no integrated overview of the infinitive system, its clause types and its interfaces with mood/aspect was identified. |
+| 313 | infinitive overview | impersonal-infinitive; personal-infinitive; personal-vs-impersonal | mapped — embedded | `personal-vs-impersonal` explicitly integrates the choice according to subject identity, control and recoverability, with minimal pairs; `personal-infinitive`, `impersonal-infinitive` and `finite-vs-nonfinite-subordination` supply the paradigms and clause contrast. Clitic placement, full complement/adjunct range and regional distribution remain depth checks. |
 | 314 | personal infinitive | personal-infinitive | mapped — dedicated | Dedicated page gives personal endings, forms, irregular stems and contrasts with future subjunctive; it highlights the special Portuguese system. |
 | 315 | impersonal infinitive | impersonal-infinitive | mapped — dedicated | Dedicated page covers the invariant infinitive, core functions, same-subject and generic-subject uses, modal constructions and common errors. |
 | 316 | personal vs impersonal infinitive | personal-vs-impersonal; infinitive-vs-subjunctive | mapped — dedicated | Dedicated contrast page explains subject identity, distinct subjects, ambiguity, focus and the distinction from subjunctive clauses. Verify its full decision tree in claim-level review. |
