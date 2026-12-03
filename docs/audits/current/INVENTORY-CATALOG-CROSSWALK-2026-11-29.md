@@ -3,13 +3,13 @@
 **Baseline:** main SHA a0ddc6db8580aa93e8d14bcf1154d23d3788013b  
 **Audit branch:** audit/coverage-benchmark-2026-11-29  
 **Scope source:** docs/CANONICAL-GRAMMAR-INVENTORY.md (889 numbered units)  
-**Implementation source:** src/content/catalog.ts (374 unique IDs after the latest reference/determiner batch)
+**Implementation source:** src/content/catalog.ts (375 unique IDs at the current audit HEAD)
 
 ## 1. Method and interpretation
 
-The 889 inventory units and 352 catalog IDs are not equal-grain counts. The inventory distinguishes independent articles, modules and cross-links. A single catalog topic may close several inventory units only when its article contains the relevant explanations, constraints, examples, Ukrainian contrasts and evidence metadata. A mention or related-link alone does not count.
+The 889 inventory units and 375 catalog IDs are not equal-grain counts. The inventory distinguishes independent articles, modules and cross-links. A single catalog topic may close several inventory units only when its article contains the relevant explanations, constraints, examples, Ukrainian contrasts and evidence metadata. A mention or related-link alone does not count.
 
-This document is an incremental crosswalk. It records only units inspected in detail so far; it must not be read as a completed 889-row coverage statement. Statuses:
+This crosswalk currently contains 1,320 data rows for 889 distinct inventory IDs. Repeated rows record successive audit passes; 141 IDs have conflicting statuses, including 44 mapped-vs-Partial conflicts. A provisional last-occurrence count yields 232 Partial-family units (176 exact `partial`, 56 qualified variants), but this is not yet a canonicalized total. Treat all mapped statuses as structural dispositions only: they do not certify claim-level accuracy, source sufficiency, or publication readiness. Statuses:
 - **mapped — embedded:** a concrete existing article section visibly addresses the unit.
 - **mapped — dedicated:** a dedicated canonical catalog topic/page exists.
 - **partial:** a plausible owner exists, but the required distinctions or content depth are not yet demonstrated.
