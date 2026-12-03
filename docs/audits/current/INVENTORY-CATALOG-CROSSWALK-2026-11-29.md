@@ -195,7 +195,7 @@ The authoritative inventory remains docs/CANONICAL-GRAMMAR-INVENTORY.md. Do not 
 | 105 | -íssimo | absolute-superlative | mapped — embedded candidate | Verify suffix formation, spelling/stem changes, register and restrictions. |
 | 106 | analytic degree | analytic-adjective-degree | mapped — dedicated (draft) | Added a dedicated guide for comparative superiority/inferiority/equality, intensity, excess, sufficiency and semantic gradability; distinguishes tão + adjective from tanto + quantitative phrase and includes PT-BR/PT-PT scope. |
 | 107 | adjective intensification | adjective-intensification | mapped — dedicated | Dedicated intensification topic exists; verify intensifier classes and register. |
-| 108 | compound adjectives | compound-adjectives | mapped — dedicated (draft) | Added a module-backed guide distinguishing compounds from adjective coordination; covers adjectival compounds, colour compounds, agreement variation and spelling, with an explicit dictionary/orthography caveat. |
+| 108 | compound adjectives | compound-adjectives | mapped — dedicated (draft) | Expanded the existing module-backed page in coverage-closure-production-3.ts to distinguish compounds from adjective coordination; covers adjectival compounds, colour compounds, agreement variation and spelling, with an explicit dictionary/orthography caveat. |
 | 109 | adjective substantivisation | adjective-substantivisation | mapped — dedicated | Dedicated topic exists; verify article/determiner, number and lexicalized vs productive uses. |
 
 ### Section D interim result
@@ -2833,3 +2833,6 @@ Added four canonical draft guides:
 Added four regression tests. Sources linked in pages include Ciberdúvidas and DGE on anaphora/cataphora; Linguagem.pt on contractions; Valentim's *Manual of Deixis in Romance Languages* and Fragoso (2018) on demonstratives; and Portuguese reference grammar/research on ambos, mesmo and próprio.
 
 Section C units 49–88 now have **40 mapped / 0 partial** (units 56, 57, 65, 66, 69, 73, 75, 82, 84 and 85 moved from partial; unit 68 upgraded from embedded candidate to dedicated draft owner). Cumulative structural dispositions move from 631/258 to **641 mapped/dedicated-plausible and 248 partial**. Catalog is now **374 rows / 374 unique IDs**. Structural mapping is not claim-level review; all four pages remain drafts. Exact-head CI pending.
+
+
+**Section D cumulative update (2026-12-03):** the two former partial units (102 and 106) now have explicit owners. Cumulative structural dispositions move from **641 mapped/dedicated-plausible and 248 partial** to **643 mapped/dedicated-plausible and 246 partial** across the 889-unit inventory. Catalog is **375 rows / 375 unique IDs**. This is a structural count only; new and expanded pages remain draft and claim-level validation is still open.
