@@ -1253,14 +1253,14 @@ This pass checks whether the repository teaches not only grammatical forms but a
 | 651 | requests | speech-acts; politeness | mapped — dedicated | Dedicated pages contrast imperative, poder-question and conditional request forms by degree of directness. |
 | 652 | commands | speech-acts; imperative-affirmative; imperative-negative | mapped — dedicated/embedded | Imperative pages provide the grammatical forms; speech-acts distinguishes commands from instructions, invitations and other contextual uses. |
 | 653 | advice | speech-acts; poder-dever-querer | mapped — embedded | Speech-acts page explicitly treats dever + infinitive as advice rather than legal obligation. |
-| 654 | offers | speech-acts; pragmatics-overview | partial | The speech-act page covers requests, advice and invitations, but no clear offer formula set or offer/acceptance/refusal sequence was identified. |
+| 654 | offers | `offers` | mapped — dedicated (draft) | Added a dedicated draft for offers: speaker-offered action, offer to the addressee, offered item, and distinction from requests/invitations. Draft requires source/claim review, variety/register verification and editorial QA before publication. |
 | 655 | invitations | speech-acts; imperative-affirmative | mapped — embedded | Speech-acts page explicitly gives vamos + infinitive as an invitation to joint action. |
 | 656 | permission | politeness; modality-overview; poder-dever-querer | mapped — embedded | Poder-question forms and politeness examples cover permission as a modal and a speech act. |
 | 657 | prohibition | imperative-negative; subjunctive-triggers; speech-acts | mapped — embedded | Negative imperative forms and proibir que + subjunctive cover prohibition grammatically and pragmatically. |
-| 658 | agreement and disagreement | sim-nao-emphasis; speech-acts | partial | The sim/não page covers affirmative/negative answers, but no systematic agreement/disagreement strategies, mitigated disagreement or response tokens were identified. |
+| 658 | agreement and disagreement | `agreement-disagreement` | mapped — dedicated (draft) | Added a dedicated draft for agreement/disagreement strategies, degrees of commitment, mitigation and response formulas. Draft requires source/claim review, variety/register verification and editorial QA before publication. |
 | 659 | correction | pragmatics-overview; sim-nao-emphasis; negation-nao | mapped — embedded | Pragmatics overview explicitly treats não as correction/repair and gives a corrective contrastive response. |
 | 660 | confirmation | sim-nao-emphasis; questions-yesno; pragmatics-overview | mapped — embedded | Yes/no responses and question-as-request patterns provide a basic confirmation layer; confirmation-seeking and confirmation checks need a fuller dialogue-level treatment. |
-| 661 | refusal | speech-acts; politeness; negation-nao | partial | Refusal is not explicitly treated as a speech-act family with direct/indirect formulas, softening, explanation and acceptance of refusal. |
+| 661 | refusal | `refusals` | mapped — dedicated (draft) | Added a dedicated draft for refusal strategies, mitigation, explanations, alternatives and direct/formal formulas. Draft requires source/claim review, variety/register verification and editorial QA before publication. |
 | 662 | politeness | politeness | mapped — dedicated | Dedicated page covers direct vs indirect requests, conditional softening, forms of address and social distance, with PT-PT/PT-BR contrasts. |
 | 663 | directness and indirectness | register-and-directness; politeness; speech-acts | mapped — dedicated | Dedicated page compares neutral, colloquial and formal ways to realise the same function; politeness adds social and regional factors. |
 | 664 | hedging | politeness; register-and-directness; conditional | mapped — embedded | Conditional forms and indirect questions soften requests; examples show degree of directness, though a full hedge inventory is a depth check. |
@@ -1272,7 +1272,7 @@ This pass checks whether the repository teaches not only grammatical forms but a
 | 670 | pragmatic uses of diminutives | diminutives; augmentatives | mapped — dedicated | Diminutive page explicitly covers affection, closeness, irony and context-dependent evaluation beyond physical size. |
 | 671 | register | register-and-directness; politeness | mapped — dedicated | Dedicated page distinguishes neutral, colloquial, formal and written formulations and warns against equating register with grammaticality. |
 | 672 | formality | register-and-directness; politeness; forms-of-address | mapped — embedded | Formal requests, titles, conditional forms and register labels are explicit; PALOP conventions need more corpus examples. |
-| 673 | conversational implicature | pragmatics-overview; speech-acts | partial | Indirect requests are shown, but no systematic account of conversational implicature, cancellability, inference and context-dependent enrichment was identified. |
+| 673 | conversational implicature | `conversational-implicature` | mapped — dedicated (draft) | Added a dedicated draft explaining contextual inference, cancellability, scalar implicature and indirect answers. Draft requires source/claim review, variety/register verification and editorial QA before publication. |
 | 674 | discourse-sensitive interpretation | pragmatics-overview; modal-particles; information-structure; discourse-markers | mapped — embedded | The overview states that context changes interpretation; particles and information-structure pages provide mechanisms for contrast, focus and inferred speaker action. |
 
 ### Section AB interim result
@@ -2052,14 +2052,14 @@ The repository has a compact but useful pragmatics cluster: overview, speech act
 | 651 | requests | speech-acts; politeness | mapped — dedicated | Speech-acts page gives imperative, poder-question and conditional request strategies with different directness levels; politeness page expands social context. |
 | 652 | commands | speech-acts; imperative-affirmative; imperative-negative | mapped — dedicated/embedded | Speech-acts page treats imperatives as commands/instructions/invitations; imperative pages supply affirmative/negative forms and clitic placement. |
 | 653 | advice | speech-acts; poder-dever-querer; condicional | mapped — embedded | Speech-acts page explicitly treats dever + infinitive as advice rather than obligation; modal pages provide form and meaning. |
-| 654 | offers | speech-acts; pragmatics-overview | partial | The speech-act overview includes proposals in its general summary, but no explicit offer construction, acceptance/rejection pattern or register-sensitive offer inventory was identified. |
+| 654 | offers | `offers` | mapped — dedicated (draft) | Added a dedicated draft for offers: speaker-offered action, offer to the addressee, offered item, and distinction from requests/invitations. Draft requires source/claim review, variety/register verification and editorial QA before publication. |
 | 655 | invitations | speech-acts; imperative-affirmative | mapped — embedded | Speech-acts page explicitly gives vamos + infinitive and imperative as invitation strategies. |
 | 656 | permission | modality-overview; poder-dever-querer; politeness | mapped — embedded | Modal pages distinguish poder as permission; politeness page shows indirect questions and social context. Verify granting/refusing permission as interactional sequences. |
 | 657 | prohibition | imperative-negative; negation-nao; poder-dever-querer | mapped — embedded | Negative imperative page gives direct prohibitions; modal and negation pages provide related forms. Distinguish prohibition from ordinary negative statements. |
-| 658 | agreement and disagreement | modal-particles; discourse-markers | partial | Particles such as mesmo/pois and discourse markers provide adjacent interactional resources, but no systematic agreement/disagreement formulas, degrees of commitment or disagreement mitigation was identified. |
+| 658 | agreement and disagreement | `agreement-disagreement` | mapped — dedicated (draft) | Added a dedicated draft for agreement/disagreement strategies, degrees of commitment, mitigation and response formulas. Draft requires source/claim review, variety/register verification and editorial QA before publication. |
 | 659 | correction | pragmatics-overview; discourse-markers | mapped — embedded | Pragmatics overview explicitly treats Não as correction (Não, não foi ontem; foi hoje), not merely truth-functional negation. |
 | 660 | confirmation | questions-yesno; modal-particles; discourse-markers | mapped — embedded | The dedicated `question-tags` page teaches confirmation checks through `não é?`, PT-PT verb-repetition tags, `pois não?` and PT-BR `né?`, with context and variety notes; yes/no questions add expected-answer patterns. Broader dialogue sequencing remains a depth check. |
-| 661 | refusal | speech-acts; negation-nao; politeness | partial | The speech-act and politeness pages cover requests and directness, but no explicit refusal strategies, mitigation sequences or refusal formulas were identified. |
+| 661 | refusal | `refusals` | mapped — dedicated (draft) | Added a dedicated draft for refusal strategies, mitigation, explanations, alternatives and direct/formal formulas. Draft requires source/claim review, variety/register verification and editorial QA before publication. |
 | 662 | politeness | politeness | mapped — dedicated | Dedicated page treats direct/indirect requests, conditional forms, por favor, titles, address choice and variety-sensitive social conventions. |
 | 663 | directness and indirectness | register-and-directness; politeness; speech-acts | mapped — dedicated | Dedicated register/directness page contrasts neutral, conversational and formal formulations; politeness page gives direct vs indirect request examples. |
 | 664 | hedging | politeness; register-and-directness; condicional; subjunctive | mapped — embedded | `politeness` explicitly shows conditional forms as softened indirect requests (`Podia ajudar-me?`, `Você poderia me ajudar?`); `register-and-directness` contrasts neutral and formal formulations. Epistemic qualification, approximation and evidential-distance inventories remain depth checks. |
@@ -2071,7 +2071,7 @@ The repository has a compact but useful pragmatics cluster: overview, speech act
 | 670 | pragmatic uses of diminutives | diminutives; augmentatives; register | mapped — dedicated/embedded | Diminutive and augmentative pages explain affection, closeness, evaluation and context-sensitive positive/ironic/negative readings. |
 | 671 | register | register-and-directness; pragmatics-overview | mapped — dedicated | Dedicated page distinguishes neutral, conversational, formal and written formulations and warns against treating register as grammatical correctness. |
 | 672 | formality | register-and-directness; politeness; forms-of-address | mapped — embedded | Register and politeness pages give formal vs neutral formulations and regional address choices. |
-| 673 | conversational implicature | pragmatics-overview; speech-acts | partial | Indirect requests and context-dependent utterance force are explained, but no systematic account of conversational implicature, inference, cancellability or maxims was identified. |
+| 673 | conversational implicature | `conversational-implicature` | mapped — dedicated (draft) | Added a dedicated draft explaining contextual inference, cancellability, scalar implicature and indirect answers. Draft requires source/claim review, variety/register verification and editorial QA before publication. |
 | 674 | discourse-sensitive interpretation | pragmatics-overview; information-structure; modal-particles; reference-overview | mapped — dedicated/embedded | Pragmatics, information structure and reference pages explicitly show how context, focus, referent status and particles affect interpretation. |
 
 ### Section AB interim result
@@ -3005,3 +3005,15 @@ Created nine new learner-facing draft pages in `src/content/pages/numerals.ts` a
 - **178 numerals as noun phrases** → `numerals-as-noun-phrases`
 
 Each draft includes a Ukrainian explanation, productive patterns, examples and common errors; the pages distinguish PT/BR lexical and construction differences where relevant. Crosswalk status is reconciled to `mapped — dedicated (draft)` for structural ownership only. These ten units are not claim-level or publication-ready closures: sources, detailed fact-checking, editorial review and build/CI checks remain required. Aggregate Partial-family count decreases from 143 to **133**; total rows remain 1,320 and unique IDs 889. No base-branch changes.
+
+
+## 2026-12-03 pragmatic speech-act implementation — units 654, 658, 661 and 673
+
+Added four dedicated Ukrainian-facing draft pages in `src/content/pages/pragmatics.ts` and registered them in `src/content/catalog.ts`:
+
+- **654 offers** → `offers`: offers of an action, service or item; distinguished from requests and invitations.
+- **658 agreement/disagreement** → `agreement-disagreement`: direct and mitigated agreement, partial agreement and disagreement.
+- **661 refusal** → `refusals`: direct/softened refusal, reasons, alternatives and register.
+- **673 conversational implicature** → `conversational-implicature`: contextual inference, scalar inference, cancellability and indirect answers.
+
+All repeated Partial rows for these IDs were reconciled in place to `mapped — dedicated (draft)`, avoiding mapped-vs-Partial conflicts. The pages are draft owners, not publication-ready closures; source verification and editorial review remain open. Partial-family inventory decreases from 133 to **129**.
