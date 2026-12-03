@@ -83,7 +83,6 @@ export const pages: GrammarPage[] = [
     brPt: "PT-BR і PT-PT мають різні конвенції звертання та займенникових конструкцій; приклади мають маркувати різновид.",
     regional: "Для PALOP та інших різновидів потрібні окремі корпусні приклади, перш ніж робити широкі нормативні висновки.",
   },
-,
 
   {
     id: "offers", slug: "offers", category: "pragmatics",
@@ -171,7 +170,7 @@ export const pages: GrammarPage[] = [
     titleUk: "Розмовна імплікатура", titlePt: "Implicatura conversacional", titleEn: "Conversational implicature",
     summary: "Як слухач виводить непрямий зміст із контексту, а не лише зі слів.",
     aliases: ["імплікатура", "conversational implicature", "implicatura conversacional", "непрямий зміст"],
-    related: ["pragmatics-overview", "speech-acts", "discourse-markers", "agreement-disagreement"], depth: "advanced", status: "draft",
+    related: ["pragmatics-overview", "speech-acts", "discourse-markers", "agreement-disagreement"], depth: "high", status: "draft",
     intro: "Розмовна імплікатура — зміст, який слухач виводить із висловлення та контексту, хоча він не сказаний буквально. Вона залежить від спільного знання, ситуації та припущення, що співрозмовники роблять внесок доречним. Імплікатуру треба відрізняти від логічного наслідку: її часто можна скасувати додатковою фразою без суперечності.",
     formulas: [
       { label: "Непряма відповідь", pattern: "Question + relevant but non-literal answer", note: "— Vens à reunião? — Tenho outro compromisso. Контекст підказує відмову." },
