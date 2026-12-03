@@ -761,3 +761,18 @@ test("grammatical category guide scopes categories to word classes and analytic 
   assert.match(page, /Estou a estudar/);
   assert.match(page, /Estou estudando/);
 });
+
+
+test("noun gender classes distinguish common-gender, epicene and overcommon nouns", () => {
+  const source = fs.readFileSync("src/content/pages/nouns.ts", "utf8");
+  const start = source.indexOf('p("noun-gender-classes"');
+  assert.notEqual(start, -1);
+  const page = source.slice(start);
+  assert.match(page, /o\/a estudante/);
+  assert.match(page, /a vítima/);
+  assert.match(page, /a cobra/);
+  assert.match(page, /macho\/fêmea/);
+  assert.match(page, /O software/);
+  assert.match(page, /O João/);
+  assert.match(page, /a Lisboa/);
+});
