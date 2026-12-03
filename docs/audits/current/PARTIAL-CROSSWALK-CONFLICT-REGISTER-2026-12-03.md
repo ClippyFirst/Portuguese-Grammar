@@ -10,8 +10,8 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 ## Findings
 
-- **129** inventory IDs have more than one distinct Status value after four adjudication passes (141 in the original 2026-12-03 baseline).
-- **32** IDs remain with at least one `mapped — …` status and at least one Partial-family status (12 have now been resolved from page-level evidence).
+- **125** inventory IDs have more than one distinct Status value after five adjudication passes (141 in the original 2026-12-03 baseline).
+- **28** IDs remain with at least one `mapped — …` status and at least one Partial-family status (16 have now been resolved from page-level evidence).
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -35,10 +35,6 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 | 601 | dash | partial; mapped — embedded | 1149, 1963 |
 | 609 | punctuation and information structure | partial; mapped — embedded | 1157, 1971 |
 | 628 | continuation | mapped — embedded; partial | 1210, 2010 |
-| 636 | evidential/epistemic interpretation | mapped — embedded; partial | 1218, 2018 |
-| 660 | confirmation | mapped — embedded; partial | 1262, 2061 |
-| 664 | hedging | mapped — embedded; partial | 1266, 2065 |
-| 669 | pragmatic uses of negation | mapped — embedded; partial | 1271, 2070 |
 | 701 | paraphrase and grammatical reformulation | partial; mapped — draft candidate | 1323, 2121 |
 | 712 | multiword expressions | mapped — embedded; partial | 1354, 2152 |
 | 713 | formulaic sequences | mapped — embedded; partial | 1355, 2153 |
@@ -145,16 +141,12 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 | 630 | resultative meaning | mapped — dedicated; mapped — dedicated/embedded | 1212, 2012 |
 | 632 | possibility | mapped — dedicated; mapped — embedded | 1214, 2014 |
 | 633 | necessity | mapped — dedicated; mapped — embedded | 1215, 2015 |
-| 636 | evidential/epistemic interpretation | mapped — embedded; partial | 1218, 2018 |
 | 637 | definiteness | mapped — dedicated; mapped — dedicated/embedded | 1219, 2019 |
 | 638 | specificity | mapped — embedded; mapped — dedicated | 1220, 2020 |
 | 640 | deixis | mapped — embedded; mapped — dedicated/embedded | 1222, 2022 |
 | 641 | anaphora | mapped — embedded; mapped — dedicated/embedded | 1223, 2023 |
 | 644 | scope | mapped — dedicated; mapped — dedicated/embedded | 1226, 2026 |
-| 660 | confirmation | mapped — embedded; partial | 1262, 2061 |
-| 664 | hedging | mapped — embedded; partial | 1266, 2065 |
 | 667 | pragmatic particles | mapped — dedicated/embedded; mapped — dedicated | 1269, 2068 |
-| 669 | pragmatic uses of negation | mapped — embedded; partial | 1271, 2070 |
 | 670 | pragmatic uses of diminutives | mapped — dedicated; mapped — dedicated/embedded | 1272, 2071 |
 | 674 | discourse-sensitive interpretation | mapped — embedded; mapped — dedicated/embedded | 1276, 2075 |
 | 677 | theme/rheme | mapped — dedicated; mapped — embedded | 1299, 2097 |
@@ -272,3 +264,15 @@ This resolves the last repeated-row mapped-vs-Partial conflict in this pass with
 | 545 — lexicalisation | **retain Partial** | The affix page notes lexicalised derivations and restricted suffix choice, but does not systematically teach semantic opacity, productivity loss and the boundary between productive patterns and stored lexemes. |
 
 This pass resolves three repeated-row conflicts from direct page evidence. The register now contains **129** conflicting IDs, including **32** mapped-vs-Partial conflicts.
+
+
+## Adjudication pass 5 — epistemic and pragmatic functions (2026-12-03)
+
+| Unit | Decision | Page-level evidence | Remaining boundary |
+|---:|---|---|---|
+| 636 | **mapped — embedded** | `modality-overview` explicitly explains epistemic possibility through `poder + infinitivo` and gives `Ele pode estar em casa`; future/conditional readings add inference resources. | Evidential source types and inference-strength contrasts need depth. |
+| 660 | **mapped — embedded** | The `question-tags` page covers confirmation checks (`não é?`, PT-PT verb-repetition tags, `pois não?`, PT-BR `né?`) with regional and contextual distinctions; yes/no questions add biased-polar patterns. | Broader dialogue sequencing and response strategies remain depth checks. |
+| 664 | **mapped — embedded** | `politeness` teaches conditional indirect requests; `register-and-directness` contrasts neutral and formal formulations. | Epistemic qualification, approximation and evidential distance are not yet a full hedge inventory. |
+| 669 | **mapped — embedded** | `pragmatics-overview` explicitly treats corrective `Não`; `negation-nao` supplies sentence and constituent negation. | Refusal, mitigation, disagreement and rhetorical negation remain depth checks. |
+
+These four units now have page-backed embedded owners. Their broader pragmatic inventories remain open at claim level; no publication status was changed.
