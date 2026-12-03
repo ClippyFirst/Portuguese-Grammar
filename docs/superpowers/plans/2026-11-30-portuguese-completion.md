@@ -389,3 +389,18 @@ The first Reference QA attempt on the intermediate content commit exposed a miss
 
 
 **Self-review adjustment — phrase guide regression strategy (2026-12-03):** removed the added test that only grepped learner-facing prose for selected words. That was a brittle change detector, not a behavioural test. The repository's real `audit:content` path already checks the canonical page provider, catalog identity, category/slug consistency, unique IDs and resolvable related-topic references; exact-head Reference QA has passed those checks. The test file therefore returns to 42 tests. This is a deliberate quality correction, not a dropped route check. The static-site workflow's complete test run passed on the immediately preceding content/test HEAD `82d887e6dfa1e98c31a51034bb1288b36d5ad57d`; this final review adjustment now requires fresh exact-head CI. The TDD RED phase was not observed for this batch, so it is not claimed as strict TDD completion.
+
+
+## 2026-12-03 implementation — NP, VP and PP (inventory units 9–11)
+
+Added three canonical draft pages in `src/content/pages/syntax.ts` and registered them in `src/content/catalog.ts`.
+
+- **Unit 9 — `noun-phrase`:** NP head and dependents; determinatives, numerals, adjective position and meaning, PP and relative-clause dependents, deverbal-noun arguments, agreement, and the difference between NP category and its clause-level function.
+- **Unit 10 — `verb-phrase`:** AUX and lexical MV; infinitive, gerund and participle chains; PT-PT/PT-BR progressive patterns; clitic placement in verb chains; main-verb valency; explicit qualification of VP constituency and phase/modal verbs.
+- **Unit 11 — `prepositional-phrase`:** P + complement; NP, pronoun, infinitive and finite-clause complements; PP as verb/noun/adjective argument, adjunct, and NP/AP dependent; explicit caveat on competing analyses of PP headedness.
+
+Grounding: Eckhard Bick, *Portuguese Syntax*, sections 5, 6.1 and 6.3; VISL syntax manual; Tycho Brahe / Portuguese Syntactic Annotation PP projections; Linguagem.pt clitic-placement overview and Barreiro et al. on Portuguese verbal compounds. Source links are included on the corresponding pages.
+
+Crosswalk rows 9–11 now map to dedicated draft owners. Section A has 14 mapped and 11 partial units. Cumulative structural dispositions are 612 dedicated/plausible owners and 277 partial units. The catalog has 358 rows and 358 unique IDs; all related IDs on the three new pages resolve. These are structural mappings, not claim-level closure or publication sign-off. All three pages remain drafts.
+
+Process note: the strict TDD RED phase was not captured before authoring this batch. The repository content audit and exact-head CI are used for validation, but I do not claim strict TDD compliance. Keep PR #14 draft until both workflows pass on the final documentation-inclusive HEAD.
