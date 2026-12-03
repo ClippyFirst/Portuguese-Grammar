@@ -450,3 +450,6 @@ Three regression tests were added. Catalog is now 367 rows / 367 unique IDs with
 
 
 **CI correction log — morphology batch (2026-12-03):** first exact-head QA attempts exposed a missing comma between adjacent page objects in `fundamentals.ts` (TypeScript TS1005 at the start of the first appended page). Also corrected two related-topic IDs in the grammatical-categories guide to use catalog-backed `tense-aspect`, `adjective-agreement` and `agreement-sv`. The syntax and link corrections are committed in `3e0e7d2`. The failed intermediate workflow is not counted as passing; fresh exact-head QA and static-site validation are required.
+
+
+**Static test selector correction — progressive examples (2026-12-03):** on source/test HEAD `3e0e7d2`, Reference QA passed typecheck, lint, content audit and production build. Static validation passed typecheck and lint but one new test failed because it expected lowercase infinitival phrases `estar a estudar` / `estar estudando`, while the examples are complete sentences `Estou a estudar` / `Estou estudando`. Corrected the assertions to match the actual examples in `09b0e4d`. The intermediate static run is not counted as passing; fresh exact-head CI is required.
