@@ -594,7 +594,7 @@ Inspected `adverbs.ts`, `adverbs-deep.ts` and `determiners.ts` candidate owners.
 - **771 adverbial modification of the noun phrase:** the adverb pages distinguish degree modification from nominal quantification (e.g. `muito interessante` vs `muito trabalho`), but do not analyse adverb-like NP modifiers such as `quase`, `até` and `mesmo`, their attachment/scope or category diagnostics. Do not count determiners/quantifiers as adverbs.
 - **781 adverbial register variation:** adverb pages discuss position/scope and limited PT-BR/PT-PT naturalness differences, but no register-labelled inventory of adverbs/adverbial locutions across colloquial, neutral, formal and academic usage was found.
 
-No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 143 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
+No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 133 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
 
 
 ## Повний актуальний реєстр Partial (перевірено 2026-12-03)
@@ -609,16 +609,6 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ### Числівники, кількості та вимірювання (10)
 
-- **163. multiplicative numerals**
-- **164. fractional numerals**
-- **165. collective numerals**
-- **166. decimal numbers**
-- **167. percentages**
-- **171. durations**
-- **172. money amounts**
-- **173. measurements and units**
-- **174. ranges and intervals**
-- **178. numerals as noun phrases**
 
 ### Прийменники й керування (5)
 
@@ -818,3 +808,8 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 **Одиниці 804 і 805 не входять до цього списку:** після повторного перегляду їх зіставлено з `syntactic-rhetorical-figures` як `mapped — dedicated (draft)`. Це лише структурне зіставлення з чернеткою, не claim-level closure і не готовність до публікації. Unit 812 залишається Partial.
 
 **Перераховані показники канонічної таблиці:** 1,320 рядків / 889 унікальних ID / 97 ID з різними повторними статусами / 0 конфліктів mapped-vs-Partial / 143 Partial-family ID. Попередні нотатки з числом 145 — історичний знімок до узгодження units 804–805; актуальне число — 143.
+
+
+## 2026-12-03: numeral topics now have dedicated draft owners
+
+Units **163, 164, 165, 166, 167, 171, 172, 173, 174 and 178** were moved out of the unresolved Partial list after nine dedicated drafts were added and catalogued in the numerals section. This is a structural ownership change only. The new pages are draft content and still need source/claim verification, editorial review and CI validation before they can be considered complete or published. Current Partial-family inventory: **133 unique IDs** (down from 143); the full list above is the remaining unresolved set.
