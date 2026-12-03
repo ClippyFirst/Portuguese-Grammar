@@ -166,6 +166,10 @@ const ROWS: Row[] = [
   ["interrogative-pronouns", "pronouns", "interrogatives", "Питальні займенники", "Interrogativos", "Interrogatives", "que, quem, qual, quanto.", "питальні,quem,qual,que", "wh-questions,relative-que", "medium"],
   ["relative-pronouns", "pronouns", "relatives", "Відносні займенники: огляд", "Pronomes relativos", "Relative pronouns", "que, quem, o qual, cujo, onde.", "відносні,que,cujo,onde", "relative-que,relative-cujo,relative-quem", "medium"],
 
+  ["pronoun-omission", "pronouns", "pronoun-omission", "Опущення займенника-підмета", "Omissão do pronome sujeito", "Subject-pronoun omission", "Коли підмет опускається, а коли потрібен явний займенник.", "опущення підмета,null subject,omissão do sujeito", "subject-pronouns,null-subject", "high"],
+  ["o-que-constructions", "pronouns", "o-que", "Конструкції з o que", "Construções com o que", "O que constructions", "Питальне, непряме та відносне вживання o que.", "o que,питальне o que,відносне o que", "interrogative-pronouns,free-relative-constructions", "high"],
+  ["free-relative-constructions", "pronouns", "free-relative-constructions", "Вільні відносні конструкції", "Orações relativas livres", "Free relative constructions", "Відносні підрядні без вираженого іменникового антецедента.", "вільні відносні конструкції,free relatives,orações relativas livres", "relative-pronouns,o-que-constructions", "high"],
+
   ["clitic-pronouns", "clitics", "overview", "Клитичні займенники", "Clíticos", "Clitic pronouns", "Ненаголошені форми як окрема граматична система.", "клитики,clíticos,me,te,se", "clitic-placement,object-pronouns", "high"],
   ["clitic-placement", "clitics", "placement", "Colocação pronominal", "Colocação pronominal", "Clitic placement", "Перед, після чи всередині дієслова — і чому.", "colocação,позиція займенника", "proclisis,enclisis,mesoclisis,clitics-br-pt", "high"],
   ["proclisis", "clitics", "proclisis", "Próclise", "Próclise", "Proclisis", "Займенник перед дієсловом: обов'язкові тригери.", "próclise,прокліза,não me", "enclisis,clitic-placement", "high"],
