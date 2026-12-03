@@ -669,3 +669,12 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Units 860 (phrase vs clause coordination) and 861 (ellipsis vs zeugma) remain plausible embedded mappings, with the wider construction inventories open.
 - No learner-facing content, catalog identity, route, publication status or crosswalk disposition changed. This is a conservative negative adjudication, not a claim that related pages contain no useful teaching material.
 - Aggregate crosswalk figures remain 1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
+
+
+### Phonetics Partial body audit — units 551, 557–560 and 568–581 (2026-12-03)
+
+- Inspected the actual five canonical page bodies in `phonetics.ts`: overview, vowels, nasal vowels/diphthongs, consonants and stress; also checked adjacent reading-rule, contraction, punctuation, question and clitic material.
+- Kept all 16 units Partial. Existing pages cover the graph/phoneme/realization distinction, selected vowel and consonant patterns, nasal diphthongs, stress and broad variety notes, but not the requested full inventories or diagnostics: allophony, oral diphthongs/triphthongs/glides, consonant inventory, syllable structure/syllabification, phrase prosody/intonation/rhythm, connected speech, phonetic elision/linking, IPA method or pronunciation lookup/unfamiliar-word workflow.
+- Explicitly distinguished grammatical/orthographic contractions and clitic placement from phonetic connected-speech processes. Neither can substitute for a sound-level account.
+- No learner-facing content, catalog IDs, routes, page statuses or crosswalk dispositions changed. This is a conservative scope audit, not a claim that the existing phonetics guides lack value.
+- Aggregate crosswalk figures remain 1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / zero mapped-vs-Partial conflicts.
