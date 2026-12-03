@@ -43,7 +43,7 @@ export const pages: GrammarPage[] = [
     mistakes: [mistake("ототожнювати -íssimo з найвищим ступенем у групі", "розрізняти інтенсивність ознаки та порівняння одного референта з групою", "Українські «дуже» і «най-» також розрізняють ці значення, тому корисно використовувати цю позитивну аналогію.", "predicted-l1-transfer", "medium")],
     ukrainian: "Українська має прислівникове підсилення та суфіксальні моделі, тому функціональна відмінність між «дуже» і «най-» добре переноситься. Португальські форми та їхній стиль треба засвоювати окремо.",
     sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. I", url: G1 }, { label: "Camões — Referencial Camões PLE", url: CAM }]
-,
+  }),
   page({
     id: "analytic-adjective-degree", slug: "analytic-degree", category: "adjectives",
     titleUk: "Аналітичне вираження ступеня прикметника", titlePt: "Expressão analítica do grau do adjetivo", titleEn: "Analytic adjective degree",
