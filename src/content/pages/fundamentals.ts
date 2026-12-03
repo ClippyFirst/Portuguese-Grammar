@@ -468,110 +468,110 @@ export const pages: GrammarPage[] = [
     ],
   },
   {
-    "id": "clause-structure",
-    "slug": "clause-structure",
-    "category": "fundamentals",
-    "titleUk": "Клауза: предикація та підрядність",
-    "titlePt": "Oração: predicação e subordinação",
-    "titleEn": "Clause structure",
-    "summary": "Як відрізнити клаузу від речення та розпізнати головну, підрядну, особову й неособову клаузу.",
-    "aliases": [
+id: "clause-structure",
+slug: "clause-structure",
+category: "fundamentals",
+titleUk: "Клауза: предикація та підрядність",
+titlePt: "Oração: predicação e subordinação",
+titleEn: "Clause structure",
+summary: "Як відрізнити клаузу від речення та розпізнати головну, підрядну, особову й неособову клаузу.",
+aliases: [
       "клауза",
       "oração",
       "clause"
     ],
-    "related": [
+related: [
       "sentence-basics",
       "phrase-constituents",
       "subordination-and-coordination",
       "null-subject",
       "verb-phrase"
     ],
-    "status": "draft",
-    "depth": "high",
-    "ukrainianContrast": "high",
-    "intro": "**Клауза** (`oração`) — синтаксична одиниця, організована навколо предикації; **речення** (`frase`) — завершена комунікативна одиниця. Одне речення може містити одну або кілька клауз, а коротка репліка може бути реченням без повної клаузальної структури. Межі термінів залежать від синтаксичної моделі: не застосовуйте правило «одне дієслово = одна клауза» механічно.",
-    "uses": [
+status: "draft",
+depth: "high",
+ukrainianContrast: "high",
+intro: "**Клауза** (`oração`) — синтаксична одиниця, організована навколо предикації; **речення** (`frase`) — завершена комунікативна одиниця. Одне речення може містити одну або кілька клауз, а коротка репліка може бути реченням без повної клаузальної структури. Межі термінів залежать від синтаксичної моделі: не застосовуйте правило «одне дієслово = одна клауза» механічно.",
+uses: [
       {
-        "title": "Головна й підрядна",
-        "body": "Підрядна клауза входить до структури іншої клаузи або розширює її.",
-        "examples": [
+title: "Головна й підрядна",
+body: "Підрядна клауза входить до структури іншої клаузи або розширює її.",
+examples: [
           {
-            "pt": "A Ana disse que o João chegou.",
-            "uk": "Ана сказала, що Жуан прийшов."
+pt: "A Ana disse que o João chegou.",
+uk: "Ана сказала, що Жуан прийшов."
           },
           {
-            "pt": "Quando chegar, telefono-te.",
-            "uk": "Коли приїду, зателефоную тобі.",
-            "variety": "PT"
+pt: "Quando chegar, telefono-te.",
+uk: "Коли приїду, зателефоную тобі.",
+variety: "PT"
           }
         ]
       },
       {
-        "title": "Особова й неособова",
-        "body": "Особова клауза має особово-часову форму; неособова — інфінітив, герундій або дієприкметник.",
-        "examples": [
+title: "Особова й неособова",
+body: "Особова клауза має особово-часову форму; неособова — інфінітив, герундій або дієприкметник.",
+examples: [
           {
-            "pt": "Espero que venhas.",
-            "uk": "Сподіваюся, що ти прийдеш."
+pt: "Espero que venhas.",
+uk: "Сподіваюся, що ти прийдеш."
           },
           {
-            "pt": "É importante estudar.",
-            "uk": "Важливо вчитися."
+pt: "É importante estudar.",
+uk: "Важливо вчитися."
           }
         ]
       }
     ],
-    "examples": [
+examples: [
       {
-        "pt": "A Ana chegou cedo.",
-        "uk": "Ана прийшла рано."
+pt: "A Ana chegou cedo.",
+uk: "Ана прийшла рано."
       },
       {
-        "pt": "O livro que comprei é caro.",
-        "uk": "Книжка, яку я купив/купила, дорога."
+pt: "O livro que comprei é caro.",
+uk: "Книжка, яку я купив/купила, дорога."
       },
       {
-        "pt": "Ao terminar o trabalho, saiu.",
-        "uk": "Закінчивши роботу, він/вона пішов/пішла."
+pt: "Ao terminar o trabalho, saiu.",
+uk: "Закінчивши роботу, він/вона пішов/пішла."
       }
     ],
-    "exceptions": "Однословні `Chove!`, `Sim.` або `Silêncio!` можуть бути самостійними висловленнями, але їхній статус як клауз залежить від визначення клаузи. Підрядна клауза не обов'язково є самостійним реченням.",
-    "mistakes": [
+exceptions: "Однословні `Chove!`, `Sim.` або `Silêncio!` можуть бути самостійними висловленнями, але їхній статус як клауз залежить від визначення клаузи. Підрядна клауза не обов'язково є самостійним реченням.",
+mistakes: [
       {
-        "wrong": "ототожнювати речення, клаузу й словосполучення",
-        "right": "визначати комунікативну завершеність і предикативний центр окремо",
-        "why": "Речення — одиниця висловлення; клауза — синтаксична предикативна структура."
+wrong: "ототожнювати речення, клаузу й словосполучення",
+right: "визначати комунікативну завершеність і предикативний центр окремо",
+why: "Речення — одиниця висловлення; клауза — синтаксична предикативна структура."
       }
     ],
-    "ukrainian": "Українське «речення» часто охоплює те, що португальські описи розрізняють як `frase` і `oração`. Інфінітивні та герундіальні клаузи не завжди мають формальний відповідник в українській.",
-    "brPt": "Базове розрізнення головної/підрядної та особової/неособової клауз є спільним. Наслідки для позиції клітик треба описувати окремо для PT-BR і PT-PT.",
-    "regional": "Не заявляється повне покриття PALOP; потрібні окремі корпусні приклади.",
-    "sources": [
+ukrainian: "Українське «речення» часто охоплює те, що португальські описи розрізняють як `frase` і `oração`. Інфінітивні та герундіальні клаузи не завжди мають формальний відповідник в українській.",
+brPt: "Базове розрізнення головної/підрядної та особової/неособової клауз є спільним. Наслідки для позиції клітик треба описувати окремо для PT-BR і PT-PT.",
+regional: "Не заявляється повне покриття PALOP; потрібні окремі корпусні приклади.",
+sources: [
       {
-        "label": "VISL Portuguese Syntax — Clause types",
-        "url": "https://edu.visl.dk/visl/pt/info/syntaxmanual_7.html",
-        "note": "Finite/non-finite clauses, subclauses, predication and clause/sentence distinction."
+label: "VISL Portuguese Syntax — Clause types",
+url: "https://edu.visl.dk/visl/pt/info/syntaxmanual_7.html",
+note: "Finite/non-finite clauses, subclauses, predication and clause/sentence distinction."
       },
       {
-        "label": "VISL Portuguese Syntax — Syntax manual",
-        "url": "https://edu.visl.dk/visl/pt/info/syntaxmanual_2.html",
-        "note": "Clause constituents, valency and argument/adjunct distinction."
+label: "VISL Portuguese Syntax — Syntax manual",
+url: "https://edu.visl.dk/visl/pt/info/syntaxmanual_2.html",
+note: "Clause constituents, valency and argument/adjunct distinction."
       }
     ],
-    "formulas": [
+formulas: [
       {
-        "label": "Складне речення",
-        "pattern": "[Клауза₁] + сполучник/відносний елемент + [Клауза₂]",
-        "note": "Підрядна клауза може бути аргументом, означенням або обставинним компонентом."
+label: "Складне речення",
+pattern: "[Клауза₁] + сполучник/відносний елемент + [Клауза₂]",
+note: "Підрядна клауза може бути аргументом, означенням або обставинним компонентом."
       },
       {
-        "label": "Форма предикатора",
-        "pattern": "особова / інфінітивна / герундіальна / дієприкметникова",
-        "note": "Особовість не тотожна самостійності."
+label: "Форма предикатора",
+pattern: "особова / інфінітивна / герундіальна / дієприкметникова",
+note: "Особовість не тотожна самостійності."
       }
     ],
-    "markers": [
+markers: [
       "oração",
       "frase",
       "oração principal",
@@ -581,115 +581,115 @@ export const pages: GrammarPage[] = [
     ]
   },
   {
-    "id": "predicate-structure",
-    "slug": "predicate-structure",
-    "category": "fundamentals",
-    "titleUk": "Присудок і предикатор",
-    "titlePt": "Predicado e predicador",
-    "titleEn": "Predicate and predicator",
-    "summary": "Розрізнення предиката, дієслівного предикатора та компонентів, які завершують предикацію.",
-    "aliases": [
+id: "predicate-structure",
+slug: "predicate-structure",
+category: "fundamentals",
+titleUk: "Присудок і предикатор",
+titlePt: "Predicado e predicador",
+titleEn: "Predicate and predicator",
+summary: "Розрізнення предиката, дієслівного предикатора та компонентів, які завершують предикацію.",
+aliases: [
       "присудок",
       "predicate",
       "predicado",
       "predicador"
     ],
-    "related": [
+related: [
       "sentence-basics",
       "clause-structure",
       "verb-phrase",
       "predicative-complements",
       "verb-valency-frames"
     ],
-    "status": "draft",
-    "depth": "high",
-    "ukrainianContrast": "high",
-    "intro": "**Предикат** (`predicado`) — те, що повідомляється про підмет або ситуацію; **предикатор** (`predicador`) — дієслівний центр, який організує клаузу й реалізує її валентність. У `A criança dormiu` вони майже збігаються; з копулою або об'єктним предикативом предикація ширша за саме дієслово. Український термін «присудок» не завжди відповідає одному португальському рівню аналізу.",
-    "uses": [
+status: "draft",
+depth: "high",
+ukrainianContrast: "high",
+intro: "**Предикат** (`predicado`) — те, що повідомляється про підмет або ситуацію; **предикатор** (`predicador`) — дієслівний центр, який організує клаузу й реалізує її валентність. У `A criança dormiu` вони майже збігаються; з копулою або об'єктним предикативом предикація ширша за саме дієслово. Український термін «присудок» не завжди відповідає одному португальському рівню аналізу.",
+uses: [
       {
-        "title": "Дієслово саме виражає предикацію",
-        "body": "Неперехідне дієслово може бути достатнім для предикації.",
-        "examples": [
+title: "Дієслово саме виражає предикацію",
+body: "Неперехідне дієслово може бути достатнім для предикації.",
+examples: [
           {
-            "pt": "A criança dormiu.",
-            "uk": "Дитина спала."
+pt: "A criança dormiu.",
+uk: "Дитина спала."
           },
           {
-            "pt": "O João trabalha.",
-            "uk": "Жуан працює."
+pt: "O João trabalha.",
+uk: "Жуан працює."
           }
         ]
       },
       {
-        "title": "Копула й предикативний компонент",
-        "body": "`ser/estar` пов'язує підмет із характеристикою або ідентифікацією.",
-        "examples": [
+title: "Копула й предикативний компонент",
+body: "`ser/estar` пов'язує підмет із характеристикою або ідентифікацією.",
+examples: [
           {
-            "pt": "A Carmem era feliz.",
-            "uk": "Кармен була щасливою."
+pt: "A Carmem era feliz.",
+uk: "Кармен була щасливою."
           },
           {
-            "pt": "O Rui é médico.",
-            "uk": "Руї — лікар."
+pt: "O Rui é médico.",
+uk: "Руї — лікар."
           }
         ]
       },
       {
-        "title": "Предикатор з об'єктом",
-        "body": "Об'єкт бере участь у ширшій предикації, але не стає частиною дієслова.",
-        "examples": [
+title: "Предикатор з об'єктом",
+body: "Об'єкт бере участь у ширшій предикації, але не стає частиною дієслова.",
+examples: [
           {
-            "pt": "A Maria abriu a porta.",
-            "uk": "Марія відчинила двері."
+pt: "A Maria abriu a porta.",
+uk: "Марія відчинила двері."
           }
         ]
       }
     ],
-    "examples": [
+examples: [
       {
-        "pt": "O hipopótamo dormia.",
-        "uk": "Бегемот спав."
+pt: "O hipopótamo dormia.",
+uk: "Бегемот спав."
       },
       {
-        "pt": "Ele era um herói nacional.",
-        "uk": "Він був національним героєм."
+pt: "Ele era um herói nacional.",
+uk: "Він був національним героєм."
       },
       {
-        "pt": "Chove.",
-        "uk": "Дощить."
+pt: "Chove.",
+uk: "Дощить."
       }
     ],
-    "exceptions": "Термінологія різниться між шкільними граматиками, функційними описами й залежнісними моделями. Не оголошуйте `predicado`, `VP` і «дієслівна група» абсолютними синонімами.",
-    "mistakes": [
+exceptions: "Термінологія різниться між шкільними граматиками, функційними описами й залежнісними моделями. Не оголошуйте `predicado`, `VP` і «дієслівна група» абсолютними синонімами.",
+mistakes: [
       {
-        "wrong": "вважати, що присудок завжди дорівнює одному дієслову",
-        "right": "перевіряти наявність предикативного комплемента або об'єктної предикації",
-        "why": "Копульні й складні конструкції розподіляють зміст між предикатором та залежними компонентами."
+wrong: "вважати, що присудок завжди дорівнює одному дієслову",
+right: "перевіряти наявність предикативного комплемента або об'єктної предикації",
+why: "Копульні й складні конструкції розподіляють зміст між предикатором та залежними компонентами."
       }
     ],
-    "ukrainian": "Український складений іменний присудок дає корисну аналогію, але португальський опис може окремо називати предикатор і предикативний комплемент.",
-    "brPt": "Не змішуйте регіональні відмінності `ser/estar` або прогресиву з базовою архітектурою предикації.",
-    "regional": "Окремі школи граматики можуть по-різному проводити межі між предикатом і VP.",
-    "sources": [
+ukrainian: "Український складений іменний присудок дає корисну аналогію, але португальський опис може окремо називати предикатор і предикативний комплемент.",
+brPt: "Не змішуйте регіональні відмінності `ser/estar` або прогресиву з базовою архітектурою предикації.",
+regional: "Окремі школи граматики можуть по-різному проводити межі між предикатом і VP.",
+sources: [
       {
-        "label": "VISL Portuguese Syntax — Function of verbal constituents",
-        "url": "https://edu.visl.dk/visl/pt/info/syntaxmanual_5.html",
-        "note": "Predicator, arguments, objects and predicative complements."
+label: "VISL Portuguese Syntax — Function of verbal constituents",
+url: "https://edu.visl.dk/visl/pt/info/syntaxmanual_5.html",
+note: "Predicator, arguments, objects and predicative complements."
       },
       {
-        "label": "VISL Portuguese Syntax — Syntax manual",
-        "url": "https://edu.visl.dk/visl/pt/info/syntaxmanual_2.html",
-        "note": "Clause constituents, valency and argument/adjunct distinction."
+label: "VISL Portuguese Syntax — Syntax manual",
+url: "https://edu.visl.dk/visl/pt/info/syntaxmanual_2.html",
+note: "Clause constituents, valency and argument/adjunct distinction."
       }
     ],
-    "formulas": [
+formulas: [
       {
-        "label": "Предикація",
-        "pattern": "SUBJECT + PREDICATE (predicator + selected complements)",
-        "note": "Навчальна схема; VP не завжди охоплює весь предикат."
+label: "Предикація",
+pattern: "SUBJECT + PREDICATE (predicator + selected complements)",
+note: "Навчальна схема; VP не завжди охоплює весь предикат."
       }
     ],
-    "markers": [
+markers: [
       "predicado",
       "predicador",
       "sujeito",
@@ -699,127 +699,127 @@ export const pages: GrammarPage[] = [
     ]
   },
   {
-    "id": "vocative-structure",
-    "slug": "vocative",
-    "category": "fundamentals",
-    "titleUk": "Кличний компонент (vocativo)",
-    "titlePt": "Vocativo",
-    "titleEn": "Vocative",
-    "summary": "Як звертатися до адресата, відрізняти vocativo від підмета й відокремлювати його комами.",
-    "aliases": [
+id: "vocative-structure",
+slug: "vocative",
+category: "fundamentals",
+titleUk: "Кличний компонент (vocativo)",
+titlePt: "Vocativo",
+titleEn: "Vocative",
+summary: "Як звертатися до адресата, відрізняти vocativo від підмета й відокремлювати його комами.",
+aliases: [
       "vocativo",
       "кличний",
       "звертання",
       "vocative"
     ],
-    "related": [
+related: [
       "forms-of-address",
       "interjections",
       "sentence-basics",
       "speech-acts"
     ],
-    "status": "draft",
-    "depth": "high",
-    "ukrainianContrast": "high",
-    "intro": "**Vocativo** — компонент прямого звертання до адресата, а не підмет і не об'єкт дієслова. Він може стояти на початку, усередині, наприкінці або утворювати окрему репліку. Форми звертання (`tu`, `você`, `o senhor`, ім'я, титул) — лексико-прагматичний вибір; vocativo — функція конкретного звернення.",
-    "uses": [
+status: "draft",
+depth: "high",
+ukrainianContrast: "high",
+intro: "**Vocativo** — компонент прямого звертання до адресата, а не підмет і не об'єкт дієслова. Він може стояти на початку, усередині, наприкінці або утворювати окрему репліку. Форми звертання (`tu`, `você`, `o senhor`, ім'я, титул) — лексико-прагматичний вибір; vocativo — функція конкретного звернення.",
+uses: [
       {
-        "title": "Початкова позиція",
-        "body": "Звертання передує наказу, проханню або повідомленню.",
-        "examples": [
+title: "Початкова позиція",
+body: "Звертання передує наказу, проханню або повідомленню.",
+examples: [
           {
-            "pt": "Rui, vem cá!",
-            "uk": "Руї, іди сюди!",
-            "variety": "PT"
+pt: "Rui, vem cá!",
+uk: "Руї, іди сюди!",
+variety: "PT"
           },
           {
-            "pt": "Maria, você pode ajudar?",
-            "uk": "Маріє, ти можеш допомогти?",
-            "variety": "BR"
+pt: "Maria, você pode ajudar?",
+uk: "Маріє, ти можеш допомогти?",
+variety: "BR"
           }
         ]
       },
       {
-        "title": "Середина й кінець",
-        "body": "Вставлене звертання відокремлюється двома комами; фінальне — комою перед ним.",
-        "examples": [
+title: "Середина й кінець",
+body: "Вставлене звертання відокремлюється двома комами; фінальне — комою перед ним.",
+examples: [
           {
-            "pt": "Diz-me, Ana, o que aconteceu.",
-            "uk": "Скажи мені, Ано, що сталося.",
-            "variety": "PT"
+pt: "Diz-me, Ana, o que aconteceu.",
+uk: "Скажи мені, Ано, що сталося.",
+variety: "PT"
           },
           {
-            "pt": "Obrigado, meu amigo.",
-            "uk": "Дякую, друже."
+pt: "Obrigado, meu amigo.",
+uk: "Дякую, друже."
           }
         ]
       },
       {
-        "title": "Окреме звертання",
-        "body": "У PT-PT можливе `ó` перед vocativo.",
-        "examples": [
+title: "Окреме звертання",
+body: "У PT-PT можливе `ó` перед vocativo.",
+examples: [
           {
-            "pt": "Ó João!",
-            "uk": "О Жуане!",
-            "variety": "PT"
+pt: "Ó João!",
+uk: "О Жуане!",
+variety: "PT"
           },
           {
-            "pt": "Mãe!",
-            "uk": "Мамо!"
+pt: "Mãe!",
+uk: "Мамо!"
           }
         ]
       }
     ],
-    "examples": [
+examples: [
       {
-        "pt": "Pedro, fecha a porta.",
-        "uk": "Педру, зачини двері."
+pt: "Pedro, fecha a porta.",
+uk: "Педру, зачини двері."
       },
       {
-        "pt": "Fecha a porta, Pedro.",
-        "uk": "Зачини двері, Педру."
+pt: "Fecha a porta, Pedro.",
+uk: "Зачини двері, Педру."
       },
       {
-        "pt": "O Pedro chegou.",
-        "uk": "Педру прийшов."
+pt: "O Pedro chegou.",
+uk: "Педру прийшов."
       }
     ],
-    "exceptions": "Не ставте кому між артиклем і підметом: `O Rui vem cá hoje`. У `Rui, vem cá!` слово `Rui` — vocativo, а підмет наказової клаузи не виражений.",
-    "mistakes": [
+exceptions: "Не ставте кому між артиклем і підметом: `O Rui vem cá hoje`. У `Rui, vem cá!` слово `Rui` — vocativo, а підмет наказової клаузи не виражений.",
+mistakes: [
       {
-        "wrong": "O Rui, chegou cedo.",
-        "right": "O Rui chegou cedo.",
-        "why": "Rui тут підмет; кома між підметом і дієсловом неправильна."
+wrong: "O Rui, chegou cedo.",
+right: "O Rui chegou cedo.",
+why: "Rui тут підмет; кома між підметом і дієсловом неправильна."
       },
       {
-        "wrong": "Rui vem cá! як нейтральне звертання",
-        "right": "Rui, vem cá!",
-        "why": "Vocativo відокремлюється комою."
+wrong: "Rui vem cá! як нейтральне звертання",
+right: "Rui, vem cá!",
+why: "Vocativo відокремлюється комою."
       }
     ],
-    "ukrainian": "Українське звертання часто має кличний відмінок (`Маріє!`, `Петре!`); португальська не має окремого відмінкового закінчення vocativo.",
-    "brPt": "Vocativo є в обох різновидах. Не переносіть `ó` і розмовне `pá` на PT-BR без окремого підтвердження.",
-    "regional": "Дослідження Carvalho стосується європейської португальської; PALOP потребує окремого корпусного шару.",
-    "sources": [
+ukrainian: "Українське звертання часто має кличний відмінок (`Маріє!`, `Петре!`); португальська не має окремого відмінкового закінчення vocativo.",
+brPt: "Vocativo є в обох різновидах. Не переносіть `ó` і розмовне `pá` на PT-BR без окремого підтвердження.",
+regional: "Дослідження Carvalho стосується європейської португальської; PALOP потребує окремого корпусного шару.",
+sources: [
       {
-        "label": "Carvalho — Vocative in European Portuguese",
-        "url": "https://www.uni-bamberg.de/fileadmin/germ-ling1/Abstract_Carvalho_Vocativo.pdf",
-        "note": "Vocative vs forms of address, position, comma separation and discourse functions."
+label: "Carvalho — Vocative in European Portuguese",
+url: "https://www.uni-bamberg.de/fileadmin/germ-ling1/Abstract_Carvalho_Vocativo.pdf",
+note: "Vocative vs forms of address, position, comma separation and discourse functions."
       },
       {
-        "label": "ISCTE — Uso da vírgula",
-        "url": "https://www.iscte-iul.pt/assets/files/2024/09/09/1725889367809_cadernos_de_lingua_portuguesa_n__2.pdf",
-        "note": "Distinguishes vocative from subject and illustrates comma placement."
+label: "ISCTE — Uso da vírgula",
+url: "https://www.iscte-iul.pt/assets/files/2024/09/09/1725889367809_cadernos_de_lingua_portuguesa_n__2.pdf",
+note: "Distinguishes vocative from subject and illustrates comma placement."
       }
     ],
-    "formulas": [
+formulas: [
       {
-        "label": "Позиція",
-        "pattern": "VOCATIVO, oração / oração, VOCATIVO / oração, VOCATIVO, oração",
-        "note": "Кома відокремлює звертання незалежно від позиції."
+label: "Позиція",
+pattern: "VOCATIVO, oração / oração, VOCATIVO / oração, VOCATIVO, oração",
+note: "Кома відокремлює звертання незалежно від позиції."
       }
     ],
-    "markers": [
+markers: [
       "vocativo",
       "ó",
       "formas de tratamento",
@@ -828,21 +828,21 @@ export const pages: GrammarPage[] = [
     ]
   },
   {
-    "id": "sentence-types-overview",
-    "slug": "sentence-types",
-    "category": "fundamentals",
-    "titleUk": "Типи речень і мовленнєві дії",
-    "titlePt": "Tipos de frase e atos de fala",
-    "titleEn": "Sentence types overview",
-    "summary": "Карта розповідних, питальних, окличних, спонукальних і бажальних конструкцій та їхніх функцій.",
-    "aliases": [
+id: "sentence-types-overview",
+slug: "sentence-types",
+category: "fundamentals",
+titleUk: "Типи речень і мовленнєві дії",
+titlePt: "Tipos de frase e atos de fala",
+titleEn: "Sentence types overview",
+summary: "Карта розповідних, питальних, окличних, спонукальних і бажальних конструкцій та їхніх функцій.",
+aliases: [
       "типи речень",
       "sentence types",
       "tipos de frase",
       "declarativa",
       "interrogativa"
     ],
-    "related": [
+related: [
       "sentence-basics",
       "questions-yesno",
       "wh-questions",
@@ -851,96 +851,96 @@ export const pages: GrammarPage[] = [
       "speech-acts",
       "vocative-structure"
     ],
-    "status": "draft",
-    "depth": "high",
-    "ukrainianContrast": "high",
-    "intro": "Тип речення (`tipo de frase`) описує граматичну форму, але не завжди визначає мовленнєву дію (`ato de fala`). Розповідна форма може бути проханням, питальна — риторичним твердженням, а оклична — виражати захоплення чи біль. Окремо аналізуйте синтаксис, полярність, інтонацію, пунктуацію та контекст.",
-    "uses": [
+status: "draft",
+depth: "high",
+ukrainianContrast: "high",
+intro: "Тип речення (`tipo de frase`) описує граматичну форму, але не завжди визначає мовленнєву дію (`ato de fala`). Розповідна форма може бути проханням, питальна — риторичним твердженням, а оклична — виражати захоплення чи біль. Окремо аналізуйте синтаксис, полярність, інтонацію, пунктуацію та контекст.",
+uses: [
       {
-        "title": "Форма не дорівнює мовленнєвій дії",
-        "body": "Питальна форма може бути ввічливим проханням; розповідна — непрямим натяком.",
-        "examples": [
+title: "Форма не дорівнює мовленнєвій дії",
+body: "Питальна форма може бути ввічливим проханням; розповідна — непрямим натяком.",
+examples: [
           {
-            "pt": "Podes fechar a janela?",
-            "uk": "Можеш зачинити вікно? (прохання)"
+pt: "Podes fechar a janela?",
+uk: "Можеш зачинити вікно? (прохання)"
           },
           {
-            "pt": "Está frio aqui.",
-            "uk": "Тут холодно. (можливий непрямий натяк)"
+pt: "Está frio aqui.",
+uk: "Тут холодно. (можливий непрямий натяк)"
           }
         ]
       },
       {
-        "title": "Інтонація й пунктуація",
-        "body": "Знаки питання й оклику допомагають читачеві, але не замінюють граматичної та контекстної інтерпретації.",
-        "examples": [
+title: "Інтонація й пунктуація",
+body: "Знаки питання й оклику допомагають читачеві, але не замінюють граматичної та контекстної інтерпретації.",
+examples: [
           {
-            "pt": "Vens amanhã?",
-            "uk": "Ти прийдеш завтра?"
+pt: "Vens amanhã?",
+uk: "Ти прийдеш завтра?"
           },
           {
-            "pt": "Que surpresa!",
-            "uk": "Який сюрприз!"
+pt: "Que surpresa!",
+uk: "Який сюрприз!"
           }
         ]
       }
     ],
-    "examples": [
+examples: [
       {
-        "pt": "A Maria trabalha aqui.",
-        "uk": "Марія працює тут."
+pt: "A Maria trabalha aqui.",
+uk: "Марія працює тут."
       },
       {
-        "pt": "Onde fica a estação?",
-        "uk": "Де станція?"
+pt: "Onde fica a estação?",
+uk: "Де станція?"
       },
       {
-        "pt": "Não abras a porta!",
-        "uk": "Не відчиняй двері!",
-        "variety": "PT"
+pt: "Não abras a porta!",
+uk: "Не відчиняй двері!",
+variety: "PT"
       },
       {
-        "pt": "Tomara que ele venha!",
-        "uk": "Хотілося б, щоб він прийшов."
+pt: "Tomara que ele venha!",
+uk: "Хотілося б, щоб він прийшов."
       }
     ],
-    "exceptions": "Заперечність не є окремим типом речення: розповідні й питальні конструкції можуть бути стверджувальними або заперечними. Окличний знак сам по собі не доводить, що конструкція граматично оклична; хортативні й бажальні форми мають окремі обмеження.",
-    "mistakes": [
+exceptions: "Заперечність не є окремим типом речення: розповідні й питальні конструкції можуть бути стверджувальними або заперечними. Окличний знак сам по собі не доводить, що конструкція граматично оклична; хортативні й бажальні форми мають окремі обмеження.",
+mistakes: [
       {
-        "wrong": "класифікувати речення лише за кінцевим знаком",
-        "right": "розрізняти граматичну форму, інтонацію й мовленнєву дію",
-        "why": "Пунктуація — один із сигналів, а не повна граматична класифікація."
+wrong: "класифікувати речення лише за кінцевим знаком",
+right: "розрізняти граматичну форму, інтонацію й мовленнєву дію",
+why: "Пунктуація — один із сигналів, а не повна граматична класифікація."
       },
       {
-        "wrong": "вважати кожне питання запитом інформації",
-        "right": "перевіряти, чи це прохання, риторичне питання або запит підтвердження",
-        "why": "Іллокутивна сила не виводиться автоматично з типу речення."
+wrong: "вважати кожне питання запитом інформації",
+right: "перевіряти, чи це прохання, риторичне питання або запит підтвердження",
+why: "Іллокутивна сила не виводиться автоматично з типу речення."
       }
     ],
-    "ukrainian": "Українська також розрізняє розповідні, питальні й спонукальні речення, але відповідність форм і мовленнєвих дій не завжди пряма.",
-    "brPt": "Базова таксономія спільна; форми директивів, інтонація й маркери ввічливості можуть відрізнятися.",
-    "regional": "Це оглядова карта, а не повний опис регіональних інтонаційних систем.",
-    "sources": [
+ukrainian: "Українська також розрізняє розповідні, питальні й спонукальні речення, але відповідність форм і мовленнєвих дій не завжди пряма.",
+brPt: "Базова таксономія спільна; форми директивів, інтонація й маркери ввічливості можуть відрізнятися.",
+regional: "Це оглядова карта, а не повний опис регіональних інтонаційних систем.",
+sources: [
       {
-        "label": "VISL Portuguese Syntax — Clause types",
-        "url": "https://edu.visl.dk/visl/pt/info/syntaxmanual_7.html",
-        "note": "Finite/non-finite clauses, subclauses, predication and clause/sentence distinction."
+label: "VISL Portuguese Syntax — Clause types",
+url: "https://edu.visl.dk/visl/pt/info/syntaxmanual_7.html",
+note: "Finite/non-finite clauses, subclauses, predication and clause/sentence distinction."
       },
       {
-        "label": "VISL Portuguese Syntax — Function of verbal constituents",
-        "url": "https://edu.visl.dk/visl/pt/info/syntaxmanual_5.html",
-        "note": "Predicator, arguments, objects and predicative complements."
+label: "VISL Portuguese Syntax — Function of verbal constituents",
+url: "https://edu.visl.dk/visl/pt/info/syntaxmanual_5.html",
+note: "Predicator, arguments, objects and predicative complements."
       }
     ],
-    "tables": [
+tables: [
       {
-        "caption": "Граматичні типи й типові функції",
-        "headers": [
+caption: "Граматичні типи й типові функції",
+headers: [
           "Тип",
           "Форма",
           "Типова функція"
         ],
-        "rows": [
+rows: [
           [
             "Розповідний",
             "A Ana chegou.",
@@ -969,7 +969,7 @@ export const pages: GrammarPage[] = [
         ]
       }
     ],
-    "markers": [
+markers: [
       "declarativa",
       "interrogativa",
       "exclamativa",
