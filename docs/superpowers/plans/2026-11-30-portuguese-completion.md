@@ -49,7 +49,7 @@
 - [x] Reconcile all 889 benchmark units with the current 352 catalog entries and current page owners.
 - [x] Continue from the next unreviewed section after AG; verify section boundaries and unit counts.
 - [x] Give each unit a disposition: dedicated, embedded, partial, absent, duplicate, out of scope, or research required.
-- [ ] Resolve the **current 143 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
+- [ ] Resolve the **current 133 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
 - [ ] Verify the reverse mapping so every content page has a justified canonical/support/deprecated disposition.
 - [ ] Do not claim completion from the 889/889 structural mapping alone.
 
@@ -722,3 +722,11 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Historical notes that report 145 are a pre-reconciliation snapshot; units 804 and 805 have since been reconciled to `mapped — dedicated (draft)`. They are structurally assigned but not publication-ready. Unit 812 remains Partial.
 - Unit 198 (`sobre`) is an inventory duplicate anomaly and should not be treated as an independent missing content page until the canonical inventory is corrected.
 - These 143 are not all “missing pages”: they comprise depth, evidence, contrastive coverage, diagnostics, editorial review, draft ownership and one inventory anomaly. No blanket promotion or publication claim is justified.
+
+
+### Numeral Partial implementation — 10 units (2026-12-03)
+
+- Added nine dedicated draft pages for units 163, 164, 165, 166, 167, 171, 172, 173, 174 and 178 in `src/content/pages/numerals.ts`; registered all nine in `src/content/catalog.ts`.
+- Coverage includes multiplicative/fractional/collective numerals, decimal numbers and percentages, durations, money amounts, measurements, ranges/intervals and numerals functioning as noun phrases.
+- Reconciled the ten crosswalk rows to `mapped — dedicated (draft)` and removed them from the unresolved Partial index. Current unresolved Partial-family count is 133.
+- These are draft teaching materials, not publication-ready resolutions. Source/claim verification, editorial QA, build and CI checks remain open. No base branch modified.
