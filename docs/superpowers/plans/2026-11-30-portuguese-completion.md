@@ -49,7 +49,7 @@
 - [x] Reconcile all 889 benchmark units with the current 352 catalog entries and current page owners.
 - [x] Continue from the next unreviewed section after AG; verify section boundaries and unit counts.
 - [x] Give each unit a disposition: dedicated, embedded, partial, absent, duplicate, out of scope, or research required.
-- [ ] Resolve the **current 118 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
+- [ ] Resolve the **current 109 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
 - [ ] Verify the reverse mapping so every content page has a justified canonical/support/deprecated disposition.
 - [ ] Do not claim completion from the 889/889 structural mapping alone.
 
@@ -744,3 +744,10 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Added dedicated drafts for lexical vs grammatical meaning; lexical aspect classes (states, activities, accomplishments, achievements); event structure; continuation/termination; and semantic/structural ambiguity.
 - Registered all five page IDs in the catalog and reconciled all repeated crosswalk rows for units 616, 619–624, 628–629, 645–646.
 - Remaining Partial-family count is 118. Drafts require source/claim review, specialist QA and CI before publication readiness.
+
+
+### Discourse implementation — nine units (2026-12-03)
+
+- Added five catalogued drafts for paragraph cohesion; narrative/description/exposition/argumentation; academic/formal and journalistic prose; spoken discourse; and paraphrase/reformulation.
+- Reconciled all repeated Partial rows for units 686, 688–694 and 701.
+- Current unresolved Partial-family count is 109. Drafts remain subject to source verification, editorial QA and CI.
