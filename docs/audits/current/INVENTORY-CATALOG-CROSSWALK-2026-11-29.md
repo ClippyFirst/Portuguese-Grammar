@@ -2971,3 +2971,15 @@ Inspected the full `coordination` body in `syntax.ts`, the dedicated `syntactic-
 | 812 — false-equivalent conjunctions | `coordinating` and `subordinating` explain Portuguese conjunction classes and syntax; `false-friends` gives lexical examples but no conjunction-specific transfer inventory. | **Keep Partial.** Need a sourced contrastive set of high-risk Ukrainian–Portuguese conjunction pairs, context-dependent equivalents and diagnostics; generic false-friend coverage is not sufficient. |
 
 **Disposition:** units 804 and 805 move from Partial to `mapped — dedicated (draft)`; unit 812 remains Partial. This is structural ownership, not claim-level closure or publication readiness. No learner-facing page content or publication status changed. Aggregate crosswalk figures: **1,379 rows / 889 unique IDs / 143 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**.
+
+
+## 2026-12-03 adverbial noun-phrase modification and register Partial body audit — units 771 and 781
+
+Inspected the full adverb pages in `adverbs.ts` (overview, position, degree and related entries), the deep adverb pages in `adverbs-deep.ts`, and the candidate quantifier page in `determiners.ts`.
+
+| Unit | Actual body evidence | Decision / remaining scope |
+|---:|---|---|
+| 771 — adverbial modification of the noun phrase | `adverbs-overview` distinguishes adverbs modifying verbs, adjectives, adverbs and whole utterances; `adverbs-degree` contrasts `muito interessante` with `muito trabalho`; `quantifiers-overview` treats quantification within NP. | **Keep Partial.** The pages correctly distinguish degree-adverb modification from nominal quantification, but do not establish an inventory or syntactic analysis of adverb-like NP modifiers (e.g. `quase`, `até`, `mesmo`), their attachment, scope and category diagnostics. Do not misclassify nominal quantifiers as adverbs to force a match. |
+| 781 — adverbial register variation | `adverb-position` gives scope/position diagnostics and notes PT-BR/PT-PT frequency and naturalness differences; the inspected adverb pages do not provide a register-labelled lexical inventory. | **Keep Partial.** No systematic colloquial/neutral/formal/academic contrasts for adverbs or adverbial locutions, with variety, genre, frequency and source labels, were found. General register guidance elsewhere is not adverb-specific evidence. |
+
+**Disposition:** both units remain Partial. The existing pages provide useful category and scope distinctions but do not meet the requested NP-modification or register-variation scope. No learner-facing page, catalog identity, route or publication status changed. Aggregate crosswalk figures remain **1,379 rows / 889 unique IDs / 143 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**.
