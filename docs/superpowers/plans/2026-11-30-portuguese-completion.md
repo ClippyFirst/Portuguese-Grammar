@@ -49,7 +49,7 @@
 - [x] Reconcile all 889 benchmark units with the current 352 catalog entries and current page owners.
 - [x] Continue from the next unreviewed section after AG; verify section boundaries and unit counts.
 - [x] Give each unit a disposition: dedicated, embedded, partial, absent, duplicate, out of scope, or research required.
-- [ ] Resolve the **current 63 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
+- [ ] Resolve the **current 58 Partial-family units** by distinguishing missing claims from insufficient depth, examples, source evidence, inventory anomalies, draft/review status, or navigation.
 - [ ] Verify the reverse mapping so every content page has a justified canonical/support/deprecated disposition.
 - [ ] Do not claim completion from the 889/889 structural mapping alone.
 
@@ -794,3 +794,10 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Added and catalogued a unified variation framework for social, channel, pronunciation, lexical, agreement and discourse/pragmatic variation.
 - Reconciled all repeated crosswalk rows for units 729, 731, 737, 738, 740 and 742.
 - Remaining Partial-family count is 63. Treat this as a draft taxonomy; empirical claims require variety-scoped dictionary/corpus/audio evidence and editorial review.
+
+
+### Specialized conjunction implementation — five units (2026-12-03)
+
+- Added and catalogued one page for conformative, proportional, modal/hypothetical and locative linking, with a careful distinction between conjunctions and relative/interrogative adverbs.
+- Added contrastive diagnostics for Ukrainian-Portuguese conjunction equivalents.
+- Reconciled units 798–801 and 812. Remaining Partial-family count: 58. Grammar/source review and editorial QA remain open.
