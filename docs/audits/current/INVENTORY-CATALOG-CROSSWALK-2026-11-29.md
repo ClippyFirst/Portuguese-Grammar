@@ -9,7 +9,7 @@
 
 The 889 inventory units and 375 catalog IDs are not equal-grain counts. The inventory distinguishes independent articles, modules and cross-links. A single catalog topic may close several inventory units only when its article contains the relevant explanations, constraints, examples, Ukrainian contrasts and evidence metadata. A mention or related-link alone does not count.
 
-This crosswalk contains **1,379 data rows for 889 distinct inventory IDs**. Repeated rows record successive audit passes. The current adjudicated baseline has **97 mapped-subtype/disposition conflicts, 0 mapped-vs-Partial conflicts and 143 unique Partial-family IDs**. Treat all mapped statuses as structural dispositions only: they do not certify claim-level accuracy, source sufficiency, or publication readiness. Statuses:
+This crosswalk contains **1,320 data rows for 889 distinct inventory IDs**. Repeated rows record successive audit passes. The current adjudicated baseline has **97 mapped-subtype/disposition conflicts, 0 mapped-vs-Partial conflicts and 143 unique Partial-family IDs**. Treat all mapped statuses as structural dispositions only: they do not certify claim-level accuracy, source sufficiency, or publication readiness. Statuses:
 - **mapped — embedded:** a concrete existing article section visibly addresses the unit.
 - **mapped — dedicated:** a dedicated canonical catalog topic/page exists.
 - **partial:** a plausible owner exists, but the required distinctions or content depth are not yet demonstrated.
@@ -2885,7 +2885,7 @@ Re-read the loaded canonical page bodies rather than relying on catalog titles o
 
 Units **860** and **861** remain plausible embedded mappings, not newly closed topics: `coordination` explicitly contrasts phrase vs clause coordination; `ellipsis` distinguishes general recoverable omission from zeugma. Their broader inventories remain depth checks.
 
-**Result:** 854–859 and 862–863 remain Partial; no catalog identity, page, route, learner-facing content or publication status changed. This pass confirms why nearby examples are insufficient evidence for a full structural owner. The crosswalk's existing aggregate count is unchanged: **1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**. Structural mapping remains distinct from claim-level validation and publication readiness.
+**Result:** 854–859 and 862–863 remain Partial; no catalog identity, page, route, learner-facing content or publication status changed. This pass confirms why nearby examples are insufficient evidence for a full structural owner. The crosswalk's existing aggregate count is unchanged: **1,320 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**. Structural mapping remains distinct from claim-level validation and publication readiness.
 
 
 ## 2026-12-03 phonetics Partial body audit — units 551, 557–560, 568–581
@@ -2912,7 +2912,7 @@ Inspected the actual five canonical bodies in `src/content/pages/phonetics.ts` (
 | 580 — pronunciation lookup methodology | Reading rules and overview offer general decoding context. | **Keep Partial.** No learner workflow for selecting a variety, consulting dictionary audio, reading IPA, comparing variants and recording uncertainty. |
 | 581 — pronunciation of unfamiliar words | Reading rules cover selected grapheme patterns; overview warns spelling is not one-to-one with sound. | **Keep Partial.** No morphology-aware decoding strategy for loans/names/unfamiliar lexemes, exception handling or evidence hierarchy. |
 
-**Disposition:** all 16 inspected units remain Partial. The five phonetics pages provide a useful foundation, but no status change is warranted for a topic whose required inventory, diagnostics or learner procedure is missing. No learner-facing page, catalog identity, route or editorial status changed. Aggregate crosswalk figures remain **1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**.
+**Disposition:** all 16 inspected units remain Partial. The five phonetics pages provide a useful foundation, but no status change is warranted for a topic whose required inventory, diagnostics or learner procedure is missing. No learner-facing page, catalog identity, route or editorial status changed. Aggregate crosswalk figures remain **1,320 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**.
 
 
 ## 2026-12-03 orthography and semantics Partial body audit — units 601–605, 609–610, 612, 616, 619–624, 628–629, 642, 645–646
@@ -2942,7 +2942,7 @@ Inspected the actual canonical bodies for `punctuation` (`spelling.ts`), `aspect
 | 645 — semantic ambiguity | Adverb-scope page gives local vs wide scope examples; scope-and-reference pages handle selected quantifier/adverb ambiguity. | **Keep Partial.** No general semantic ambiguity taxonomy or systematic interpretation/diagnostic procedure across lexical, scope and pragmatic ambiguity. |
 | 646 — structural ambiguity | Word-order, relative-clause and scope pages show local alternative readings. | **Keep Partial.** No competing-parse presentation with constituency/attachment diagnostics, structural bracketing and tests to resolve ambiguity. |
 
-**Disposition:** all 20 units remain Partial. This confirms specific gaps rather than absence of adjacent teaching material. No learner-facing page, catalog identity, route or publication status changed. Aggregate crosswalk figures remain **1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**.
+**Disposition:** all 20 units remain Partial. This confirms specific gaps rather than absence of adjacent teaching material. No learner-facing page, catalog identity, route or publication status changed. Aggregate crosswalk figures remain **1,320 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**.
 
 
 ## 2026-12-03 lexical variation and multiword-expression Partial body audit — units 712–713, 715, 717–718
@@ -2957,7 +2957,7 @@ Inspected the loaded bodies for `collocations-overview`, `verb-noun-collocations
 | 717 — lexical variation by register | Register-and-directness contrasts a small number of neutral/formal address formulations and explicitly warns that register is not grammatical correctness. | **Keep Partial.** The page is pragmatic and example-led; it does not provide systematic lexical register sets across everyday, colloquial, formal, administrative, academic and journalistic contexts, with usage labels and corpus/dictionary evidence. |
 | 718 — lexical variation by region | PT-BR/PT-PT overview gives a grammar-oriented contrast map and says lexical variation exists; Angola, Mozambique and other Lusophone pages discuss sociolinguistic context and warn against unsupported generalisations. | **Keep Partial.** No source-scoped lexical comparison across PT-BR, PT-PT and PALOP varieties is present, with region-labelled lexical items, meanings, frequency/register, geographic limits and evidence. The existing regional pages are not a lexical atlas. |
 
-**Disposition:** all five units remain Partial. Existing collocation, false-friend, register and regional pages provide meaningful adjacent coverage, but do not satisfy the broader requested inventories. No learner-facing page, catalog identity, route or publication status changed. Aggregate crosswalk figures remain **1,379 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**.
+**Disposition:** all five units remain Partial. Existing collocation, false-friend, register and regional pages provide meaningful adjacent coverage, but do not satisfy the broader requested inventories. No learner-facing page, catalog identity, route or publication status changed. Aggregate crosswalk figures remain **1,320 rows / 889 unique IDs / 145 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**.
 
 
 ## 2026-12-03 coordination figures Partial adjudication — units 804–805 and 812
@@ -2970,7 +2970,7 @@ Inspected the full `coordination` body in `syntax.ts`, the dedicated `syntactic-
 | 805 — coordination with multiple conjunctions | The same draft defines polissíndeto as deliberate coordinator repetition and contrasts it with assíndeto. `coordinating` also covers paired forms such as `ou… ou…`, `quer… quer…` and `nem… nem…`. | **Map to dedicated draft owner.** The requested structural pattern has an explicit owner; full scope and claim-level review remain open because the page is draft. |
 | 812 — false-equivalent conjunctions | `coordinating` and `subordinating` explain Portuguese conjunction classes and syntax; `false-friends` gives lexical examples but no conjunction-specific transfer inventory. | **Keep Partial.** Need a sourced contrastive set of high-risk Ukrainian–Portuguese conjunction pairs, context-dependent equivalents and diagnostics; generic false-friend coverage is not sufficient. |
 
-**Disposition:** units 804 and 805 move from Partial to `mapped — dedicated (draft)`; unit 812 remains Partial. This is structural ownership, not claim-level closure or publication readiness. No learner-facing page content or publication status changed. Aggregate crosswalk figures: **1,379 rows / 889 unique IDs / 143 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**.
+**Disposition:** units 804 and 805 move from Partial to `mapped — dedicated (draft)`; unit 812 remains Partial. This is structural ownership, not claim-level closure or publication readiness. No learner-facing page content or publication status changed. Aggregate crosswalk figures: **1,320 rows / 889 unique IDs / 143 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**.
 
 
 ## 2026-12-03 adverbial noun-phrase modification and register Partial body audit — units 771 and 781
@@ -2982,4 +2982,9 @@ Inspected the full adverb pages in `adverbs.ts` (overview, position, degree and 
 | 771 — adverbial modification of the noun phrase | `adverbs-overview` distinguishes adverbs modifying verbs, adjectives, adverbs and whole utterances; `adverbs-degree` contrasts `muito interessante` with `muito trabalho`; `quantifiers-overview` treats quantification within NP. | **Keep Partial.** The pages correctly distinguish degree-adverb modification from nominal quantification, but do not establish an inventory or syntactic analysis of adverb-like NP modifiers (e.g. `quase`, `até`, `mesmo`), their attachment, scope and category diagnostics. Do not misclassify nominal quantifiers as adverbs to force a match. |
 | 781 — adverbial register variation | `adverb-position` gives scope/position diagnostics and notes PT-BR/PT-PT frequency and naturalness differences; the inspected adverb pages do not provide a register-labelled lexical inventory. | **Keep Partial.** No systematic colloquial/neutral/formal/academic contrasts for adverbs or adverbial locutions, with variety, genre, frequency and source labels, were found. General register guidance elsewhere is not adverb-specific evidence. |
 
-**Disposition:** both units remain Partial. The existing pages provide useful category and scope distinctions but do not meet the requested NP-modification or register-variation scope. No learner-facing page, catalog identity, route or publication status changed. Aggregate crosswalk figures remain **1,379 rows / 889 unique IDs / 143 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**.
+**Disposition:** both units remain Partial. The existing pages provide useful category and scope distinctions but do not meet the requested NP-modification or register-variation scope. No learner-facing page, catalog identity, route or publication status changed. Aggregate crosswalk figures remain **1,320 rows / 889 unique IDs / 143 Partial-family IDs / 97 mapped-subtype conflicts / 0 mapped-vs-Partial conflicts**.
+
+
+## Поточний повний перелік Partial
+
+Повний перевірений перелік 143 унікальних Partial-family ID, згрупований за доменами й з позначенням draft/review/anomaly-кандидатів, міститься в `docs/audits/current/PARTIAL-CROSSWALK-CONFLICT-REGISTER-2026-12-03.md` у розділі **«Повний актуальний реєстр Partial»**. Перерахунок канонічної таблиці: **1,320 рядків / 889 унікальних ID / 97 різних повторних статусів / 0 mapped-vs-Partial / 143 Partial-family ID**. Попередні згадки 1,379 рядків були помилковим агрегатом і виправлені в актуальних підсумках.
