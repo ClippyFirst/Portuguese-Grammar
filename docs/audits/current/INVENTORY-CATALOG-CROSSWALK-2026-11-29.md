@@ -2852,3 +2852,10 @@ The first focused content pass covered Sections AH (interjections, 814–830), A
 Expanded the existing canonical `prep-other` page rather than creating duplicate topic IDs. It now distinguishes spatial/topic/abstract `sobre`; spatial, temporal and choice-set `entre`; endpoint, quantitative and inclusive-adverb `até`; spatial/temporal origin `desde`; opposition/contact `contra`; formal/institutional `perante`; literal/figurative `sob`; and the inventory/locution/adverb distinction for `trás`. Added a comparison table, error contrasts and direct dictionary/grammar references (DGE, Ciberdúvidas, Infopédia). The page remains draft.
 
 Units 191–197 now have a dedicated draft owner; unit 199 has an embedded draft owner with a terminology caveat. Unit 198 remains an inventory anomaly because it duplicates `sobre` (unit 191); it is deliberately not counted as a distinct closed grammar topic. Units 200–208 and 210, 213–215 remain Partial because their broader spatial/temporal/semantic systems and noun/prepositional government still need integrated treatment.
+
+
+### Crosswalk row-consistency follow-up (2026-12-03)
+
+A second pass over the 1,320 rows found **141 distinct IDs with conflicting repeated statuses**; **44 IDs specifically have both a mapped label and a Partial-family label**. The duplicates are not all harmless repeats, so no global last-row-wins rewrite is justified. The H pass above provides evidence for eight targeted status changes (191–197 and 199) only.
+
+After those targeted changes, provisional last-occurrence normalization is **232 Partial-family units**: 176 exact `partial` and 56 qualified Partial variants. This supersedes the earlier 240 diagnostic figure in the preceding note; the older 246 figure remains historical. The 232 count is still provisional until repeated rows are semantically reconciled. Draft owners are structural mappings, not claim-level validation.
