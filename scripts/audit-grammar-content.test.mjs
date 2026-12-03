@@ -860,12 +860,15 @@ test("determiner contrast guide distinguishes nenhum, cada, ambos, mesmo and pr�
 
 test("adjective degree and compound guides cover analytic patterns, irregular alternatives and inflection", () => {
   const production = fs.readFileSync("src/content/pages/adjectives-production-2.ts", "utf8");
+  const compoundSource = fs.readFileSync("src/content/pages/coverage-closure-production-3.ts", "utf8");
   const analyticStart = production.indexOf('id: "analytic-adjective-degree"');
-  const compoundStart = production.indexOf('id: "compound-adjectives"');
+  const compoundStart = compoundSource.indexOf('id: "compound-adjectives"');
+  const compoundEnd = compoundSource.indexOf('id: "adjective-substantivisation"', compoundStart);
   assert.notEqual(analyticStart, -1);
   assert.notEqual(compoundStart, -1);
-  const analytic = production.slice(analyticStart, compoundStart);
-  const compound = production.slice(compoundStart);
+  assert.notEqual(compoundEnd, -1);
+  const analytic = production.slice(analyticStart);
+  const compound = compoundSource.slice(compoundStart, compoundEnd);
   assert.match(analytic, /tão \+ прикметник/);
   assert.match(analytic, /tanto\/tanta\/tantos\/tantas/);
   assert.match(analytic, /suficientemente/);
