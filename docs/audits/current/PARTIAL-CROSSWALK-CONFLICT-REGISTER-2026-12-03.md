@@ -10,8 +10,8 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 ## Findings
 
-- **98** inventory IDs have more than one distinct Status value after seven adjudication passes (141 in the original 2026-12-03 baseline).
-- **1** ID remains with at least one `mapped — …` status and at least one Partial-family status (43 have now been adjudicated from page-level evidence).
+- **97** inventory IDs have more than one distinct Status value after eight adjudication passes (141 in the original 2026-12-03 baseline).
+- **0** IDs remain with both `mapped — …` and Partial-family statuses (all 44 original mapped-vs-Partial conflicts have now been adjudicated).
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
