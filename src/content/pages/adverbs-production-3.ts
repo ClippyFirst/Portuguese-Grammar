@@ -34,6 +34,16 @@ export const pages: GrammarPage[] = [
       { title: "Позиція в реченні", body: "Часові та інші обставинні сполуки можуть переміщуватися для організації інформації.", examples: [
         ex("De manhã, trabalho em casa.", "Вранці я працюю вдома.", { purpose: "production" }),
         ex("Trabalho em casa de manhã.", "Я працюю вдома вранці.", { purpose: "contrast" })
+      ] },
+      { title: "Різновид і регістр", body: "Частина прислівникових конструкцій має виразну регіональну або стилістичну прив'язку. У корпусному зіставленні Móia і Alves (2004) форма temporal + atrás без haver (cem anos atrás) є поширеною в PT-BR, але відносно рідкісною й для багатьох мовців нетиповою в PT-PT; конструкція з ter (tem cem anos) описана як неформальна для PT-BR. У тому самому дослідженні vira e mexe засвідчено як бразильський частотний вираз. Огляд Porcel Bueno (2019) наводить à beça, pra burro та pra cachorro як підсилювальні locuções, характерні для неформального усного мовлення; це не універсальні нейтральні відповідники.", examples: [
+        ex("Vira e mexe, ele aparece por aqui.", "Час від часу він тут з'являється.", { variety: "BR", purpose: "comprehension" }),
+        ex("O museu foi inaugurado há cem anos.", "Музей відкрили сто років тому.", { variety: "universal", purpose: "production" }),
+        ex("O museu foi inaugurado cem anos atrás.", "Музей відкрили сто років тому.", { variety: "BR", purpose: "contrast", note: "У PT-PT така форма без haver для багатьох мовців нетипова; джерело фіксує також поодинокі корпусні випадки." }),
+        ex("Tem cem anos que o museu foi inaugurado.", "Музей відкрили сто років тому.", { variety: "BR", register: "colloquial", purpose: "comprehension" }),
+        ex("Ele trabalha à beça.", "Він працює неймовірно багато.", { variety: "BR", register: "colloquial", purpose: "comprehension" }),
+        ex("Ele trabalha pra burro.", "Він працює як навіжений / дуже багато.", { variety: "BR", register: "colloquial", purpose: "comprehension" }),
+        ex("Trabalho de vez em quando.", "Я час від часу працюю.", { purpose: "production" }),
+        ex("Trabalho de tempos a tempos.", "Я час від часу працюю.", { purpose: "contrast", note: "Лексичний варіант; не позначаємо його як винятково регіональний без додаткових корпусних доказів." })
       ] }
     ],
     examples: [
@@ -48,11 +58,13 @@ export const pages: GrammarPage[] = [
       mistake("ігнорувати crase у à tarde", "вчити форму разом із прийменниковою структурою", "à може бути результатом a + a та має окрему орфографічну реалізацію.", "predicted-l1-transfer", "high")
     ],
     ukrainian: "Українська має аналогічні багатослівні обставинні конструкції: «вранці», «після обіду», «з обережністю», «раптом». Але португальська часто виражає їх прийменниковими сполуками, а український переклад може бути одним прислівником.",
-    regional: "Базові locuções adverbiais спільні для різновидів. Окремі лексикалізовані сполуки та їх частотність можуть мати регіональні або стилістичні відмінності.",
-    brPt: "У PT-BR і PT-PT основні часові та способові locuções зрозумілі однаково. Для продуктивного вживання варто вивчати готову конструкцію разом із прийменником.",
+    regional: "Базові locuções adverbiais здебільшого спільні. Водночас temporal + atrás без haver і конструкції з ter мають засвідчені відмінності: Móia & Alves (2004) описують першу як поширену в PT-BR та відносно рідкісну/нетипову для більшості мовців PT-PT, а tem + часовий інтервал — як неформальну модель PT-BR. Дані походять із двох письмових газетних корпусів різного обсягу (приблизно 1:5), тому не є повним описом усного мовлення або всіх соціальних груп. Вислови à beça і pra burro позначено як неформальні за оглядом Porcel Bueno (2019).",
+    brPt: "Для PT-BR окремо засвідчені vira e mexe, temporal + atrás без haver та неформальне tem + часовий інтервал; à beça і pra burro — розмовні підсилювальні locuções. Не переносіть ці форми автоматично до нейтрального письмового PT-PT. De vez em quando є спільною зрозумілою моделлю; de tempos a tempos подано як лексичний варіант без категоричного регіонального ярлика.",
     sources: [
       { label: "Gramática do Português — Fundação Calouste Gulbenkian", url: G },
-      { label: "Ciberdúvidas — Gramática", url: C }
+      { label: "Ciberdúvidas — Gramática", url: C },
+      { label: "Móia & Alves (2004) — Differences between European and Brazilian Portuguese in the use of temporal adverbials", url: "https://doi.org/10.5334/jpl.18" },
+      { label: "Hummel et al. (2019) — Prepositional adverbials in the diachrony of Romance: a state of the art", url: "https://doi.org/10.1515/zrp-2019-0062" }
     ]
   }),
 
