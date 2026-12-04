@@ -1406,7 +1406,7 @@ test("subject and predicative clause guide distinguishes clause functions and po
 
 test("passive-agent guide distinguishes agent, cause, instrument and alternative prepositions", () => {
   const source = fs.readFileSync("src/content/pages/passive.ts", "utf8");
-  const start = source.indexOf('p("agent-expression"');
+  const start = source.indexOf('p(\n"agent-expression"');
   const end = source.indexOf("\n];", start);
   assert.notEqual(start, -1, "missing canonical agent-expression page");
   const page = source.slice(start, end);
@@ -1419,8 +1419,8 @@ test("passive-agent guide distinguishes agent, cause, instrument and alternative
 
 test("impersonal-constructions page covers meteorological predicates and personal figurative uses", () => {
   const source = fs.readFileSync("src/content/pages/passive.ts", "utf8");
-  const start = source.indexOf('p("impersonal-constructions"');
-  const end = source.indexOf('p("agent-expression"', start);
+  const start = source.indexOf('p(\n"impersonal-constructions"');
+  const end = source.indexOf('p(\n"agent-expression"', start);
   assert.notEqual(start, -1, "missing canonical impersonal-constructions page");
   assert.notEqual(end, -1, "missing following canonical page boundary");
   const page = source.slice(start, end);
