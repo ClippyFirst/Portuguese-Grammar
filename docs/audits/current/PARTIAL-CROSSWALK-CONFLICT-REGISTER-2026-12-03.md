@@ -12,7 +12,7 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 - **97** inventory IDs have more than one distinct Status value after the current page-first adjudication passes (141 in the original 2026-12-03 baseline).
 - **0** IDs remain with both `mapped — …` and Partial-family statuses (all 44 original mapped-vs-Partial conflicts have now been adjudicated).
-- **21** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
+- **13** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -543,7 +543,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ## Повний актуальний реєстр Partial (звірено з crosswalk на 2026-12-04)
 
-Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333, 408, 421, 390, 428, 442, 443 і 451 **залишилося 13 Partial-family ID**: 2 зі статусом `partial` та 11 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
+Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333, 408, 421, 390, 428, 442, 443 і 451 **залишилося 13 Partial-family ID**: 3 зі статусом `partial` та 10 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
 
 | Unit | Inventory topic | Current status | Candidate owner(s) |
 |---:|---|---|---|
