@@ -597,143 +597,74 @@ Inspected `adverbs.ts`, `adverbs-deep.ts` and `determiners.ts` candidate owners.
 No mapping or publication status changed. Aggregate remains 1,320 rows, 889 unique IDs, 58 Partial-family IDs, 97 mapped-subtype conflicts and zero mapped-vs-Partial conflicts.
 
 
-## Повний актуальний реєстр Partial (перевірено 2026-12-03)
+## Повний актуальний реєстр Partial (звірено з crosswalk на 2026-12-04)
 
-Цей перелік перераховано безпосередньо з канонічної таблиці crosswalk: для кожного з 889 ID взято всі його рядки, перевірено повтори та зафіксовано узгоджений поточний статус. **Зараз Partial-family мають 143 унікальні одиниці: 123 зі статусом `partial` і 20 із кваліфікованими статусами** (15 draft candidate, 1 review candidate, 1 review/alias candidate, 1 embedded draft candidate, 1 inventory anomaly, 1 unmapped candidate). Це не означає, що кожній одиниці потрібна окрема сторінка: частина потребує поглиблення, прикладів, джерел, варіантного розмежування або редакційного перегляду.
+Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. **Залишилося 52 Partial-family ID**: 39 зі статусом `partial` та 13 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
 
-### Займенники й відносні конструкції (3)
+| Unit | Inventory topic | Current status | Candidate owner(s) |
+|---:|---|---|---|
+| 198 | `sobre` (second occurrence in the inventory) | partial / inventory anomaly | `prep-other` |
+| 200 | spatial prepositions | partial | `prep-a`, `prep-em`, `prep-de`, `prep-other` |
+| 208 | comparison | partial | comparison constructions and `prep-com` / `prep-de` |
+| 213 | noun government | partial / unmapped candidate | noun complements / nominal syntax candidates |
+| 215 | preposition choice as a meaning contrast | partial | `por-para`, `prep-a`, `prep-de`, `prep-em`, government alternations |
+| 243 | suppletive/irregular paradigms | partial | irregular-verbs; ser; ir-vir; pôr |
+| 252 | fazer | partial | stem-changing; irregular-verbs |
+| 253 | dizer | partial | irregular-verbs; reported-speech/syntax examples |
+| 263 | lexical aspect | partial | tense-aspect; aspect-overview; periphrases |
+| 288 | tense interpretation with temporal adverbials | partial | ja-ainda; adverb-position; adverb-scope |
+| 289 | indicative overview | partial | indicative-vs-subjunctive; presente; verb-system |
+| 320 | infinitival clauses | partial | infinitive-vs-subjunctive; personal-infinitive; infinitive-prepositions |
+| 333 | regular participles | partial | participle |
+| 341 | aspectual periphrases overview | partial | tense-aspect; periphrases cluster |
+| 343 | continuative constructions | partial | other-periphrases; estar-gerundio; estar-a-infinitive |
+| 344 | terminative constructions | partial | acabar-de; other-periphrases |
+| 349 | continuar a | partial | other-periphrases |
+| 350 | deixar de | partial | impersonal-infinitive; other-periphrases |
+| 357 | ter de / ter que | partial | ter-de |
+| 390 | pragmatic uses of negation | partial | pragmatics-overview; speech-acts; questions-yesno |
+| 408 | alternative questions | partial | questions-yesno; wh-questions |
+| 421 | predicative complement | partial | ser-estar; verb-complement-types |
+| 428 | right dislocation | partial | information-structure; emphasis-focus |
+| 442 | constituent tests | partial | valency-overview; argument-vs-adjunct; verb-valency-frames |
+| 443 | ambiguity and attachment | partial | word-order; clefts; information-structure |
+| 451 | coordinated adjectives | partial | coordinating; agreement-na |
+| 458 | subject clauses | partial | complement-clauses |
+| 460 | predicative clauses | partial | complement-clauses; ser-estar |
+| 497 | por vs other agent expressions | partial | agent-expression; prep-por |
+| 505 | meteorological predicates | partial | impersonal-constructions |
+| 541 | compounding | partial | word-formation-affixes (no explicit owner) |
+| 543 | compound adjectives | partial | adjectives; word-formation-affixes |
+| 544 | compound verbs | partial | verbs; word-formation-affixes |
+| 545 | lexicalisation | partial | word-formation-affixes |
+| 547 | neologism formation | partial | word-formation-affixes |
+| 583 | regional pronunciation variation | partial | regional; phonetics-overview; consonants-phonetics |
+| 771 | adverbial modification of the noun phrase | partial | adverbs-degree; quantifiers-overview |
+| 781 | adverbial register variation | partial | register-and-directness; adverbial-locutions |
+| 830 | Ukrainian-Portuguese false equivalents of interjections | partial — draft candidate | interjections; false-friends |
+| 842 | answer fragments and elliptical responses | partial — review candidate | minimal-answers; ellipsis |
+| 862 | free indirect discourse | partial | direct-speech; discourse-overview (adjacent only) |
+| 863 | denotative words and particles | partial | modal-particles; discourse-markers |
+| 866 | rhetorical/syntactic construction devices overview | partial — draft candidate | syntactic-rhetorical-figures |
+| 867 | pleonasm and pleonastic constructions | partial — draft candidate | syntactic-rhetorical-figures; topicalization |
+| 868 | hyperbaton and anastrophe | partial — draft candidate | syntactic-rhetorical-figures; word-order |
+| 869 | prolepsis as syntactic fronting | partial | topicalization; information-structure |
+| 870 | anacoluthon | partial — draft candidate | syntactic-rhetorical-figures; topicalization |
+| 872 | asyndeton as a marked coordination pattern | partial — draft candidate | syntactic-rhetorical-figures; coordination |
+| 873 | polysyndeton as a marked coordination pattern | partial — draft candidate | syntactic-rhetorical-figures; coordination |
+| 875 | distinction between grammatical construction and stylistic figure | partial — draft candidate | syntactic-rhetorical-figures; word-order; information-structure |
+| 882 | minimal answers to yes/no questions | partial — review/alias candidate | `minimal-answers` (`syntax-closure-2.ts`, review); `minimal-yes-no-answers` (`reference-production-2.ts`, draft alias) |
+| 888 | secondary stress | partial — embedded draft candidate | stress-phonology (`phonetics.ts`) |
 
+**Важливі винятки та межі інтерпретації:**
 
-### Числівники, кількості та вимірювання (10)
+- **198 (`sobre`)** — повторний інвентарний запис; це anomaly, а не автоматичне завдання на нову сторінку.
+- **213** — unmapped candidate; перед створенням сторінки потрібно завершити перевірку всього дерева номінального синтаксису.
+- **830, 842, 882 і 888** зберігають кваліфіковані draft/review/alias-статуси. Їх не можна рахувати як повністю закриті.
+- **804 і 805** уже зіставлено з `syntactic-rhetorical-figures` як dedicated draft; **854–859** тепер мають окремого dedicated draft-власника `phrase-internal-structure`. Усі ці одиниці структурно зіставлені, але claim-level review і редакційне затвердження залишаються відкритими.
+- Перелік не є списком 52 відсутніх сторінок: частина одиниць потребує поглиблення чинних сторінок, джерел, варіантних контрастів, прикладів або спеціалістичної перевірки.
 
-
-### Прийменники й керування (5)
-
-- **198. `sobre` (second occurrence in the inventory)** — *inventory anomaly*
-- **200. spatial prepositions**
-- **208. comparison**
-- **213. noun government** — *unmapped candidate*
-- **215. preposition choice as a meaning contrast**
-
-### Дієслівні форми, час і аспект (14)
-
-- **243. suppletive/irregular paradigms**
-- **252. fazer**
-- **253. dizer**
-- **263. lexical aspect**
-- **288. tense interpretation with temporal adverbials**
-- **289. indicative overview**
-- **320. infinitival clauses**
-- **333. regular participles**
-- **341. aspectual periphrases overview**
-- **343. continuative constructions**
-- **344. terminative constructions**
-- **349. continuar a**
-- **350. deixar de**
-- **357. ter de / ter que**
-
-### Заперечення й типи питань (2)
-
-- **390. pragmatic uses of negation**
-- **408. alternative questions**
-
-### Синтаксис і координація (5)
-
-- **421. predicative complement**
-- **428. right dislocation**
-- **442. constituent tests**
-- **443. ambiguity and attachment**
-- **451. coordinated adjectives**
-
-### Підрядні конструкції (2)
-
-- **458. subject clauses**
-- **460. predicative clauses**
-
-### Пасивні та безособові конструкції (2)
-
-- **497. por vs other agent expressions**
-- **505. meteorological predicates**
-
-### Словотвір (5)
-
-- **541. compounding**
-- **543. compound adjectives**
-- **544. compound verbs**
-- **545. lexicalisation**
-- **547. neologism formation**
-
-### Фонетика й фонологія (18)
-
-- **583. regional pronunciation variation**
-
-### Орфографія та пунктуація (8)
-
-
-### Семантика й інтерпретація (12)
-
-
-### Прагматика (4)
-
-
-### Дискурс і текст (9)
-
-
-### Лексична граматика (5)
-
-
-### Варіативність і регістри (6)
-
-
-### Прислівники (2)
-
-- **771. adverbial modification of the noun phrase**
-- **781. adverbial register variation**
-
-### Сполучники (5)
-
-
-### Вигуки (1)
-
-- **830. Ukrainian-Portuguese false equivalents of interjections** — *draft candidate*
-
-### Типи речень і мовленнєві акти (7)
-
-- **842. answer fragments and elliptical responses** — *review candidate*
-
-### Структура фрази й дискурсу (8)
-
-- **854. adjectival phrase structure**
-- **855. adverbial phrase structure**
-- **856. complement of the noun**
-- **857. modifier of the noun**
-- **858. apposition**
-- **859. complement of the adjective**
-- **862. free indirect discourse**
-- **863. denotative words and particles**
-
-### Риторичний синтаксис (8)
-
-- **866. rhetorical/syntactic construction devices overview** — *draft candidate*
-- **867. pleonasm and pleonastic constructions** — *draft candidate*
-- **868. hyperbaton and anastrophe** — *draft candidate*
-- **869. prolepsis as syntactic fronting**
-- **870. anacoluthon** — *draft candidate*
-- **872. asyndeton as a marked coordination pattern** — *draft candidate*
-- **873. polysyndeton as a marked coordination pattern** — *draft candidate*
-- **875. distinction between grammatical construction and stylistic figure** — *draft candidate*
-
-### Додатковий синтаксис і референція (2)
-
-- **882. minimal answers to yes/no questions** — *review/alias candidate*
-- **888. secondary stress** — *embedded draft candidate*
-
-**Окрема примітка про unit 198:** `sobre` вдруге з’являється в інвентарі (unit 191 має той самий елемент). Це позначено як inventory anomaly; спершу треба виправити або підтвердити сам інвентарний запис, а не створювати дубль навчального матеріалу.
-
-**Одиниці 804 і 805 не входять до цього списку:** після повторного перегляду їх зіставлено з `syntactic-rhetorical-figures` як `mapped — dedicated (draft)`. Це лише структурне зіставлення з чернеткою, не claim-level closure і не готовність до публікації. Unit 812 залишається Partial.
-
-**Перераховані показники канонічної таблиці:** 1,320 рядків / 889 унікальних ID / 97 ID з різними повторними статусами / 0 конфліктів mapped-vs-Partial / 143 Partial-family ID. Попередні нотатки з числом 145 — історичний знімок до узгодження units 804–805; актуальне число — 143.
-
+**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **52 Partial-family ID**.
 
 ## 2026-12-03: numeral topics now have dedicated draft owners
 
