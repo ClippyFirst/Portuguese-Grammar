@@ -923,3 +923,12 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Added two regression tests before the content edit. No completed test-only RED run was captured.
 - Reconciled all repeated crosswalk rows and removed 497 and 505 from the Partial register. Partial-family count decreases from **21 to 19** (7 exact, 12 qualified). Zero mapped-vs-Partial conflicts.
 - Both owners remain draft. Exact-HEAD CI and specialist/claim-level review remain necessary.
+
+
+### Units 771 and 781 — NP-scope adverbs and adverbial register variation (2026-12-04)
+
+- Expanded existing `adverbs-degree` in `src/content/pages/adverbs.ts`: NP-scope `quase`, focalisers `até/mesmo`, and distinction between `muito` as nominal quantifier, adjective-degree modifier and VP modifier. Added Ciberdúvidas and Gulbenkian source metadata.
+- Expanded existing `adverbial-locutions` in `src/content/pages/adverbs-production-3.ts`: informal PT-BR intensifiers (`à beça`, `pra burro`), frequentative `vira e mexe`, and corpus-grounded temporal variation (`há cem anos` vs `cem anos atrás`; informal `tem cem anos`). Móia & Alves (2004) and Porcel Bueno/Hummel et al. (2019) support the variety/register distinctions; corpus limitations are stated.
+- Added two regression tests; source assertions were aligned with canonical page boundaries and helper-managed citations.
+- Reconciled all repeated crosswalk rows; Partial-family inventory decreases from **19 to 17** (5 exact, 12 qualified), with zero mapped-vs-Partial conflicts.
+- Pages remain draft; independent specialist/claim-level review remains open.
