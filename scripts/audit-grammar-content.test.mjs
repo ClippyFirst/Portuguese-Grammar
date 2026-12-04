@@ -1572,3 +1572,18 @@ test("interjections page distinguishes contextual equivalents from false pragmat
     "Ciberdúvidas", "21975", "23514", "subjectum", "Só Português"
   ]) assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing interjection equivalence distinction: " + term);
 });
+
+test("prolepsis is disambiguated as syntactic anticipation, narrative prolepsis and rhetorical pre-emption", () => {
+  const source = fs.readFileSync("src/content/pages/syntax.ts", "utf8");
+  const start = source.indexOf('id: "syntactic-rhetorical-figures"');
+  const end = source.indexOf("\\n  },", start);
+  assert.notEqual(start, -1, "missing canonical rhetorical figures page");
+  assert.notEqual(end, -1, "missing rhetorical figures page boundary");
+  const page = source.slice(start, end);
+  for (const term of [
+    "prolepse", "antecipação", "tópico-comentário", "Essas frutas parece que não prestam.",
+    "Só muitos anos depois descobriria a verdade.", "Alguém poderia objetar",
+    "Cadernos de Linguística", "Kleppa", "Müller", "Infopédia",
+    "10.4312/linguistica.64.2.47-59", "Cadernos de Linguística"
+  ]) assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing prolepsis distinction: " + term);
+});
