@@ -1056,7 +1056,7 @@ test("irregular verb guide distinguishes suppletion, stem irregularity and spell
   const source = fs.readFileSync("src/content/pages/verbs.ts", "utf8");
   const start = source.indexOf('id: "irregular-verbs"');
   assert.notEqual(start, -1, "missing expanded irregular-verbs canonical guide");
-  const end = source.indexOf('id: "', start + 8);
+  const end = source.indexOf('\\np("ser"', start);
   const page = source.slice(start, end > start ? end : undefined);
 
   assert.match(page, /status: "draft"/);
