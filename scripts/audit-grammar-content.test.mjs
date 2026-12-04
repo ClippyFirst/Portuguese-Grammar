@@ -1234,3 +1234,22 @@ test("the three resolved Partial units are reconciled in the canonical crosswalk
     assert.match(row, /mapped — dedicated \(draft\)/, "unit " + id + " must be reconciled as a dedicated draft owner");
   }
 });
+
+
+test("regular participle guide explains productive -ado/-ido formation and agreement", () => {
+  const source = fs.readFileSync("src/content/pages/gerund.ts", "utf8");
+  const start = source.indexOf('p("participle"');
+  const end = source.indexOf('p("irregular-participles"', start);
+  assert.notEqual(start, -1, "missing canonical participle page");
+  assert.notEqual(end, -1, "missing following irregular-participles boundary");
+  const page = source.slice(start, end);
+  for (const term of [
+    "-ar", "-er", "-ir", "-ado", "-ido",
+    "falar → falado", "comer → comido", "partir → partido",
+    "radical", "regular", "ter", "haver", "ser", "estar",
+    "invariável", "concordância", "adjetivo",
+    "construído", "Ciberdúvidas", "Instituto Politécnico de Macau",
+  ]) {
+    assert.ok(page.toLowerCase().includes(term.toLowerCase()), "regular participle guide must teach " + term);
+  }
+});
