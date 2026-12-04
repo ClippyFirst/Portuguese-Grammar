@@ -1428,7 +1428,7 @@ test("impersonal-constructions page covers meteorological predicates and persona
   const page = source.slice(start, end);
   for (const term of [
     "chover", "nevar", "trovejar", "ventar", "relampejar",
-    "Faz frio hoje.", "Está frio hoje.", "Está a chover.", "Está chovendo.",
+    "Faz frio hoje.", "Está frio hoje.", "Está a chover.", "Está chovendo há horas.",
     "Choveram críticas.", "terceira pessoa do singular", "PT-PT", "PT-BR",
     "Ciberdúvidas", "5065", "22335",
   ]) assert.ok(page.includes(term), "missing meteorological predicate distinction: " + term);
