@@ -1069,3 +1069,33 @@ test("irregular verb guide distinguishes suppletion, stem irregularity and spell
     assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing irregular-verb coverage: " + term);
   }
 });
+
+
+test("aspect guides map phase periphrases and distinguish continuation, cessation and completion", () => {
+  const source = fs.readFileSync("src/content/pages/semantics.ts", "utf8");
+  const take = (id, nextId) => {
+    const start = source.indexOf('id: "' + id + '"');
+    assert.notEqual(start, -1, "missing aspect page " + id);
+    const end = nextId ? source.indexOf('id: "' + nextId + '"', start + 8) : -1;
+    return source.slice(start, end > start ? end : undefined);
+  };
+  const overview = take("aspect-overview", "modality-overview");
+  const continuation = take("continuation-termination", "ambiguity-diagnostics");
+
+  for (const term of [
+    "inceptive", "continuative", "cessative", "iterative", "resultative",
+    "começar a + infinitivo", "continuar a + infinitivo", "deixar de + infinitivo",
+    "estar a + infinitivo", "andar a + infinitivo", "ficar a + infinitivo",
+    "continuar + gerúndio", "PT-PT", "PT-BR",
+  ]) {
+    assert.ok(overview.toLowerCase().includes(term.toLowerCase()), "missing integrated aspect map: " + term);
+  }
+  for (const term of [
+    "Continuamos a trabalhar.", "Continuamos trabalhando.",
+    "Deixou de fumar.", "Parou de chover.", "Terminei de ler o livro.",
+    "Acabei de chegar.", "recent past", "terminative",
+    "cessation", "completion", "Ciberdúvidas", "Bertucci",
+  ]) {
+    assert.ok(continuation.toLowerCase().includes(term.toLowerCase()), "missing phase-periphrasis contrast: " + term);
+  }
+});
