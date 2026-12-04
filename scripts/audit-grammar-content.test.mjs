@@ -1029,3 +1029,24 @@ test("phrase-internal structure guide distinguishes AdjP, AdvP, noun complements
     assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing phrase-structure coverage: " + term);
   }
 });
+
+
+test("compounding and lexical-creation guide distinguishes compound classes, lexicalisation and neologisms", () => {
+  const source = fs.readFileSync("src/content/pages/word-formation.ts", "utf8");
+  const start = source.indexOf('id: "compounding-and-lexical-creation"');
+  assert.notEqual(start, -1, "missing dedicated compounding and lexical-creation guide");
+  const end = source.indexOf('id: "', start + 8);
+  const page = source.slice(start, end > start ? end : undefined);
+
+  assert.match(page, /status: "draft"/);
+  for (const term of [
+    "composição morfológica", "composição morfossintática",
+    "compound adjective", "compound verb", "luso-brasileiro",
+    "político-social", "bem-fazer", "maldizer", "guarda-chuva",
+    "lexicalisation", "semantic opacity", "productivity",
+    "neologism", "borrowing", "blending", "truncation",
+    "semantic extension", "Ciberdúvidas", "Dicionário Terminológico",
+  ]) {
+    assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing compounding/lexical-creation coverage: " + term);
+  }
+});
