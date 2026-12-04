@@ -1119,3 +1119,38 @@ test("ter de / ter que guide distinguishes modal necessity, lexical que and vari
     assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing ter de / ter que distinction: " + term);
   }
 });
+
+
+test("spatial, nominal-government, comparison and preposition-choice guides cover their learner-facing distinctions", () => {
+  const prepositions = fs.readFileSync("src/content/pages/prepositions.ts", "utf8");
+  const valency = fs.readFileSync("src/content/pages/valency.ts", "utf8");
+  const comparisons = fs.readFileSync("src/content/pages/comparisons.ts", "utf8");
+
+  for (const [source, id] of [
+    [prepositions, "spatial-prepositions"],
+    [prepositions, "preposition-meaning-contrasts"],
+    [valency, "nominal-government"],
+    [comparisons, "comparative-markers"],
+  ]) {
+    assert.ok(source.includes('id: "' + id + '"'), "missing canonical guide " + id);
+  }
+
+  for (const term of [
+    "статичне місце", "джерело", "маршрут", "ціль", "межа",
+    "em", "a", "para", "de", "por", "sobre", "sob",
+  ]) {
+    assert.ok(prepositions.includes(term), "spatial/preposition guides must distinguish " + term);
+  }
+  for (const term of [
+    "falar com", "falar de", "falar sobre", "roubar", "ao João", "do João",
+    "аргумент", "іменник", "прикметник",
+  ]) {
+    assert.ok(valency.includes(term), "government guides must distinguish " + term);
+  }
+  for (const term of [
+    "mais", "menos", "do que", "que", "tão", "como", "quanto",
+    "em comparação com", "прислівник", "сполучник", "прийменник",
+  ]) {
+    assert.ok(comparisons.includes(term), "comparison guide must distinguish " + term);
+  }
+});
