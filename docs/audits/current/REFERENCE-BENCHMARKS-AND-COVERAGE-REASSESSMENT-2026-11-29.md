@@ -698,3 +698,15 @@ All seven currently report mergeable, but #18 and #19 are demonstrably behind/di
 2. Continue claim-level review of the highest-risk partial units, starting with clitic placement/`se`, subjunctive and null arguments/ellipsis; keep PT-PT, PT-BR and African varieties explicitly scoped.
 3. Resolve draft/review dependencies and the duplicate minimal-answer candidates before counting those units as reviewed.
 4. Keep all PRs draft and unmerged until human linguistic review, route/render checks and release gates are complete.
+
+
+---
+
+## 2026-12-04 follow-up — syntactic and rhetorical construction figures (units 866–875)
+
+- Strengthened the existing canonical draft page `syntactic-rhetorical-figures` in `src/content/pages/syntax.ts`; the page was already module-backed. Added the ordinary postverbal-subject counterexample `Chegou ontem a encomenda`, a pleonastic-redundancy example, and an explicit distinction between asyndeton and the broader relation of parataxis. Tightened the syntax-first diagnostic before stylistic interpretation.
+- Units **866, 867, 868, 870, 872, 873 and 875** now map to this dedicated draft owner. The page distinguishes pleonasm from regular topic–clitic doubling; marked hyperbaton/anastrophe from ordinary word order; anacoluthon from left dislocation; and asyndeton from polysyndeton/parataxis.
+- **869 remains Partial**: `prolepsis/prolepse` is terminologically unstable across syntactic and narrative-rhetorical descriptions. The existing topicalization guide avoids claiming a separate syntactic construction without specialist reconciliation.
+- Added a regression test against the canonical page in `syntax.ts`. A temporary duplicate page copy in `syntax-advanced.ts` was removed after exact-head content audit caught the duplicate ID; the audit now reports duplicate owner filenames for easier diagnosis.
+- Structural coverage for the 143-unit Partial-family set increases from **130/143 (90.9%) to 137/143 (95.8%)**. **6** Partial-family IDs remain: 198, 320, 583, 830, 869 and 888. The full crosswalk remains 1,320 rows / 889 unique inventory IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts.
+- The canonical guide remains `draft`; no editorial status was upgraded. These are structural mappings, not claim-level validation, specialist approval or publication readiness. Exact-head Reference QA and static-site validation must pass before treating this batch as verified.
