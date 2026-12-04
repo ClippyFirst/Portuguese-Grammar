@@ -178,6 +178,39 @@ export const pages: GrammarPage[] = [
     tables:[{caption:"Чотири послідовності",headers:["Тип","Мета","Типові засоби"],rows:[["narrative","розповісти події","часові форми, послідовність"],["descriptive","подати ознаки","прикметники, локативи"],["expository","пояснити явище","причина, процес, наслідок"],["argumentative","переконати","теза, аргумент, контраргумент"]]}]
   },
   {
+  {
+    id: "free-indirect-discourse", slug: "free-indirect-discourse", category: "discourse",
+    titleUk: "Вільна непряма мова", titlePt: "Discurso indireto livre", titleEn: "Free indirect discourse",
+    summary: "Злиття голосу оповідача й персонажа без типової підрядної рамки непрямої мови.",
+    aliases: ["вільна непряма мова", "free indirect discourse", "discurso indireto livre", "free indirect style"],
+    related: ["discourse-modes", "discourse-overview", "discourse-markers", "information-structure"],
+    depth: "high", status: "draft",
+    intro: "Discurso indireto livre — спосіб передавання думок, почуттів або мовлення персонажа, у якому голос оповідача зливається з голосом персонажа. На відміну від прямої мови, немає обов'язкового графічного відокремлення цитати; на відміну від звичайної непрямої мови, зазвичай немає дієслова мовлення з підрядною completiva. Граматична особа й час часто належать наративному плану, тоді як лексика, вигуки, питання, оцінки та дейктичні орієнтири передають перспективу персонажа.",
+    definition: "Вільна непряма мова — дискурсивна форма, у якій висловлення оповідача й персонажа накладаються: оповідач зберігає третю особу та наративну часову рамку, але передає суб'єктивну дейктичну й експресивну перспективу персонажа.",
+    uses: [
+      { title: "Пряма мова", body: "Голос персонажа графічно відокремлений; особа, час і просторово-часові дейктики прив'язані до первинної ситуації мовлення.", examples: [ex("Ana pensou: «Já é tarde. Onde está o Rui?»", "Ана подумала: «Уже пізно. Де Руй?»")] },
+      { title: "Непряма мова", body: "Зміст інтегровано в матричне речення через дієслово мовлення/думки та підрядну частину; особові й часові орієнтири узгоджуються з рамкою оповідача.", examples: [ex("Ana pensou que já era tarde e perguntou onde estava o Rui.", "Ана подумала, що вже пізно, і запитала, де Руй.")] },
+      { title: "Вільна непряма мова", body: "Немає звичайного вводного дієслова й підрядного сполучника, але третя особа та наративний час співіснують із питанням, оцінкою або дейксисом персонажа.", examples: [ex("Ana olhou para o relógio. Já era tarde. Onde estaria o Rui?", "Ана глянула на годинник. Уже було пізно. Де ж був Руй?", { note: "Наративна третя особа й імперфект поєднані з питанням, що відтворює внутрішню перспективу персонажа." })] },
+      { title: "Мовні сигнали та межі", body: "Можливі вигуки, риторичні питання, оцінна лексика, інтер'єкції, дискурсивні маркери (bem, ora, pois), переміщення компонентів і характерна фразеологія персонажа. Жоден сигнал окремо не доводить вільної непрямої мови: вирішальними є контекст і змішана перспектива.", examples: [ex("O comboio atrasara-se outra vez. Que azar! Como ia chegar a tempo?", "Потяг знову затримався. Яка невдача! Як же він устигне?", { note: "Експресивні оцінка й питання передають свідомість персонажа в наративній рамці." })] }
+    ],
+    examples: [
+      ex("Ana pensou: «Já é tarde. Onde está o Rui?»", "Ана подумала: «Уже пізно. Де Руй?»"),
+      ex("Ana pensou que já era tarde e perguntou onde estava o Rui.", "Ана подумала, що вже пізно, і запитала, де Руй."),
+      ex("Ana olhou para o relógio. Já era tarde. Onde estaria o Rui?", "Ана глянула на годинник. Уже було пізно. Де ж був Руй?")
+    ],
+    mistakes: [
+      mistake("вважати будь-яке питання в третій особі вільною непрямою мовою", "перевіряти, чи питання належить перспективі персонажа, а не оповідача", "Третя особа сама по собі не створює змішаного голосу.", "editorial", "high"),
+      mistake("механічно перетворювати пряму мову на непряму, змінюючи лише час", "розрізняти синтаксичну інтеграцію, дейксис і голос персонажа", "Вільна непряма мова не є просто пропущеним que після дієслова мовлення.", "editorial", "high")
+    ],
+    ukrainian: "Українська також використовує вільну непряму мову в художній прозі: граматична рамка оповідача може поєднуватися з питаннями, оцінками й дейксисом персонажа. Тому важливо зіставляти не окремі сполучники, а розподіл голосів, часову рамку й перспективу.",
+    regional: "Це наративна техніка, а не окрема граматична відмінність PT-PT/PT-BR. Для регіональних тверджень потрібні окремі корпусні дослідження; приклади тут ілюструють загальний механізм.",
+    sources: [
+      { label: "Dicionário Terminológico — Discurso indirecto livre", url: "https://dt.dge.mec.pt/index.php?id=n454" },
+      { label: "Ciberdúvidas — Discurso direto livre vs. discurso indireto livre", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/discurso-direto-livre-vs-discurso-indireto-livre/34345" },
+      { label: "Ciberdúvidas — Um exemplo de discurso indireto livre", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/um-exemplo-de-discurso-indireto-livre/34470" },
+      { label: "Ministério da Educação de Cabo Verde — Língua Portuguesa, 9.º ano, apêndice gramatical", url: "https://minedu.gov.cv/media/manuais/2023/09/25/CV_L%C3%ADngua_Portuguesa_9.pdf" }
+    ]
+  },
     id:"formal-journalistic-prose",slug:"formal-journalistic-prose",category:"discourse",titleUk:"Академічна, офіційна й журналістська проза",titlePt:"Prosa académica, formal e jornalística",titleEn:"Academic, formal and journalistic prose",
     summary:"Жанрові очікування, доказовість, атрибуція та структура формального письма.",aliases:["академічна проза","офіційне письмо","журналістський стиль","prosa académica"],
     related:["discourse-overview","paragraph-cohesion","register-and-directness"],depth:"high",status:"draft",
