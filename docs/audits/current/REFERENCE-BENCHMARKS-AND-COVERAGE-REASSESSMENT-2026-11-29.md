@@ -730,3 +730,12 @@ All seven currently report mergeable, but #18 and #19 are demonstrably behind/di
 - Unit **320** now maps to a dedicated draft owner. The page remains `draft`; claim-level verification and specialist review remain open.
 - Exact-head Reference QA and static-site validation passed on source HEAD `e75f8e3`; static validation completed **295/295 tests**, build, sitemap generation and artifact verification.
 - Structural coverage of the 143-unit Partial-family worklist rises from **138/143 (96.5%) to 139/143 (97.2%)**; **4** remain Partial: 198, 583, 830 and 869 (2 exact `partial`, 2 qualified).
+
+
+## 2026-12-04 follow-up — interjections and prolepsis (units 830 and 869)
+
+- Expanded the existing `interjections` page in `src/content/pages/fundamentals-production.ts` with a Ukrainian–Portuguese function-based equivalence matrix, register/variety caveats, and a predicted-transfer risk ledger. **Unit 830 remains Partial** because these are explicitly hypotheses, not observed learner errors; empirical learner evidence or a documented learner-error corpus is still required.
+- Expanded the existing `syntactic-rhetorical-figures` page in `src/content/pages/syntax.ts` to distinguish syntactic prolepsis/anticipation, narrative prolepsis and rhetorical pre-emption. The syntactic use is documented as a traditional label for fronting a constituent from a subordinate clause into a preceding clause/topic-comment structure; the page contrasts it with anacoluthon.
+- Added sources: Kleppa (2020), Müller (2024) and Infopédia for prolepsis; Ciberdúvidas, Dudka (2010) and Só Português for interjection functions and variety/register caveats.
+- Added regression tests for the interjection matrix and the three-way prolepsis distinction. Exact-head Reference QA and static-site validation passed on source/test HEAD `2c02db8`: **297/297 tests**, typecheck, lint, content audit, production build, sitemap and artifact verification.
+- Unit **869** now maps to a dedicated draft owner. Unit **830** remains Partial. Structural coverage rises from **139/143 (97.2%) to 140/143 (97.9%)**; **3** remain Partial: 198, 583 and 830 (1 exact `partial`, 2 qualified).
