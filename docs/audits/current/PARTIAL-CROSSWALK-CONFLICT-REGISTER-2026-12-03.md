@@ -12,7 +12,7 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 - **97** inventory IDs have more than one distinct Status value after the current page-first adjudication passes (141 in the original 2026-12-03 baseline).
 - **0** IDs remain with both `mapped — …` and Partial-family statuses (all 44 original mapped-vs-Partial conflicts have now been adjudicated).
-- **52** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 52 missing pages.
+- **47** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 52 missing pages.
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -21,55 +21,21 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 | Unit | Inventory topic | Distinct statuses | Source rows |
 |---:|---|---|---|
-| 320 | infinitival clauses | mapped — dedicated/embedded; partial | 572, 1433 |
-| 341 | aspectual periphrases overview | mapped — dedicated/embedded; partial | 617, 1473 |
-| 343 | continuative constructions | mapped — embedded candidate; partial | 619, 1475 |
-| 349 | `continuar a` / continuar a | mapped — embedded candidate; partial | 625, 1481 |
-| 357 | `ter de / ter que` / ter de / ter que | mapped — dedicated; partial | 633, 1489 |
-| 368 | anticausative `se` / anticausative se | mapped — embedded; partial | 668, 1520 |
-| 451 | coordinated adjectives | partial; mapped — embedded | 846, 1679 |
-| 541 | compounding | mapped — embedded candidate; partial | 1040, 1865 |
-| 545 | lexicalisation | partial; mapped — embedded | 1044, 1869 |
-| 581 | pronunciation of unfamiliar words | mapped — embedded; partial | 1109, 1924 |
-| 583 | regional pronunciation variation | partial; mapped — embedded | 1111, 1926 |
-| 599 | semicolon | partial; mapped — embedded | 1147, 1961 |
-| 601 | dash | partial; mapped — embedded | 1149, 1963 |
-| 609 | punctuation and information structure | partial; mapped — embedded | 1157, 1971 |
-| 628 | continuation | mapped — embedded; partial | 1210, 2010 |
-| 701 | paraphrase and grammatical reformulation | partial; mapped — draft candidate | 1323, 2121 |
-| 712 | multiword expressions | mapped — embedded; partial | 1354, 2152 |
-| 713 | formulaic sequences | mapped — embedded; partial | 1355, 2153 |
-| 715 | lexical calques | mapped — embedded; partial | 1357, 2155 |
-| 717 | lexical variation by register | partial; mapped — embedded | 1359, 2157 |
-| 718 | lexical variation by region | partial; mapped — embedded | 1360, 2158 |
-| 729 | social variation | mapped — embedded; partial | 1391, 2188 |
-| 731 | spoken vs written variation | mapped — embedded; partial | 1393, 2190 |
-| 737 | pronunciation variation | mapped — embedded; partial | 1399, 2196 |
-| 738 | lexical variation | partial; mapped — embedded | 1400, 2197 |
-| 740 | variation in agreement | mapped — embedded; partial | 1402, 2199 |
-| 742 | variation in discourse/pragmatics | mapped — embedded; partial | 1404, 2201 |
-| 743 | evidence-scoped regional notes | mapped — dedicated; partial | 1405, 2202 |
 
 ## All repeated-row status conflicts
 
 | Unit | Inventory topic | Distinct statuses | Source rows |
 |---:|---|---|---|
 | 318 | infinitive control | mapped — dedicated; mapped — dedicated/embedded | 570, 1431 |
-| 320 | infinitival clauses | mapped — dedicated/embedded; partial | 572, 1433 |
 | 340 | participle agreement | mapped — embedded candidate; mapped — embedded | 592, 1453 |
-| 341 | aspectual periphrases overview | mapped — dedicated/embedded; partial | 617, 1473 |
-| 343 | continuative constructions | mapped — embedded candidate; partial | 619, 1475 |
 | 345 | repetitive constructions | mapped — dedicated/embedded; mapped — dedicated | 621, 1477 |
-| 349 | `continuar a` / continuar a | mapped — embedded candidate; partial | 625, 1481 |
-| 357 | `ter de / ter que` / ter de / ter que | mapped — dedicated; partial | 633, 1489 |
-| 359 | `poder / dever / querer` / poder / dever / querer | mapped — dedicated; mapped — embedded | 635, 1491 |
+| 359 | `poder / dever / querer` | mapped — dedicated; mapped — embedded | 635, 1491 |
 | 360 | phase vs tense vs aspect | mapped — dedicated/embedded; mapped — embedded | 636, 1492 |
-| 368 | anticausative `se` / anticausative se | mapped — embedded; partial | 668, 1520 |
-| 369 | `se` in lexicalised constructions / se in lexicalised constructions | mapped — embedded; mapped — dedicated | 669, 1521 |
+| 369 | `se` in lexicalised constructions | mapped — embedded; mapped — dedicated | 669, 1521 |
 | 377 | negative indefinites | mapped — embedded; mapped — dedicated | 698, 1548 |
-| 378 | `ninguém` / ninguém | mapped — dedicated; mapped — embedded | 699, 1549 |
-| 382 | `jamais` / jamais | mapped — dedicated; mapped — embedded | 703, 1553 |
-| 383 | `nem` / nem | mapped — dedicated; mapped — embedded | 704, 1554 |
+| 378 | `ninguém` | mapped — dedicated; mapped — embedded | 699, 1549 |
+| 382 | `jamais` | mapped — dedicated; mapped — embedded | 703, 1553 |
+| 383 | `nem` | mapped — dedicated; mapped — embedded | 704, 1554 |
 | 388 | negation and clitic placement | mapped — embedded; mapped — dedicated/embedded | 709, 1559 |
 | 389 | negation and mood | mapped — embedded; mapped — dedicated/embedded | 710, 1560 |
 | 393 | interrogative pronouns | mapped — dedicated/embedded; mapped — dedicated | 734, 1583 |
@@ -82,7 +48,6 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 | 436 | control | mapped — dedicated; mapped — dedicated/embedded | 801, 1645 |
 | 448 | explanatory coordination | mapped — embedded; mapped — dedicated | 843, 1676 |
 | 449 | conclusive coordination | mapped — embedded; mapped — dedicated | 844, 1677 |
-| 451 | coordinated adjectives | partial; mapped — embedded | 846, 1679 |
 | 455 | discourse connectives | mapped — dedicated; mapped — dedicated/embedded | 850, 1683 |
 | 456 | subordinate clauses overview | mapped — embedded; mapped — dedicated/embedded | 871, 1703 |
 | 463 | non-restrictive relatives | mapped — dedicated; mapped — embedded | 878, 1710 |
@@ -117,28 +82,20 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 | 526 | derivation vs inflection | mapped — dedicated/embedded; mapped — dedicated | 1025, 1850 |
 | 536 | nominalisation | mapped — dedicated/embedded; mapped — dedicated | 1035, 1860 |
 | 540 | conversion / zero derivation | mapped — embedded candidate; mapped — embedded | 1039, 1864 |
-| 541 | compounding | mapped — embedded candidate; partial | 1040, 1865 |
-| 545 | lexicalisation | partial; mapped — embedded | 1044, 1869 |
 | 546 | productive vs lexicalised derivation | mapped — embedded; mapped — dedicated | 1065, 1870 |
 | 554 | unstressed-vowel reduction | mapped — embedded; mapped — dedicated/embedded | 1082, 1897 |
 | 561 | r/rr | mapped — dedicated; mapped — dedicated/embedded | 1089, 1904 |
 | 563 | x | mapped — dedicated; mapped — dedicated/embedded | 1091, 1906 |
 | 571 | word stress patterns | mapped — embedded; mapped — dedicated/embedded | 1099, 1914 |
-| 581 | pronunciation of unfamiliar words | mapped — embedded; partial | 1109, 1924 |
-| 583 | regional pronunciation variation | partial; mapped — embedded | 1111, 1926 |
 | 588 | accentuation | mapped — dedicated/embedded; mapped — dedicated/draft | 1136, 1950 |
 | 589 | oxytone/paroxytone/proparoxytone patterns | mapped — dedicated; mapped — dedicated/embedded | 1137, 1951 |
 | 593 | tilde | mapped — dedicated; mapped — dedicated/embedded | 1141, 1955 |
 | 598 | comma | mapped — embedded; mapped — dedicated | 1146, 1960 |
-| 599 | semicolon | partial; mapped — embedded | 1147, 1961 |
-| 601 | dash | partial; mapped — embedded | 1149, 1963 |
 | 606 | punctuation with coordination | mapped — embedded; mapped — dedicated/embedded | 1154, 1968 |
 | 607 | punctuation with subordination | mapped — embedded candidate; mapped — dedicated | 1155, 1969 |
-| 609 | punctuation and information structure | partial; mapped — embedded | 1157, 1971 |
 | 611 | hyphenation | mapped — dedicated candidate; mapped — draft candidate | 1179, 1973 |
 | 613 | compound spelling | mapped — embedded; mapped — draft candidate | 1181, 1975 |
 | 627 | inception | mapped — dedicated; mapped — dedicated/embedded | 1209, 2009 |
-| 628 | continuation | mapped — embedded; partial | 1210, 2010 |
 | 630 | resultative meaning | mapped — dedicated; mapped — dedicated/embedded | 1212, 2012 |
 | 632 | possibility | mapped — dedicated; mapped — embedded | 1214, 2014 |
 | 633 | necessity | mapped — dedicated; mapped — embedded | 1215, 2015 |
@@ -160,25 +117,12 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 | 697 | reported speech | mapped — dedicated; mapped — draft candidate | 1319, 2117 |
 | 699 | deictic shift in reported speech | mapped — embedded; mapped — draft candidate | 1321, 2119 |
 | 700 | pronoun shift in reported speech | mapped — embedded; mapped — draft candidate | 1322, 2120 |
-| 701 | paraphrase and grammatical reformulation | partial; mapped — draft candidate | 1323, 2121 |
 | 705 | verb–preposition collocations | mapped — dedicated; mapped — dedicated/embedded | 1347, 2145 |
 | 710 | semantic restrictions on lexical combinations | mapped — dedicated/embedded; mapped — embedded | 1352, 2150 |
-| 712 | multiword expressions | mapped — embedded; partial | 1354, 2152 |
-| 713 | formulaic sequences | mapped — embedded; partial | 1355, 2153 |
-| 715 | lexical calques | mapped — embedded; partial | 1357, 2155 |
-| 717 | lexical variation by register | partial; mapped — embedded | 1359, 2157 |
-| 718 | lexical variation by region | partial; mapped — embedded | 1360, 2158 |
-| 725 | standard vs descriptive variation / standard language vs descriptive variation | mapped — dedicated; mapped — dedicated/embedded | 1387, 2184 |
-| 729 | social variation | mapped — embedded; partial | 1391, 2188 |
+| 725 | standard vs descriptive variation | mapped — dedicated; mapped — dedicated/embedded | 1387, 2184 |
 | 730 | register variation | mapped — dedicated; mapped — dedicated/embedded | 1392, 2189 |
-| 731 | spoken vs written variation | mapped — embedded; partial | 1393, 2190 |
 | 736 | article variation | mapped — dedicated; mapped — embedded | 1398, 2195 |
-| 737 | pronunciation variation | mapped — embedded; partial | 1399, 2196 |
-| 738 | lexical variation | partial; mapped — embedded | 1400, 2197 |
-| 740 | variation in agreement | mapped — embedded; partial | 1402, 2199 |
 | 741 | variation in syntax | mapped — dedicated/embedded; mapped — embedded | 1403, 2200 |
-| 742 | variation in discourse/pragmatics | mapped — embedded; partial | 1404, 2201 |
-| 743 | evidence-scoped regional notes | mapped — dedicated; partial | 1405, 2202 |
 
 ## Resolution protocol
 
@@ -599,7 +543,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ## Повний актуальний реєстр Partial (звірено з crosswalk на 2026-12-04)
 
-Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. **Залишилося 52 Partial-family ID**: 39 зі статусом `partial` та 13 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
+Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. **Залишилося 47 Partial-family ID**: 34 зі статусом `partial` та 13 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
 
 | Unit | Inventory topic | Current status | Candidate owner(s) |
 |---:|---|---|---|
@@ -633,11 +577,6 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 | 460 | predicative clauses | partial | complement-clauses; ser-estar |
 | 497 | por vs other agent expressions | partial | agent-expression; prep-por |
 | 505 | meteorological predicates | partial | impersonal-constructions |
-| 541 | compounding | partial | word-formation-affixes (no explicit owner) |
-| 543 | compound adjectives | partial | adjectives; word-formation-affixes |
-| 544 | compound verbs | partial | verbs; word-formation-affixes |
-| 545 | lexicalisation | partial | word-formation-affixes |
-| 547 | neologism formation | partial | word-formation-affixes |
 | 583 | regional pronunciation variation | partial | regional; phonetics-overview; consonants-phonetics |
 | 771 | adverbial modification of the noun phrase | partial | adverbs-degree; quantifiers-overview |
 | 781 | adverbial register variation | partial | register-and-directness; adverbial-locutions |
@@ -662,9 +601,9 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 - **213** — unmapped candidate; перед створенням сторінки потрібно завершити перевірку всього дерева номінального синтаксису.
 - **830, 842, 882 і 888** зберігають кваліфіковані draft/review/alias-статуси. Їх не можна рахувати як повністю закриті.
 - **804 і 805** уже зіставлено з `syntactic-rhetorical-figures` як dedicated draft; **854–859** тепер мають окремого dedicated draft-власника `phrase-internal-structure`. Усі ці одиниці структурно зіставлені, але claim-level review і редакційне затвердження залишаються відкритими.
-- Перелік не є списком 52 відсутніх сторінок: частина одиниць потребує поглиблення чинних сторінок, джерел, варіантних контрастів, прикладів або спеціалістичної перевірки.
+- Перелік не є списком 47 відсутніх сторінок: частина одиниць потребує поглиблення чинних сторінок, джерел, варіантних контрастів, прикладів або спеціалістичної перевірки.
 
-**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **52 Partial-family ID**.
+**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **47 Partial-family ID**.
 
 ## 2026-12-03: numeral topics now have dedicated draft owners
 
@@ -719,3 +658,12 @@ Units **729, 731, 737, 738, 740 and 742** now share the dedicated `sociolinguist
 ## 2026-12-03 specialized conjunction draft
 
 Units **798–801 and 812** now have a dedicated catalogued owner, `specialized-conjunctions`. Current unresolved Partial-family inventory: **58**. Review the classification of locative linkers and verify all examples against grammar references before publication.
+
+
+## 2026-12-04: compounding and lexical-creation draft owner — units 541, 543–545 and 547
+
+Added and catalogued `compounding-and-lexical-creation` in `src/content/pages/word-formation.ts`. It covers morphological vs morphosyntactic composition; noun, adjective and verb compounds; adjective agreement patterns; lexical compound verbs vs syntactic verbal periphrases; lexicalisation, semantic opacity and productivity; and neologism mechanisms including borrowing/adaptation, blending, truncation and semantic extension. Source trail: the DGE `Dicionário Terminológico`, Ciberdúvidas on lexical creation and lexicalisation, and the 2022 `Estudos do léxico` volume.
+
+The regression test was committed first and produced the expected RED on test-only HEAD `99b60dc`: 266 passed, 1 failed because the dedicated guide was absent (Validate static site run [47312709346](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47312709346)). The content and catalog owner were then added. All repeated crosswalk rows for the five IDs now point to the draft owner. This is structural coverage only; claim-level verification, regional/lexical review and editorial approval remain open.
+
+Current Partial-family count: **47** (from 52). Aggregate crosswalk remains 1,320 rows / 889 unique inventory IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts. No base-branch changes.
