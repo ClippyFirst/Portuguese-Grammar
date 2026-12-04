@@ -146,4 +146,72 @@ export const pages: GrammarPage[] = [
       },
     ],
   },
-];
+
+  {
+    id: "comparative-markers", slug: "comparative-markers", category: "comparisons",
+    titleUk: "Порівняльні конструкції та їхні маркери",
+    titlePt: "Construções comparativas e conectores",
+    titleEn: "Comparative constructions and markers",
+    summary: "Порівняння рівності, вищого й нижчого ступеня; синтаксичний статус como, quanto, que, do que та de.",
+    aliases: ["порівняльні конструкції", "comparative constructions", "comparativo de igualdade", "mais do que", "tão como"],
+    related: ["specialized-conjunctions", "coordination", "prepositions-overview", "preposition-meaning-contrasts"],
+    status: "draft", depth: "high",
+    intro: "Не кожен елемент, що стоїть між двома членами порівняння, є прийменником. Порівняльні конструкції мають корелят (mais, menos, tão, tanto) і маркер другого члена (que/do que, como/quanto, de); його синтаксичний статус залежить від конструкції та аналізу. Окремо існує прийменникова locução em comparação com. Порівняння ступеня (grammatical comparative) не тотожне стилістичній аналогії на зразок olhos como esmeraldas.",
+    definition: "Порівняльна конструкція встановлює відношення рівності або нерівності між двома величинами, властивостями, діями чи множинами. Вона може містити еліптичну або повну підрядну частину; порівняльний маркер не слід класифікувати поза його конструкційним оточенням.",
+    formulas: [
+      { label: "Рівність із прикметником/прислівником", pattern: "tão + ADJ/ADV + como / quanto + segundo termo", note: "tão alto como/quanto o pai; tão depressa como/quanto o irmão." },
+      { label: "Рівність із іменником/дієсловом", pattern: "tanto(a/os/as) + N / tanto + V + como / quanto", note: "tantos livros como/quantos; trabalha tanto como/quanto." },
+      { label: "Вищий / нижчий ступінь", pattern: "mais / menos + ADJ/ADV + do que / que + segundo termo", note: "mais alto do que eu; menos caro que o outro." },
+      { label: "Відносний суперлатив", pattern: "o/a mais / menos + ADJ + de + conjunto", note: "o mais alto da turma; a menos cara das opções." },
+      { label: "Прийменникове порівняння", pattern: "em comparação com + NP; comparado com/a + NP", note: "Ці рамки вводять іменну групу; не ототожнюйте їх із підрядним do que." }
+    ],
+    uses: [
+      { title: "Порівняння рівності: tão... como/quanto", body: "Для прикметників і прислівників tão передує ознаці, а como або quanto вводить другий член. Обидва маркери засвідчені в цій конструкції; у відповідних описах їх класифікують як порівняльні сполучники/конектори, а не як прийменник quanto a («щодо»).", examples: [
+        ex("A Maria é tão alta como o pai.", "Марія така ж висока, як батько."),
+        ex("O exercício foi tão difícil quanto o anterior.", "Вправа була такою ж складною, як попередня.")
+      ] },
+      { title: "Порівняння нерівності: mais/menos... do que/que", body: "Для вищого й нижчого ступеня mais/menos пов'язуються з другим членом через do que або que. У PT-PT описано обмеження розподілу: do que можливе ширше, тоді як que не вживається в тих самих умовах, коли друга частина містить фонетично виражене особове дієслово. Тому не оголошуйте ці форми вільно взаємозамінними в усіх типах речень.", examples: [
+        ex("A Ana é mais alta do que o Rui.", "Ана вища за Руї."),
+        ex("A Ana é mais alta do que eu sou.", "Ана вища за мене."),
+        ex("Este caminho é menos longo que o outro.", "Цей шлях менш довгий, ніж інший.")
+      ] },
+      { title: "De у відносному суперлативі", body: "У конструкції o mais... de + група de вводить множину/набір, усередині якого визначається найвищий або найнижчий ступінь. Це прийменникове de, але воно не виконує ту саму функцію, що порівняльне do que у підрядній конструкції.", examples: [
+        ex("É o edifício mais alto da cidade.", "Це найвища будівля міста."),
+        ex("Foi a opção menos cara de todas.", "Це був найдешевший з усіх варіантів.")
+      ] },
+      { title: "Em comparação com: прийменникова рамка", body: "Em comparação com вводить іменну групу, з якою зіставляють предмет. Це справжня багатослівна прийменникова сполука. Не змішуйте її з порівняльним do que, яке може вводити клаузу або еліптичну клаузу.", examples: [
+        ex("Em comparação com o ano passado, os preços subiram.", "Порівняно з минулим роком ціни зросли."),
+        ex("O modelo é mais leve do que o anterior.", "Модель легша, ніж попередня.")
+      ] },
+      { title: "Como має кілька синтаксичних ролей", body: "У tão... como воно є порівняльним маркером; у trabalha como médico — вводить роль/функцію; у como chegou tarde, perdeu o comboio — може бути причинним сполучником. Визначайте клас за структурою, а не за самим словом.", examples: [
+        ex("Ela trabalha como médica.", "Вона працює лікаркою."),
+        ex("Ela é tão paciente como a irmã.", "Вона така ж терпляча, як сестра."),
+        ex("Como estava cansado, foi dormir.", "Оскільки він був стомлений, то пішов спати.")
+      ] },
+      { title: "Порівняння ступеня і стилістична аналогія", body: "Граматичний ступінь порівнює значення властивості або кількості (mais alto do que; tão alto como). Риторична аналогія може зіставляти предмети без ступеневого корелята (olhos como esmeraldas). Не називайте будь-яке como автоматично маркером ступеня.", examples: [
+        ex("O Rui é mais rápido do que a Ana.", "Руї швидший за Ану."),
+        ex("Os olhos brilhavam como esmeraldas.", "Очі сяяли, мов смарагди.")
+      ] }
+    ],
+    examples: [
+      ex("O livro é mais interessante do que o filme.", "Книжка цікавіша за фільм."),
+      ex("A sala é tão ampla quanto a outra.", "Зала така ж простора, як інша."),
+      ex("Em comparação com ontem, hoje está mais frio.", "Порівняно з учора, сьогодні холодніше.")
+    ],
+    mistakes: [
+      mistake("classificar todo como como preposição", "determinar a função de como na construção", "Como pode ser conector comparativo, elemento de função/qualidade ou conector causal, conforme a estrutura."),
+      mistake("tratar que e do que como livremente intercambiáveis em todas as comparativas", "considerar o tipo de segundo termo e a presença de verbo finito", "A distribuição das formas varia conforme a estrutura da oração comparativa."),
+      mistake("confundir em comparação com com do que", "distinguir a locução prepositiva do conector comparativo", "A primeira introduz um grupo nominal; o segundo pode introduzir uma oração comparativa."),
+      mistake("chamar quanto a em relação a de comparativo quanto", "distinguir quanto conjunção de quanto a locução prepositiva", "O contexto sintático e a presença do a determinam a análise.")
+    ],
+    ukrainian: "Українські «ніж», «як», «порівняно з» можуть відповідати різним португальським структурам. Спочатку знайдіть корелят (mais, menos, tão, tanto), потім визначте, чи другий член — іменна група, еліптична або повна клауза, і лише тоді класифікуйте маркер.",
+    brPt: "Основні моделі рівності та нерівності поширені в обох стандартах. Синтаксичні терміни й допустимість окремих еліптичних варіантів можуть відрізнятися між граматичними традиціями; приклади не є повною картою всіх розмовних варіантів.",
+    regional: "Твердження про розподіл que/do que сформульовано обережно й стосується описаних канонічних порівняльних конструкцій PT-PT. Для конкретної редакційної норми перевіряйте граматику відповідного різновиду.",
+    sources: [
+      { label: "Portuguese Syntactic Annotation — Comparative clauses (Tycho Brahe/UNICAMP)", url: "https://www.tycho.iel.unicamp.br/manual/13-clauses/13-2-subordinate-clauses/13-2-9-comparative-clauses-cp-cmp.html", note: "Порівняльні конструкції аналізуються як клаузальні структури, а не просто прийменникові групи." },
+      { label: "Pereira, Pinto & Pratas (2014) — Construções comparativas em português", url: "https://repositorio.ul.pt/entities/publication/faaa9986-aeea-4e07-b9c4-760a605c28b9", note: "Розподіл do que і que та аналіз еліпсису в порівняльних конструкціях PT-PT." },
+      { label: "Ciberdúvidas — Tão... como = tão... quanto", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/tao-como--tao-quanto/31742", note: "Рівність і взаємозамінність como/quanto у відповідній конструкції." },
+      { label: "Ciberdúvidas — Comparação e grau comparativo", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/comparacao-e-grau-comparativo/38064", note: "Розрізнення граматичного ступеня й риторичного порівняння." },
+      { label: "Eckhard Bick — Portuguese Syntax, Comparatives", url: "https://www.linguateca.pt/Repositorio/Bick_Portuguese_Syntax3.pdf#page=89", note: "Таксономія рівності, нерівності, суперлатива та маркерів порівняння." }
+    ]
+  },
