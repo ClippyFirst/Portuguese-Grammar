@@ -337,6 +337,7 @@ const ROWS: Row[] = [
 
   ["questions-yesno", "questions", "yes-no", "Загальні питання", "Perguntas totais", "Yes/no questions", "Інтонація, чи, inversion у PT-PT.", "загальні питання,sim não", "question-word-order,questions-br-pt", "medium"],
   ["wh-questions", "questions", "wh", "Спеціальні питання", "Perguntas parciais", "Wh-questions", "o que, quem, onde, quando, como, por que.", "спеціальні питання,o que,quem", "interrogative-pronouns,porque-forms", "medium"],
+  ["alternative-questions", "questions", "alternative-questions", "Альтернативні питання", "Interrogativas alternativas", "Alternative questions", "Вибір між двома або більше явно названими альтернативами; ou, ou...ou та ou não.", "альтернативні питання,interrogativas alternativas,perguntas alternativas", "questions-yesno,wh-questions,question-tags,coordinating", "high"],
   ["question-word-order", "questions", "word-order", "Порядок слів у питанні", "Ordem na interrogação", "Question word order", "З інверсією і без.", "порядок слів питання", "questions-yesno,questions-br-pt", "medium"],
   ["questions-br-pt", "questions", "br-pt", "Питання: PT-BR vs PT-PT", "Interrogação BR/PT", "Questions BR vs PT", "Você vai? vs Vai o João?", "питання бразилія португалія", "questions-yesno,pt-br-pt-pt", "medium"],
   ["porque-forms", "questions", "porque", "porque / por que / porquê / por quê", "porque e variantes", "porque forms", "Чотири написання причини й питання.", "porque,por que,porquê", "wh-questions,prep-por", "medium"],
