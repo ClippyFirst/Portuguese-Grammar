@@ -804,8 +804,8 @@ This pass maps core clause structure, argument/complement roles, word order, inf
 | 439 | ellipsis | ellipsis | mapped — dedicated | Dedicated discourse page covers recoverable omission, subject omission vs ellipsis, coordination, short answers and comparative ellipsis. |
 | 440 | coordination | coordination | mapped — dedicated | Dedicated page contrasts equal-rank coordination (`e/mas/ou/nem`) with embedding/subordination and gives clause examples. |
 | 441 | subordination | coordination; complement-clauses; subordinate clause pages | mapped — embedded | The coordination page provides the overview contrast; subordinate pages cover complement and major clause types. A single comprehensive clause hierarchy is a depth check. |
-| 442 | constituent tests | argument-vs-adjunct; verb-valency-arguments | partial | Some valency diagnostics are present, but no systematic toolkit of constituency tests (substitution, movement, coordination, clefting, question tests) was identified. |
-| 443 | ambiguity and attachment | word-order; subject-placement; clefts; information-structure | partial | The pages explain word order and focus but do not provide a systematic account of structural attachment ambiguity, competing parses and diagnostics. The catalog-only `semantic-ambiguity` row falls back to a generic scaffold and is not counted as substantive coverage. |
+| 442 | constituent tests | `phrase-constituents` — `src/content/pages/fundamentals.ts` | mapped — dedicated (draft) | Expanded canonical constituent guide now teaches substitution, movement, coordination, clefting and question-answer diagnostics with examples and explicit limits; these are converging heuristics, not infallible tests. |
+| 443 | ambiguity and attachment | `ambiguity-diagnostics` — `src/content/pages/semantics.ts`; supporting: `phrase-constituents` | mapped — dedicated (draft) | Expanded structural-ambiguity section shows two distinct PP attachment parses (`Vi o homem com o telescópio`), verbal vs nominal attachment, coordination ambiguity, relative-clause repair and context/prosody caveats. Reuses the existing canonical owner; no duplicate page. |
 
 ### Section R interim result
 
@@ -3165,3 +3165,13 @@ Added a dedicated `right-dislocation` draft page in `src/content/pages/syntax.ts
 Evidence is variety-scoped. Abalada (2011) discusses PE antitopics/contractopics, including right-peripheral subjects and overt/null correlates; De Rosa (2021) gives illustrative PB examples for subject/object/indirect/prepositional correlates but reports no antitopic tokens in the analysed written heritage-speaker corpus. Garassino (2024) provides a peer-reviewed Romance overview. The page does not infer equal frequency or a universal clitic template across varieties.
 
 Both repeated rows for 428 now agree on `mapped — dedicated (draft)`. This is structural ownership only; the page remains draft pending claim-level verification and specialist review. Partial-family inventory decreases from **27 to 26 IDs** (14 exact `partial`, 12 qualified); structural progress is **117/143 (81.8%)**. Aggregate crosswalk remains 1,320 rows / 889 unique IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts.
+
+
+## 2026-12-04 resolution — units 442 and 443
+
+| Unit | Resolved owner | Evidence-based disposition |
+|---:|---|---|
+| 442 — constituent tests | `phrase-constituents` in `src/content/pages/fundamentals.ts` | **mapped — dedicated (draft)**; substitution, movement, coordination, clefting and question-answer diagnostics are explained with examples and warnings that no single test is infallible |
+| 443 — ambiguity and attachment | `ambiguity-diagnostics` in `src/content/pages/semantics.ts`, supported by `phrase-constituents` | **mapped — dedicated (draft)**; competing PP attachment parses, verbal vs nominal attachment, coordination ambiguity, relative-clause repair and contextual/prosodic caveats are explicit |
+
+Both repeated crosswalk rows for each unit are reconciled to `mapped — dedicated (draft)`. Unit 443 reuses the existing ambiguity owner already associated with structural ambiguity (inventory unit 646); this is a deliberate crosswalk reuse, not a duplicate content page. The mapping remains structural: source-claim review, independent specialist review and publication readiness remain open.
