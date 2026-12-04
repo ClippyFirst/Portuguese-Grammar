@@ -710,3 +710,12 @@ All seven currently report mergeable, but #18 and #19 are demonstrably behind/di
 - Added a regression test against the canonical page in `syntax.ts`. A temporary duplicate page copy in `syntax-advanced.ts` was removed after exact-head content audit caught the duplicate ID; the audit now reports duplicate owner filenames for easier diagnosis.
 - Structural coverage for the 143-unit Partial-family set increases from **130/143 (90.9%) to 137/143 (95.8%)**. **6** Partial-family IDs remain: 198, 320, 583, 830, 869 and 888. The full crosswalk remains 1,320 rows / 889 unique inventory IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts.
 - The canonical guide remains `draft`; no editorial status was upgraded. These are structural mappings, not claim-level validation, specialist approval or publication readiness. Exact-head Reference QA and static-site validation must pass before treating this batch as verified.
+
+
+## 2026-12-04 follow-up — secondary stress (unit 888)
+
+- Expanded the existing `stress-phonology` page in `src/content/pages/phonetics.ts`; no new page or catalog ID was created.
+- The page now distinguishes secondary prominence from primary lexical stress and orthographic accent, and scopes the rhythmic pattern across varieties: Major (2026) for PT-BR; Abaurre & Galves (1998) for comparative PT-BR/PT-PT variation; and Vigário & Martínez-Paricio (2024) for the limits of rhythmic secondary stress in current PT-PT speech.
+- Unit **888** now maps to the existing embedded draft owner. The page is explicitly `draft`; acoustic, style-specific and claim-level specialist review remain open.
+- Added a regression test for the variety distinction and source locators. Exact-head Reference QA and static-site validation are pending for this source update.
+- Structural coverage of the 143-unit Partial-family worklist rises from **137/143 (95.8%) to 138/143 (96.5%)**; **5** remain Partial: 198, 320, 583, 830 and 869 (3 exact `partial`, 2 qualified).
