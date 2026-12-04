@@ -1559,16 +1559,16 @@ test("infinitival reduced clauses page maps argument and adverbial functions and
 });
 
 test("interjections page distinguishes contextual equivalents from false pragmatic equivalence", () => {
-  const source = fs.readFileSync("src/content/pages/fundamentals.ts", "utf8");
+  const source = fs.readFileSync("src/content/pages/fundamentals-production.ts", "utf8");
   const start = source.indexOf('id: "interjections"');
-  const end = source.lastIndexOf("\n  },");
+  const end = source.indexOf("\\n  }\\n];", start);
   assert.notEqual(start, -1, "missing canonical interjections page");
   assert.notEqual(end, -1, "missing interjections page boundary");
   const page = source.slice(start, end);
   for (const term of [
-    "хибну прагматичну еквівалентність", "ой!", "гей!", "хм", "ai!", "puxa!",
+    "хибна прагматична еквівалентність", "ой!", "гей!", "хм", "ai!", "puxa!",
     "ei!", "hum", "hã?", "olá!", "PT-BR", "PT-PT",
-    "гіпотетичне перенесення", "не зафіксовані помилки студентів",
+    "Потенційні ризики перенесення", "не зафіксовані помилки студентів",
     "Ciberdúvidas", "21975", "23514", "subjectum", "Só Português"
   ]) assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing interjection equivalence distinction: " + term);
 });
