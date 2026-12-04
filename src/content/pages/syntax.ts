@@ -331,6 +331,101 @@ export const pages: GrammarPage[] = [
   },
 
   {
+    id: "phrase-internal-structure",
+    slug: "phrase-internal-structure",
+    category: "syntax",
+    titleUk: "Внутрішня будова прикметникових, прислівникових та іменникових груп",
+    titlePt: "Estrutura interna dos grupos adjetivais, adverbiais e nominais",
+    titleEn: "Internal structure of adjective, adverb and noun phrases",
+    summary: "Вершина AdjP/AdvP, комплементи іменника та прикметника, модифікатори й апозиція.",
+    aliases: ["прикметникова група", "прислівникова група", "complemento do nome", "complemento do adjetivo", "modificador do nome", "aposto", "AdjP", "AdvP"],
+    related: ["phrase-constituents", "noun-phrase", "adjective-position", "adjective-government", "adverbs-overview", "adverbs-degree", "prepositional-phrase", "syntactic-rhetorical-figures"],
+    status: "draft",
+    origin: "handwritten",
+    depth: "high",
+    ukrainianContrast: "high",
+    intro: "Групу визначає її вершина (head): у прикметниковій групі (adjective phrase, AdjP) це прикметник, у прислівниковій (adverb phrase, AdvP) — прислівник, а в іменниковій (noun phrase, NP) — іменник або займенник. Залежні компоненти можуть уточнювати ступінь, добиратися вершиною як комплемент або додавати необов'язкову характеристику. Не визначайте функцію лише за прийменником чи можливістю пропуску: спершу встановіть, яке слово ліцензує залежний компонент і яку роль він виконує.",
+    definition: "Внутрішня структура групи описує відношення вершини та залежних компонентів. Комплемент (complement) пов'язаний із лексичним або граматичним добором вершини; модифікатор (modifier) додає характеристику, обмеження чи обставинну інформацію. Апозиція (apposition / apositive modifier) є окремим способом пояснити або перейменувати іменниковий референт. У різних граматичних моделях назви функцій і межі груп можуть відрізнятися.",
+    uses: [
+      {
+        title: "Прикметникова група (AdjP): прикметник як вершина",
+        body: "Прикметник є вершиною; прислівник або інший інтенсифікатор може стояти перед ним чи після нього. Комплемент прикметника заповнює змістову позицію, яку відкриває прикметник, часто у формі прийменникової групи або інфінітивної/фінітної клаузи. Не плутайте інтенсифікатор ступеня з комплементом: у muito orgulhoso do filho muito модифікує ступінь, а do filho залежить від orgulhoso.",
+        examples: [
+          { pt: "muito inteligente", uk: "дуже розумний/розумна", note: "AdjP: вершина inteligente, модифікатор ступеня muito." },
+          { pt: "difícil de resolver", uk: "важкий для розв'язання", note: "AdjP із комплементом de resolver." },
+          { pt: "orgulhoso do filho", uk: "гордий сином", note: "Прийменниковий комплемент прикметника orgulhoso." },
+          { pt: "contente por teres vindo", uk: "радий/рада, що ти прийшов/прийшла", note: "Клауза з por як комплемент прикметника." }
+        ]
+      },
+      {
+        title: "Прислівникова група (AdvP): прислівник як вершина",
+        body: "Прислівник є вершиною, а інтенсифікатори й оператори можуть модифікувати його зліва або справа. Порівняйте muito devagar і devagar demais. У конструкціях на кшталт perto de casa залежна прийменникова група уточнює просторову шкалу або заповнює залежну позицію; конкретний аналіз залежить від значення прислівника та граматичної моделі. Не кожне слово з обставинною функцією автоматично є прислівником.",
+        examples: [
+          { pt: "muito devagar", uk: "дуже повільно", note: "AdvP: прислівник devagar із лівим модифікатором muito." },
+          { pt: "cedo demais", uk: "надто рано", note: "AdvP із правим модифікатором demais." },
+          { pt: "bem perto", uk: "зовсім близько", note: "Інтенсифікатор bem перед вершиною perto." }
+        ]
+      },
+      {
+        title: "Комплемент іменника (complement of the noun)",
+        body: "Комплемент іменника добирається іменником або завершує його аргументну рамку. Особливо наочні віддієслівні імена: destruição зберігає рольову структуру дієслова destruir, тому da ponte називає об'єкт руйнування. Комплемент може бути прийменниковою групою або клаузою. Його іноді можна опустити, якщо зміст відновлюється з контексту, тому тест на обов'язковість не є абсолютним.",
+        examples: [
+          { pt: "a destruição da ponte", uk: "руйнування мосту", note: "da ponte — комплемент іменника destruição." },
+          { pt: "a decisão de partir", uk: "рішення поїхати", note: "de partir — клаузальний комплемент іменника decisão." },
+          { pt: "a garantia de que vinha hoje", uk: "гарантія, що він/вона сьогодні прийде", note: "Клауза конкретизує зміст іменника garantia." }
+        ]
+      },
+      {
+        title: "Модифікатор іменника (modifier of the noun)",
+        body: "Модифікатор характеризує іменник, але не заповнює його аргументну позицію. Рестриктивний модифікатор звужує множину референтів; апозитивний додає побічну інформацію про вже визначений референт. Модифікатором може бути прикметник, прийменникова група або відносна клауза. У частині описів окремі PP трактують як класифікатори, а не як комплементи, тому для спірних випадків зазначайте модель аналізу.",
+        examples: [
+          { pt: "os alunos atentos compreenderam a aula", uk: "уважні учні зрозуміли урок", note: "atentos — рестриктивний модифікатор: ідеться про уважних учнів, а не про всіх." },
+          { pt: "os alunos, atentos, compreenderam a aula", uk: "учні, будучи уважними, зрозуміли урок", note: "Відокремлений апозитивний/пояснювальний модифікатор: характеристика не звужує групу." },
+          { pt: "o livro que comprei", uk: "книжка, яку я купив/купила", note: "Відносна клауза модифікує іменник livro." }
+        ]
+      },
+      {
+        title: "Апозиція (apposition / aposto)",
+        body: "Апозиційна група перейменовує іменник або додає до нього пояснювальну назву: Lisboa, capital de Portugal. У традиційній граматиці це часто називають aposto; у функційному описі апозитивний модифікатор може бути ширшою категорією. Відрізняйте апозицію від комплемента: capital de Portugal не є аргументом, який вимагає власна назва Lisboa. Пунктуація допомагає показати відокремленість, але сама кома не замінює синтаксичного аналізу.",
+        examples: [
+          { pt: "Lisboa, capital de Portugal, recebe muitos visitantes.", uk: "Лісабон, столиця Португалії, приймає багато відвідувачів.", note: "capital de Portugal — апозиційне пояснення назви Lisboa." },
+          { pt: "O meu irmão, médico no Porto, chega amanhã.", uk: "Мій брат, лікар у Порту, приїде завтра.", note: "Відокремлена апозиційна група додає пояснення." }
+        ]
+      },
+      {
+        title: "Комплемент прикметника (complement of the adjective)",
+        body: "Комплемент прикметника добирається прикметником, а не іменником: у difícil de resolver залежність іде від difícil; у orgulhoso do filho — від orgulhoso. Він часто необов'язковий у поверхневому реченні, але може бути потрібним для повного уточнення змісту. Визначайте комплемент за вершиною, яка його ліцензує, а не за тим, чи можна механічно вилучити групу.",
+        examples: [
+          { pt: "Este problema é difícil de resolver.", uk: "Цю проблему важко розв'язати.", note: "de resolver — комплемент прикметника difícil." },
+          { pt: "Estou contente por teres ganho o prémio.", uk: "Я радий/рада, що ти виграв/виграла приз.", note: "por teres ganho o prémio залежить від contente." },
+          { pt: "Ela está receosa de falhar.", uk: "Вона боїться зазнати невдачі.", note: "de falhar — комплемент прикметника receosa." }
+        ]
+      }
+    ],
+    examples: [
+      { pt: "muito inteligente", uk: "дуже розумний/розумна", note: "AdjP із модифікатором ступеня." },
+      { pt: "muito devagar", uk: "дуже повільно", note: "AdvP із модифікатором ступеня." },
+      { pt: "a destruição da ponte", uk: "руйнування мосту", note: "Комплемент віддієслівного іменника." },
+      { pt: "os alunos atentos", uk: "уважні учні", note: "Рестриктивний модифікатор іменника." },
+      { pt: "os alunos, atentos, compreenderam a aula", uk: "учні, будучи уважними, зрозуміли урок", note: "Апозитивний/пояснювальний модифікатор." },
+      { pt: "difícil de resolver", uk: "важкий для розв'язання", note: "Комплемент прикметника." }
+    ],
+    mistakes: [
+      { wrong: "вважати кожну прийменникову групу після іменника комплементом", right: "перевіряти, чи іменник добирає цю групу, чи вона лише модифікує його", why: "У casa de pedra група de pedra може класифікувати/характеризувати, тоді як em destruição da ponte da ponte заповнює рольову позицію віддієслівного іменника." },
+      { wrong: "визначати комплемент лише за неможливістю його вилучити", right: "враховувати лексичний добір, рольову структуру та контекст", why: "Комплемент іноді можна не виражати, якщо його зміст відновлюється; модифікатор також може бути інформаційно важливим." },
+      { wrong: "ототожнювати рестриктивний модифікатор, апозицію й комплемент", right: "розрізняти добір вершиною, звуження референції та пояснювальне перейменування", why: "Ці залежності виконують різні функції навіть тоді, коли формально виражені групами одного типу." }
+    ],
+    ukrainian: "В українській також розрізняють залежні компоненти іменника та прикметника, означення й прикладку. Проте відповідники не завжди збігаються один-до-одного: португальська граматика може класифікувати ту саму PP як комплемент, класифікатор або модифікатор залежно від теоретичної моделі. Перекладайте функцію, а не лише прийменник.",
+    regional: "Наведені базові приклади не є контрастами PT-PT/PT-BR. Джерела з португальської шкільної граматики переважно описують європейську норму, тоді як синтаксичні корпусні моделі мають власні правила анотації. Не переносіть одну термінологічну систему на всі різновиди без перевірки.",
+    sources: [
+      { label: "Eckhard Bick — Portuguese Syntax, §6.2, pp. 47–48 (AdjP/AdvP)", url: "https://www.linguateca.pt/Repositorio/Bick_Portuguese_Syntax3.pdf#page=47" },
+      { label: "Eckhard Bick — Portuguese Syntax, group-level functions and apposition, p. 58", url: "https://www.linguateca.pt/Repositorio/Bick_Portuguese_Syntax3.pdf#page=58" },
+      { label: "Ciberdúvidas — Complemento do nome e complemento do adjetivo (2024)", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/null/38016" },
+      { label: "Ciberdúvidas — Complemento do nome vs. modificador", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/complemento-do-nome-vs-modificador/35316" },
+      { label: "Tycho Brahe — Written and Spoken Portuguese Parsing Scheme, AdjP/AdvP", url: "https://www.tycho.iel.unicamp.br/corpus/manual/syntax.html" }
+    ]
+  },
+  {
     id: "syntactic-rhetorical-figures",
     slug: "syntactic-rhetorical-figures",
     category: "syntax",
