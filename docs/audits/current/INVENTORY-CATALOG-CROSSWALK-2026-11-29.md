@@ -2457,12 +2457,12 @@ This batch separates lexicalised prepositional frames from syntactic analysis an
 ### Section AK interim result
 
 - 12 inventory units inspected (864–875).
-- **1** has a dedicated published owner and **3** have plausible embedded published owners (prepositional locutions, silepsis, rhetorical anaphora); **8** remain partial.
-- The locution page is a strong owner for unit 864; the new lexicalisation/semantics distinction supports unit 865 without claiming a complete taxonomy of borderline locutions.
-- The published special-agreement and cohesion pages now provide plausible embedded owners for units 871 and 874.
-- The integrated rhetorical-figures guide is substantive but remains draft; units 866–870 and 872–873, plus the grammar/style diagnostic in 875, remain partial until editorial review and publication.
+- **1** has a dedicated published owner and **3** have plausible embedded published owners (prepositional locutions, silepsis, rhetorical anaphora); **7** now have dedicated draft ownership through the existing `syntactic-rhetorical-figures` page in `syntax.ts`; **1** remains Partial.
+- The locution page is a strong owner for unit 864; the lexicalisation/semantics distinction supports unit 865 without claiming a complete taxonomy of borderline locutions.
+- The published special-agreement and cohesion pages provide plausible embedded owners for units 871 and 874.
+- The existing rhetorical-figures guide now covers units 866–868, 870, 872–873 and 875. It remains draft; these are structural mappings, not editorial or publication closure.
 - Unit 869 remains partial because syntactic prolepsis is terminologically unstable and must not be equated with narrative prolepsis or ordinary topicalisation.
-- Cumulative structural crosswalk progress: units 1–875, with **607 dedicated/plausible embedded candidate owners and 268 partial units**. These are structural dispositions, not claim-level linguistic closure.
+- Cumulative structural crosswalk progress: units 1–875, with **614 dedicated/plausible embedded candidate owners and 261 partial units**. These are structural dispositions, not claim-level linguistic closure.
 
 ## 17. Inventory section AL — Additional syntax, reference and variation structures (units 876–889)
 
