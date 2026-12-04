@@ -1203,7 +1203,7 @@ test("indicative overview has its own canonical page and maps the finite indicat
     "Presente do indicativo", "Pretérito perfeito", "Pretérito imperfeito",
     "Mais-que-perfeito", "Futuro do indicativo", "Condicional",
     "assertion", "пропозицію", "indicative-vs-subjunctive",
-    "PT-PT", "PT-BR", "epistémic",
+    "PT-PT", "PT-BR", "epistémico",
   ]) {
     assert.ok(page.toLowerCase().includes(term.toLowerCase()), "indicative overview must teach " + term);
   }
