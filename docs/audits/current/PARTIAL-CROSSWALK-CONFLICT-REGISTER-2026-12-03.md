@@ -543,7 +543,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ## Повний актуальний реєстр Partial (звірено з crosswalk на 2026-12-04)
 
-Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333, 408, 421, 390, 428, 442, 443 і 451 **залишилося 23 Partial-family ID**: 11 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
+Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333, 408, 421, 390, 428, 442, 443 і 451 **залишилося 21 Partial-family ID**: 9 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
 
 | Unit | Inventory topic | Current status | Candidate owner(s) |
 |---:|---|---|---|
@@ -585,7 +585,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 - **804 і 805** уже зіставлено з `syntactic-rhetorical-figures` як dedicated draft; **854–859** тепер мають окремого dedicated draft-власника `phrase-internal-structure`. Усі ці одиниці структурно зіставлені, але claim-level review і редакційне затвердження залишаються відкритими.
 - Перелік не є списком 39 відсутніх сторінок: частина одиниць потребує поглиблення чинних сторінок, джерел, варіантних контрастів, прикладів або спеціалістичної перевірки.
 
-**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **26 Partial-family ID**.
+**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **21 Partial-family ID**.
 
 ## 2026-12-03: numeral topics now have dedicated draft owners
 
@@ -776,4 +776,4 @@ The canonical crosswalk's two repeated rows for unit 451 now agree on `mapped �
 
 ### Adjudication pass 9 — subject and predicative clauses (2026-12-04)
 
-Units 458 and 460 are now structurally mapped to the new canonical draft page `subject-predicative-clauses` in `src/content/pages/syntax-production-3.ts`. The guide distinguishes a completive clause functioning as subject from a direct-object completive and from a predicative complement after a copular verb. It covers postverbal and preposed subject clauses, infinitival subjects, the limits of `isso` substitution, and inverse copular structures. Four Ciberdúvidas responses and the Gulbenkian *Gramática do Português* are linked in the page. Both units remain draft pending claim-level and specialist review; they are removed from the active Partial register. Partial-family count decreases from 23 to **21** (exact/qualified split to be recalculated from the canonical table after all repeated rows are reconciled).
+Units 458 and 460 are now structurally mapped to the new canonical draft page `subject-predicative-clauses` in `src/content/pages/syntax-production-3.ts`. The guide distinguishes a completive clause functioning as subject from a direct-object completive and from a predicative complement after a copular verb. It covers postverbal and preposed subject clauses, infinitival subjects, the limits of `isso` substitution, and inverse copular structures. Four Ciberdúvidas responses and the Gulbenkian *Gramática do Português* are linked in the page. Both units remain draft pending claim-level and specialist review; they are removed from the active Partial register. Partial-family count decreases from 23 to **21** (9 exact `partial`, 12 qualified), recalculated from the last disposition of each of the 889 unique inventory IDs.
