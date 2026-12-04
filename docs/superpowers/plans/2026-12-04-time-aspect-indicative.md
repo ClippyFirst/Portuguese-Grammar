@@ -32,7 +32,8 @@
 
 - [x] Add assertions for the four lexical-aspect classes and predicate-sensitive diagnostics.
 - [x] Add assertions for temporal location, reference time, frequency and duration.
-- [x] Add assertions for a canonical indicative overview and its finite-tense coverage.
+- [x] Add assertions for a canonical indicative overview and its simple/compound tense coverage.
+- [x] Add `já/ainda` semantic and crosswalk reconciliation regression tests.
 - [x] Observe the new assertions fail on the pre-implementation content (test-only HEAD `d31609f`; 271 passed, 3 failed).
 
 ### Task 2: Lexical aspect and temporal adverbs
@@ -63,14 +64,29 @@
 - [x] Remove these IDs from the active Partial list after page and catalog evidence supported mapping.
 - [x] Recompute active Partial counts: 31 total (19 exact `partial`, 12 qualified).
 
-### Current verification state
+### Verification results
 
-- TDD RED confirmed on test-only HEAD `d31609f`: 271 passed, 3 failed exactly at the three missing content contracts ([Validate static site run 47369995186](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47369995186)).
-- Reference QA passed on implementation HEAD `775d262` ([run 47370772027](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47370772027)).
-- Static-site validation on `775d262` was still running when this plan was updated. Regression checks were subsequently extended on HEAD `3298166`; exact-HEAD CI must be checked before marking verification complete.
+- **TDD RED:** test-only HEAD `d31609f` failed at the three missing content contracts (271 passed, 3 failed; [Validate static site run 47369995186](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47369995186)).
+- **Exact-HEAD static validation:** HEAD `bd235ff` passed [Validate static site run 47371895670](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47371895670): 276/276 tests and 60/60 additional checks, with build, sitemap and artifact verification successful.
+- **Exact-HEAD Reference QA:** HEAD `bd235ff` passed [Reference QA run 47371895697](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47371895697): typecheck, lint, content audit and production build.
+- Content audit reports 83 modules, 424 pages, 424 catalog entries and 424 unique category/slug paths. It still reports 7 broken related references in other existing pages; lint reports one unused `CAMOES_PLE` variable in `reference-production-2.ts`. These warnings are outside this change set and did not fail QA.
+
+## Rulings
+
+- **Ruling:** Reuse `lexical-aspect-classes` for unit 263 — the canonical page already owns the concept; a second page would duplicate the taxonomy and split navigation. If the expanded owner still proves too broad in specialist review, split only with a new explicit inventory decision.
+- **Ruling:** Expand `time-adverbs` and `ja-ainda` for unit 288 — both are the existing canonical owners for temporal anchoring and the já/ainda contrast; a separate third page would duplicate the same examples and scope.
+- **Ruling:** Add `indicative-overview` for unit 289 — the existing contrast page and tense paradigms did not provide one coherent map of the indicative system.
+- **Ruling:** Recompute catalog size from the canonical `ROWS` array — the old crosswalk header's 376 count was stale; the verified current count is 424 unique IDs.
+
+## Self-review
+
+- **Critical:** none found.
+- **Important:** none found in implementation or exact-HEAD checks.
+- **Minor / open:** 7 existing content-audit related-reference warnings and one existing lint warning remain outside this scope; specialist claim review and an independent linguistic reviewer are still needed before publication.
+- **Assessment:** ready to remain as a draft PR; not ready to merge or publish until specialist content review is complete.
 
 ### Task 5: Verification
-- [ ] Run the focused grammar-content tests and full static-site validation.
-- [ ] Run Reference QA (typecheck, lint, content audit and production build).
-- [ ] Inspect exact-head workflow results; do not claim a pass from historical runs.
-- [ ] Keep PR #14 draft and unmerged.
+- [x] Run the focused grammar-content tests and full static-site validation.
+- [x] Run Reference QA (typecheck, lint, content audit and production build).
+- [x] Inspect exact-head workflow results; both workflows passed on HEAD `bd235ff`.
+- [x] Keep PR #14 draft and unmerged.
