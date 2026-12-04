@@ -409,8 +409,8 @@ test("right-dislocation guide distinguishes antitopics from left dislocation and
   assert.match(page, /correfer|corefer|резумптив|resumptive/i);
   assert.match(page, /prosód|prosod|інтонац|pause/i);
   assert.match(page, /sujeito|підмет/i);
-  assert.match(page, /objeto direto|complemento indireto|додаток/i);
-  assert.match(page, /heavy NP shift|важк.*іменн|constituent shift/i);
+  assert.match(page, /objeto direto|complemento indireto|додатк/i);
+  assert.match(page, /heavy.?NP shift|переміщує повну аргументну групу/i);
   assert.match(page, /Abalada/);
   assert.match(page, /De Rosa/);
   assert.match(page, /Garassino/);
