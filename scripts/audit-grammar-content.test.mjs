@@ -1510,15 +1510,16 @@ test("minimal-answers guide covers non-polar answer fragments and recoverable el
 });
 
 test("syntactic-rhetorical-figures guide distinguishes construction, rhetorical effect and related syntax", () => {
-  const source = fs.readFileSync("src/content/pages/syntax-advanced.ts", "utf8");
+  const source = fs.readFileSync("src/content/pages/syntax.ts", "utf8");
   const start = source.indexOf('id: "syntactic-rhetorical-figures"');
+  const end = source.indexOf("\\n  },", start);
   assert.notEqual(start, -1, "missing canonical syntactic-rhetorical-figures page");
-  const page = source.slice(start, source.lastIndexOf("\n  },"));
+  assert.notEqual(end, -1, "missing canonical rhetorical page boundary");
+  const page = source.slice(start, end);
   for (const term of [
     "pleonasmo", "hipérbato", "anástrofe", "anacoluto", "assíndeto", "polissíndeto",
-    "A mim, parece-me", "Subiu para cima", "As pernas parecia que tinham desaprendido de andar.",
-    "A Maria, ninguém a viu.", "Entrou, sentou-se, abriu a carta",
-    "синтаксич", "Ciberdúvidas", "7037", "29436", "15745",
-    "паратаксис", "стилістичн"
+    "A mim ninguém me fala.", "Subiu para cima.", "Chegou ontem a encomenda.",
+    "As pernas parecia que tinham desaprendido de andar.", "Cheguei e observei e registei.",
+    "Ciberdúvidas", "7037", "29436", "15745", "паратаксис", "стилістичн"
   ]) assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing rhetorical-figure distinction: " + term);
 });
