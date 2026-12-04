@@ -397,6 +397,28 @@ test("topicalization guide distinguishes syntactic fronting from narrative prole
   assert.match(page, /Ciberdúvidas — As figuras de estilo em A Cidade e as Serras/);
 });
 
+test("right-dislocation guide distinguishes antitopics from left dislocation and inverted subjects", () => {
+  const source = fs.readFileSync("src/content/pages/syntax.ts", "utf8");
+  const start = source.indexOf('id: "right-dislocation"');
+  const end = source.indexOf('id: "inversion"', start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /deslocação à direita|deslocamento à direita|antitópico/i);
+  assert.match(page, /periferia direita|right periphery/i);
+  assert.match(page, /correfer|corefer|резумптив|resumptive/i);
+  assert.match(page, /prosód|prosod|інтонац|pause/i);
+  assert.match(page, /sujeito|підмет/i);
+  assert.match(page, /objeto direto|complemento indireto|додаток/i);
+  assert.match(page, /heavy NP shift|важк.*іменн|constituent shift/i);
+  assert.match(page, /Abalada/);
+  assert.match(page, /De Rosa/);
+  assert.match(page, /Garassino/);
+
+  const catalog = fs.readFileSync("src/content/catalog.ts", "utf8");
+  assert.match(catalog, /\["right-dislocation", "syntax", "right-dislocation"/);
+});
+
 test("special agreement guide treats silepsis as marked semantic agreement", () => {
   const source = fs.readFileSync("src/content/pages/agreement.ts", "utf8");
   const start = source.indexOf('id: "agreement-special"');
