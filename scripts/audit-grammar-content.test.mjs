@@ -1298,3 +1298,22 @@ test("predicative-complement guide distinguishes subject and object predication 
     assert.ok(page.toLowerCase().includes(term.toLowerCase()), "predicative-complement guide must teach " + term);
   }
 });
+
+test("pragmatic uses of negation distinguish propositional denial from interactional acts", () => {
+  const source = fs.readFileSync("src/content/pages/pragmatics.ts", "utf8");
+  const start = source.indexOf('id: "pragmatics-overview"');
+  const end = source.indexOf('\n  {', start + 1);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+
+  assert.match(page, /прям.{0,30}відмов/i);
+  assert.match(page, /непрям.{0,30}відмов/i);
+  assert.match(page, /корекц/i);
+  assert.match(page, /пом.?якш/i);
+  assert.match(page, /не заперечує істинност/i);
+  assert.match(page, /PT-BR/);
+  assert.match(page, /PT-PT/);
+  assert.match(page, /Cardoso/);
+  assert.match(page, /Mendes/);
+});
