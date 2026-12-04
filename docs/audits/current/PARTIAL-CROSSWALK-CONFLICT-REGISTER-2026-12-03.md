@@ -543,7 +543,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ## Повний актуальний реєстр Partial (звірено з crosswalk на 2026-12-04)
 
-Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333, 408, 421, 390, 428, 442, 443 і 451 **залишилося 17 Partial-family ID**: 5 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
+Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333, 408, 421, 390, 428, 442, 443 і 451 **залишилося 15 Partial-family ID**: 3 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
 
 | Unit | Inventory topic | Current status | Candidate owner(s) |
 |---:|---|---|---|
@@ -564,8 +564,8 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 | 830 | Ukrainian-Portuguese false equivalents of interjections | partial — draft candidate | interjections; false-friends |
 | 842 | answer fragments and elliptical responses | partial — review candidate | minimal-answers; ellipsis |
-| 862 | free indirect discourse | partial | direct-speech; discourse-overview (adjacent only) |
-| 863 | denotative words and particles | partial | modal-particles; discourse-markers |
+
+
 | 866 | rhetorical/syntactic construction devices overview | partial — draft candidate | syntactic-rhetorical-figures |
 | 867 | pleonasm and pleonastic constructions | partial — draft candidate | syntactic-rhetorical-figures; topicalization |
 | 868 | hyperbaton and anastrophe | partial — draft candidate | syntactic-rhetorical-figures; word-order |
@@ -585,7 +585,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 - **804 і 805** уже зіставлено з `syntactic-rhetorical-figures` як dedicated draft; **854–859** тепер мають окремого dedicated draft-власника `phrase-internal-structure`. Усі ці одиниці структурно зіставлені, але claim-level review і редакційне затвердження залишаються відкритими.
 - Перелік не є списком 39 відсутніх сторінок: частина одиниць потребує поглиблення чинних сторінок, джерел, варіантних контрастів, прикладів або спеціалістичної перевірки.
 
-**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **17 Partial-family ID**.
+**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **15 Partial-family ID**.
 
 ## 2026-12-03: numeral topics now have dedicated draft owners
 
@@ -799,3 +799,14 @@ Units **771** and **781** now map to expanded existing canonical owners; no dupl
 - Added two regression tests before implementation; updated the NP-scope source assertion to match citations attached through the existing helper.
 - Reconciled all repeated crosswalk rows and removed both units from the Partial register. Partial-family count moves from 19 to **17** (5 exact `partial`, 12 qualified), with zero mapped-vs-Partial conflicts.
 - Both owners remain draft pending claim-level and specialist review.
+
+
+### Adjudication pass 12 — free indirect discourse and denotative particles (2026-12-04)
+
+Units **862** and **863** now have dedicated/expanded draft coverage.
+
+- **862:** added `free-indirect-discourse` to `src/content/pages/discourse.ts` and registered it in the catalog. The page contrasts direct, indirect and free indirect reporting; explains the blended narrator/character voice, third-person narrative frame, imperfect/pluperfect/conditional, character-centred deixis, expressive questions and discourse markers. Sources: Dicionário Terminológico, Ciberdúvidas (direct-free vs indirect-free; worked example), and the Cabo Verde 9.º year Portuguese manual.
+- **863:** expanded `modal-particles` in `src/content/pages/pragmatics.ts`. It treats `palavras denotativas` as a traditional descriptive label especially associated with the Brazilian NGB, not a universal part-of-speech category; covers inclusion, exclusion, designation, emphasis, rectification, situation and explanation, while noting contextual overlap with adverbs, focus operators, conjunctions and discourse markers. Sources: Bechara, Aulete and Ciberdúvidas.
+- Added two regression tests for the discourse contrast and the denotative taxonomy.
+- Reconciled all crosswalk rows and removed both units from the Partial register. Partial-family count moves from 17 to **15** (3 exact `partial`, 12 qualified), with zero mapped-vs-Partial conflicts.
+- Both guides remain draft pending claim-level and specialist review.
