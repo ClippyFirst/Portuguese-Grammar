@@ -1527,13 +1527,13 @@ test("syntactic-rhetorical-figures guide distinguishes construction, rhetorical 
 test("stress-phonology guide scopes secondary stress across PT-BR and PT-PT", () => {
   const source = fs.readFileSync("src/content/pages/phonetics.ts", "utf8");
   const start = source.indexOf('id: "stress-phonology"');
-  const end = source.indexOf("\\n  },", start);
+  const end = source.indexOf("\n  },", start);
   assert.notEqual(start, -1, "missing canonical stress-phonology page");
   assert.notEqual(end, -1, "missing canonical stress-phonology page boundary");
   const page = source.slice(start, end);
   for (const term of [
     "Вторинний наголос у ритмічній структурі", "переднаголошені склади",
-    "графічну акцентуацію", "Abaurre", "Galves", "Vigário",
+    "графічною акцентуацією", "Abaurre", "Galves", "Vigário",
     "Martínez-Paricio", "1998", "2024", "PT-PT", "PT-BR",
     "спонтанному мовленні"
   ]) assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing secondary-stress scope: " + term);
