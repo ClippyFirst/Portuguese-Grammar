@@ -543,7 +543,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ## Повний актуальний реєстр Partial (звірено з crosswalk на 2026-12-04)
 
-Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниці 333 **залишилося 30 Partial-family ID**: 18 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
+Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333 і 408 **залишилося 29 Partial-family ID**: 17 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
 
 | Unit | Inventory topic | Current status | Candidate owner(s) |
 |---:|---|---|---|
@@ -556,7 +556,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 
 | 390 | pragmatic uses of negation | partial | pragmatics-overview; speech-acts; questions-yesno |
-| 408 | alternative questions | partial | questions-yesno; wh-questions |
+
 | 421 | predicative complement | partial | ser-estar; verb-complement-types |
 | 428 | right dislocation | partial | information-structure; emphasis-focus |
 | 442 | constituent tests | partial | valency-overview; argument-vs-adjunct; verb-valency-frames |
@@ -592,7 +592,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 - **804 і 805** уже зіставлено з `syntactic-rhetorical-figures` як dedicated draft; **854–859** тепер мають окремого dedicated draft-власника `phrase-internal-structure`. Усі ці одиниці структурно зіставлені, але claim-level review і редакційне затвердження залишаються відкритими.
 - Перелік не є списком 39 відсутніх сторінок: частина одиниць потребує поглиблення чинних сторінок, джерел, варіантних контрастів, прикладів або спеціалістичної перевірки.
 
-**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **30 Partial-family ID**.
+**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **29 Partial-family ID**.
 
 ## 2026-12-03: numeral topics now have dedicated draft owners
 
@@ -730,3 +730,10 @@ These are structural mappings only. The three owners remain draft; source-claim 
 Expanded the existing canonical `participle` owner in `src/content/pages/gerund.ts`; no duplicate page or catalog route was created. The learner guide now gives the productive regular formation pattern (-ar → -ado; -er/-ir → -ido), a three-class paradigm, examples including `construído`, and a functional contrast among invariable compound-tense participles with `ter/haver`, agreeing passive participles with `ser`, and resultative/adjectival uses with `estar/ficar`. It cross-links the existing irregular and double-participle guides and explicitly cautions against treating auxiliary distribution as an exceptionless rule.
 
 The canonical crosswalk rows for unit 333 now agree on **mapped — dedicated (draft)**. The full current Partial list above removes 333 and corrects the stale 213 exception note; unit 198 remains an inventory anomaly, not a new page request. Current Partial-family inventory: **30 IDs** (18 exact `partial`, 12 qualified). Structural progress: **113/143 (79.0%)**. This is structural ownership only; claim-level verification and specialist review remain open.
+
+
+## 2026-12-04 resolution — unit 408 (alternative questions)
+
+Added the dedicated `alternative-questions` guide in `src/content/pages/questions.ts` and registered the canonical route in `src/content/catalog.ts`. The page distinguishes choice questions with two or more explicit alternatives, the polar `A ou não?` pattern, indirect alternative questions introduced by `se`, optional correlative `ou...ou`, ordinary declarative disjunction, yes/no questions, wh-questions and confirmation tags. It avoids unsupported claims about region-wide prosodic patterns.
+
+The canonical crosswalk rows for unit 408 now agree on **mapped — dedicated (draft)**. The current Partial list above removes 408. Current Partial-family inventory: **29 IDs** (17 exact `partial`, 12 qualified). Structural progress: **114/143 (79.7%)**. This is structural ownership only; source/claim review, regional prosodic evidence and specialist approval remain open.
