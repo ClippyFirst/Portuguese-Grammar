@@ -178,7 +178,6 @@ export const pages: GrammarPage[] = [
     tables:[{caption:"Чотири послідовності",headers:["Тип","Мета","Типові засоби"],rows:[["narrative","розповісти події","часові форми, послідовність"],["descriptive","подати ознаки","прикметники, локативи"],["expository","пояснити явище","причина, процес, наслідок"],["argumentative","переконати","теза, аргумент, контраргумент"]]}]
   },
   {
-  {
     id: "free-indirect-discourse", slug: "free-indirect-discourse", category: "discourse",
     titleUk: "Вільна непряма мова", titlePt: "Discurso indireto livre", titleEn: "Free indirect discourse",
     summary: "Злиття голосу оповідача й персонажа без типової підрядної рамки непрямої мови.",
@@ -211,6 +210,7 @@ export const pages: GrammarPage[] = [
       { label: "Ministério da Educação de Cabo Verde — Língua Portuguesa, 9.º ano, apêndice gramatical", url: "https://minedu.gov.cv/media/manuais/2023/09/25/CV_L%C3%ADngua_Portuguesa_9.pdf" }
     ]
   },
+  {
     id:"formal-journalistic-prose",slug:"formal-journalistic-prose",category:"discourse",titleUk:"Академічна, офіційна й журналістська проза",titlePt:"Prosa académica, formal e jornalística",titleEn:"Academic, formal and journalistic prose",
     summary:"Жанрові очікування, доказовість, атрибуція та структура формального письма.",aliases:["академічна проза","офіційне письмо","журналістський стиль","prosa académica"],
     related:["discourse-overview","paragraph-cohesion","register-and-directness"],depth:"high",status:"draft",
