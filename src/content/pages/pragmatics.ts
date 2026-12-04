@@ -66,20 +66,39 @@ export const pages: GrammarPage[] = [
   },
   {
     id: "modal-particles", slug: "particles", category: "pragmatics",
-    titleUk: "Прагматичні частки та маленькі слова", titlePt: "Partículas pragmáticas", titleEn: "Pragmatic particles",
-    summary: "já, ainda, mesmo, só, afinal, então та інші слова, що організують інтерпретацію.",
-    aliases: ["частки","particles","partículas","já","ainda","mesmo","só","afinal","então"],
-    related: ["pragmatics-overview","aspect-overview","discourse-markers","information-structure"],
-    intro: "Деякі короткі слова мають значення, яке не можна передати одним словниковим відповідником. já може кодувати час, зміну стану або очікування; mesmo — тотожність, підсилення або згоду; só — обмеження.",
+    titleUk: "Прагматичні частки та денотативні слова", titlePt: "Partículas pragmáticas e palavras denotativas", titleEn: "Pragmatic particles and denotative words",
+    summary: "já, ainda, mesmo, só, até, aliás, eis та інші одиниці, що додають фокус, оцінку й організацію дискурсу.",
+    aliases: ["частки","particles","partículas","palavras denotativas","já","ainda","mesmo","só","afinal","então"],
+    related: ["pragmatics-overview","aspect-overview","discourse-markers","information-structure","adverbs-degree"],
+    intro: "Деякі короткі слова мають значення, яке не можна передати одним словниковим відповідником. já може кодувати час, зміну стану або очікування; mesmo — тотожність, підсилення або згоду; só — обмеження; até — включення чи граничне значення; aliás — уточнення або корекцію. Термін palavras denotativas («денотативні слова») є традиційним описовим ярликом, особливо в бразильській граматичній традиції та Nomenclatura Gramatical Brasileira (NGB), для одиниць, які додають значення включення, виключення, позначення, підсилення, виправлення, ситуації або пояснення. Це не беззаперечна універсальна частина мови: інші граматичні традиції класифікують частину тих самих форм як прислівники, фокусувальні оператори, сполучники або дискурсивні маркери. Вирішальною є функція конкретного вживання.",
     uses: [
       { title: "já", body: "Часове «вже» може переходити в значення зміни стану або протиставлення очікуванню.", examples: [ex("Já chegou.","Він/вона вже прийшов/прийшла."),ex("Agora já sei.","Тепер я вже знаю.")] },
       { title: "ainda", body: "«ще» або «досі»; з não — «ще не».", examples: [ex("Ainda não chegou.","Він/вона ще не прийшов/прийшла."),ex("Ainda trabalha aqui.","Він/вона досі тут працює.")] },
       { title: "só", body: "Обмеження: «лише, тільки». Позиція впливає на те, що саме обмежується.", examples: [ex("Só a Ana veio.","Прийшла лише Ана."),ex("A Ana só veio ontem.","Ана прийшла лише вчора.")] },
+      { title: "Включення та виключення", body: "У традиційній класифікації denotativas até, inclusive, mesmo, também позначають включення; só, apenas, somente, salvo — виключення. Окремі форми можуть водночас мати прислівникову або фокусувальну характеристику.", examples: [ex("Até o professor se riu.","Навіть учитель засміявся."),ex("Também quero participar.","Я теж хочу взяти участь."),ex("Apenas o livro foi vendido.","Продали лише книжку.")] },
+      { title: "Позначення й підсилення", body: "Eis вводить або вказує на референт; é que, cá, lá та só можуть надавати підсилення або контрастний фокус залежно від конструкції.", examples: [ex("Eis o homem.","Ось ця людина."),ex("Nós é que somos brasileiros.","Саме ми — бразильці."),ex("Eu lá tenho medo de fantasmas?","Та хіба я боюся привидів?")] },
+      { title: "Виправлення та пояснення", body: "Aliás, ou melhor, isto é, a saber та por exemplo можуть коригувати, переформульовувати або пояснювати попередній фрагмент; не кожне вживання aliás має однакову функцію.", examples: [ex("Comprei cinco, ou melhor, seis livros.","Я купив п'ять, точніше, шість книжок."),ex("Eram três irmãos, a saber: Pedro, António e Gilberto.","Було троє братів, а саме: Педру, Антоніу й Жілберту.")] },
+      { title: "Ситуаційні маркери", body: "Afinal, agora, então, mas та pois можуть сигналізувати реакцію, перехід або ставлення мовця; їх не слід механічно прирівнювати до однойменних сполучників чи прислівників.", examples: [ex("Mas que felicidade!","Яка ж радість!"),ex("Então duvidas que ele venha?","То ти сумніваєшся, що він прийде?")] }
     ],
-    mistakes: [mistake("перекладати já завжди як «вже»","дивитися на стан, час і дискурсивний контраст","У контексті já може означати зміну стану або протиставлення.")],
-    ukrainian: "Українські «вже», «ще», «саме», «лише», «таки» мають подібну контекстну гнучкість. Не вчіть їх як простий словник відповідників.",
-  },
-  {
+    examples: [
+      ex("Até o professor se riu.","Навіть учитель засміявся."),
+      ex("Só a Ana respondeu.","Відповіла лише Ана."),
+      ex("Eis o homem.","Ось ця людина."),
+      ex("Comprei cinco, aliás, seis livros.","Я купив п'ять, точніше, шість книжок."),
+      ex("Nós é que somos brasileiros.","Саме ми — бразильці.")
+    ],
+    mistakes: [
+      mistake("вважати palavras denotativas універсальною морфологічною частиною мови","позначати цей термін як традиційну семантико-дискурсивну класифікацію та перевіряти конкретну функцію","У PT-BR NGB використовує окремий ярлик; в інших граматиках частину одиниць відносять до прислівників, операторів або сполучників."),
+      mistake("приписувати слову só або mesmo одну функцію в усіх контекстах","перевіряти сферу дії, позицію й тип конструкції","Порівняйте Só a Ana veio, A Ana só veio ontem та Ele mesmo veio."),
+      mistake("вважати кожне aliás виправленням, а кожне mas — ситуаційною часткою","аналізувати зв'язок із попереднім висловленням та синтаксичну інтеграцію","Функція залежить від дискурсивного контексту.")
+    ],
+    ukrainian: "Українські «навіть», «лише», «саме», «до речі», «точніше», «ось» виконують подібні фокусувальні й дискурсивні функції. Не варто механічно переносити португальську класифікацію palavras denotativas на українську: зіставляйте значення, сферу дії та синтаксичну позицію.",
+    regional: "Ярлик palavras denotativas особливо помітний у бразильській граматичній традиції та пов'язаний із NGB. У португальській граматичній традиції частину одиниць класифікують як advérbios de inclusão/exclusão/designação або за іншими класами. Це термінологічна різниця, а не твердження, що самі слова існують лише в одному різновиді.",
+    sources: [
+      { label: "Ciberdúvidas — Palavras denotativas", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/palavras-denotativas/3559" },
+      { label: "Dicionário Caldas Aulete — Palavras e locuções denotativas", url: "https://www.aulete.com.br/gram/cap12-05-palavras_e_locucoes_denotativas" },
+      { label: "Evanildo Bechara — Moderna Gramática Portuguesa, secção sobre palavras denotativas", url: "https://www.ispsn.org/sites/default/files/documentos-virtuais/pdf/bechara_evanildo_moderna_gramatica_portu.pdf" }
+    ],
     id: "register-and-directness", slug: "register", category: "pragmatics",
     titleUk: "Регістр, прямота і стиль", titlePt: "Registo, grau de diretividade e estilo", titleEn: "Register and directness",
     summary: "Нейтральне, розмовне, формальне та письмове формулювання однієї функції.",
