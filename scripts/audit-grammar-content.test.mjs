@@ -1099,3 +1099,23 @@ test("aspect guides map phase periphrases and distinguish continuation, cessatio
     assert.ok(continuation.toLowerCase().includes(term.toLowerCase()), "missing phase-periphrasis contrast: " + term);
   }
 });
+
+
+test("ter de / ter que guide distinguishes modal necessity, lexical que and variety/register evidence", () => {
+  const source = fs.readFileSync("src/content/pages/periphrases.ts", "utf8");
+  const start = source.indexOf('id: "ter-de"');
+  assert.notEqual(start, -1, "missing canonical ter-de page");
+  const end = source.indexOf('id: "haver-de"', start);
+  assert.notEqual(end, -1, "missing following periphrasis boundary");
+  const page = source.slice(start, end);
+
+  for (const term of [
+    "Tenho de sair.", "Tenho que sair.", "ter que + infinitivo",
+    "Tenho muito que fazer.", "Não tenho nada que comer.",
+    "necessity", "obligation", "relative", "PT-PT", "PT-BR",
+    "register", "Ciberdúvidas", "Direção-Geral da Educação",
+    "70%", "30%"
+  ]) {
+    assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing ter de / ter que distinction: " + term);
+  }
+});
