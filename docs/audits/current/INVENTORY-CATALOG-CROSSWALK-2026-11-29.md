@@ -3,13 +3,13 @@
 **Baseline:** main SHA a0ddc6db8580aa93e8d14bcf1154d23d3788013b  
 **Audit branch:** audit/coverage-benchmark-2026-11-29  
 **Scope source:** docs/CANONICAL-GRAMMAR-INVENTORY.md (889 numbered units)  
-**Implementation source:** src/content/catalog.ts (376 unique IDs at the current audit HEAD)
+**Implementation source:** src/content/catalog.ts (377 unique IDs at the current audit HEAD)
 
 ## 1. Method and interpretation
 
 The 889 inventory units and 376 catalog IDs are not equal-grain counts. The inventory distinguishes independent articles, modules and cross-links. A single catalog topic may close several inventory units only when its article contains the relevant explanations, constraints, examples, Ukrainian contrasts and evidence metadata. A mention or related-link alone does not count.
 
-This crosswalk contains **1,320 data rows for 889 distinct inventory IDs**. Repeated rows record successive audit passes. The current adjudicated baseline has **97 mapped-subtype/disposition conflicts, 0 mapped-vs-Partial conflicts and 44 unique Partial-family IDs**. Treat all mapped statuses as structural dispositions only: they do not certify claim-level accuracy, source sufficiency, or publication readiness. Statuses:
+This crosswalk contains **1,320 data rows for 889 distinct inventory IDs**. Repeated rows record successive audit passes. The current adjudicated baseline has **97 mapped-subtype/disposition conflicts, 0 mapped-vs-Partial conflicts and 31 unique Partial-family IDs**. Treat all mapped statuses as structural dispositions only: they do not certify claim-level accuracy, source sufficiency, or publication readiness. Statuses:
 - **mapped — embedded:** a concrete existing article section visibly addresses the unit.
 - **mapped — dedicated:** a dedicated canonical catalog topic/page exists.
 - **partial:** a plausible owner exists, but the required distinctions or content depth are not yet demonstrated.
@@ -452,7 +452,7 @@ This pass compared the inventory with the live verbs, fundamentals, valency, inf
 | 260 | causative verbs | causative-constructions | mapped — dedicated | Dedicated construction article covers causative predicates and their infinitival/complement structure. |
 | 261 | raising predicates | raising-and-control | mapped — embedded | Combined article distinguishes raising predicates such as parecer from control predicates; check range of raising verbs and diagnostics. |
 | 262 | control predicates | raising-and-control | mapped — embedded | Covers semantic control of an unexpressed infinitival subject with tentar/querer/decidir examples; check control types and subject interpretation. |
-| 263 | lexical aspect | tense-aspect; aspect-overview; periphrases | partial | A dedicated tense/aspect overview distinguishes temporal location from event structure, but a full lexical-aspect classification (states, activities, accomplishments, achievements and diagnostics) was not established in the inspected excerpt. |
+| 263 | lexical aspect | `lexical-aspect-classes`; `aspect-overview`; `event-structure` | mapped — dedicated (draft); claim-level review open | The canonical lexical-aspect page now teaches states, activities, accomplishments and achievements, with predicate-sensitive diagnostics for telicity, bounded objects, `durante` vs `em`, and context-driven class shifts. This is structural coverage; examples and theoretical distinctions still need specialist claim review. |
 | 264 | verb alternations | verb-meaning-alternations | mapped — dedicated | Dedicated article explains alternations of valency frame and meaning, including asistir examples and variety-sensitive frames. |
 | 265 | productive verbal morphology | word-formation-affixes; spelling-changing | mapped — embedded | The `word-formation-affixes` page explicitly teaches productive verbal suffixes `-izar`, `-ecer` and `-ificar` with examples (`organizar`, `anoitecer`, `simplificar`) and frames category-changing derivation. Inflection/derivation boundaries and productivity restrictions across the wider verb system remain depth checks. |
 
@@ -497,7 +497,7 @@ This pass compares the inventory with the tense, discourse, semantic-aspect and 
 | 285 | posteriority | sequence-of-tenses; condicional; futuro-composto | mapped — embedded | The `sequence-of-tenses` page explicitly names posteriority and gives `Disse que viria`; the conditional page independently teaches future-in-the-past. The full relation among conditional, future and subordinate mood selection remains a depth check. |
 | 286 | tense in reported speech | reported-speech; sequence-of-tenses | mapped — dedicated | Dedicated reported-speech page covers reference-point shift and tense choice; keep it linked to sequence-of-tenses rather than duplicating the entire system. |
 | 287 | Portuguese tense vs Ukrainian aspect | tense-vs-ukrainian; perfeito-vs-imperfeito | mapped — dedicated | Dedicated contrast page explicitly rejects a one-to-one mapping between Ukrainian perfective/imperfective aspect and Portuguese tenses. |
-| 288 | tense interpretation with temporal adverbials | ja-ainda; adverb-position; adverb-scope | partial | Temporal adverbs and their scope/position are covered in adjacent pages, but a systematic tense–adverb interaction map (including já/ainda, frequency, interval and reference-time constraints) was not established. |
+| 288 | tense interpretation with temporal adverbials | `time-adverbs`; `ja-ainda`; `adverb-position`; `adverb-scope` | mapped — dedicated (draft); claim-level review open | The expanded time-adverbs page distinguishes deictic and anaphoric anchoring, frequency, duration, boundaries, and speech/reference/event time; `já/ainda` adds expectation and polarity contrasts. `por/durante` is explicitly treated as variable rather than a categorical PT-PT/PT-BR split. |
 
 ### Section K interim result
 
@@ -517,7 +517,7 @@ This pass separates grammatical mood selection from semantic modality and from t
 
 | Unit | Inventory unit | Candidate catalog ID / page | Status | Evidence and remaining check |
 |---:|---|---|---|---|
-| 289 | indicative overview | indicative-vs-subjunctive; presente; verb-system | partial | The contrast page explains assertion vs non-assertion and gives indicative contexts; tense pages provide indicative paradigms. No single overview of the indicative system, its distribution and its relation to the other moods was identified in the inspected modules. |
+| 289 | indicative overview | `indicative-overview`; `indicative-vs-subjunctive`; tense pages | mapped — dedicated (draft); claim-level review open | Added a canonical indicative overview mapping assertion/presentation, simple and compound tense forms, future/epistemic readings, and PT-PT/PT-BR terminology; individual tense paradigms remain linked rather than duplicated. |
 | 290 | conjuntivo/subjuntivo overview | subjunctive-overview | mapped — dedicated | Dedicated overview defines PT-PT conjuntivo / PT-BR subjuntivo as the same grammatical mood, maps the three simple and three compound tenses, and describes its typical subordinate and occasional independent uses. |
 | 291 | present subjunctive | presente-subjuntivo | mapped — dedicated | Dedicated formation and use page covers regular endings, stem changes, spelling adjustments, irregular bases and major semantic environments. |
 | 292 | imperfect subjunctive | imperfeito-subjuntivo | mapped — dedicated | Dedicated page covers formation from the third-person plural preterite, irregular bases, past-oriented non-assertion and hypothetical/counterfactual clauses. |
@@ -3140,3 +3140,12 @@ Added four dedicated draft owners and catalog identities:
 Sources include UNESP work on spatial image schemas, a semantic classification of Portuguese prepositions, Tycho Brahe/UNICAMP syntactic annotation, Pereira, Pinto & Pratas (2014), Ciberdúvidas, Linguagem.pt and a 2024 *Languages* study of prepositional accusatives.
 
 All four matching crosswalk rows now map to dedicated draft owners. Partial-family inventory decreases from **38 to 34** (22 exact `partial`, 12 qualified Partial statuses). Aggregate crosswalk remains 1,320 rows / 889 unique IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts. The pages remain drafts; claim-level, regional and specialist review remain open.
+
+
+## 2026-12-04 lexical aspect, temporal adverbials and indicative overview — units 263, 288 and 289
+
+- **263** → strengthened the existing `lexical-aspect-classes` owner in `semantics.ts`: states, activities, accomplishments and achievements; predicate/argument sensitivity; telicity; and `durante` vs `em` diagnostics. No duplicate page was created.
+- **288** → expanded `time-adverbs` and `ja-ainda`: deictic and anaphoric time, reference-time anchoring, frequency, duration, starting/ending boundaries, and interaction with tense/aspect. Corpus-based `por/durante` variation is qualified rather than reduced to a regional binary.
+- **289** → added the dedicated draft `indicative-overview` page and catalog entry, covering the function of indicativo, its tense map, compound forms, future/epistemic readings, and terminology variation.
+- All three units now have visible dedicated draft owners. The register falls from **34 to 31 Partial-family IDs**: **19 exact `partial` and 12 qualified**. Catalog: **377 unique IDs**. Crosswalk remains 1,320 rows / 889 inventory IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts.
+- **TDD RED:** test-only HEAD `d31609f` failed exactly at the three missing content contracts (271 passed, 3 failed; [Validate static site run 47369995186](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47369995186)). Reference QA on that test-only HEAD passed [run 47369995120](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47369995120). Final implementation requires fresh exact-HEAD CI; draft status and claim-level review remain open.
