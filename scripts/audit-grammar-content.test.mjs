@@ -1383,3 +1383,22 @@ test("attachment ambiguity guide presents distinct parses and cautious diagnosti
     "contexto", "prosódia", "constituency",
   ]) assert.ok(page.includes(term), "missing attachment ambiguity analysis: " + term);
 });
+
+
+test("subject and predicative clause guide distinguishes clause functions and postverbal subjects", () => {
+  const source = fs.readFileSync("src/content/pages/syntax-production-3.ts", "utf8");
+  const catalog = fs.readFileSync("src/content/catalog.ts", "utf8");
+  const start = source.indexOf('id: "subject-predicative-clauses"');
+  const end = source.indexOf('id: "complement-clauses-advanced"', start);
+  assert.notEqual(start, -1, "missing subject-predicative-clauses page");
+  assert.notEqual(end, -1, "missing following canonical page boundary");
+  assert.ok(catalog.includes('"subject-predicative-clauses"'), "missing catalog entry");
+  const page = source.slice(start, end);
+  for (const term of [
+    "É importante que todos participem.", "Convém que chegues cedo.",
+    "Que todos participem é importante.", "A verdade é que não temos tempo.",
+    "Quero que venhas.", "É bom que venhas.", "A verdade é que vens.",
+    "підмет", "предикатив", "постпозиція", "Ciberdúvidas",
+    "28113", "24141", "31454", "37334",
+  ]) assert.ok(page.includes(term), "missing subject/predicative clause distinction: " + term);
+});
