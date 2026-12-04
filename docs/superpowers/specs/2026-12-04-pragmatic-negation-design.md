@@ -22,9 +22,9 @@ Expand `pragmatics-overview` in `src/content/pages/pragmatics.ts`. Existing dedi
 
 ## Evidence base
 - Eliana Amarante Mendonça Mendes (1996), “Aspectos da recusa (negação) na conversação em português-brasileiro”, *Revista de Estudos da Linguagem* 4(1), 31–41, DOI 10.17851/2237-2083.4.1.31-41. Pragmatic factors in refusal in Brazilian Portuguese.
-- Paloma Batista Cardoso (2024), “Fala, gestos das mãos e face: uma proposta de abordagem multimodal para descrever estruturas negativas com não no Português Brasileiro”, *Revista de Estudos da Linguagem* 31(2), 719–763, DOI 10.17851/2237-2083.31.2.719-763. PT-BR pre-, double- and post-verbal `não`, interactional functions and multimodal cues.
-- Gabriel Henrique Galvão Passetti (2025), “A negação acional no português brasileiro sob a perspectiva da Gramática Discursivo-Funcional”. Doctoral research on turn interruption and rejection of a prior speech act.
-- Adriano Souza Marinho (2019), “O uso do não no português brasileiro: a atenuação da negação como estratégia de polidez”. A focused account of mitigation and face-work in Brazilian Portuguese.
+- Paloma Batista Cardoso (2024), “Fala, gestos das mãos e face: uma proposta de abordagem multimodal para descrever estruturas negativas com não no Português Brasileiro”, *Revista de Estudos da Linguagem* 31(2), 719–763, DOI 10.17851/2237-2083.31.2.719-763. PT-BR pre-, double- and post-verbal `não`, interactional functions and multimodal cues. The paper proposes a multimodal analysis; do not treat it as a settled one-to-one form/function mapping.
+- Gabriel Henrique Galvão Passetti (2025), “A negação acional no português brasileiro sob a perspectiva da Gramática Discursivo-Funcional”. Doctoral thesis (205 pp.) based on PT-BR corpora and a controlled recording; its abstract distinguishes turn interruption from rejection of a prior speech act.
+- Adriano Souza Marinho (2019), “O uso do não no português brasileiro: a atenuação da negação como estratégia de polidez”. A literature-based account of mitigation and face-work in Brazilian Portuguese that draws on Mendes (1996); it is not independent corpus evidence.
 - Existing canonical guides `refusals`, `agreement-disagreement`, `conversational-implicature`, `negation-nao` and `double-negation`.
 
 ## Review boundaries
