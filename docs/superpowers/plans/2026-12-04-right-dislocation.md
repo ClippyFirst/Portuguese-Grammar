@@ -11,26 +11,27 @@
 ## Tasks
 
 ### 1. Regression test
-- [ ] Add assertions for the right-dislocation page, syntactic correlates, right-peripheral/prosodic diagnostics, variety caveats, contrasts and academic sources.
-- [ ] Run the test-only commit and record the expected RED.
+- [x] Add assertions for the right-dislocation page, syntactic correlates, right-peripheral/prosodic diagnostics, variety caveats, contrasts and academic sources.
+- [x] Test-only HEAD `9e2b29cf4fde457f1b63f9fe743b962242c01789` produced the expected RED: **280/281 tests passed**; the new assertion failed because the dedicated `right-dislocation` owner did not yet exist. Validate static site [run 47399146930](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47399146930); Reference QA [run 47399146921](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47399146921) passed on the same test-only HEAD.
 
 ### 2. Learner page
-- [ ] Define right dislocation / antitopic and the core clause-plus-right-peripheral-phrase pattern.
-- [ ] Explain overt/null subject correlates and clitic/full-pronoun correlations without claiming one universal template.
-- [ ] Add PT-PT and PT-BR examples with evidence scope clearly labelled.
-- [ ] Distinguish right dislocation from left dislocation, inverted subjects, afterthoughts and heavy-NP shift.
-- [ ] Add source notes, common mistakes and reciprocal links.
+- [x] Define right dislocation / antitopic and the core clause-plus-right-peripheral-phrase pattern.
+- [x] Explain overt/null subject correlates and clitic/full-pronoun correlations without claiming one universal template.
+- [x] Add PT-PT and PT-BR examples with evidence scope clearly labelled.
+- [x] Distinguish right dislocation from left dislocation, inverted subjects, afterthoughts and heavy-NP shift.
+- [x] Add source notes, common mistakes and reciprocal links; register the page in the catalog and link it from both existing topic/focus guides.
+- [x] Self-review source scope: De Rosa's typological examples are not presented as corpus frequency evidence because the analysed heritage-speaker written corpus contained no antitopics; Garassino is used as a Romance overview, not as a Portuguese-specific corpus study.
 
 ### 3. Reconcile the audit
-- [ ] Update both repeated crosswalk rows for 428 to `mapped — dedicated (draft)`.
-- [ ] Remove 428 from the active Partial register and recompute exact/qualified counts.
-- [ ] Append a dated adjudication note and verify the active register matches the crosswalk.
+- [x] Update both repeated crosswalk rows for 428 to `mapped — dedicated (draft)`.
+- [x] Remove 428 from the active Partial register and recompute exact/qualified counts.
+- [x] Append a dated adjudication note; active register contains **26 IDs** (14 exact `partial`, 12 qualified), with no 428 row; crosswalk reports 0 mapped-vs-Partial conflicts.
 
 ### 4. Verification
-- [ ] Run Reference QA and Validate static site on the exact source/test HEAD.
-- [ ] Confirm all tests, typecheck, lint, content audit, production build, static artifact and sitemap checks.
-- [ ] Update this plan with exact workflow runs; keep PR #14 Draft and `main` untouched.
+- [x] Exact source/test HEAD `bcf02c98f7486be54e73dd00448eab41a5b54bd3`: Reference QA [run 47399874938](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47399874938) passed typecheck, lint, `audit:content` and production build.
+- [x] Exact source/test HEAD: Validate static site [run 47399874909](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47399874909) passed **281/281 tests**, typecheck, lint, static build, sitemap and artifact verification.
+- [x] Keep PR #14 open and Draft; leave `main` untouched.
 
 ## Current disposition
 
-Not yet implemented. Structural mapping will not imply claim-level approval or publication readiness. Specialist review and broader corpus evidence for both major varieties remain open.
+Unit 428 is structurally mapped to the dedicated `right-dislocation` draft page. This is not claim-level or publication approval. The PR remains Draft and unmerged. Independent specialist review, broader corpus evidence for spontaneous interaction in PT-PT/PT-BR, and finer prosodic/structural analysis remain open.
