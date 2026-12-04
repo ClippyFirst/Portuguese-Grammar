@@ -363,6 +363,7 @@ const ROWS: Row[] = [
   ["agent-expression", "passive", "agent", "Вираження агенса", "Complemento agente", "Agent expression", "por vs de у пасиві.", "агенс,por,de", "ser-passive,prep-por", "high"],
 
   ["word-formation-affixes", "word-formation", "affixes", "Префікси і суфікси", "Prefixos e sufixos", "Prefixes and suffixes", "Продуктивна морфологія.", "префікси,суфікси,des-,in-,-ção", "diminutives,augmentatives", "high"],
+  ["compounding-and-lexical-creation", "word-formation", "compounding-and-lexical-creation", "Складання слів, лексикалізація та неологізми", "Composição, lexicalização e neologismos", "Compounding, lexicalisation and neologisms", "Складні іменники, прикметники й дієслова; лексикалізація та утворення нових слів.", "словоскладання,composição,lexicalização,neologismos", "word-formation-affixes,compound-nouns,compound-adjectives,hyphenation,multiword-expressions", "high"],
 
   ["pluricentric", "regional", "pluricentric", "Португальська як плурицентрична мова", "Língua pluricêntrica", "Pluricentric Portuguese", "Кілька норм, жодна не «єдина правильна».", "плурицентрична,лузофонія", "pt-br-pt-pt,angola,mozambique", "high"],
   ["pt-br-pt-pt", "regional", "pt-br-pt-pt", "Бразильська vs європейська", "PT-BR vs PT-PT", "Brazilian vs European Portuguese", "Граматична карта відмінностей, не словник.", "бразильська,європейська,PT-BR,PT-PT", "clitics-br-pt,progressive-br-pt,tu-voce", "high"],
