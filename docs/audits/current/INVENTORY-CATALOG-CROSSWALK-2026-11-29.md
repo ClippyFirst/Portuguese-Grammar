@@ -3,13 +3,13 @@
 **Baseline:** main SHA a0ddc6db8580aa93e8d14bcf1154d23d3788013b  
 **Audit branch:** audit/coverage-benchmark-2026-11-29  
 **Scope source:** docs/CANONICAL-GRAMMAR-INVENTORY.md (889 numbered units)  
-**Implementation source:** src/content/catalog.ts (375 unique IDs at the current audit HEAD)
+**Implementation source:** src/content/catalog.ts (376 unique IDs at the current audit HEAD)
 
 ## 1. Method and interpretation
 
 The 889 inventory units and 375 catalog IDs are not equal-grain counts. The inventory distinguishes independent articles, modules and cross-links. A single catalog topic may close several inventory units only when its article contains the relevant explanations, constraints, examples, Ukrainian contrasts and evidence metadata. A mention or related-link alone does not count.
 
-This crosswalk contains **1,320 data rows for 889 distinct inventory IDs**. Repeated rows record successive audit passes. The current adjudicated baseline has **97 mapped-subtype/disposition conflicts, 0 mapped-vs-Partial conflicts and 52 unique Partial-family IDs**. Treat all mapped statuses as structural dispositions only: they do not certify claim-level accuracy, source sufficiency, or publication readiness. Statuses:
+This crosswalk contains **1,320 data rows for 889 distinct inventory IDs**. Repeated rows record successive audit passes. The current adjudicated baseline has **97 mapped-subtype/disposition conflicts, 0 mapped-vs-Partial conflicts and 47 unique Partial-family IDs**. Treat all mapped statuses as structural dispositions only: they do not certify claim-level accuracy, source sufficiency, or publication readiness. Statuses:
 - **mapped — embedded:** a concrete existing article section visibly addresses the unit.
 - **mapped — dedicated:** a dedicated canonical catalog topic/page exists.
 - **partial:** a plausible owner exists, but the required distinctions or content depth are not yet demonstrated.
@@ -1037,11 +1037,11 @@ This pass separates derivation from inflection, prefixation from suffixation, pr
 | 538 | verbal derivation | word-formation-affixes | mapped — embedded | The module-backed `word-formation-affixes` page explicitly identifies verbal suffixes `-izar`, `-ecer` and `-ificar` and gives `organizar`, `anoitecer` and `simplificar` as examples. Base restrictions, semantic subclasses and productivity limits remain depth checks. |
 | 539 | adverb formation | mente-formation | mapped — dedicated | Dedicated page explains the productive -mente pattern from feminine adjective forms, spelling and lexical restrictions. Other adverbial formation strategies remain a depth check. |
 | 540 | conversion / zero derivation | word-formation-affixes | mapped — embedded candidate | The affix page explicitly identifies falar → fala as conversion and contrasts it with suffixation. A fuller category-shift inventory and diagnostics are still needed. |
-| 541 | compounding | compound-nouns; word-formation-affixes | partial | The compound-noun page covers one major word class, but no general account of compounding across word classes, structures and productivity is established; retain Partial. |
+| 541 | compounding | `compounding-and-lexical-creation`; supporting: `compound-nouns`, `compound-adjectives` | mapped — dedicated (draft); claim-level review open | The new guide defines composition, distinguishes morphological from morphosyntactic compounding, covers noun/adjective/verb classes, and contrasts compounds with free phrases and complex predicates. Structural owner established; examples and claims still need specialist review. |
 | 542 | compound nouns | compound-nouns | mapped — dedicated | Dedicated page covers compound noun structures, spelling and gender/number behaviour. |
-| 543 | compound adjectives | compound-nouns; adjective pages | partial | No module-backed compound-adjective article or systematic adjective-compound patterns were identified; catalog-only entries are generated scaffolds. |
-| 544 | compound verbs | word-formation-affixes; complex-predicates | partial | Complex predicates are syntactic multi-verb combinations, not necessarily lexical compound verbs. No module-backed lexical compound-verb system was identified. |
-| 545 | lexicalisation | word-formation-affixes; diminutives; augmentatives | partial | Lexicalisation is mentioned as a restriction on suffix choice and on some evaluative forms, but no systematic account of lexicalisation, semantic opacity and productivity loss was found. |
+| 543 | compound adjectives | `compounding-and-lexical-creation`; supporting: adjective agreement | mapped — dedicated (draft); claim-level review open | The guide gives coordinated and subordinative adjective compounds (`luso-brasileiro`, `político-social`, `socioeconómico`) and contrasts their agreement patterns; individual lexical forms still require dictionary verification. |
+| 544 | compound verbs | `compounding-and-lexical-creation`; supporting: `complex-predicates` | mapped — dedicated (draft); claim-level review open | The guide gives lexical compound verbs (`bem-fazer`, `maldizer`) and explicitly distinguishes them from syntactic verbal periphrases (`vai estudar`, `tem feito`); examples are not presented as a productive template. |
+| 545 | lexicalisation | `compounding-and-lexical-creation`; supporting: `word-formation-affixes`, evaluative morphology | mapped — dedicated (draft); claim-level review open | The guide explains lexicalisation as conventionalisation, semantic transparency/opacity and productivity loss, with transparent and opaque examples; historical analyses are explicitly distinguished from synchronic segmentation. |
 
 ### Section X interim result
 
@@ -1063,7 +1063,7 @@ The canonical Section X continues after unit 545. These four units were checked 
 | Unit | Inventory unit | Candidate page | Status | Evidence and remaining check |
 |---:|---|---|---|---|
 | 546 | productive vs lexicalised derivation | word-formation-affixes; diminutives; augmentatives | mapped — embedded | The affix page explicitly distinguishes productive models from lexically fixed nominalisations and suffix choices; evaluative pages show forms whose meanings have lexicalised. |
-| 547 | neologism formation | word-formation-affixes | partial | The page states that Portuguese continuously forms new words with prefixes/suffixes, but does not explain neologism creation, borrowing/adaptation, blending or constraints on new formations. |
+| 547 | neologism formation | `compounding-and-lexical-creation` — `word-formation.ts` | mapped — dedicated (draft); claim-level review open | The guide defines neologism and surveys derivation, composition, conversion, truncation, blending, acronyms, borrowing/adaptation and semantic extension; neological status is evidence- and time-dependent. |
 | 548 | derivational semantic shifts | word-formation-affixes; diminutives; augmentatives; compound-nouns | mapped — embedded | Pages give examples of polarity reversal, category change, evaluative shifts and lexicalised meanings; a systematic semantic taxonomy remains a depth check. |
 | 549 | orthographic effects of derivation | word-formation-affixes; spelling; reading-rules | mapped — embedded | The affix page explicitly covers in-/im-/i-/ir- assimilation and orthographic forms; spelling/reading pages provide adjacent grapheme rules. Check suffix-driven stress and spelling changes systematically. |
 
@@ -1862,13 +1862,13 @@ The repository has one general affix/derivation page, dedicated diminutive and a
 | 538 | verbal derivation | word-formation-affixes | mapped — embedded | Dedicated affix page gives verbal suffixes -izar, -ecer and -ificar and examples; verify productivity restrictions by base class. |
 | 539 | adverb formation | mente-formation; adverbs-overview | mapped — dedicated | Dedicated -mente page explains feminine adjective base + -mente, examples and lexical restrictions. |
 | 540 | conversion / zero derivation | word-formation-affixes | mapped — embedded | The affix page explicitly contrasts suffixation with conversion (falar → fala), but gives limited diagnostics and category-shift classes. |
-| 541 | compounding | word-formation-affixes (no explicit owner) | partial | The general derivation page does not establish compounding as a productive morphological process. No dedicated compounding overview was identified. |
+| 541 | compounding | `compounding-and-lexical-creation` — `word-formation.ts` | mapped — dedicated (draft); claim-level review open | Dedicated overview now establishes composition types, base combinations, word-class range and productivity limits; it does not imply that every possible compound pattern is productive. |
 | 542 | compound nouns | nouns; word-formation-affixes | mapped — dedicated | The canonical `compound-nouns` page defines compound nouns, distinguishes internal structures (including verb-base + noun, noun + noun and noun + adjective), and explains component-sensitive plural formation with examples such as `guarda-chuva`, `segunda-feira`, `obra-prima` and `amor-perfeito`. |
-| 543 | compound adjectives | adjectives; word-formation-affixes | partial | Adjective pages cover agreement/position/meaning, but no systematic compound-adjective formation or agreement treatment was identified. |
-| 544 | compound verbs | verbs; word-formation-affixes | partial | Verb pages cover inflection and lexical valency, but no compound-verb formation system was identified. |
-| 545 | lexicalisation | word-formation-affixes | partial | Lexicalisation is mentioned as a restriction on suffix choice, but semantic opacity, productivity loss and the productive/stored-lexeme boundary are not systematically taught; retain Partial. |
+| 543 | compound adjectives | `compounding-and-lexical-creation` — `word-formation.ts` | mapped — dedicated (draft); claim-level review open | Explicit compound-adjective section distinguishes morphological coordination from morphosyntactic coordination and demonstrates gender/number marking with examples. |
+| 544 | compound verbs | `compounding-and-lexical-creation` — `word-formation.ts` | mapped — dedicated (draft); claim-level review open | Dedicated section establishes the lexical/syntactic boundary and a cautious, attested example set; further lexical inventory remains outside this guide's scope. |
+| 545 | lexicalisation | `compounding-and-lexical-creation` — `word-formation.ts` | mapped — dedicated (draft); claim-level review open | Explicit treatment of lexicalisation and the boundary between a productive pattern and a stored lexical unit; the phenomenon remains gradient, not binary. |
 | 546 | productive vs lexicalised derivation | word-formation-affixes | mapped — dedicated | Dedicated page distinguishes productive patterns from fixed lexical outputs and provides explicit counterexamples to free derivation. |
-| 547 | neologism formation | word-formation-affixes | partial | The affix page describes productive patterns in general but does not provide a systematic account of neologism formation, acceptability, borrowing, compounding and lexical diffusion. |
+| 547 | neologism formation | `compounding-and-lexical-creation` — `word-formation.ts` | mapped — dedicated (draft); claim-level review open | Includes a cautious neologism taxonomy and an evidence workflow based on dated attestations, dictionaries and corpora; does not label every unfamiliar item a neologism. |
 | 548 | derivational semantic shifts | word-formation-affixes; diminutives; augmentatives | mapped — embedded | Examples show reversative vs negative des-, lexicalised in- forms and evaluative shifts in diminutives/augmentatives. A fuller semantic taxonomy remains a depth check. |
 | 549 | orthographic effects of derivation | word-formation-affixes; spelling | mapped — embedded | The affix page explicitly explains in- assimilation to im-/i-/ir- and gives spelling patterns; spelling pages supply broader orthographic context. |
 
