@@ -755,7 +755,7 @@ Added and registered the dedicated `right-dislocation` page; the existing `topic
 
 The PT-PT account is based on Abalada (2011). PT-BR examples are drawn from De Rosa (2021), whose written heritage-speaker corpus contained no attested antitopics; examples are therefore marked as typological illustrations, not corpus frequency evidence. Garassino (2024) supplies a peer-reviewed Romance overview. The page remains a draft.
 
-Both repeated crosswalk rows are reconciled to `mapped — dedicated (draft)`; the active Partial register removes 428. Remaining inventory: **24 IDs** (12 exact `partial`, 12 qualified); progress **117/143 (81.8%)**. Claim-level verification and independent specialist review remain open.
+Both repeated crosswalk rows are reconciled to `mapped — dedicated (draft)`; the active Partial register removes 428. At that stage, remaining inventory: **26 IDs** (14 exact `partial`, 12 qualified); progress **117/143 (81.8%)**. Claim-level verification and independent specialist review remain open.
 
 
 ## 2026-12-04 resolution — units 442 and 443
