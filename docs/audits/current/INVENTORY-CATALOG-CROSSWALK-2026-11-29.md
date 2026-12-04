@@ -3,7 +3,7 @@
 **Baseline:** main SHA a0ddc6db8580aa93e8d14bcf1154d23d3788013b  
 **Audit branch:** audit/coverage-benchmark-2026-11-29  
 **Scope source:** docs/CANONICAL-GRAMMAR-INVENTORY.md (889 numbered units)  
-**Implementation source:** src/content/catalog.ts (377 unique IDs at the current audit HEAD)
+**Implementation source:** src/content/catalog.ts (424 unique IDs at the current audit HEAD)
 
 ## 1. Method and interpretation
 
@@ -3147,5 +3147,5 @@ All four matching crosswalk rows now map to dedicated draft owners. Partial-fami
 - **263** → strengthened the existing `lexical-aspect-classes` owner in `semantics.ts`: states, activities, accomplishments and achievements; predicate/argument sensitivity; telicity; and `durante` vs `em` diagnostics. No duplicate page was created.
 - **288** → expanded `time-adverbs` and `ja-ainda`: deictic and anaphoric time, reference-time anchoring, frequency, duration, starting/ending boundaries, and interaction with tense/aspect. Corpus-based `por/durante` variation is qualified rather than reduced to a regional binary.
 - **289** → added the dedicated draft `indicative-overview` page and catalog entry, covering the function of indicativo, its tense map, compound forms, future/epistemic readings, and terminology variation.
-- All three units now have visible dedicated draft owners. The register falls from **34 to 31 Partial-family IDs**: **19 exact `partial` and 12 qualified**. Catalog: **377 unique IDs**. Crosswalk remains 1,320 rows / 889 inventory IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts.
+- All three units now have visible dedicated draft owners. The register falls from **34 to 31 Partial-family IDs**: **19 exact `partial` and 12 qualified**. Catalog: **424 unique IDs**. Crosswalk remains 1,320 rows / 889 inventory IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts.
 - **TDD RED:** test-only HEAD `d31609f` failed exactly at the three missing content contracts (271 passed, 3 failed; [Validate static site run 47369995186](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47369995186)). Reference QA on that test-only HEAD passed [run 47369995120](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47369995120). Final implementation requires fresh exact-HEAD CI; draft status and claim-level review remain open.
