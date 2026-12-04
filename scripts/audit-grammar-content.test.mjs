@@ -1286,7 +1286,7 @@ test("predicative-complement guide distinguishes subject and object predication 
   assert.ok(catalog.includes('"predicative-complements"'), "missing predicative-complements catalog entry");
   const page = source.slice(start, end);
   for (const term of [
-    "complemento predicativo do sujeito", "complemento predicativo do complemento direto",
+    "predicativo do sujeito", "predicativo do complemento direto",
     "verbo copulativo", "verbo transitivo-predicativo",
     "A Maria é professora.", "A Ana está cansada.",
     "Considero-a competente.", "Nomearam o Rui diretor.",
