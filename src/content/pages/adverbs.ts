@@ -1,6 +1,6 @@
 import type { GrammarPage } from "../types";
 import { ex, mistake, page } from "../helpers";
-const p=(id:string,slug:string,titleUk:string,titlePt:string,titleEn:string,summary:string,intro:string,teachingNote:string,examples:GrammarPage["examples"],related:string[]=[]):GrammarPage=>({id,slug,category:"adverbs",titleUk,titlePt,titleEn,summary,aliases:[titleUk,slug],related,intro:teachingNote ? `${intro}\n\n${teachingNote}` : intro,examples,markers:[],mistakes:[]});
+const p=(id:string,slug:string,titleUk:string,titlePt:string,titleEn:string,summary:string,intro:string,teachingNote:string,examples:GrammarPage["examples"],related:string[]=[],sources:GrammarPage["sources"]=[]):GrammarPage=>({id,slug,category:"adverbs",titleUk,titlePt,titleEn,summary,aliases:[titleUk,slug],related,intro:teachingNote ? `${intro}\n\n${teachingNote}` : intro,examples,markers:[],mistakes:[],sources});
 export const pages:GrammarPage[]=[
 p("adverbs-overview","overview","Прислівники: огляд","Advérbios","Adverbs overview","Час, місце, спосіб, міра та оцінка.","Прислівник може модифікувати дієслово, прикметник, інший прислівник або ширше висловлення. Клас неоднорідний: частина форм лексична, частина продуктивно утворюється від прикметників. Важливо не змішувати прислівникову функцію з прикметниковою: у «É muito interessante» «muito» модифікує прикметник «interessante», тоді як у «Ele fala muito» воно модифікує дієслівну групу.","Позицію прислівника визначайте разом із його сферою дії та семантичним типом.",[{pt:"Ele fala bem.",uk:"Він добре говорить."},{pt:"É muito interessante.",uk:"Це дуже цікаво."},{pt:"Ele fala muito.",uk:"Він багато говорить."}],["adverb-position","adverbs-degree"]),
 p("mente-formation","mente","Прислівники на -mente","Advérbios em -mente","-mente adverbs","Продуктивне утворення прислівників способу.","До жіночої форми прикметника додається -mente: rápida → rapidamente, clara → claramente. Не кожне слово допускає механічне додавання цього суфікса.","Перевіряйте лексичну основу та орфографію.",[{pt:"rápido → rapidamente",uk:"швидко"},{pt:"claro → claramente",uk:"ясно"}],["word-formation-affixes","adverb-position"]),
@@ -44,5 +44,26 @@ p("adverb-position","position","Позиція прислівника","Posiçã
     ],
   }),
 p("sim-nao-emphasis","sim-nao","sim і não як відповіді та фокус","Sim e não","Yes/no and emphasis","Ствердження, заперечення та фокусування.","sim і não можуть бути самостійними відповідями або частиною ширшої конструкції. Повторення заперечення не завжди є помилкою: у португальській воно має системні функції.","Розрізняйте лексичне заперечення й прагматичне підтвердження.",[{pt:"Sim, vou.",uk:"Так, піду."},{pt:"Não, não vou.",uk:"Ні, не піду."}],["negation-nao","double-negation"]),
-p("adverbs-degree","degree","Прислівники міри","Advérbios de grau","Degree adverbs","muito, pouco, bastante, tão та інші модифікатори.","Прислівники міри змінюють інтенсивність прикметника, прислівника або дієслова. muito має різну поведінку як прислівник і як квантор при іменнику.","Порівнюйте muito trabalho та trabalhar muito: граматична функція різна.",[{pt:"muito trabalho",uk:"багато роботи"},{pt:"trabalhar muito",uk:"багато працювати"},{pt:"muito interessante",uk:"дуже цікаво"}],["quantifiers-overview","comparatives"])
+p(
+"adverbs-degree","degree","Прислівники міри та фокусувальні модифікатори","Advérbios de grau e focalização","Degree and focus adverbs",
+"Модифікатори ступеня, групи іменника та фокусу: muito, quase, até, mesmo.",
+"Прислівникова одиниця може мати сферою дії не лише дієслово чи прикметник, а й цілу іменну групу. У «Gosto de quase todos os desportos» майже модифікує групу «todos os desportos», а не дієслово gostar: прономіналізація дає «Gosto disto», а не «Quase gosto disto». У граматиках, що розрізняють quantificational adverbs, quase може описуватися як кількісний прислівник із семантикою, близькою до quantificador. До фокусувальних одиниць належать também, até, só, apenas, mesmo та складені форми на кшталт até mesmo; їхня позиція змінює фокус і сферу дії.",
+"Не ототожнюйте семантичну сферу дії з автоматичною синтаксичною функцією. «Muito trabalho» містить кількісне визначення при іменнику, «muito interessante» — модифікатор ступеня прикметника, «trabalhar muito» — модифікатор дієслівної групи. «Mesmo» не має однієї функції в усіх позиціях: порівнюйте «Ele esperava mesmo uma boa nota», «Mesmo ele esperava uma boa nota» та «Ele mesmo esperava uma boa nota».",
+[
+{pt:"Gosto de quase todos os desportos.",uk:"Мені подобаються майже всі види спорту.",note:"quase має сферою дії всю іменну групу todos os desportos."},
+{pt:"Gosto disto.",uk:"Мені це подобається.",note:"Заміна всього прийменникового компонента одним займенником підтверджує його цілісність."},
+{pt:"Até o professor se riu.",uk:"Навіть учитель засміявся.",note:"até вводить включений до множини несподіваний елемент."},
+{pt:"Ele esperava mesmo uma boa nota.",uk:"Він справді / таки сподівався на добру оцінку.",note:"mesmo може підсилювати предикацію; інша позиція змінює сферу дії."},
+{pt:"Mesmo ele esperava uma boa nota.",uk:"Навіть він сподівався на добру оцінку.",note:"mesmo фокусує підмет."},
+{pt:"muito trabalho",uk:"багато роботи",note:"Кількісний модифікатор іменника; не тотожний прислівниковому muito."},
+{pt:"trabalhar muito",uk:"багато працювати",note:"muito модифікує дієслівну групу."},
+{pt:"muito interessante",uk:"дуже цікавий",note:"muito модифікує ступінь прикметника."}
+],
+["quantifiers-overview","comparatives","adverb-scope","modal-particles"],
+[
+{label:"Ciberdúvidas — A função sintática de quase numa frase",url:"https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/a-funcao-sintatica-de-quase-numa-frase/35220"},
+{label:"Ciberdúvidas — A função sintáctica da palavra mesmo",url:"https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/a-funcao-sintactica-da-palavra-mesmo/24475"},
+{label:"Ciberdúvidas — Advérbios que atraem os pronomes átonos",url:"https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/adverbios-que-atraem-os-pronomes-atonos-proclise/35696"},
+{label:"Gramática do Português — Fundação Calouste Gulbenkian, Vol. II, pp. 1657–1659",url:"https://gulbenkian.pt/publications/gramatica-do-portugues-vol-ii/"}
+])
 ];
