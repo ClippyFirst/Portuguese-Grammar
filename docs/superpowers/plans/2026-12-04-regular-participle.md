@@ -28,8 +28,8 @@
 
 ### 4. Verification
 - [x] Confirm the RED run reached the new assertion and failed for the intended missing content.
-- [ ] Run exact-HEAD Reference QA and static-site validation on the final documentation/content HEAD. An intermediate QA run exposed a missing comma after the new page object; fixed in `d821859`.
-- [ ] Inspect test totals, typecheck, lint, content audit, production/static build, sitemap and artifact checks.
+- [x] Exact-HEAD verification on `925cf62`: Reference QA [47384504695](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47384504695) and Validate static site [47384504660](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47384504660) both succeeded.
+- [x] 279/279 unit tests and 60/60 additional static checks passed; typecheck, lint, content audit, production/static build, sitemap and artifact verification all succeeded.
 - [x] Keep PR #14 open, Draft and unmerged; leave `main` untouched.
 
 ## Current disposition

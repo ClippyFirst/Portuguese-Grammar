@@ -27,8 +27,8 @@
 - [x] Remove 408 from the active Partial list and recompute totals.
 
 ### 4. Verification
-- [ ] Run exact-HEAD Reference QA and static-site validation.
-- [ ] Inspect tests, typecheck, lint, content audit, build, sitemap and artifact verification.
+- [x] Exact-HEAD Reference QA [47384504695](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47384504695) and Validate static site [47384504660](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47384504660) succeeded on `925cf62`.
+- [x] 279/279 unit tests and 60/60 additional static checks passed; typecheck, lint, content audit, build, sitemap and artifact verification all succeeded.
 - [x] Keep PR #14 open and Draft; leave `main` untouched.
 
 ## Current disposition
