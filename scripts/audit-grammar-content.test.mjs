@@ -1261,8 +1261,8 @@ test("alternative-question guide distinguishes choice questions from polar and w
   const start = source.indexOf('id: "alternative-questions"');
   assert.notEqual(start, -1, "missing canonical alternative-questions page");
   assert.ok(catalog.includes('"alternative-questions"'), "missing alternative-questions catalog entry");
-  const end = source.indexOf('\n  },', start);
-  const page = source.slice(start, end === -1 ? undefined : end + 4);
+  const end = source.indexOf('id: "porque-forms"', start);
+  const page = source.slice(start, end === -1 ? undefined : end);
   for (const term of [
     "interrogativas alternativas", "coordenação disjuntiva",
     "Queres queijo ou preferes fruta?", "A aula é às 10h ou às 11h?",
