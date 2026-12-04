@@ -1156,3 +1156,55 @@ test("spatial, nominal-government, comparison and preposition-choice guides cove
     assert.ok(comparisons.includes(term), "comparison guide must distinguish " + term);
   }
 });
+
+
+test("lexical aspect guide teaches all four classes with compositional diagnostics", () => {
+  const source = fs.readFileSync("src/content/pages/semantics.ts", "utf8");
+  const start = source.indexOf('id: "lexical-aspect-classes"');
+  const end = source.indexOf('id: "event-structure"', start);
+  assert.notEqual(start, -1, "missing lexical-aspect-classes page");
+  assert.notEqual(end, -1, "missing following event-structure boundary");
+  const page = source.slice(start, end);
+  for (const term of [
+    "estado", "atividade", "accomplishment", "achievement",
+    "durante uma hora", "em uma hora", "ler", "o relatório",
+    "argument", "telic", "atélico", "PT-PT", "PT-BR",
+  ]) {
+    assert.ok(page.toLowerCase().includes(term.toLowerCase()), "lexical-aspect guide must teach " + term);
+  }
+});
+
+test("time-adverbs guide maps temporal location, reference time, frequency and duration", () => {
+  const source = fs.readFileSync("src/content/pages/adverbs-production-2.ts", "utf8");
+  const start = source.indexOf('id: "time-adverbs"');
+  const end = source.indexOf("\n  })]", start);
+  assert.notEqual(start, -1, "missing time-adverbs page");
+  assert.notEqual(end, -1, "missing time-adverbs page boundary");
+  const page = source.slice(start, end);
+  for (const term of [
+    "já", "ainda", "ontem", "amanhã", "naquele momento",
+    "todos os dias", "duas vezes por semana", "durante",
+    "por", "há três anos", "desde", "até", "reference time",
+    "pretérito", "imperfect", "PT-PT", "PT-BR",
+  ]) {
+    assert.ok(page.toLowerCase().includes(term.toLowerCase()), "time-adverbs guide must teach " + term);
+  }
+});
+
+test("indicative overview has its own canonical page and maps the finite indicative system", () => {
+  const source = fs.readFileSync("src/content/pages/moods.ts", "utf8");
+  const catalog = fs.readFileSync("src/content/catalog.ts", "utf8");
+  const start = source.indexOf('id: "indicative-overview"');
+  assert.notEqual(start, -1, "missing indicative-overview page");
+  assert.ok(catalog.includes('"indicative-overview"'), "missing indicative-overview catalog entry");
+  const end = source.indexOf('\n  {\n    id:', start + 1);
+  const page = source.slice(start, end === -1 ? undefined : end);
+  for (const term of [
+    "Presente do indicativo", "Pretérito perfeito", "Pretérito imperfeito",
+    "Mais-que-perfeito", "Futuro do indicativo", "Condicional",
+    "assertion", "proposição", "indicative-vs-subjunctive",
+    "PT-PT", "PT-BR", "epistémic",
+  ]) {
+    assert.ok(page.toLowerCase().includes(term.toLowerCase()), "indicative overview must teach " + term);
+  }
+});
