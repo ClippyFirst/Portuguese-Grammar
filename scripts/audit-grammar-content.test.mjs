@@ -1219,7 +1219,7 @@ test("ja and ainda page distinguishes reference time, persistence and negated ex
   const page = source.slice(start, end);
   for (const term of [
     "Já não trabalho naquela empresa.", "Ainda não trabalho naquela empresa.",
-    "reference time", "expectativa", "presupposição", "PT-PT", "PT-BR",
+    "reference time", "expectativa", "pressuposição", "PT-PT", "PT-BR",
   ]) {
     assert.ok(page.toLowerCase().includes(term.toLowerCase()), "ja-ainda page must distinguish " + term);
   }
