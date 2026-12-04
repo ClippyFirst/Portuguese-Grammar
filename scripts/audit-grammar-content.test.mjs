@@ -1008,3 +1008,24 @@ test("negative pronoun guide distinguishes independent pronouns from determiners
     assert.ok(page.includes(term), "missing negative-pronoun distinction: " + term);
   }
 });
+
+
+test("phrase-internal structure guide distinguishes AdjP, AdvP, noun complements, modifiers, apposition and adjective complements", () => {
+  const source = fs.readFileSync("src/content/pages/syntax.ts", "utf8");
+  const start = source.indexOf('id: "phrase-internal-structure"');
+  assert.notEqual(start, -1);
+  const end = source.indexOf('\n  {\n    id:', start + 1);
+  const page = source.slice(start, end > start ? end : undefined);
+
+  assert.match(page, /status: "draft"/);
+  for (const term of [
+    "adjective phrase", "adverb phrase", "complement of the noun",
+    "modifier of the noun", "apposition", "complement of the adjective",
+    "muito inteligente", "muito devagar", "a destruição da ponte",
+    "os alunos atentos", "os alunos, atentos,", "difícil de resolver",
+    "complemento do nome", "modificador restritivo", "aposto",
+    "Ciberdúvidas", "Portuguese Syntax",
+  ]) {
+    assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing phrase-structure coverage: " + term);
+  }
+});
