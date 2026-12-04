@@ -1253,3 +1253,24 @@ test("regular participle guide explains productive -ado/-ido formation and agree
     assert.ok(page.toLowerCase().includes(term.toLowerCase()), "regular participle guide must teach " + term);
   }
 });
+
+
+test("alternative-question guide distinguishes choice questions from polar and wh questions", () => {
+  const source = fs.readFileSync("src/content/pages/questions.ts", "utf8");
+  const catalog = fs.readFileSync("src/content/catalog.ts", "utf8");
+  const start = source.indexOf('id: "alternative-questions"');
+  assert.notEqual(start, -1, "missing canonical alternative-questions page");
+  assert.ok(catalog.includes('"alternative-questions"'), "missing alternative-questions catalog entry");
+  const end = source.indexOf('\n  },', start);
+  const page = source.slice(start, end === -1 ? undefined : end + 4);
+  for (const term of [
+    "interrogativas alternativas", "coordenação disjuntiva",
+    "Queres queijo ou preferes fruta?", "A aula é às 10h ou às 11h?",
+    "Prometes-me isso ou não?", "alternativas", "escolha",
+    "polar", "wh-questions", "question-tags",
+    "pergunta indireta", "Não sei se", "sim ou não",
+    "Pragmática: uma introdução", "Associação Portuguesa de Linguística",
+  ]) {
+    assert.ok(page.toLowerCase().includes(term.toLowerCase()), "alternative-question guide must teach " + term);
+  }
+});
