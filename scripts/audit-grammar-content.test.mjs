@@ -1402,3 +1402,32 @@ test("subject and predicative clause guide distinguishes clause functions and po
     "28113", "24141", "31454", "37334",
   ]) assert.ok(page.includes(term), "missing subject/predicative clause distinction: " + term);
 });
+
+
+test("passive-agent guide distinguishes agent, cause, instrument and alternative prepositions", () => {
+  const source = fs.readFileSync("src/content/pages/passive.ts", "utf8");
+  const start = source.indexOf('p("agent-expression"');
+  const end = source.indexOf("\n];", start);
+  assert.notEqual(start, -1, "missing canonical agent-expression page");
+  const page = source.slice(start, end);
+  for (const term of [
+    "complemento agente da passiva", "por", "de", "corresponde ao sujeito",
+    "A decisão foi anunciada ontem.", "instrumento", "causa", "complemento do adjetivo",
+    "Ciberdúvidas", "7486", "35100",
+  ]) assert.ok(page.includes(term), "missing agent-expression distinction: " + term);
+});
+
+test("impersonal-constructions page covers meteorological predicates and personal figurative uses", () => {
+  const source = fs.readFileSync("src/content/pages/passive.ts", "utf8");
+  const start = source.indexOf('p("impersonal-constructions"');
+  const end = source.indexOf('p("agent-expression"', start);
+  assert.notEqual(start, -1, "missing canonical impersonal-constructions page");
+  assert.notEqual(end, -1, "missing following canonical page boundary");
+  const page = source.slice(start, end);
+  for (const term of [
+    "chover", "nevar", "trovejar", "ventar", "relampejar",
+    "Faz frio.", "Está frio.", "Está a chover.", "Está chovendo.",
+    "Choveram críticas.", "terceira pessoa do singular", "PT-PT", "PT-BR",
+    "Ciberdúvidas", "5065", "22335",
+  ]) assert.ok(page.includes(term), "missing meteorological predicate distinction: " + term);
+});
