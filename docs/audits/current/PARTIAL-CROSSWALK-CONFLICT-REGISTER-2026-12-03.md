@@ -543,7 +543,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ## Повний актуальний реєстр Partial (звірено з crosswalk на 2026-12-04)
 
-Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. **Залишилося 31 Partial-family ID**: 19 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
+Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниці 333 **залишилося 30 Partial-family ID**: 18 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
 
 | Unit | Inventory topic | Current status | Candidate owner(s) |
 |---:|---|---|---|
@@ -553,7 +553,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 
 | 320 | infinitival clauses | partial | infinitive-vs-subjunctive; personal-infinitive; infinitive-prepositions |
-| 333 | regular participles | partial | participle |
+
 
 | 390 | pragmatic uses of negation | partial | pragmatics-overview; speech-acts; questions-yesno |
 | 408 | alternative questions | partial | questions-yesno; wh-questions |
@@ -587,12 +587,12 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 **Важливі винятки та межі інтерпретації:**
 
 - **198 (`sobre`)** — повторний інвентарний запис; це anomaly, а не автоматичне завдання на нову сторінку.
-- **213** — unmapped candidate; перед створенням сторінки потрібно завершити перевірку всього дерева номінального синтаксису.
+
 - **830, 842, 882 і 888** зберігають кваліфіковані draft/review/alias-статуси. Їх не можна рахувати як повністю закриті.
 - **804 і 805** уже зіставлено з `syntactic-rhetorical-figures` як dedicated draft; **854–859** тепер мають окремого dedicated draft-власника `phrase-internal-structure`. Усі ці одиниці структурно зіставлені, але claim-level review і редакційне затвердження залишаються відкритими.
 - Перелік не є списком 39 відсутніх сторінок: частина одиниць потребує поглиблення чинних сторінок, джерел, варіантних контрастів, прикладів або спеціалістичної перевірки.
 
-**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **39 Partial-family ID**.
+**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **30 Partial-family ID**.
 
 ## 2026-12-03: numeral topics now have dedicated draft owners
 
@@ -723,3 +723,10 @@ Removed these three exact Partial IDs from the active list after verifying their
 | 289 — indicative overview | `indicative-overview` (new canonical page) | **mapped — dedicated (draft)**; now maps the indicative system, simple/compound forms, future/epistemic uses and variety terminology |
 
 These are structural mappings only. The three owners remain draft; source-claim verification, specialist review, regional evidence and publication readiness remain open. The active register now contains **31 IDs** (19 exact `partial`, 12 qualified). Structural progress against the 143-unit Partial worklist: **112/143 (78.3%)**, with 31 remaining. Crosswalk aggregate: 1,320 rows / 889 unique inventory IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts. Catalog: 424 unique IDs.
+
+
+## 2026-12-04 resolution — unit 333 (regular participles)
+
+Expanded the existing canonical `participle` owner in `src/content/pages/gerund.ts`; no duplicate page or catalog route was created. The learner guide now gives the productive regular formation pattern (-ar → -ado; -er/-ir → -ido), a three-class paradigm, examples including `construído`, and a functional contrast among invariable compound-tense participles with `ter/haver`, agreeing passive participles with `ser`, and resultative/adjectival uses with `estar/ficar`. It cross-links the existing irregular and double-participle guides and explicitly cautions against treating auxiliary distribution as an exceptionless rule.
+
+The canonical crosswalk rows for unit 333 now agree on **mapped — dedicated (draft)**. The full current Partial list above removes 333 and corrects the stale 213 exception note; unit 198 remains an inventory anomaly, not a new page request. Current Partial-family inventory: **30 IDs** (18 exact `partial`, 12 qualified). Structural progress: **113/143 (79.0%)**. This is structural ownership only; claim-level verification and specialist review remain open.
