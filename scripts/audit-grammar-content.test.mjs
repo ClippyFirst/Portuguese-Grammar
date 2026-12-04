@@ -1539,3 +1539,21 @@ test("stress-phonology guide scopes secondary stress across PT-BR and PT-PT", ()
   ]) assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing secondary-stress scope: " + term);
   assert.ok(source.includes("10.1590/S0102-44501998000200005") && source.includes("10.3390/languages9110332"), "missing comparative secondary-stress sources");
 });
+
+test("infinitival reduced clauses page maps argument and adverbial functions and diagnoses para", () => {
+  const source = fs.readFileSync("src/content/pages/subordinate-production-4.ts", "utf8");
+  const start = source.indexOf('page({id: "infinitival-reduced-clauses"');
+  const end = source.indexOf('page({id: "gerundial-reduced-clauses"', start);
+  assert.notEqual(start, -1, "missing canonical infinitival reduced clauses page");
+  assert.notEqual(end, -1, "missing infinitival page boundary");
+  const page = source.slice(start, end);
+  for (const term of [
+    "Аргументні / номінальні функції", "Адвербіальні функції",
+    "Ler regularmente faz bem.", "Decidimos sair cedo.", "A vontade de viajar aumentou.",
+    "Gosta de caminhar ao amanhecer.", "Por estar doente, ficou em casa.",
+    "Apesar de estar cansado, continuou.", "A continuar assim, vamos chegar atrasados.",
+    "Pediu para sair.", "Para que os alunos cheguem cedo",
+    "Personal infinitive", "фінітна й нефінітна", "Bick", "Silvano", "Cunha",
+    "10.26334/2183-9077/rapln7ano2020a19", "PT-BR", "PT-PT"
+  ]) assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing infinitival clause distinction: " + term);
+});
