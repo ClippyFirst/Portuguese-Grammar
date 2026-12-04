@@ -12,7 +12,7 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 - **97** inventory IDs have more than one distinct Status value after the current page-first adjudication passes (141 in the original 2026-12-03 baseline).
 - **0** IDs remain with both `mapped — …` and Partial-family statuses (all 44 original mapped-vs-Partial conflicts have now been adjudicated).
-- **26** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
+- **24** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -543,7 +543,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ## Повний актуальний реєстр Partial (звірено з crosswalk на 2026-12-04)
 
-Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333, 408, 421, 390 і 428 **залишилося 26 Partial-family ID**: 14 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
+Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333, 408, 421, 390, 428, 442 і 443 **залишилося 24 Partial-family ID**: 12 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
 
 | Unit | Inventory topic | Current status | Candidate owner(s) |
 |---:|---|---|---|
@@ -557,8 +557,6 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 
 
-| 442 | constituent tests | partial | valency-overview; argument-vs-adjunct; verb-valency-frames |
-| 443 | ambiguity and attachment | partial | word-order; clefts; information-structure |
 | 451 | coordinated adjectives | partial | coordinating; agreement-na |
 | 458 | subject clauses | partial | complement-clauses |
 | 460 | predicative clauses | partial | complement-clauses; ser-estar |
@@ -757,4 +755,14 @@ Added and registered the dedicated `right-dislocation` page; the existing `topic
 
 The PT-PT account is based on Abalada (2011). PT-BR examples are drawn from De Rosa (2021), whose written heritage-speaker corpus contained no attested antitopics; examples are therefore marked as typological illustrations, not corpus frequency evidence. Garassino (2024) supplies a peer-reviewed Romance overview. The page remains a draft.
 
-Both repeated crosswalk rows are reconciled to `mapped — dedicated (draft)`; the active Partial register removes 428. Remaining inventory: **26 IDs** (14 exact `partial`, 12 qualified); progress **117/143 (81.8%)**. Claim-level verification and independent specialist review remain open.
+Both repeated crosswalk rows are reconciled to `mapped — dedicated (draft)`; the active Partial register removes 428. Remaining inventory: **24 IDs** (12 exact `partial`, 12 qualified); progress **117/143 (81.8%)**. Claim-level verification and independent specialist review remain open.
+
+
+## 2026-12-04 resolution — units 442 and 443
+
+Removed units 442 and 443 from the active Partial list after expanding and verifying their canonical page owners:
+
+- **442 — constituent tests:** `phrase-constituents` now explains substitution, movement, coordination, clefting and question-answer diagnostics, with Portuguese examples and explicit cautions about grammaticality, context and the limits of each test.
+- **443 — ambiguity and attachment:** existing `ambiguity-diagnostics` now presents two PP-attachment parses for `Vi o homem com o telescópio`, distinguishes verbal from nominal attachment, adds coordination ambiguity and a relative-clause repair, and discusses context/prosody. It reuses the canonical page also mapped to unit 646; no duplicate page was created.
+
+Both repeated rows per unit in the canonical crosswalk now agree on `mapped — dedicated (draft)`. Current Partial-family inventory: **24 IDs** (12 exact `partial`, 12 qualified); structural progress: **119/143 (83.2%)**. All mapped owners remain drafts; claim-level verification, independent specialist review and publication approval remain open.
