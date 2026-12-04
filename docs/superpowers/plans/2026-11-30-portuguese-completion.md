@@ -932,3 +932,11 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Added two regression tests; source assertions were aligned with canonical page boundaries and helper-managed citations.
 - Reconciled all repeated crosswalk rows; Partial-family inventory decreases from **19 to 17** (5 exact, 12 qualified), with zero mapped-vs-Partial conflicts.
 - Pages remain draft; independent specialist/claim-level review remains open.
+
+
+### Units 862 and 863 — free indirect discourse and denotative particles (2026-12-04)
+
+- Added and catalogued `free-indirect-discourse` in `src/content/pages/discourse.ts`. It contrasts direct/indirect/free indirect reporting, explains voice fusion, narrator vs character deixis, third person and narrative tense cues, and expressive questions/markers. Sources: Dicionário Terminológico, Ciberdúvidas and Cabo Verde 9.º year manual.
+- Expanded `modal-particles` in `src/content/pages/pragmatics.ts` with the traditional `palavras denotativas` taxonomy, scoped to the Brazilian NGB tradition rather than presented as a universal word class. Added examples for inclusion, exclusion, designation, emphasis, rectification, situation and explanation, and distinctions from adverbs/discourse markers.
+- Added two regression tests. Reconciled crosswalk and Partial register; unresolved Partial-family count decreases from **17 to 15** (3 exact, 12 qualified), with zero mapped-vs-Partial conflicts.
+- Draft status remains; independent specialist review and claim-level verification remain open.
