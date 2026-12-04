@@ -1429,7 +1429,7 @@ test("impersonal-constructions page covers meteorological predicates and persona
   for (const term of [
     "chover", "nevar", "trovejar", "ventar", "relampejar",
     "Faz frio hoje.", "Está frio hoje.", "Está a chover.", "Está chovendo há horas.",
-    "Choveram críticas.", "terceira pessoa do singular", "PT-PT", "PT-BR",
+    "Choveram críticas depois do anúncio.", "terceira pessoa do singular", "PT-PT", "PT-BR",
     "Ciberdúvidas", "5065", "22335",
   ]) assert.ok(page.includes(term), "missing meteorological predicate distinction: " + term);
 });
@@ -1518,7 +1518,7 @@ test("syntactic-rhetorical-figures guide distinguishes construction, rhetorical 
     "pleonasmo", "hipérbato", "anástrofe", "anacoluto", "assíndeto", "polissíndeto",
     "A mim, parece-me", "Subiu para cima", "As pernas parecia que tinham desaprendido de andar.",
     "A Maria, ninguém a viu.", "Entrou, sentou-se, abriu a carta",
-    "sintаксис", "Ciberdúvidas", "7037", "29436", "15745",
-    "пара таксис", "стилістичн"
+    "синтаксич", "Ciberdúvidas", "7037", "29436", "15745",
+    "паратаксис", "стилістичн"
   ]) assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing rhetorical-figure distinction: " + term);
 });
