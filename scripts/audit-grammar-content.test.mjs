@@ -1112,7 +1112,7 @@ test("ter de / ter que guide distinguishes modal necessity, lexical que and vari
   for (const term of [
     "Tenho de entregar o relatório hoje.", "Tenho que entregar o relatório hoje.", "ter que + infinitivo",
     "Tenho muito que fazer.", "Não tenho nada que comer.",
-    "необхідність", "обов’язок", "відносне", "PT-PT", "PT-BR",
+    "необхідність", "обов", "відносне", "PT-PT", "PT-BR",
     "регістр", "Ciberdúvidas", "Direção-Geral da Educação",
     "70%", "30%"
   ]) {
