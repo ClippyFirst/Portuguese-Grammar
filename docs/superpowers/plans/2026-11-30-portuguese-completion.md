@@ -940,3 +940,12 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Expanded `modal-particles` in `src/content/pages/pragmatics.ts` with the traditional `palavras denotativas` taxonomy, scoped to the Brazilian NGB tradition rather than presented as a universal word class. Added examples for inclusion, exclusion, designation, emphasis, rectification, situation and explanation, and distinctions from adverbs/discourse markers.
 - Added two regression tests. Reconciled crosswalk and Partial register; unresolved Partial-family count decreases from **17 to 15** (3 exact, 12 qualified), with zero mapped-vs-Partial conflicts.
 - Draft status remains; independent specialist review and claim-level verification remain open.
+
+
+### Units 842 and 882 — answer fragments and minimal answers (2026-12-04)
+
+- Expanded canonical `minimal-answers` in `src/content/pages/syntax-closure-2.ts` from yes/no responses to short answer fragments across wh-questions (NP, PP, locative and temporal responses), contrastive corrections, and context-recoverable ellipsis. Kept polarity-sensitive `sim/não` and verb-repeat coverage.
+- Added a diagnostic distinction between fragment answers, independent particles/discourse markers and syntactic ellipsis; cautions that analyses can differ and must be context-grounded.
+- Sources: André Eliseu, *Sintaxe do Português*; Ciberdúvidas on elliptical clauses; Ana Lúcia Santos, *Minimal Answers*; Cambridge *The Syntax of Portuguese*; Gulbenkian *Gramática do Português*; DGE terminology.
+- Added a regression test. Reconciled both crosswalk units to the canonical page; `minimal-yes-no-answers` remains a compatibility alias, not a duplicate grammar page.
+- Partial-family inventory decreases from **15 to 13** (2 exact, 11 qualified), with zero mapped-vs-Partial conflicts. Canonical page remains in review; alias remains draft.
