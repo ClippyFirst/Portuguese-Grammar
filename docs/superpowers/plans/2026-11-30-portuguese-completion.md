@@ -801,3 +801,14 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Added and catalogued one page for conformative, proportional, modal/hypothetical and locative linking, with a careful distinction between conjunctions and relative/interrogative adverbs.
 - Added contrastive diagnostics for Ukrainian-Portuguese conjunction equivalents.
 - Reconciled units 798–801 and 812. Remaining Partial-family count: 58. Grammar/source review and editorial QA remain open.
+
+
+### Phrase-internal structure implementation — units 854–859 (2026-12-04)
+
+- Added the dedicated learner-facing draft `phrase-internal-structure` in `src/content/pages/syntax.ts` and registered it in `src/content/catalog.ts`.
+- Covers adjective phrases (AdjP), adverb phrases (AdvP), complements of nouns, noun modifiers, apposition, and complements of adjectives. Distinguishes head-selected complements from degree modifiers, restrictive from appositive modification, and syntactic apposition from selected nominal complements.
+- Added Portuguese examples, Ukrainian functional contrasts, and framework/variety caveats. Grounding: Eckhard Bick's *Portuguese Syntax* (AdjP/AdvP and group-level functions), Ciberdúvidas on noun/adjective complements and modifiers, and the Tycho Brahe Portuguese parsing manual.
+- **TDD evidence:** regression test added first in commit `519a055`. Static-site run [47297238128](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47297238128) showed the expected RED failure at the missing page assertion (265/266 tests passed). After implementation, Reference QA [47297567424](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47297567424) passed typecheck, lint, content audit and build; exact-head Reference QA [47297610237](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47297610237) also passed on `0547867`. Static-site validation for that exact source head was still running when this plan note was prepared; the subsequent documentation-only commits require a fresh exact-HEAD check.
+- Reconciled all six crosswalk rows for units 854–859 to `mapped — dedicated (draft); claim-level review open`. Refreshed the Partial register and current summary.
+- Current structural inventory: **1,320 rows / 889 unique IDs / 97 IDs with differing repeated statuses / 0 mapped-vs-Partial conflicts / 52 Partial-family IDs**. These are structural dispositions, not publication readiness.
+- PR #14 remains draft and unmerged; `main` is untouched.
