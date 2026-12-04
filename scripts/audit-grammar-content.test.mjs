@@ -889,8 +889,8 @@ test("adjective coordination guide teaches shared modification, order and agreem
   const page = source.slice(start, end);
   assert.match(page, /As literaturas brasileira e portuguesa/);
   assert.match(page, /nos domingos anterior e posterior ao Natal/);
-  assert.match(page, /antepos|pré-nomin/i);
-  assert.match(page, /pospos|pós-nomin/i);
+  assert.match(page, /antepos|pré-nomin|передіменник/i);
+  assert.match(page, /pospos|pós-nomin|післяіменник/i);
   assert.match(page, /mais próximo|найближч/i);
   assert.match(page, /ambiguidade|неоднознач/i);
   assert.match(page, /Ciberdúvidas/);
