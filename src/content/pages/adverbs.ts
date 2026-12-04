@@ -1,6 +1,6 @@
 import type { GrammarPage } from "../types";
 import { ex, mistake, page } from "../helpers";
-const p=(id:string,slug:string,titleUk:string,titlePt:string,titleEn:string,summary:string,intro:string,teachingNote:string,examples:GrammarPage["examples"],related:string[]=[],sources:GrammarPage["sources"]=[]):GrammarPage=>({id,slug,category:"adverbs",titleUk,titlePt,titleEn,summary,aliases:[titleUk,slug],related,intro:teachingNote ? `${intro}\n\n${teachingNote}` : intro,examples,markers:[],mistakes:[],sources});
+const p=(id:string,slug:string,titleUk:string,titlePt:string,titleEn:string,summary:string,intro:string,teachingNote:string,examples:GrammarPage["examples"],related:string[]=[]):GrammarPage=>({id,slug,category:"adverbs",titleUk,titlePt,titleEn,summary,aliases:[titleUk,slug],related,intro:teachingNote ? `${intro}\n\n${teachingNote}` : intro,examples,markers:[],mistakes:[],sources:id==="adverbs-degree"?[{label:"Ciberdúvidas — A função sintática de quase numa frase",url:"https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/a-funcao-sintatica-de-quase-numa-frase/35220"},{label:"Ciberdúvidas — A função sintáctica da palavra mesmo",url:"https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/a-funcao-sintactica-da-palavra-mesmo/24475"},{label:"Ciberdúvidas — Advérbios que atraem os pronomes átonos",url:"https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/adverbios-que-atraem-os-pronomes-atonos-proclise/35696"},{label:"Gramática do Português — Fundação Calouste Gulbenkian, Vol. II",url:"https://gulbenkian.pt/publications/gramatica-do-portugues-vol-ii/"}]:[]});
 export const pages:GrammarPage[]=[
 p("adverbs-overview","overview","Прислівники: огляд","Advérbios","Adverbs overview","Час, місце, спосіб, міра та оцінка.","Прислівник може модифікувати дієслово, прикметник, інший прислівник або ширше висловлення. Клас неоднорідний: частина форм лексична, частина продуктивно утворюється від прикметників. Важливо не змішувати прислівникову функцію з прикметниковою: у «É muito interessante» «muito» модифікує прикметник «interessante», тоді як у «Ele fala muito» воно модифікує дієслівну групу.","Позицію прислівника визначайте разом із його сферою дії та семантичним типом.",[{pt:"Ele fala bem.",uk:"Він добре говорить."},{pt:"É muito interessante.",uk:"Це дуже цікаво."},{pt:"Ele fala muito.",uk:"Він багато говорить."}],["adverb-position","adverbs-degree"]),
 p("mente-formation","mente","Прислівники на -mente","Advérbios em -mente","-mente adverbs","Продуктивне утворення прислівників способу.","До жіночої форми прикметника додається -mente: rápida → rapidamente, clara → claramente. Не кожне слово допускає механічне додавання цього суфікса.","Перевіряйте лексичну основу та орфографію.",[{pt:"rápido → rapidamente",uk:"швидко"},{pt:"claro → claramente",uk:"ясно"}],["word-formation-affixes","adverb-position"]),
@@ -59,11 +59,5 @@ p(
 {pt:"trabalhar muito",uk:"багато працювати",note:"muito модифікує дієслівну групу."},
 {pt:"muito interessante",uk:"дуже цікавий",note:"muito модифікує ступінь прикметника."}
 ],
-["quantifiers-overview","comparatives","adverb-scope","modal-particles"],
-[
-{label:"Ciberdúvidas — A função sintática de quase numa frase",url:"https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/a-funcao-sintatica-de-quase-numa-frase/35220"},
-{label:"Ciberdúvidas — A função sintáctica da palavra mesmo",url:"https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/a-funcao-sintactica-da-palavra-mesmo/24475"},
-{label:"Ciberdúvidas — Advérbios que atraem os pronomes átonos",url:"https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/adverbios-que-atraem-os-pronomes-atonos-proclise/35696"},
-{label:"Gramática do Português — Fundação Calouste Gulbenkian, Vol. II, pp. 1657–1659",url:"https://gulbenkian.pt/publications/gramatica-do-portugues-vol-ii/"}
-])
+["quantifiers-overview","comparatives","adverb-scope","modal-particles"])
 ];
