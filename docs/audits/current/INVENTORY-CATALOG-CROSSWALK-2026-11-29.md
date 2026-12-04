@@ -1648,8 +1648,8 @@ This pass separates clause skeleton and argument structure from information stru
 | 439 | ellipsis | ellipsis | mapped — dedicated | Dedicated discourse page covers recoverable omission, coordinated structures, null subjects and short answers. |
 | 440 | coordination | coordination | mapped — dedicated | Dedicated syntax page distinguishes coordination from subordination, gives e/mas/ou/nem examples and explains that mood selection is not mechanically determined by clause linkage. |
 | 441 | subordination | coordination; complement-clauses; subordinate-clause pages | mapped — embedded | The syntax overview distinguishes subordination, while subordinate pages cover complement, causal, purpose, conditional and other clause types. |
-| 442 | constituent tests | valency-overview; argument-vs-adjunct; verb-valency-frames | partial | Valency and argument/adjunct pages use omission and selection diagnostics, but no explicit systematic inventory of constituency tests (substitution, movement, coordination, clefting and distribution) was found. |
-| 443 | ambiguity and attachment | word-order; clefts; information-structure | partial | Related pages discuss focus and information structure, but no systematic account of structural ambiguity, attachment alternatives and diagnostic interpretation was identified. |
+| 442 | constituent tests | `phrase-constituents` — `src/content/pages/fundamentals.ts` | mapped — dedicated (draft) | The canonical guide now explicitly covers substitution, movement, coordination, clefting and question-answer diagnostics, with examples and caveats that tests are context-sensitive heuristics. |
+| 443 | ambiguity and attachment | `ambiguity-diagnostics` — `src/content/pages/semantics.ts`; supporting: `phrase-constituents` | mapped — dedicated (draft) | The existing ambiguity guide now gives two distinct PP-attachment parses, verbal vs nominal modification, coordination ambiguity, a relative-clause repair and context/prosody caveats. |
 
 ### Section R interim result
 
