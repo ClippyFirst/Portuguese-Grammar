@@ -1503,8 +1503,8 @@ test("minimal-answers guide covers non-polar answer fragments and recoverable el
   for (const term of [
     "A quem telefonaste?", "À Maria.", "A Luísa veio de comboio?",
     "Não, de carro.", "Quem trouxe o bolo?", "A Ana.",
-    "Onde estiveste?", "Em Lisboa.", "fragmentary responses",
-    "еліпсис", "віднов", "context",
+    "Onde estiveste?", "Em Lisboa.", "respostas fragmentárias",
+    "еліпсис", "віднов", "контекст",
     "Sintaxe do Português", "37858",
   ]) assert.ok(page.includes(term), "missing answer-fragment diagnostic: " + term);
 });
