@@ -49,7 +49,7 @@ export const pages: GrammarPage[] = [
       { label: "Revista GELNE — A perífrase verbal na expressão do aspecto (2020)", url: "https://periodicos.ufrn.br/gelne/article/download/19313/12479/63256" },
     ],
     depth: "high", status: "draft",
-  }
+  },
 
   {
     id: "modality-overview", slug: "modality", category: "semantics",
@@ -220,7 +220,7 @@ export const pages: GrammarPage[] = [
       { label: "Revista GELNE — A perífrase verbal na expressão do aspecto (2020)", url: "https://periodicos.ufrn.br/gelne/article/download/19313/12479/63256" },
     ],
     depth: "high", status: "draft",
-  }
+  },
 
   {
     id: "ambiguity-diagnostics", slug: "ambiguity-diagnostics", category: "semantics",
