@@ -12,7 +12,7 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 - **97** inventory IDs have more than one distinct Status value after the current page-first adjudication passes (141 in the original 2026-12-03 baseline).
 - **0** IDs remain with both `mapped — …` and Partial-family statuses (all 44 original mapped-vs-Partial conflicts have now been adjudicated).
-- **6** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
+- **5** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -568,7 +568,6 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 | 869 | prolepsis as syntactic fronting | partial | topicalization; information-structure |
 | 882 | minimal answers to yes/no questions | partial — review/alias candidate | `minimal-answers` (`syntax-closure-2.ts`, review); `minimal-yes-no-answers` (`reference-production-2.ts`, draft alias) |
-| 888 | secondary stress | partial — embedded draft candidate | stress-phonology (`phonetics.ts`) |
 
 **Важливі винятки та межі інтерпретації:**
 
@@ -832,3 +831,17 @@ The page cites Ciberdúvidas on the taxonomy, anacoluthon vs hipérbato, and asy
 **Unit 869 remains Partial.** The term `prolepsis/prolepse` is used inconsistently for syntactic fronting and narrative anticipation. The existing topicalization page distinguishes left dislocation with resumptive clitics from narrative prolepsis, but does not establish a separate syntactic construction. Specialist terminology reconciliation is still required.
 
 The seven module-backed units are removed from the active Partial list. The Partial-family count decreases from **13 to 6** (remaining units: 198, 320, 583, 830, 869 and 888); structural coverage increases from **130/143 (90.9%) to 137/143 (95.8%)**. No editorial status was upgraded.
+
+
+## Adjudication pass 15 — secondary stress (unit 888, 2026-12-04)
+
+Unit **888** now maps to the existing `stress-phonology` page in `src/content/pages/phonetics.ts` as **mapped — embedded (draft)**. The page explicitly covers secondary prominence in pretonic syllables and distinguishes it from primary lexical stress and orthographic accent.
+
+The content was strengthened with comparative variety evidence:
+- **PT-BR:** Major (2026) describes a rhythmic hierarchy assigning secondary prominence to pretonic syllables.
+- **PT-BR/PT-PT comparison:** Abaurre & Galves (1998) document different and variable secondary-stress placement and relate it to pretonic-vowel reduction.
+- **PT-PT:** Vigário & Martínez-Paricio (2024) report that rhythmic secondary stress is generally not an observable pattern in current speech, while discussing the limited evidence for prosodic feet and prominence.
+
+A regression test checks the canonical page, the variety caveat and the comparative source locators. The page is explicitly marked `draft`; no claim-level or publication status is implied. Acoustic evidence, style-specific distributions and specialist review remain open.
+
+The Partial-family count decreases from **6 to 5** (remaining IDs: 198, 320, 583, 830 and 869); structural coverage increases from **137/143 (95.8%) to 138/143 (96.5%)**. The remaining split is **3 exact `partial` and 2 qualified Partial**. No editorial status was upgraded.
