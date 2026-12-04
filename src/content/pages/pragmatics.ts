@@ -33,7 +33,7 @@ export const pages: GrammarPage[] = [
       mistake("Generalising PT-BR word-order and gesture findings to all Portuguese varieties", "Label the variety and consult independent PT-PT/PALOP evidence", "Наведені мультимодальні й варіантні спостереження мають чітку сферу джерел — PT-BR.")
     ],
     brPt: "У PT-BR досліджено різні позиції clausal não, інтеракційне відхилення та мультимодальні сигнали. Це не означає, що всі мовці або регіони використовують ці моделі однаково.",
-    regional: "Не переносіть конкретні функціональні узагальнення про подвійне/поствербальне não та жести з досліджень PT-BR на PT-PT або PALOP. Для PT-PT потрібні окремі дані про відмову, корекцію й інтеракційне заперечення.";
+    regional: "Не переносіть конкретні функціональні узагальнення про подвійне/поствербальне não та жести з досліджень PT-BR на PT-PT або PALOP. Для PT-PT потрібні окремі дані про відмову, корекцію й інтеракційне заперечення.",
   },
   {
     id: "speech-acts", slug: "speech-acts", category: "pragmatics",
