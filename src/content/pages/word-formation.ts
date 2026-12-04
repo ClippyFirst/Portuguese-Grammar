@@ -187,8 +187,8 @@ export const pages: GrammarPage[] = [
         examples: [
           ex("coronga", "жартівливе PT-BR-утворення періоду пандемії, описане як словозлиття coronavírus + mocoronga", { purpose: "comprehension", note: "Ілюстрація конкретного засвідченого контексту, не нейтральна рекомендація для вживання." }),
           ex("foto ← fotografia; moto ← motocicleta", "усічення; механізм продуктивний, але самі ці слова давно усталені", { purpose: "contrast" }),
-          ex("futebol", "історично адаптоване запозичення з англійської football", { purpose: "comprehension" }),
-          ex("viralizar", "деривація від viral із суфіксом -izar; приклад словотвірного розширення", { purpose: "contrast" }),
+          ex("Sars-Cov-2", "акронімічне утворення й іншомовна форма з медичної термінології", { purpose: "comprehension", note: "У джерелі описано як acronímia та estrangeirismo." }),
+          ex("Sars", "усічена форма Sars-Cov-2", { purpose: "contrast", note: "Джерело фіксує скорочений варіант назви." }),
         ],
       },
     ],
@@ -213,6 +213,7 @@ export const pages: GrammarPage[] = [
       { label: "Ciberdúvidas — Os processos de criação lexical", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/os-processos-de-criacao-lexical/22616" },
       { label: "Ciberdúvidas — Palavras compostas na gramática tradicional (lexicalização)", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/palavras-compostas-na-gramatica-tradicional/30267" },
       { label: "Dores & Cordeiro (orgs.) — Estudos do léxico: diferentes olhares e perspectivas (2022)", url: "https://www.rdpc.uevora.pt/bitstream/10174/33068/1/Estudos%20do%20l%C3%A9xico%20diferentes%20olhares%20e%20perspectivas%20%282022%29.pdf" },
+      { label: "Instituto Politécnico de Macau — Vocabulário do Português (2.ª ed.), Palavras compostas", url: "https://cpclp.ipm.edu.mo/wp-content/uploads/2021/07/eBook_VocabPort_2Ed_PEREIRA_R_IPM.pdf" },
     ],
   },
 ];
