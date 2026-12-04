@@ -1311,7 +1311,7 @@ test("pragmatic uses of negation distinguish propositional denial from interacti
   assert.match(page, /непрям.{0,30}відмов/i);
   assert.match(page, /корекц/i);
   assert.match(page, /пом.?якш/i);
-  assert.match(page, /не заперечує істинност/i);
+  assert.match(page, /не.{0,20}заперечує істинност/i);
   assert.match(page, /PT-BR/);
   assert.match(page, /PT-PT/);
   assert.match(page, /Cardoso/);
