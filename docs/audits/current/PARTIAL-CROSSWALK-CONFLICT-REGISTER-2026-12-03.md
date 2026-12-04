@@ -12,7 +12,7 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 - **97** inventory IDs have more than one distinct Status value after the current page-first adjudication passes (141 in the original 2026-12-03 baseline).
 - **0** IDs remain with both `mapped — …` and Partial-family statuses (all 44 original mapped-vs-Partial conflicts have now been adjudicated).
-- **23** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
+- **21** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -557,8 +557,6 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 
 
-| 458 | subject clauses | partial | complement-clauses |
-| 460 | predicative clauses | partial | complement-clauses; ser-estar |
 | 497 | por vs other agent expressions | partial | agent-expression; prep-por |
 | 505 | meteorological predicates | partial | impersonal-constructions |
 | 583 | regional pronunciation variation | partial | regional; phonetics-overview; consonants-phonetics |
@@ -774,3 +772,8 @@ Both repeated rows per unit in the canonical crosswalk now agree on `mapped — 
 | 451 | **mapped — dedicated (draft)** | Expanded canonical `adjective-coordination` in `src/content/pages/adjectives-production-2.ts`. The page now distinguishes shared modification (`duas casas grandes e bonitas`) from distributive adjective pairs over a plural noun (`os domingos anterior e posterior ao Natal`, `as blusas verde e amarela)); covers `e`/inclusive vs exclusive `ou`, attributive vs predicative coordination, agreement diagnostics, scope ambiguity and disambiguation. Sources include Gulbenkian's *Gramática do Português* and Ciberdúvidas (2010, 2011, 2020, 2023 and 2026). | Draft only. Independent specialist review, claim-level source checking, and fuller PT-BR/PT-PT/corpus verification remain open. |
 
 The canonical crosswalk's two repeated rows for unit 451 now agree on `mapped — dedicated (draft); claim-level review open`. The current Partial-family register decreases from 24 to **23** (11 exact `partial`, 12 qualified). Structural mapping is not publication approval.
+
+
+### Adjudication pass 9 — subject and predicative clauses (2026-12-04)
+
+Units 458 and 460 are now structurally mapped to the new canonical draft page `subject-predicative-clauses` in `src/content/pages/syntax-production-3.ts`. The guide distinguishes a completive clause functioning as subject from a direct-object completive and from a predicative complement after a copular verb. It covers postverbal and preposed subject clauses, infinitival subjects, the limits of `isso` substitution, and inverse copular structures. Four Ciberdúvidas responses and the Gulbenkian *Gramática do Português* are linked in the page. Both units remain draft pending claim-level and specialist review; they are removed from the active Partial register. Partial-family count decreases from 23 to **21** (exact/qualified split to be recalculated from the canonical table after all repeated rows are reconciled).
