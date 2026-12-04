@@ -12,19 +12,19 @@
 
 ### 1. Regression test
 - [x] Add a focused test for canonical ownership, choice-question examples, answer types and boundaries with polar/wh/tag questions.
-- [ ] Record the test-only RED result for the corrected test commit `3efe09769c99f4109f5335224144dd7a023420e1`.
+- [x] Record test-only RED for `3efe09769c99f4109f5335224144dd7a023420e1`: typecheck and lint passed; test failed only because the canonical page was not yet present (`277 passed, 1 failed`). [Static run 47383651826](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47383651826).
 
 ### 2. Add the learner guide
-- [ ] Define alternative interrogatives and the role of disjunctive coordination.
-- [ ] Cover two-or-more option selection and the `ou não` yes/no variant.
-- [ ] Explain indirect alternatives with `se`, plus phrase/clause alternatives and optional `ou...ou`.
-- [ ] Distinguish ordinary declarative disjunction, polar questions, wh-questions and tag questions.
-- [ ] Add source links and qualify regional/prosodic limits.
+- [x] Define alternative interrogatives and the role of disjunctive coordination.
+- [x] Cover two-or-more option selection and the `ou não` yes/no variant.
+- [x] Explain indirect alternatives with `se`, plus phrase/clause alternatives and optional `ou...ou`.
+- [x] Distinguish ordinary declarative disjunction, polar questions, wh-questions and tag questions.
+- [x] Add source links and qualify regional/prosodic limits.
 
 ### 3. Reconcile the audit
-- [ ] Add a catalog row and preserve existing question routes.
-- [ ] Update the crosswalk row for unit 408 to `mapped — dedicated (draft)`.
-- [ ] Remove 408 from the active Partial list and recompute totals.
+- [x] Add a catalog row and preserve existing question routes.
+- [x] Update the crosswalk row for unit 408 to `mapped — dedicated (draft)`.
+- [x] Remove 408 from the active Partial list and recompute totals.
 
 ### 4. Verification
 - [ ] Run exact-HEAD Reference QA and static-site validation.
