@@ -12,7 +12,7 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 - **97** inventory IDs have more than one distinct Status value after the current page-first adjudication passes (141 in the original 2026-12-03 baseline).
 - **0** IDs remain with both `mapped — …` and Partial-family statuses (all 44 original mapped-vs-Partial conflicts have now been adjudicated).
-- **4** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
+- **3** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -565,7 +565,6 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 
 
-| 869 | prolepsis as syntactic fronting | partial | topicalization; information-structure |
 | 882 | minimal answers to yes/no questions | partial — review/alias candidate | `minimal-answers` (`syntax-closure-2.ts`, review); `minimal-yes-no-answers` (`reference-production-2.ts`, draft alias) |
 
 **Важливі винятки та межі інтерпретації:**
@@ -861,3 +860,24 @@ Added sources include Bick, *Portuguese Syntax*, §7.2.1, and Silvano & Cunha (2
 The page remains `draft`; no claim-level or publication status is implied. Exact-head Reference QA and static-site validation passed on source HEAD `e75f8e3`; the static workflow completed **295/295 tests** plus build, sitemap and artifact verification.
 
 The Partial-family count decreases from **5 to 4** (remaining IDs: 198, 583, 830 and 869); structural coverage increases from **138/143 (96.5%) to 139/143 (97.2%)**. The remaining split is **2 exact `partial` and 2 qualified Partial**. No editorial status was upgraded.
+
+
+## Adjudication pass 17 — interjection equivalence (unit 830; content expanded, Partial retained)
+
+Expanded the existing canonical `interjections` page in `src/content/pages/fundamentals-production.ts`. It now contains a function-based contrastive matrix for Ukrainian `ой/гей/хм/та ну!` and Portuguese `ai/ah/oh/ei/alô/psiu/hum/hã/puxa/poxa`, with register and PT-BR/PT-PT caveats. A second table records predicted transfer risks.
+
+**Unit 830 remains Partial.** The transfer ledger is explicitly labelled as hypotheses, not observed learner errors. No learner corpus or documented learner-error evidence was found to substantiate the proposed false-equivalence patterns. The page is a draft and does not turn predictions into empirical claims. Sources include Ciberdúvidas on `ai` and `puxa`, a Ukrainian interjection classification reference, and Só Português.
+
+## Adjudication pass 18 — prolepsis (unit 869, 2026-12-04)
+
+Unit **869** now maps to the existing `syntactic-rhetorical-figures` draft page in `src/content/pages/syntax.ts` as **mapped — dedicated (draft)**. The new subsection separates three uses of `prolepse`:
+
+1. **Traditional syntactic prolepsis/anticipation:** a constituent of a subordinate clause is placed at the left edge of a preceding clause; modern descriptions often analyze the pattern as a topic-comment construction.
+2. **Narrative prolepsis:** a later story event is announced or evoked in advance.
+3. **Rhetorical prolepsis:** a possible objection is anticipated and then refuted.
+
+The page contrasts syntactic anticipation with anacoluthon and supplies constructed examples for each sense. Sources: Lou-Ann Kleppa (2020), *Topic-comment constructions in Jornal Nacional*; Blažka Müller (2024), *Prolepse* in European Portuguese narrative; and the Infopédia dictionary entry. A regression test checks the three-way distinction.
+
+The page remains `draft`; this is a structural mapping, not specialist or publication approval. Exact-head Reference QA and static-site validation passed on source/test HEAD `2c02db8`, including **297/297 tests**, typecheck, lint, content audit, production build, sitemap generation and artifact verification.
+
+The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 830); structural coverage increases from **139/143 (97.2%) to 140/143 (97.9%)**. The remaining split is **1 exact `partial` and 2 qualified Partial**. No editorial status was upgraded.
