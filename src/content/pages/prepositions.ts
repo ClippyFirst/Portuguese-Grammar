@@ -331,3 +331,4 @@ p("verb-preposition","verb-preposition","Дієслово + прийменник
       { label: "Ciberdúvidas — Verbos e preposições", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/a-regencia-de-alguns-verbos/18371", note: "Додатковий довідковий матеріал з дієслівного керування." }
     ]
   },
+];
