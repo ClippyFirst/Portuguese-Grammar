@@ -1655,6 +1655,24 @@ export const pages: GrammarPage[] = [
     ukrainian: "Український дійсний спосіб є корисною функціональною аналогією, але система часових форм та їхні аспектуальні значення не збігаються. Особливо не ототожнюйте українське «зробив» із pretérito perfeito в кожному контексті й не вважайте майбутню форму обов'язково прогнозом.",
     brPt: "Термінологія різниться: PT-PT — conjuntivo та зазвичай condicional; PT-BR — subjuntivo та часто futuro do pretérito. У розмовному PT-BR можливі варіантні форми індикатива в окремих підрядних контекстах, але розподіл залежить від лексичного предиката, прагматики, регістру й мовця.",
     regional: "Основна система indicativo спільна для PT-PT і PT-BR, але окремі форми мають різну частотність та функціональний розподіл. Зокрема, синтетичний imperfeito у прогресивних прочитаннях, складені часи й майбутні/умовні форми слід розглядати разом із різновидом і регістром.",
+    tables: [
+      {
+        caption: "Карта часових форм індикатива",
+        headers: ["Форма", "Типова перспектива", "Приклад"],
+        rows: [
+          ["Presente do indicativo", "Актуальність, звичка, загальний факт або контекстне майбутнє", "Trabalho aqui."],
+          ["Pretérito perfeito simples", "Завершена подія в минулому", "Ontem trabalhei."],
+          ["Pretérito imperfeito", "Фон, стан, звичка або процес у минулому", "Quando era criança, lia muito."],
+          ["Pretérito mais-que-perfeito simples", "Передування минулій точці; книжніший/формальніший ужиток", "Quando cheguei, ela já saíra."],
+          ["Futuro do indicativo", "Майбутня подія або епістемічне припущення", "Amanhã estudarei; estará em casa."],
+          ["Pretérito perfeito composto", "Часто повторювана або тривала ситуація в періоді до теперішнього моменту", "Tenho estudado muito."],
+          ["Mais-que-perfeito composto", "Подія перед іншою минулою подією", "Já tinha terminado."],
+          ["Futuro composto", "Завершення до майбутньої точки або припущення про минуле", "Terei terminado."],
+          ["Condicional / futuro do pretérito", "Гіпотеза, дистанція або майбутнє щодо минулого", "Disse que viria."],
+          ["Condicional composto", "Гіпотетичний або припущений минулий результат", "Teria terminado."],
+        ],
+      },
+    ],
     sources: [
       { label: "Rui Marques — A unitary account of indicative/subjunctive mood choice (Probus, 2024)", url: "https://doi.org/10.1515/probus-2024-2007" },
       { label: "Rui Marques — Conversation and mood in European Portuguese (SemDial)", url: "https://www.semdial.org/anthology/Z22-Marques_semdial_0022.pdf" },
