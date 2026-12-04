@@ -1461,3 +1461,32 @@ test("adverbial-locutions guide includes evidence-based regional and register co
     "Móia", "Alves", "2004", "Porcel Bueno", "2019",
   ]) assert.ok(page.includes(term), "missing adverbial register/variety evidence: " + term);
 });
+
+
+test("free-indirect discourse guide contrasts direct, indirect and free indirect reporting", () => {
+  const source = fs.readFileSync("src/content/pages/discourse.ts", "utf8");
+  const start = source.indexOf('id: "free-indirect-discourse"');
+  assert.notEqual(start, -1, "missing canonical free-indirect-discourse page");
+  const page = source.slice(start, source.indexOf("\n  },", start));
+  for (const term of [
+    "discurso direto", "discurso indireto", "discurso indireto livre",
+    "third person", "imperfeito", "deixis", "narrator", "character",
+    "Amanhã já era tarde.", "Onde estaria Ana?",
+    "Ciberdúvidas", "34345", "34470", "Dicionário Terminológico",
+  ]) assert.ok(page.includes(term), "missing free-indirect discourse diagnostic: " + term);
+});
+
+test("denotative words guide scopes the traditional label and classifies discourse functions", () => {
+  const source = fs.readFileSync("src/content/pages/pragmatics.ts", "utf8");
+  const start = source.indexOf('id: "modal-particles"');
+  const end = source.indexOf('id: "register-and-directness"', start);
+  assert.notEqual(start, -1, "missing canonical modal-particles page");
+  assert.notEqual(end, -1, "missing following canonical page boundary");
+  const page = source.slice(start, end);
+  for (const term of [
+    "palavras denotativas", "Nomenclatura Gramatical Brasileira",
+    "inclusão", "exclusão", "designação", "realce", "retificação", "situação",
+    "explicação", "até", "só", "eis", "aliás", "é que",
+    "Ciberdúvidas", "3559", "Aulete", "Bechara",
+  ]) assert.ok(page.includes(term), "missing denotative-particle taxonomy: " + term);
+});
