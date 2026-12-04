@@ -12,7 +12,7 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 - **97** inventory IDs have more than one distinct Status value after the current page-first adjudication passes (141 in the original 2026-12-03 baseline).
 - **0** IDs remain with both `mapped — …` and Partial-family statuses (all 44 original mapped-vs-Partial conflicts have now been adjudicated).
-- **44** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
+- **39** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -543,7 +543,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ## Повний актуальний реєстр Partial (звірено з crosswalk на 2026-12-04)
 
-Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. **Залишилося 44 Partial-family ID**: 31 зі статусом `partial` та 13 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
+Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. **Залишилося 39 Partial-family ID**: 26 зі статусом `partial` та 13 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
 
 | Unit | Inventory topic | Current status | Candidate owner(s) |
 |---:|---|---|---|
@@ -557,11 +557,6 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 | 289 | indicative overview | partial | indicative-vs-subjunctive; presente; verb-system |
 | 320 | infinitival clauses | partial | infinitive-vs-subjunctive; personal-infinitive; infinitive-prepositions |
 | 333 | regular participles | partial | participle |
-| 341 | aspectual periphrases overview | partial | tense-aspect; periphrases cluster |
-| 343 | continuative constructions | partial | other-periphrases; estar-gerundio; estar-a-infinitive |
-| 344 | terminative constructions | partial | acabar-de; other-periphrases |
-| 349 | continuar a | partial | other-periphrases |
-| 350 | deixar de | partial | impersonal-infinitive; other-periphrases |
 | 357 | ter de / ter que | partial | ter-de |
 | 390 | pragmatic uses of negation | partial | pragmatics-overview; speech-acts; questions-yesno |
 | 408 | alternative questions | partial | questions-yesno; wh-questions |
@@ -598,9 +593,9 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 - **213** — unmapped candidate; перед створенням сторінки потрібно завершити перевірку всього дерева номінального синтаксису.
 - **830, 842, 882 і 888** зберігають кваліфіковані draft/review/alias-статуси. Їх не можна рахувати як повністю закриті.
 - **804 і 805** уже зіставлено з `syntactic-rhetorical-figures` як dedicated draft; **854–859** тепер мають окремого dedicated draft-власника `phrase-internal-structure`. Усі ці одиниці структурно зіставлені, але claim-level review і редакційне затвердження залишаються відкритими.
-- Перелік не є списком 44 відсутніх сторінок: частина одиниць потребує поглиблення чинних сторінок, джерел, варіантних контрастів, прикладів або спеціалістичної перевірки.
+- Перелік не є списком 39 відсутніх сторінок: частина одиниць потребує поглиблення чинних сторінок, джерел, варіантних контрастів, прикладів або спеціалістичної перевірки.
 
-**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **44 Partial-family ID**.
+**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **39 Partial-family ID**.
 
 ## 2026-12-03: numeral topics now have dedicated draft owners
 
@@ -673,3 +668,14 @@ Expanded the existing canonical `irregular-verbs` page in `src/content/pages/ver
 TDD RED: test-only HEAD `33b59ee` failed exactly because the expanded canonical guide was absent (267/268 passed; Validate static site run [47313864027](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47313864027)). The page expansion followed that failure. This is structural mapping only; the page remains draft pending claim-level, regional and editorial review.
 
 Current Partial-family inventory: **44**. Crosswalk aggregate: 1,320 rows / 889 unique IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts. No new catalog identity or route was created.
+
+## 2026-12-04: aspectual and phase periphrases — units 341, 343, 344, 349 and 350
+
+Expanded the existing aspect-overview and continuation-termination pages in src/content/pages/semantics.ts; no duplicate page or catalog ID was created. The overview now distinguishes lexical aspect, grammatical viewpoint and phase operators, and maps inceptive, progressive, continuative, iterative, cessative/terminative and resultative constructions. The detailed phase page explains continuar a, andar a, ficar a, deixar de, parar de, terminar de and the context-sensitive readings of acabar de.
+
+The examples distinguish PT-PT infinitival patterns from frequent PT-BR gerundial patterns without presenting a categorical ban. The source trail includes Ciberdúvidas on lexical vs grammatical aspect and verbal periphrases; Roberlei Bertucci's USP thesis on aspectual verbs in Brazilian Portuguese; Lúcia Moreira Pereira's UCPEL dissertation (sections on Brazilian and European Portuguese); and a Revista GELNE overview of aspectual periphrases.
+
+**TDD RED:** test-only HEAD 65ee3bb failed exactly at the absent integrated phase map (268/269 passed; Validate static site [run 47325412748](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47325412748)). Reference QA [run 47325412725](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47325412725) passed typecheck, lint, content audit and build on the test-only HEAD. Content expansion followed the expected RED failure.
+
+All repeated crosswalk rows for units 341, 343, 344, 349 and 350 now point to the existing expanded draft owners. Unit 357 (ter de / ter que) remains Partial for separate modal-construction and regional/register review. The Partial-family count decreases from 44 to **39**: 26 exact Partial and 13 qualified Partial IDs. Aggregate crosswalk remains 1,320 rows / 889 unique IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts. This is structural draft mapping, not final claim-level approval or publication readiness.
+
