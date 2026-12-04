@@ -246,12 +246,12 @@ export const pages: GrammarPage[] = [
     formulas: [
       { label: "Семантична", pattern: "one form / lexical item → multiple meanings", note: "banco може означати фінансову установу або лаву." },
       { label: "Сфера дії", pattern: "operator A > operator B vs operator B > operator A", note: "Todos não vieram може мати різні прочитання залежно від контексту та інтонації." },
-      { label: "Структурна", pattern: "two parses / attachment sites", note: "Vi o homem com o telescópio: (1) PP com o telescópio як adjunto do verbo — інструмент спостереження; (2) PP як adjunto do nome homem — чоловік із телескопом. Це різні місця прикріплення, а не два значення слова." },
+      { label: "Структурна", pattern: "two parses / attachment sites", note: "Vi o homem com o telescópio: (1) PP com o telescópio як adjunto do verbo (verbal modifier) — інструмент / instrumento спостереження; (2) PP як adjunto do nome homem (modificador do nome; nominal modifier) — чоловік із телескопом. Це різні місця прикріплення, а не два значення слова." },
     ],
     examples: [
-      ex("Vi o homem com o telescópio.", "Я побачив чоловіка з телескопом.", { note: "Структура 1: [Vi [o homem] [PP com o telescópio]] — PP є adjunto do verbo, телескоп — інструмент. Структура 2: [Vi [o homem [PP com o telescópio]]] — PP є adjunto do nome, чоловік має телескоп. Це класична PP attachment ambiguity." }),
+      ex("Vi o homem com o telescópio.", "Я побачив чоловіка з телескопом.", { note: "Структура 1 (estrutura 1): [Vi [o homem] [PP com o telescópio]] — PP є adjunto do verbo, телескоп — інструмент. Структура 2 (estrutura 2): [Vi [o homem [PP com o telescópio]]] — PP є adjunto do nome, чоловік має телескоп. Це класична PP attachment ambiguity." }),
       ex("Vi o homem que estava com o telescópio.", "Я побачив чоловіка, який був із телескопом.", { note: "Відносна клауза (relative clause) явно приєднує опис до homem і усуває інструментальне прочитання." }),
-      ex("Com o telescópio, vi o homem.", "За допомогою телескопа я побачив чоловіка.", { note: "Винесення PP на початок підтримує інструментальне прочитання, але дискурс і просодія все одно важливі." }),
+      ex("Com o telescópio, vi o homem.", "За допомогою телескопа я побачив чоловіка.", { note: "Винесення PP на початок підтримує інструментальне прочитання, але дискурс і просодія (prosódia) все одно важливі." }),
       ex("Velhos homens e mulheres chegaram.", "Старі чоловіки й жінки прийшли.", { note: "Coordination ambiguity: velhos може стосуватися лише homens або всієї координованої групи; переформулюйте, якщо важлива однозначність." }),
       ex("O banco está fechado.", "Банк / лава зачинений(а).", { note: "Лексична неоднозначність слова banco; контекст визначає значення." }),
       ex("Todos não responderam.", "Усі не відповіли / не всі відповіли.", { note: "Сфера дії заперечення може потребувати контексту та перефразування." }),
