@@ -1202,7 +1202,7 @@ test("indicative overview has its own canonical page and maps the finite indicat
   for (const term of [
     "Presente do indicativo", "Pretérito perfeito", "Pretérito imperfeito",
     "Mais-que-perfeito", "Futuro do indicativo", "Condicional",
-    "assertion", "proposição", "indicative-vs-subjunctive",
+    "assertion", "пропозицію", "indicative-vs-subjunctive",
     "PT-PT", "PT-BR", "epistémic",
   ]) {
     assert.ok(page.toLowerCase().includes(term.toLowerCase()), "indicative overview must teach " + term);
@@ -1219,7 +1219,7 @@ test("ja and ainda page distinguishes reference time, persistence and negated ex
   const page = source.slice(start, end);
   for (const term of [
     "Já não trabalho naquela empresa.", "Ainda não trabalho naquela empresa.",
-    "reference time", "expectativa", "pressuposição", "PT-PT", "PT-BR",
+    "reference time", "expectativa", "пресупозиційні", "PT-PT", "PT-BR",
   ]) {
     assert.ok(page.toLowerCase().includes(term.toLowerCase()), "ja-ainda page must distinguish " + term);
   }
