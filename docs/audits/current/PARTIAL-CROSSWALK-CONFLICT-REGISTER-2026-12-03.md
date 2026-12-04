@@ -12,7 +12,7 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 - **97** inventory IDs have more than one distinct Status value after the current page-first adjudication passes (141 in the original 2026-12-03 baseline).
 - **0** IDs remain with both `mapped — …` and Partial-family statuses (all 44 original mapped-vs-Partial conflicts have now been adjudicated).
-- **13** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
+- **6** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -566,14 +566,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 
 
-| 866 | rhetorical/syntactic construction devices overview | partial — draft candidate | syntactic-rhetorical-figures |
-| 867 | pleonasm and pleonastic constructions | partial — draft candidate | syntactic-rhetorical-figures; topicalization |
-| 868 | hyperbaton and anastrophe | partial — draft candidate | syntactic-rhetorical-figures; word-order |
 | 869 | prolepsis as syntactic fronting | partial | topicalization; information-structure |
-| 870 | anacoluthon | partial — draft candidate | syntactic-rhetorical-figures; topicalization |
-| 872 | asyndeton as a marked coordination pattern | partial — draft candidate | syntactic-rhetorical-figures; coordination |
-| 873 | polysyndeton as a marked coordination pattern | partial — draft candidate | syntactic-rhetorical-figures; coordination |
-| 875 | distinction between grammatical construction and stylistic figure | partial — draft candidate | syntactic-rhetorical-figures; word-order; information-structure |
 | 882 | minimal answers to yes/no questions | partial — review/alias candidate | `minimal-answers` (`syntax-closure-2.ts`, review); `minimal-yes-no-answers` (`reference-production-2.ts`, draft alias) |
 | 888 | secondary stress | partial — embedded draft candidate | stress-phonology (`phonetics.ts`) |
 
@@ -821,3 +814,21 @@ The page now covers polar `sim/não` answers, verb repeats and negative-question
 Sources include André Eliseu's *Sintaxe do Português* (fragmentary responses), Ciberdúvidas on elliptical clauses, Ana Lúcia Santos's *Minimal Answers*, Cambridge *The Syntax of Portuguese*, Gulbenkian *Gramática do Português* and DGE terminology.
 
 Added one regression test for non-polar fragments and recoverable ellipsis. The canonical page remains in `review` status; the alias remains a draft compatibility page. Partial-family count decreases from 15 to **13** (2 exact `partial`, 11 qualified), with zero mapped-vs-Partial conflicts.
+
+
+## Adjudication pass 14 — syntactic and rhetorical construction figures (2026-12-04)
+
+Units **866, 867, 868, 870, 872, 873 and 875** now map to the module-backed canonical draft page `syntactic-rhetorical-figures` in `src/content/pages/syntax-advanced.ts`. The catalog entry already existed, but a page-body audit found no corresponding module-backed body; the new page closes that owner gap rather than relying on the catalog record alone.
+
+- **866:** integrated taxonomy of repetition, omission, inversion and construction break; syntax-before-style diagnostic.
+- **867:** distinguishes emphatic/contextual pleonasm from unmotivated redundancy and treats topic–clitic doubling as a construction-sensitive case, not automatically a stylistic error.
+- **868:** distinguishes traditional `hipérbato`/`anástrofe` labels from ordinary subject postposition, topicalization and focus.
+- **870:** contrasts anacoluthon (construction break) with regular left dislocation and a resumptive clitic.
+- **872–873:** contrasts asyndeton and polysyndeton and separates asyndeton from the broader relation of parataxis.
+- **875:** adds a four-step diagnostic: parse syntax, check variety/register, identify markedness, then infer only a context-supported stylistic effect.
+
+The page cites Ciberdúvidas on the taxonomy, anacoluthon vs hipérbato, and asyndeton/polysyndeton, plus the Museu da Língua Portuguesa. A regression test checks the core distinctions. The page remains `draft`; these are structural mappings, not claim-level approval or publication readiness.
+
+**Unit 869 remains Partial.** The term `prolepsis/prolepse` is used inconsistently for syntactic fronting and narrative anticipation. The existing topicalization page distinguishes left dislocation with resumptive clitics from narrative prolepsis, but does not establish a separate syntactic construction. Specialist terminology reconciliation is still required.
+
+The seven module-backed units are removed from the active Partial list. The Partial-family count decreases from **13 to 6** (remaining units: 198, 320, 583, 830, 869 and 888); structural coverage increases from **130/143 (90.9%) to 137/143 (95.8%)**. No editorial status was upgraded.
