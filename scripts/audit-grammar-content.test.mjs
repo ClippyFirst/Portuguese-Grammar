@@ -1274,3 +1274,27 @@ test("alternative-question guide distinguishes choice questions from polar and w
     assert.ok(page.toLowerCase().includes(term.toLowerCase()), "alternative-question guide must teach " + term);
   }
 });
+
+
+test("predicative-complement guide distinguishes subject and object predication with diagnostics", () => {
+  const source = fs.readFileSync("src/content/pages/valency.ts", "utf8");
+  const catalog = fs.readFileSync("src/content/catalog.ts", "utf8");
+  const start = source.indexOf('id: "predicative-complements"');
+  const end = source.indexOf('id: "nominal-government"', start);
+  assert.notEqual(start, -1, "missing predicative-complements page");
+  assert.notEqual(end, -1, "missing following nominal-government boundary");
+  assert.ok(catalog.includes('"predicative-complements"'), "missing predicative-complements catalog entry");
+  const page = source.slice(start, end);
+  for (const term of [
+    "complemento predicativo do sujeito", "complemento predicativo do complemento direto",
+    "verbo copulativo", "verbo transitivo-predicativo",
+    "A Maria é professora.", "A Ana está cansada.",
+    "Considero-a competente.", "Nomearam o Rui diretor.",
+    "A Ana chegou cansada.", "A Ana chegou rapidamente.",
+    "substituição por clítico", "grupo nominal", "grupo adjetival",
+    "grupo preposicional", "grupo adverbial",
+    "Ciberdúvidas", "Direção-Geral da Educação", "Dicionário Terminológico",
+  ]) {
+    assert.ok(page.toLowerCase().includes(term.toLowerCase()), "predicative-complement guide must teach " + term);
+  }
+});
