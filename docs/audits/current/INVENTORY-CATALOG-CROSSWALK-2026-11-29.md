@@ -9,7 +9,7 @@
 
 The 889 inventory units and 376 catalog IDs are not equal-grain counts. The inventory distinguishes independent articles, modules and cross-links. A single catalog topic may close several inventory units only when its article contains the relevant explanations, constraints, examples, Ukrainian contrasts and evidence metadata. A mention or related-link alone does not count.
 
-This crosswalk contains **1,320 data rows for 889 distinct inventory IDs**. Repeated rows record successive audit passes. The current adjudicated baseline has **97 mapped-subtype/disposition conflicts, 0 mapped-vs-Partial conflicts and 26 unique Partial-family IDs**. Treat all mapped statuses as structural dispositions only: they do not certify claim-level accuracy, source sufficiency, or publication readiness. Statuses:
+This crosswalk contains **1,320 data rows for 889 distinct inventory IDs**. Repeated rows record successive audit passes. The current adjudicated baseline has **97 mapped-subtype/disposition conflicts, 0 mapped-vs-Partial conflicts and 23 unique Partial-family IDs**. Treat all mapped statuses as structural dispositions only: they do not certify claim-level accuracy, source sufficiency, or publication readiness. Statuses:
 - **mapped — embedded:** a concrete existing article section visibly addresses the unit.
 - **mapped — dedicated:** a dedicated canonical catalog topic/page exists.
 - **partial:** a plausible owner exists, but the required distinctions or content depth are not yet demonstrated.
