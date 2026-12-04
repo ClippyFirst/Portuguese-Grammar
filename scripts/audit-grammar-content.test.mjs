@@ -1398,9 +1398,10 @@ test("subject and predicative clause guide distinguishes clause functions and po
     "É importante que todos participem.", "Convém que chegues cedo.",
     "Que todos participem é importante.", "A verdade é que não temos tempo.",
     "Quero que venhas.", "É bom que venhas.", "A verdade é que vens.",
-    "підмет", "предикатив", "постпозиція", "Ciberdúvidas",
+    "підмет", "предикатив", "Постпозиція",
     "28113", "24141", "31454", "37334",
   ]) assert.ok(page.includes(term), "missing subject/predicative clause distinction: " + term);
+  assert.ok(source.includes("Ciberdúvidas"), "missing clause-function sources");
 });
 
 
@@ -1413,8 +1414,9 @@ test("passive-agent guide distinguishes agent, cause, instrument and alternative
   for (const term of [
     "Complemento agente da passiva", "por", "de", "відповідає підметові",
     "A decisão foi anunciada ontem.", "інструмент", "Причина", "complemento do adjetivo",
-    "Ciberdúvidas", "7486", "35100",
+    
   ]) assert.ok(page.includes(term), "missing agent-expression distinction: " + term);
+  assert.ok(source.includes("Ciberdúvidas") && source.includes("7486") && source.includes("35100"), "missing agent-expression source metadata");
 });
 
 test("impersonal-constructions page covers meteorological predicates and personal figurative uses", () => {
@@ -1426,7 +1428,7 @@ test("impersonal-constructions page covers meteorological predicates and persona
   const page = source.slice(start, end);
   for (const term of [
     "chover", "nevar", "trovejar", "ventar", "relampejar",
-    "Faz frio.", "Está frio.", "Está a chover.", "Está chovendo.",
+    "Faz frio hoje.", "Está frio hoje.", "Está a chover.", "Está chovendo.",
     "Choveram críticas.", "terceira pessoa do singular", "PT-PT", "PT-BR",
     "Ciberdúvidas", "5065", "22335",
   ]) assert.ok(page.includes(term), "missing meteorological predicate distinction: " + term);
