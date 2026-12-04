@@ -543,7 +543,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ## Повний актуальний реєстр Partial (звірено з crosswalk на 2026-12-04)
 
-Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333, 408, 421, 390, 428, 442, 443 і 451 **залишилося 15 Partial-family ID**: 3 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
+Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333, 408, 421, 390, 428, 442, 443 і 451 **залишилося 13 Partial-family ID**: 2 зі статусом `partial` та 11 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
 
 | Unit | Inventory topic | Current status | Candidate owner(s) |
 |---:|---|---|---|
@@ -563,7 +563,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 
 | 830 | Ukrainian-Portuguese false equivalents of interjections | partial — draft candidate | interjections; false-friends |
-| 842 | answer fragments and elliptical responses | partial — review candidate | minimal-answers; ellipsis |
+
 
 
 | 866 | rhetorical/syntactic construction devices overview | partial — draft candidate | syntactic-rhetorical-figures |
@@ -585,7 +585,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 - **804 і 805** уже зіставлено з `syntactic-rhetorical-figures` як dedicated draft; **854–859** тепер мають окремого dedicated draft-власника `phrase-internal-structure`. Усі ці одиниці структурно зіставлені, але claim-level review і редакційне затвердження залишаються відкритими.
 - Перелік не є списком 39 відсутніх сторінок: частина одиниць потребує поглиблення чинних сторінок, джерел, варіантних контрастів, прикладів або спеціалістичної перевірки.
 
-**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **15 Partial-family ID**.
+**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **13 Partial-family ID**.
 
 ## 2026-12-03: numeral topics now have dedicated draft owners
 
@@ -810,3 +810,14 @@ Units **862** and **863** now have dedicated/expanded draft coverage.
 - Added two regression tests for the discourse contrast and the denotative taxonomy.
 - Reconciled all crosswalk rows and removed both units from the Partial register. Partial-family count moves from 17 to **15** (3 exact `partial`, 12 qualified), with zero mapped-vs-Partial conflicts.
 - Both guides remain draft pending claim-level and specialist review.
+
+
+### Adjudication pass 13 — answer fragments and minimal answers (2026-12-04)
+
+Units **842** and **882** now map to the expanded canonical `minimal-answers` page in `src/content/pages/syntax-closure-2.ts`; the compatibility alias `minimal-yes-no-answers` remains, but is not treated as a separate grammar system.
+
+The page now covers polar `sim/não` answers, verb repeats and negative-question polarity as before, and adds non-polar answer fragments (`A quem telefonaste? — À Maria`, `Quem trouxe o bolo? — A Ana`, `Onde estiveste? — Em Lisboa`), contrastive PP fragments (`Não, de carro)), and the recoverability/context diagnostic. It distinguishes answer fragments from independent particles and notes that not every short response has a single uncontested syntactic analysis.
+
+Sources include André Eliseu's *Sintaxe do Português* (fragmentary responses), Ciberdúvidas on elliptical clauses, Ana Lúcia Santos's *Minimal Answers*, Cambridge *The Syntax of Portuguese*, Gulbenkian *Gramática do Português* and DGE terminology.
+
+Added one regression test for non-polar fragments and recoverable ellipsis. The canonical page remains in `review` status; the alias remains a draft compatibility page. Partial-family count decreases from 15 to **13** (2 exact `partial`, 11 qualified), with zero mapped-vs-Partial conflicts.
