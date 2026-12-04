@@ -1,5 +1,5 @@
 import type { GrammarPage } from "../types";
-const p=(id:string,slug:string,t:string,pt:string,en:string,s:string,i:string,teachingNote:string,e:GrammarPage["examples"],r:string[]=[],sources:GrammarPage["sources"]=[]):GrammarPage=>({id,slug,category:"passive",titleUk:t,titlePt:pt,titleEn:en,summary:s,aliases:[t,slug],related:r,intro:teachingNote ? `${i}\n\n${teachingNote}` : i,examples:e,sources});
+const p=(id:string,slug:string,t:string,pt:string,en:string,s:string,i:string,teachingNote:string,e:GrammarPage["examples"],r:string[]=[]):GrammarPage=>({id,slug,category:"passive",titleUk:t,titlePt:pt,titleEn:en,summary:s,aliases:[t,slug],related:r,intro:teachingNote ? `${i}\n\n${teachingNote}` : i,examples:e,sources:id==="agent-expression"?[{label:"Ciberdúvidas — Agente da passiva",url:"https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/agente-da-passiva/7486"},{label:"Ciberdúvidas — Complemento do adjetivo vs. agente da passiva",url:"https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/complemento-do-adjetivo-vs-agente-da-passiva/35100"},{label:"Dúvidário da Língua Portuguesa",url:"https://www.ispsn.org/sites/default/files/documentos-virtuais/pdf/duvidario_da_lingua_portuguesa_julho_2021_.pdf"}]:id==="impersonal-constructions"?[{label:"Ciberdúvidas — Os verbos impessoais no ensino de Português como Língua Estrangeira",url:"https://ciberduvidas.iscte-iul.pt/artigos/rubricas/ensino/os-verbos-impessoais-no-ensino-de-portugues-como-lingua-estrangeira-ple/5065"},{label:"Ciberdúvidas — Fazer para exprimir o estado do tempo",url:"https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/fazer-para-exprimir-o-estado-do-tempo/22335"},{label:"Instituto Federal Sul-rio-grandense — Português como língua adicional",url:"https://idiomas.ifsul.edu.br/conteudo/portugues/modulo_01/pdf/cadernos/caderno_2/POR_M1_C2_imp_aluno.pdf"}]:[]});
 export const pages:GrammarPage[]=[
 p("ser-passive","ser-passive","Пасив із ser","Voz passiva com ser","ser passive","ser + particípio та узгодження.","Пасивна конструкція з ser переносить фокус на пацієнта, а participle узгоджується з ним. Агент може бути виражений por.","Не плутайте пасив із estar + participle, який часто має результативне значення.",[{pt:"A carta foi escrita por Ana.",uk:"Лист був написаний Аною."},{pt:"As cartas foram escritas.",uk:"Листи були написані."},{pt:"A porta foi fechada pelo funcionário.",uk:"Двері були зачинені працівником."},{pt:"A porta está fechada.",uk:"Двері зачинені / перебувають у зачиненому стані."},{pt:"As portas foram fechadas às oito.",uk:"Двері зачинили о восьмій / їх було зачинено о восьмій."}],["participle","agent-expression","agreement-na"]),
 p("passive-vs-impersonal","passive-vs-impersonal","Пасив чи безособова конструкція","Passiva e impessoal","Passive vs impersonal","Відмінність пасивного se та безособового se.","У пасиві з se дієслово узгоджується з іменною групою: vendem-se casas. В impessoal se дієслово стоїть в однині, а особа-агент не називається.","Ця відмінність особливо важлива для письмової норми.",[{pt:"Vendem-se casas.",uk:"Продаються будинки."},{pt:"Precisa-se de funcionários.",uk:"Потрібні працівники / потрібні співробітники."}],["se-passive","se-impersonal","se-agreement"]),
@@ -20,12 +20,7 @@ p(
 {pt:"Há nevoeiro na serra.",uk:"У горах туман."},
 {pt:"Choveram críticas depois do anúncio.",uk:"Після оголошення посипалися критичні зауваження.",note:"Переносне персональне вживання: іменна група є підметом, тому дієслово узгоджується з нею."}
 ],
-["haver","se-impersonal","agreement-sv","complex-predicates"],
-[
-{label:"Ciberdúvidas — Os verbos impessoais no ensino de Português como Língua Estrangeira",url:"https://ciberduvidas.iscte-iul.pt/artigos/rubricas/ensino/os-verbos-impessoais-no-ensino-de-portugues-como-lingua-estrangeira-ple/5065"},
-{label:"Ciberdúvidas — Fazer para exprimir o estado do tempo",url:"https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/fazer-para-exprimir-o-estado-do-tempo/22335"},
-{label:"Instituto Federal Sul-rio-grandense — Português como língua adicional, Módulo 1, Caderno 2",url:"https://idiomas.ifsul.edu.br/conteudo/portugues/modulo_01/pdf/cadernos/caderno_2/POR_M1_C2_imp_aluno.pdf"}
-]),
+["haver","se-impersonal","agreement-sv","complex-predicates"]),
 p(
 "agent-expression","agent","Агент пасиву","Agente da passiva","Passive agent",
 "Функція агенса в пасиві та відмінність між por/de-агентом, причиною, інструментом і комплементом прикметника.",
@@ -39,10 +34,5 @@ p(
 {pt:"Ela está satisfeita com o resultado.",uk:"Вона задоволена результатом.",note:"complemento do adjetivo, не агенс пасиву."},
 {pt:"O poeta era admirado pelos leitores.",uk:"Поета шанували читачі.",note:"por + група називає учасника, який виконує дію пасивного дієслова."}
 ],
-["ser-passive","prep-por","prep-de","passive-vs-impersonal"],
-[
-{label:"Ciberdúvidas — Agente da passiva",url:"https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/agente-da-passiva/7486"},
-{label:"Ciberdúvidas — Complemento do adjetivo vs. agente da passiva",url:"https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/complemento-do-adjetivo-vs-agente-da-passiva/35100"},
-{label:"Dúvidário da Língua Portuguesa — Complemento oblíquo e complemento agente da passiva",url:"https://www.ispsn.org/sites/default/files/documentos-virtuais/pdf/duvidario_da_lingua_portuguesa_julho_2021_.pdf"}
-])
+["ser-passive","prep-por","prep-de","passive-vs-impersonal"])
 ];
