@@ -1143,9 +1143,11 @@ test("spatial, nominal-government, comparison and preposition-choice guides cove
   }
   for (const term of [
     "falar com", "falar de", "falar sobre", "roubar", "ao João", "do João",
-    "аргумент", "іменник", "прикметник",
   ]) {
-    assert.ok(valency.includes(term), "government guides must distinguish " + term);
+    assert.ok(prepositions.includes(term), "preposition-meaning guide must distinguish " + term);
+  }
+  for (const term of ["іменник", "прикметник", "necessidade de ajuda", "confiança em"]) {
+    assert.ok(valency.includes(term), "nominal-government guide must distinguish " + term);
   }
   for (const term of [
     "mais", "menos", "do que", "que", "tão", "como", "quanto",
