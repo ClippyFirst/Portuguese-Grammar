@@ -437,4 +437,69 @@ markers: [
       "predicação"
     ]
   }
-];
+
+  {
+    id: "nominal-government", slug: "nominal-government", category: "valency",
+    titleUk: "Керування іменників, прикметників і прислівників",
+    titlePt: "Regência nominal",
+    titleEn: "Nominal government",
+    summary: "Як іменні слова вибирають прийменникове доповнення та чому їхні рамки не завжди повторюють дієслівні.",
+    aliases: ["іменне керування", "regência nominal", "noun government", "nominal government", "керування іменників"],
+    related: ["government-overview", "adjective-government", "noun-complements", "prepositions-overview", "preposition-meaning-contrasts"],
+    status: "draft", depth: "high",
+    intro: "Керування стосується не лише дієслів. Іменник, прикметник або прислівник може вимагати доповнення, яке вводиться певним прийменником: necessidade de ajuda, confiança em alguém, fiel a alguém, perto de casa. Такий зв'язок називають regência nominal. Важливо не плутати його з будь-якою групою de після іменника: у livro de Maria de Maria може позначати власника/відношення, а в necessidade de ajuda група заповнює змістову позицію іменника necessidade.",
+    definition: "Іменне керування — залежність, за якої іменник, прикметник або прислівник ліцензує доповнення, зазвичай прийменникову групу. Прийменник належить до моделі конкретного керівного слова й іноді варіює залежно від значення, типу комплемента, регістру та різновиду.",
+    formulas: [
+      { label: "Іменник + прийменниковий комплемент", pattern: "N + de / a / em / com / por + NP ou infinitivo", note: "necessidade de ajuda; confiança em alguém; respeito pelas regras." },
+      { label: "Прикметник + комплемент", pattern: "ADJ + a / de / em / com / por + NP ou infinitivo", note: "fiel a alguém; capaz de resolver; interessado em música; contente com o resultado." },
+      { label: "Прислівник + комплемент", pattern: "ADV + de / a + NP", note: "perto de casa; relativamente a este tema." }
+    ],
+    uses: [
+      { title: "Керування іменника", body: "Абстрактні іменники часто відкривають позицію для змісту, адресата, об'єкта або джерела почуття/стану. Прийменник треба вивчати з іменником, а не виводити лише з українського відмінка.", examples: [
+        ex("A necessidade de ajuda é evidente.", "Потреба в допомозі очевидна."),
+        ex("Tenho confiança no projeto.", "Я маю довіру до проєкту."),
+        ex("O respeito pelas regras é importante.", "Повага до правил важлива."),
+        ex("A admiração por aquela autora é conhecida.", "Захоплення тією авторкою відоме.")
+      ] },
+      { title: "Керування прикметника", body: "Прикметники також вибирають прийменникові комплементи: capaz de, fiel a, interessado em, contente com. Схожий переклад українською не гарантує однакового прийменника.", examples: [
+        ex("Ela é capaz de resolver o problema.", "Вона здатна розв'язати проблему."),
+        ex("Ele é fiel aos amigos.", "Він відданий друзям."),
+        ex("Estou interessado em linguística.", "Я цікавлюся лінгвістикою."),
+        ex("Ficámos contentes com o resultado.", "Ми були задоволені результатом.")
+      ] },
+      { title: "Керування прислівника", body: "Деякі прислівники та прислівникові вирази також відкривають прийменникову позицію: perto de, longe de, relativamente a. Відрізняйте таке доповнення від вільної обставини місця, якщо структура та значення цього вимагають.", examples: [
+        ex("A estação fica perto do centro.", "Станція розташована поблизу центру."),
+        ex("Relativamente a este assunto, não tenho comentários.", "Щодо цього питання я не маю коментарів.")
+      ] },
+      { title: "Рамка може відрізнятися від спорідненого дієслова", body: "Не припускайте, що іменник автоматично зберігає прийменник дієслова. Порівняйте поважати когось і мати повагу до когось: у португальській verb respeitar може мати прямий додаток, тоді як substantivo respeito часто вводить комплемент через a/por/com тощо залежно від рамки й контексту.", examples: [
+        ex("Respeito as regras.", "Я поважаю правила."),
+        ex("Tenho respeito pelas regras.", "Я маю повагу до правил.")
+      ] },
+      { title: "Керування з варіантністю", body: "Деякі іменні слова допускають більше ніж один прийменник, але це не означає довільного вибору. Необхідний для іменника комплемент може мати різні моделі з іменною групою та інфінітивом; значення і контекст уточнюють вибір.", examples: [
+        ex("Os dados são necessários à análise.", "Дані необхідні для аналізу."),
+        ex("O equipamento é necessário para analisar os resultados.", "Обладнання потрібне, щоб проаналізувати результати."),
+        ex("Tenho dificuldade em aprender esta língua.", "Мені важко вивчати цю мову.")
+      ] }
+    ],
+    examples: [
+      ex("A confiança nos dados é essencial.", "Довіра до даних є необхідною."),
+      ex("Ela está habituada a trabalhar cedo.", "Вона звикла рано працювати."),
+      ex("O documento é referente ao projeto.", "Документ стосується проєкту.")
+    ],
+    mistakes: [
+      mistake("fiel dos amigos", "fiel aos amigos", "У цьому значенні типовою моделлю прикметника fiel є a."),
+      mistake("interessado por música як автоматична заміна interessado em", "interessado em música", "Для значення «зацікавлений у» звичною є рамка interessado em."),
+      mistake("вважати livro de Maria і necessidade de ajuda однаковим типом доповнення", "розрізняти відношення/модифікацію та комплемент, вибраний іменником", "Не кожна прийменникова група після іменника є regência nominal."),
+      mistake("переносити прийменник із спорідненого дієслова на іменник", "перевіряти керування кожної лексеми окремо", "Іменник і дієслово можуть мати різні валентні рамки.")
+    ],
+    ukrainian: "Українські конструкції «потреба в», «довіра до», «відданий комусь», «зацікавлений у» допомагають зрозуміти відношення, але не задають португальський прийменник. Записуйте лексему разом із комплементом: necessidade de, confiança em, fiel a, interessado em.",
+    brPt: "Поняття іменного керування спільне, але окремі моделі й нормативні переваги можуть різнитися. Не маркуйте загальну конструкцію як виключно PT-PT або PT-BR без окремих словникових чи корпусних доказів.",
+    regional: "Приклади демонструють моделі, а не вичерпний список усіх можливих прийменників. Для іменних слів із варіантним керуванням треба звіряти значення та тип комплемента за словником/корпусом.",
+    sources: [
+      { label: "Ciberdúvidas — Regência nominal", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/regencia-nominal/7819", note: "Приклади керування іменників і прикметників, зокрема confidence, respeito, semelhante." },
+      { label: "Ciberdúvidas — O uso das preposições nas regências nominais", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/o-uso-das-preposicoes-nas-regencias-nominais/24570", note: "Варіантність прийменників і залежність від лексеми/типу комплемента." },
+      { label: "Linguagem.pt — Agreement and government", url: "https://linguagem.pt/en/gramatica/concordancia-e-regencia/", note: "Огляд verbal, nominal and adjectival government для PT-PT." },
+      { label: "Ciberdúvidas — A regência de necessário", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/a-regencia-de-necessario/25934", note: "Різні моделі necessário a/para з іменною групою та інфінітивом." },
+      { label: "CESAD/UFS — Introdução à Sintaxe: A Regência", url: "https://cesad.ufs.br/ORBI/public/uploadCatalago/13201528042015Lingua_Portuguesa_I_Aula_7.pdf#page=5", note: "Розрізнення regência nominal і verbal та приклади." }
+    ]
+  },
