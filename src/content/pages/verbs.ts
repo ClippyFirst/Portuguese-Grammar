@@ -123,7 +123,7 @@ p("stem-changing","stem-changing","Чергуються голосні в осн
     ex("Quando eu for, aviso.", "Коли я піду/поїду, повідомлю.", { purpose: "production" }),
     ex("Fui ao Porto no verão passado.", "Минулого літа я їздив/їздила до Порту.", { purpose: "production" }),
   ],
-  markers: ["verbo irregular", "supletivismo verbal", "radicais diferentes", "pretérito forte", "primeira pessoa do presente", "futuro do conjuntivo"],
+  markers: ["verbo irregular", "supletivismo verbal", "radicais diferentes", "pretérito forte", "primeira pessoa do presente", "futuro do conjuntivo", "regular vs irregular", "orthographic alternation"],
   mistakes: [
     mistake("вважати, що кожна форма нерегулярного дієслова нерегулярна", "визначати конкретні форми та ділянки парадигми", "Нерегулярність часто локальна; частина форм відповідає регулярним моделям."),
     mistake("називати ficar → fiquei суплетивізмом", "відрізняти графічне пристосування від зміни основи", "У fiquei написання qu зберігає звук /k/; це не новий корінь."),
