@@ -1435,17 +1435,17 @@ test("impersonal-constructions page covers meteorological predicates and persona
 
 test("degree-adverb guide distinguishes NP-scope quase, focus particles and quantifier muito", () => {
   const source = fs.readFileSync("src/content/pages/adverbs.ts", "utf8");
-  const start = source.indexOf('p("adverbs-degree"');
+  const start = source.indexOf('p(\n"adverbs-degree"');
   const end = source.indexOf("\n];", start);
   assert.notEqual(start, -1, "missing canonical adverbs-degree page");
   const page = source.slice(start, end);
   for (const term of [
-    "quase todos os desportos", "quase incide sobre o grupo nominal",
-    "até o professor se riu", "mesmo", "muito trabalho",
-    "trabalhar muito", "advérbios quantificacionais",
+    "quase todos os desportos", "quase має сферою дії",
+    "Até o professor se riu.", "mesmo", "muito trabalho",
+    "trabalhar muito", "quantificational adverbs", "кількісний прислівник",
     
   ]) assert.ok(page.includes(term), "missing NP-scope adverb distinction: " + term);
-  for (const sourceId of ["35220", "24475", "35696", "1657"]) assert.ok(source.includes(sourceId), "missing degree-adverb source: " + sourceId);
+  for (const sourceId of ["35220", "24475", "35696", "Vol. II"]) assert.ok(source.includes(sourceId), "missing degree-adverb source: " + sourceId);
 });
 
 test("adverbial-locutions guide includes evidence-based regional and register contrasts", () => {
@@ -1457,7 +1457,7 @@ test("adverbial-locutions guide includes evidence-based regional and register co
   const page = source.slice(start, end);
   for (const term of [
     "vira e mexe", "à beça", "pra burro", "de vez em quando",
-    "de tempos a tempos", "informal", "PT-PT", "PT-BR",
+    "de tempos a tempos", "неформальну", "PT-PT", "PT-BR",
     "Móia", "Alves", "2004", "Porcel Bueno", "2019",
   ]) assert.ok(page.includes(term), "missing adverbial register/variety evidence: " + term);
 });
