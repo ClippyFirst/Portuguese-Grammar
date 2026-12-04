@@ -1238,7 +1238,7 @@ test("the three resolved Partial units are reconciled in the canonical crosswalk
 
 test("regular participle guide explains productive -ado/-ido formation and agreement", () => {
   const source = fs.readFileSync("src/content/pages/gerund.ts", "utf8");
-  const start = source.indexOf('p("participle"');
+  const start = source.indexOf('id: "participle"');
   const end = source.indexOf('p("irregular-participles"', start);
   assert.notEqual(start, -1, "missing canonical participle page");
   assert.notEqual(end, -1, "missing following irregular-participles boundary");
