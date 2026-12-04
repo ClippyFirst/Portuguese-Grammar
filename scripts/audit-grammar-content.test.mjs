@@ -1084,7 +1084,7 @@ test("aspect guides map phase periphrases and distinguish continuation, cessatio
 
   for (const term of [
     "inceptive", "continuative", "cessative", "iterative", "resultative",
-    "começar a + infinitivo", "continuar a + infinitivo", "deixar de + infinitivo",
+    "começar a + infinitivo", "continuar a + infinitivo", "deixar de / parar de / cessar de + infinitivo",
     "estar a + infinitivo", "andar a + infinitivo", "ficar a + infinitivo",
     "continuar + gerúndio", "PT-PT", "PT-BR",
   ]) {
