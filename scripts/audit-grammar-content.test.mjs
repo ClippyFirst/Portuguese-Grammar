@@ -1411,8 +1411,8 @@ test("passive-agent guide distinguishes agent, cause, instrument and alternative
   assert.notEqual(start, -1, "missing canonical agent-expression page");
   const page = source.slice(start, end);
   for (const term of [
-    "complemento agente da passiva", "por", "de", "corresponde ao sujeito",
-    "A decisão foi anunciada ontem.", "instrumento", "causa", "complemento do adjetivo",
+    "Complemento agente da passiva", "por", "de", "відповідає підметові",
+    "A decisão foi anunciada ontem.", "інструмент", "Причина", "complemento do adjetivo",
     "Ciberdúvidas", "7486", "35100",
   ]) assert.ok(page.includes(term), "missing agent-expression distinction: " + term);
 });
