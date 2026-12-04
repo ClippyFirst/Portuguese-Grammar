@@ -1431,3 +1431,32 @@ test("impersonal-constructions page covers meteorological predicates and persona
     "Ciberdúvidas", "5065", "22335",
   ]) assert.ok(page.includes(term), "missing meteorological predicate distinction: " + term);
 });
+
+
+test("degree-adverb guide distinguishes NP-scope quase, focus particles and quantifier muito", () => {
+  const source = fs.readFileSync("src/content/pages/adverbs.ts", "utf8");
+  const start = source.indexOf('p("adverbs-degree"');
+  const end = source.indexOf("\n];", start);
+  assert.notEqual(start, -1, "missing canonical adverbs-degree page");
+  const page = source.slice(start, end);
+  for (const term of [
+    "quase todos os desportos", "quase incide sobre o grupo nominal",
+    "até o professor se riu", "mesmo", "muito trabalho",
+    "trabalhar muito", "advérbios quantificacionais",
+    "Ciberdúvidas", "35220", "24475", "1657",
+  ]) assert.ok(page.includes(term), "missing NP-scope adverb distinction: " + term);
+});
+
+test("adverbial-locutions guide includes evidence-based regional and register contrasts", () => {
+  const source = fs.readFileSync("src/content/pages/adverbs-production-3.ts", "utf8");
+  const start = source.indexOf('id: "adverbial-locutions"');
+  const end = source.indexOf('id: "manner-adverbs"', start);
+  assert.notEqual(start, -1, "missing canonical adverbial-locutions page");
+  assert.notEqual(end, -1, "missing following canonical page boundary");
+  const page = source.slice(start, end);
+  for (const term of [
+    "vira e mexe", "à beça", "pra burro", "de vez em quando",
+    "de tempos a tempos", "informal", "PT-PT", "PT-BR",
+    "Móia", "Alves", "2004", "Porcel Bueno", "2019",
+  ]) assert.ok(page.includes(term), "missing adverbial register/variety evidence: " + term);
+});
