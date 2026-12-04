@@ -310,131 +310,100 @@ markers: [
   },
   {
 id: "predicative-complements",
-slug: "predicative-complements",
-category: "valency",
-titleUk: "Предикативний комплемент",
-titlePt: "Complemento predicativo",
-titleEn: "Predicative complements",
-summary: "Предикативна характеристика підмета або об'єкта після копульних і складних перехідних дієслів.",
-aliases: [
-      "predicative complement",
-      "complemento predicativo",
-      "subject complement",
-      "object complement"
-    ],
-related: [
-      "predicate-structure",
-      "verb-complement-types",
-      "predicative-adjectives",
-      "complex-predicates",
-      "verb-valency-frames"
-    ],
-status: "draft",
-depth: "high",
-ukrainianContrast: "high",
-intro: "**Предикативний комплемент** (`complemento predicativo`) приписує властивість або ідентифікацію підмету чи об'єкту. У `A Ana está cansada` прикметник характеризує підмет; у `Considero a Ana competente` — об'єкт `a Ana`. Він відрізняється від звичайного об'єкта й від вільної обставини.",
-uses: [
+    slug: "predicative-complements",
+    category: "valency",
+    titleUk: "Предикативний комплемент",
+    titlePt: "Complemento predicativo",
+    titleEn: "Predicative complements",
+    summary: "Предикація про підмет або прямий додаток: форми, дієслівні рамки та діагностика.",
+    aliases: ["predicative complement", "complemento predicativo", "subject predicative", "object predicative"],
+    related: ["predicate-structure", "verb-complement-types", "predicative-adjectives", "complex-predicates", "verb-valency-frames"],
+    status: "draft",
+    depth: "high",
+    ukrainianContrast: "high",
+    intro: "**Предикативний комплемент** (complemento predicativo) не називає просто ще одного учасника дії, а приписує властивість, стан, ідентифікацію або характеристику підмету чи прямому додатку. Порівняйте A Ana está cansada — cansada характеризує підмет — і Considero a Ana competente — competente характеризує прямий додаток a Ana. Для аналізу важливо встановити, до якого саме компонента належить предикація.",
+    definition: "У традиційній португальській шкільній термінології розрізняють predicativo do sujeito, який уживається з дієсловом-копулою, і predicativo do complemento direto, який вибирає дієслово transitivo-predicativo разом із прямим додатком. Обидва компоненти є частиною предиката й установлюють відношення предикації, але відрізняються тим, про який саме аргумент висловлюється властивість.",
+    uses: [
       {
-title: "Комплемент підмета",
-body: "Копульне або напівкопульне дієслово поєднує підмет із прикметником чи іменною групою.",
-examples: [
-          {
-pt: "A Ana está cansada.",
-uk: "Ана стомлена."
-          },
-          {
-pt: "O Rui é médico.",
-uk: "Руї — лікар."
-          },
-          {
-pt: "A situação ficou complicada.",
-uk: "Ситуація стала складною."
-          }
-        ]
+        title: "Predicativo do sujeito — характеристика підмета",
+        body: "Verbo copulativo (ser, estar, ficar, parecer, permanecer, continuar та ін.) пов'язує підмет із предикативним компонентом. Він може бути групою іменника, прикметника, прийменника або прислівника. Список дієслів не механічний: деякі з них мають і повнозначні, не копульні вживання.",
+        examples: [
+          { pt: "A Maria é professora.", uk: "Марія — викладачка.", note: "Група іменника: професія/ідентифікація підмета." },
+          { pt: "A Ana está cansada.", uk: "Ана втомлена.", note: "Група прикметника: стан підмета." },
+          { pt: "As calças são de ganga.", uk: "Штани з деніму.", note: "Група прийменника: характеристика підмета." },
+          { pt: "O doente está mal.", uk: "Хворому зле.", note: "Група прислівника в традиційному функційному описі." },
+        ],
       },
       {
-title: "Комплемент об'єкта",
-body: "Деякі дієслова приписують об'єкту характеристику або статус.",
-examples: [
-          {
-pt: "Considero a Ana competente.",
-uk: "Вважаю Ану компетентною."
-          },
-          {
-pt: "Ele deixou a porta aberta.",
-uk: "Він залишив двері відчиненими."
-          }
-        ]
+        title: "Predicativo do complemento direto — характеристика об'єкта",
+        body: "Verbo transitivo-predicativo вибирає прямий додаток і додатковий предикативний компонент, який характеризує саме цей додаток. Типові дієслова: considerar, achar, julgar, declarar, nomear, eleger, apelidar. Не ототожнюйте предикатив із самим прямим додатком.",
+        examples: [
+          { pt: "Considero a Ana competente.", uk: "Вважаю Ану компетентною.", note: "a Ana — прямий додаток; competente — predicativo do complemento direto." },
+          { pt: "Nomearam o Rui diretor.", uk: "Руї призначили директором.", note: "o Rui — прямий додаток; diretor приписує йому статус." },
+          { pt: "Acharam o livro sem interesse nenhum.", uk: "Вони визнали книжку зовсім нецікавою.", note: "Прийменникова група характеризує прямий додаток." },
+          { pt: "Trataram a vizinha por avó.", uk: "До сусідки зверталися як до бабусі.", note: "Прийменниковий предикатив після дієслова tratar." },
+        ],
       },
       {
-title: "Контраст зі способом дії",
-body: "Порівнюйте характеристику учасника з описом способу.",
-examples: [
-          {
-pt: "A Ana chegou cansada.",
-uk: "Ана приїхала стомлена."
-          },
-          {
-pt: "A Ana chegou rapidamente.",
-uk: "Ана приїхала швидко."
-          }
-        ]
-      }
-    ],
-examples: [
-      {
-pt: "Os alunos parecem preparados.",
-uk: "Учні здаються підготовленими."
+        title: "Діагностика прямого додатка та предикатива",
+        body: "У Considero a Ana competente групу a Ana можна замінити прямим об'єктним клітиком: Considero-a competente. Клітик замінює прямий додаток, а competente залишається й далі характеризує його. Це корисна діагностика, але не універсальний тест для всіх рамок. У копульній конструкції A Ana está cansada такого прямого додатка немає: предикатив приписує стан підмету.",
+        examples: [
+          { pt: "Considero a Ana competente. → Considero-a competente.", uk: "Вважаю Ану компетентною. → Вважаю її компетентною.", note: "Заміна прямого додатка клітиком не усуває предикатив." },
+          { pt: "A Ana está cansada.", uk: "Ана втомлена.", note: "Предикатив стосується підмета, а не прямого додатка." },
+        ],
       },
       {
-pt: "Nomearam o Rui diretor.",
-uk: "Руї призначили директором."
-      }
-    ],
-exceptions: "Не кожен прикметник після дієслова має однаковий аналіз: `chegou cansada` може трактуватися як вторинна предикація або обставинний компонент залежно від рамки й теорії. Дієслова `ser`, `estar`, `ficar`, `parecer`, `considerar`, `deixar` мають різні значення та рамки.",
-mistakes: [
-      {
-wrong: "вважати cansada в A Ana está cansada звичайним об'єктом",
-right: "визначити, кого характеризує прикметник",
-why: "Предикативний компонент приписує властивість підмету."
+        title: "Предикатив чи обставина способу",
+        body: "Порівняйте характеристику учасника зі способом виконання дії. cansada у A Ana chegou cansada характеризує стан Ани; rapidamente у A Ana chegou rapidamente описує спосіб прибуття. Водночас прикметник у chegou cansada може аналізуватися як вторинна предикація або як обставинний компонент у різних граматичних рамках; не використовуйте цей приклад як єдиний тест.",
+        examples: [
+          { pt: "A Ana chegou cansada.", uk: "Ана приїхала втомлена.", note: "Вторинна предикація про стан підмета; синтаксичний аналіз залежить від рамки." },
+          { pt: "A Ana chegou rapidamente.", uk: "Ана приїхала швидко.", note: "Прислівник способу описує дію, а не властивість учасника." },
+        ],
       },
       {
-wrong: "ототожнювати predicativo з прислівником способу",
-right: "перевіряти, чи описано стан учасника або спосіб дії",
-why: "`competente` характеризує Ana; `rapidamente` описує дію."
-      }
-    ],
-ukrainian: "Український складений іменний присудок і конструкції «вважаю її компетентною» дають паралелі, але функційні назви можуть відрізнятися.",
-brPt: "Базові моделі спільні; вибір `ser/estar/ficar` та окремі дієслівні рамки мають власні семантичні й регіональні нюанси.",
-regional: "Не узагальнюйте один функційний опис на всі граматичні школи.",
-sources: [
-      {
-label: "VISL Portuguese Syntax — Function of verbal constituents",
-url: "https://edu.visl.dk/visl/pt/info/syntaxmanual_5.html",
-note: "Predicator, arguments, objects and predicative complements."
+        title: "Форма дієслова не визначає функцію сама по собі",
+        body: "Дієслова ser, estar, ficar, andar і continuar можуть мати різні функції залежно від значення та конструкції. Continuamos silenciosos має копульне прочитання, а Continuamos a marcha — повнозначне дієслово з прямим додатком. Аналізуйте конкретне речення, а не лише словниковий список дієслів.",
+        examples: [
+          { pt: "Continuamos silenciosos.", uk: "Ми залишалися мовчазними.", note: "Continuar пов'язує підмет із предикативом." },
+          { pt: "Continuamos a marcha.", uk: "Ми продовжили марш.", note: "Continuar ужито як повнозначне дієслово." },
+        ],
       },
-      {
-label: "VISL Portuguese Syntax — Syntax manual",
-url: "https://edu.visl.dk/visl/pt/info/syntaxmanual_2.html",
-note: "Clause constituents, valency and argument/adjunct distinction."
-      }
     ],
-formulas: [
-      {
-label: "Комплемент підмета",
-pattern: "SUBJECT + ser/estar/ficar/parecer + PREDICATIVE"
-      },
-      {
-label: "Комплемент об'єкта",
-pattern: "V + OBJECT + PREDICATIVE",
-note: "Об'єкт і предикативний компонент пов'язані відношенням приписування властивості."
-      }
+    examples: [
+      { pt: "Os alunos parecem preparados.", uk: "Учні здаються підготовленими." },
+      { pt: "Declararam a sessão aberta.", uk: "Засідання оголосили відкритим." },
+      { pt: "Considero-a competente.", uk: "Вважаю її компетентною." },
     ],
-markers: [
-      "complemento predicativo do sujeito",
-      "complemento predicativo do objeto",
-      "cópula",
-      "predicação"
+    exceptions: "Не кожен прикметник після дієслова має однаковий аналіз: chegou cansada може трактуватися як вторинна предикація або обставинний компонент залежно від рамки й теорії. Деякі дієслова (estar, ficar, andar, continuar) можуть функціонувати як копульні або як повнозначні; вирішальними є значення та синтаксична рамка.",
+    mistakes: [
+      { wrong: "вважати cansada в A Ana está cansada прямим додатком", right: "визначити, що cansada характеризує підмет", why: "Копульна конструкція поєднує підмет із predicativo do sujeito." },
+      { wrong: "вважати a Ana та competente двома прямими додатками", right: "розрізнити прямий додаток і predicativo do complemento direto", why: "competente приписує властивість a Ana, а не називає другого учасника." },
+      { wrong: "ототожнювати predicativo з прислівником способу", right: "перевіряти, чи описано стан учасника або спосіб дії", why: "competente характеризує Ana; rapidamente описує дію." },
+      { wrong: "класифікувати estar, ficar або continuar лише за списком", right: "аналізувати значення дієслова в конкретній конструкції", why: "Те саме дієслово може мати копульне й повнозначне вживання." },
+    ],
+    ukrainian: "Український складений іменний присудок і конструкції «вважаю її компетентною» дають близькі паралелі. В обох мовах важливо розрізняти учасника, якого характеризують, і сам предикативний компонент; однак синтаксичні назви й критерії шкільних граматик можуть відрізнятися.",
+    brPt: "Наведені функційні розрізнення подано як базовий синтаксичний опис, а не як контраст PT-BR/PT-PT. Не переносіть приклади й термінологію одного шкільного стандарту на всі різновиди без окремих джерел.",
+    regional: "Португальські граматичні школи можуть по-різному аналізувати приклади вторинної предикації та локативні групи після ser/estar. У довіднику такі випадки позначено як залежні від рамки, а не подано як беззаперечні.",
+    sources: [
+      { label: "Ciberdúvidas — Predicativo do sujeito ‘vs.’ complementos", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/predicativo-do-sujeito-vs-complementos/17832", note: "Subject predicative vs direct/indirect complements; predication relation and constituent forms." },
+      { label: "Direção-Geral da Educação — GTA 16: Constituintes da frase e funções sintáticas, p. 8", url: "https://estudoautonomo.dge.mec.pt/sites/default/files/2025-02/GTA%2016_Portugu%C3%AAs.%C2%BA%20ano_tema%204_Constituintes%20da%20frase%20e%20fun%C3%A7oes%20sintaticas.pdf#page=8", note: "Subject and direct-object predicatives, verb classes and constituent groups." },
+      { label: "Dicionário Terminológico — Predicativo do sujeito e verbos copulativos", url: "https://area.dge.mec.pt/gramatica/DT_2008.pdf#page=79", note: "Formal definitions and group types for subject predicatives." },
+      { label: "Ciberdúvidas — Sobre os verbos copulativos (ou predicativos)", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/sobre-os-verbos-copulativos-ou-predicativos/34417", note: "Context-sensitive distinction between copular and transitive-predicative uses." },
+    ],
+    formulas: [
+      { label: "Predicativo do sujeito", pattern: "SUBJECT + COPULAR VERB + PREDICATIVE", note: "ser/estar/ficar/parecer + group nominal, adjectival, prepositional or adverbial." },
+      { label: "Predicativo do complemento direto", pattern: "TRANSITIVE-PREDICATIVE VERB + DIRECT OBJECT + PREDICATIVE", note: "The predicative attributes a property/state to the direct object." },
+    ],
+    markers: [
+      "predicativo do sujeito",
+      "predicativo do complemento direto",
+      "verbo copulativo",
+      "verbo transitivo-predicativo",
+      "predicação",
+      "grupo nominal",
+      "grupo adjetival",
+      "grupo preposicional",
+      "grupo adverbial",
     ]
   },
   {
