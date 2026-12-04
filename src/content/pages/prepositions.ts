@@ -188,4 +188,146 @@ p("verb-preposition","verb-preposition","Дієслово + прийменник
   sources:[{label:"Camões — Referencial Camões PLE",url:"https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple"},{label:"Hardarik Blühdorn — Estudos sobre preposições e locuções prepositivas (USP)",url:"https://teses.usp.br/teses/disponiveis/livredocencia/8/tde-22092022-112915/publico/1999_HardarikBluhdorn.pdf#page=59"}],
   depth:"high"
 },
-];
+  {
+    id: "spatial-prepositions", slug: "spatial", category: "prepositions",
+    titleUk: "Просторові прийменники: місце, шлях і межа",
+    titlePt: "Preposições espaciais: localização, percurso e limite",
+    titleEn: "Spatial prepositions: location, path and boundary",
+    summary: "Системна карта статичного місця, джерела, маршруту, цілі, орієнтації та просторової межі.",
+    aliases: ["просторові прийменники", "preposições espaciais", "location source path goal", "простір"],
+    related: ["prepositions-overview", "prep-a", "prep-de", "prep-em", "prep-por", "prep-para", "prep-other", "compound-prepositions"],
+    status: "draft", depth: "high",
+    intro: "Просторове відношення зручно описувати не перекладом одного прийменника, а роллю орієнтира в ситуації: де щось перебуває, звідки починається рух, яким шляхом він проходить, куди спрямований і де закінчується. Той самий простір можна подати як статичне місце або як траєкторію події. Нижче — навчальна карта найчастотніших рамок, а не жорстка таблиця взаємно виключних значень: конкретний дієслівний предикат, топонім, артикль і різновид португальської впливають на вибір.",
+    definition: "Просторові прийменники та прийменникові сполуки кодують топологічні й напрямкові відношення між фігурою (об'єктом, що локалізується або рухається) та орієнтиром (landmark). Для руху розрізняйте SOURCE (джерело), PATH (маршрут), GOAL (ціль) і BOUNDARY (межу); для статичної локалізації — включення, поверхню, вертикальну/горизонтальну орієнтацію, близькість і проміжне положення.",
+    formulas: [
+      { label: "Статичне місце", pattern: "estar / ficar / morar + em + lugar", note: "Estou no Porto; moro em Lisboa. em позначає місце перебування, а не напрямок руху." },
+      { label: "Ціль руху", pattern: "ir / chegar + a ou para + destino", note: "a часто профілює досягнення пункту/прибуття; para виразніше подає напрямок або обраний пункт призначення. Розподіл залежить від дієслова, контексту й різновиду." },
+      { label: "Джерело", pattern: "vir / sair + de; desde ... até ...", note: "de вводить звичайну початкову точку; desde може підкреслювати протяжність від початкового орієнтира." },
+      { label: "Маршрут", pattern: "passar / atravessar + por; através de + NP", note: "por може профілювати проходження через проміжну ділянку, а locução através de — проходження крізь простір." },
+      { label: "Межа", pattern: "até + endpoint", note: "até задає кінцеву просторову або часову межу; перед артиклем у PT-PT часто маємо até ao/à." },
+      { label: "Орієнтація", pattern: "sobre / em cima de; sob / debaixo de; entre; atrás de; em frente de", note: "Вертикальна, проміжна, задня та передня орієнтація щодо орієнтира." }
+    ],
+    uses: [
+      { title: "Де? Статична локалізація", body: "Для місця перебування типовою є модель em + місце. Вона може відповідати українським «у», «на» або «в», тому переклад не підказує форму автоматично. Розрізняйте місце й напрямок: estar em casa — перебувати вдома, ir para casa — рухатися додому.", examples: [
+        { pt: "Estou no Porto.", uk: "Я в Порту.", variety: "PT" },
+        { pt: "Moro em Lisboa.", uk: "Я живу в Лісабоні." },
+        { pt: "O livro está sobre a mesa.", uk: "Книжка лежить на столі." }
+      ] },
+      { title: "Звідки? Джерело руху", body: "de вводить вихідну точку або місце, звідки хтось/щось походить чи вирушає. Desde часто підкреслює протяжність маршруту або інтервалу від початкової точки; це не універсальна заміна de.", examples: [
+        { pt: "Venho do Porto.", uk: "Я з Порту." },
+        { pt: "Saímos de casa às oito.", uk: "Ми вийшли з дому о восьмій." },
+        { pt: "Viajámos desde Lisboa até Faro.", uk: "Ми подорожували від Лісабона аж до Фару." }
+      ] },
+      { title: "Куди? Ціль руху", body: "a і para можуть вводити ціль, але не зводяться до механічної пари «короткий/довгий рух». У багатьох описах a профілює прибуття до пункту або відвідання, para — напрямок/призначення. Порівняйте Vou ao cinema з Vou para casa; вибір також залежить від дієслова та усталеності рамки. У PT-BR розмовне em з дієсловами руху поширеніше, ніж у формальному PT-PT; не переносіть цю тенденцію на всі контексти.", examples: [
+        { pt: "Vou ao cinema.", uk: "Я йду / їду в кіно.", variety: "PT" },
+        { pt: "Vou para casa.", uk: "Я йду додому." },
+        { pt: "O meu pai vai do Porto para Lisboa.", uk: "Мій батько їде з Порту до Лісабона." }
+      ] },
+      { title: "Яким шляхом? Маршрут і проміжна ділянка", body: "por може подавати простір як шлях, через який проходить рух, а не як кінцеву точку. Не плутайте його з para: пройти через парк — пройти певною ділянкою; піти до парку — обрати парк як ціль.", examples: [
+        { pt: "Passei pelo parque a caminho de casa.", uk: "Я пройшов/пройшла через парк дорогою додому." },
+        { pt: "A estrada passa por várias aldeias.", uk: "Дорога проходить через кілька сіл." },
+        { pt: "Caminhámos através da floresta.", uk: "Ми йшли крізь ліс." }
+      ] },
+      { title: "Де межа? Кінцева точка", body: "até задає межу, до якої триває рух або простягається об'єкт. У PT-PT перед означеним артиклем часто відбувається злиття: até ao rio, até à estação. Не плутайте прийменникове até з прислівниковим значенням «навіть».", examples: [
+        { pt: "Caminhámos até ao rio.", uk: "Ми йшли аж до річки.", variety: "PT" },
+        { pt: "Fico aqui até amanhã.", uk: "Я залишаюся тут до завтра." }
+      ] },
+      { title: "Як розташовано відносно орієнтира?", body: "Просторові прийменники та locuções описують положення фігури щодо орієнтира: sobre/em cima de — на поверхні або вище; sob/debaixo de — нижче; entre — між; atrás de — позаду; em frente de — перед/навпроти; perto de — поблизу; dentro de — усередині. Не всі ці форми однакові за структурою: частина є простими прийменниками, частина — багатослівними прийменниковими сполуками.", examples: [
+        { pt: "O gato dorme sob a mesa.", uk: "Кіт спить під столом." },
+        { pt: "A farmácia fica entre o banco e a escola.", uk: "Аптека розташована між банком і школою." },
+        { pt: "Há um jardim por trás da casa.", uk: "Позаду будинку є сад." },
+        { pt: "A estação fica perto do centro.", uk: "Станція розташована поблизу центру." }
+      ] }
+    ],
+    examples: [
+      { pt: "Estou em casa, mas vou ao mercado.", uk: "Я вдома, але йду на ринок." },
+      { pt: "Saímos de Braga, passámos pelo Porto e chegámos a Aveiro.", uk: "Ми виїхали з Браги, проїхали через Порту й прибули до Авейру." },
+      { pt: "A ponte fica entre a estação e o rio.", uk: "Міст розташований між станцією та річкою." }
+    ],
+    mistakes: [
+      { wrong: "Estou a Lisboa.", right: "Estou em Lisboa.", why: "Статичне місце зазвичай вводиться em; a вживається в інших рамках, зокрема напрямку/часу." },
+      { wrong: "Passei para o parque, коли мається на увазі маршрут крізь нього.", right: "Passei pelo parque.", why: "por профілює проміжний шлях; para зазвичай подає ціль або призначення." },
+      { wrong: "вважати a і para повністю взаємозамінними", right: "перевіряти дієслово, тип цілі й контекст", why: "Вони мають спільну зону напрямку, але не однакове профілювання та не однаковий розподіл." },
+      { wrong: "вважати desde обов'язковим у кожному значенні «з»", right: "використовувати de для звичайної вихідної точки, desde — коли важливий початковий відлік/протяжність", why: "de і desde мають перетин, але не однаковий семантичний внесок." }
+    ],
+    ukrainian: "Українські відмінки й прийменники можуть приховувати різницю між місцем, джерелом, маршрутом і ціллю. Перед вибором форми поставте питання не лише «де/куди?», а й «чи рух уже відбувається, чи це місце перебування; чи орієнтир є джерелом, шляхом або пунктом призначення?».",
+    brPt: "Просторова семантика базових прийменників загалом спільна. Водночас у розмовному PT-BR em з дієсловами руху (наприклад, ir em) має ширше вживання, тоді як для нейтрального формального PT-PT типовими є моделі на кшталт ir a/para. Це регіонально-стилістична тенденція, а не заборона для всіх мовців.",
+    regional: "Приклади з até ao та деякими назвами місць відображають PT-PT. Просторові рамки з топонімами залежать від артикля, лексикалізованого вживання назви та регіону. Не узагальнюйте один шаблон на всі міста й країни.",
+    tables: [{
+      caption: "Роль орієнтира в просторовій ситуації",
+      headers: ["Роль", "Типова форма", "Приклад", "Запитання"],
+      rows: [
+        ["Статичне місце", "em", "Estou no Porto.", "Де перебуває фігура?"],
+        ["Джерело", "de / desde", "Saí de casa.", "Звідки починається рух?"],
+        ["Ціль", "a / para", "Vou ao cinema; vou para casa.", "Куди спрямовано рух?"],
+        ["Маршрут", "por / através de", "Passei pelo parque.", "Якою ділянкою проходить рух?"],
+        ["Межа", "até", "Caminhei até ao rio.", "Де рух/відстань закінчується?"],
+        ["Вертикаль / поверхня", "sobre / sob", "sobre a mesa / sob a mesa", "Вище чи нижче орієнтира?"],
+        ["Взаємне положення", "entre / atrás de / perto de", "entre a escola e o banco", "Де фігура щодо орієнтира?"]
+      ]
+    }],
+    sources: [
+      { label: "Preposições e esquemas imagéticos — UNESP dissertation, spatial axes and semantic features", url: "https://agendapos.fclar.unesp.br/agenda-pos/linguistica_lingua_portuguesa/2926.pdf#page=44", note: "Horizontal, vertical, transverse, proximity and container/content axes." },
+      { label: "Manual de Lengua Portuguesa — semantic classification of Portuguese prepositions", url: "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/72408/Manual%20de%20Lengua%20Portuguesa.pdf?isAllowed=y&sequence=1#page=152", note: "Classifies spatial orientation, process/change, source, direction, path and endpoint." },
+      { label: "Linguagem.pt — Prepositions of Place", url: "https://linguagem.pt/en/gramatica/preposicoes-e-contracoes/", note: "European Portuguese examples and distinctions for place, motion, source, path and goal." },
+      { label: "Ana Maria Brito & Celda Choupina — Verbs of inherently directed motion in European Portuguese and LGP", url: "https://academia.edu/114241121/Verbs_of_inherently_directed_motion_in_two_different_modality_languages_eurpean_portuguese_and_LGP_some_typological_reflections", note: "Motion verbs, goal/source roles and a nuanced distinction between a and para." }
+    ]
+  },
+  {
+    id: "preposition-meaning-contrasts", slug: "meaning-contrasts", category: "prepositions",
+    titleUk: "Як зміна прийменника змінює значення",
+    titlePt: "Como a preposição altera a relação e o significado",
+    titleEn: "How preposition choice changes meaning",
+    summary: "Контрасти аргументної ролі, лексичного значення й вільної обставини в прийменникових рамках.",
+    aliases: ["вибір прийменника", "preposition choice", "prepositional meaning contrast", "regência e significado"],
+    related: ["prepositions-overview", "por-para", "government-overview", "verb-meaning-alternations", "spatial-prepositions"],
+    status: "draft", depth: "high",
+    intro: "Прийменник не є декоративною часткою, яку можна замінити за українським перекладом. Він може (1) позначати іншу семантичну роль — співрозмовника, тему, джерело, ціль або маршрут; (2) бути вибраним конкретним значенням дієслова чи імені; (3) змінюватися разом із конструкцією, коли мовець додає вільну обставину. Тому контраст треба читати разом із головним словом і повним реченням.",
+    definition: "Прийменникова рамка — це зв'язок між керівним словом/предикатом і групою, яку вводить прийменник. У вибраних доповненнях прийменник ліцензується конкретним значенням лексеми; у вільних модифікаторах його вибір випливає з просторового, часового, причинного чи іншого відношення, яке додає мовець.",
+    uses: [
+      { title: "Те саме дієслово, різна роль: falar", body: "З falar прийменник може вводити різні учасники/теми. com позначає співрозмовника або того, з ким ведеться розмова; de/sobre вводять тему. У цих прикладах заміна прийменника змінює не просто стиль, а відношення між компонентами.", examples: [
+        { pt: "Falei com a Ana.", uk: "Я поговорив/поговорила з Аною." },
+        { pt: "Falei da Ana.", uk: "Я говорив/говорила про Ану." },
+        { pt: "Falei sobre o projeto.", uk: "Я говорив/говорила про проєкт." }
+      ] },
+      { title: "Те саме дієслово, різне лексичне значення: assistir", body: "У значенні «бути присутнім / дивитися» в європейській нормі assist ir a вводить подію або виставу; в іншому значенні «надавати допомогу» можливий прямий додаток без прийменника. Не переносіть одну рамку на всі значення лексеми й усі різновиди.", examples: [
+        { pt: "Assisti ao concerto.", uk: "Я був/була на концерті.", variety: "PT" },
+        { pt: "A enfermeira assistiu o doente.", uk: "Медсестра надала допомогу пацієнтові.", variety: "PT" }
+      ] },
+      { title: "Іменник і дієслово можуть мати різні рамки", body: "Порівняйте конструкцію з дієсловом і похідним/спорідненим іменником: повага як дія не обов'язково має ту саму синтаксичну рамку, що й повага як абстрактне поняття. Вивчайте кожне керівне слово окремо.", examples: [
+        { pt: "Respeito as regras.", uk: "Я поважаю правила." },
+        { pt: "Tenho respeito pelas regras.", uk: "Я маю повагу до правил." },
+        { pt: "A questão diz respeito às compras.", uk: "Питання стосується покупок." }
+      ] },
+      { title: "Прийменник як частина лексичного значення: roubar", body: "Вибір a або de може змінити спосіб подання відношення між викраденим предметом і його власником. У PT-PT традиційна модель roubar algo a alguém маркує особу, в якої щось забирають; de вводить відношення належності/джерела в інших конструкціях. Для PT-BR можливі відмінності в реалізації давального аргументу, тому не переносіть одну модель на всі різновиди.", examples: [
+        { pt: "Roubaram o relógio ao João.", uk: "У Жуана вкрали годинник.", variety: "PT" },
+        { pt: "O relógio do João desapareceu.", uk: "Годинник Жуана зник." }
+      ] },
+      { title: "Не кожен прийменник є керуванням", body: "У A diretora voltou da reunião, para casa, com pressa, sem o relatório прийменникові групи додають різні обставини: джерело, ціль, супровідний спосіб або відсутній об'єкт. Це не одна фіксована рамка voltar. Натомість у depender de a preposição належить до лексичної моделі дієслова.", examples: [
+        { pt: "A diretora voltou da reunião.", uk: "Директорка повернулася із зустрічі." },
+        { pt: "A diretora voltou para casa.", uk: "Директорка повернулася додому." },
+        { pt: "A diretora voltou com pressa.", uk: "Директорка повернулася поспіхом." },
+        { pt: "A diretora depende do resultado.", uk: "Директорка залежить від результату." }
+      ] }
+    ],
+    examples: [
+      { pt: "Penso em ti.", uk: "Я думаю про тебе." },
+      { pt: "O que pensas desta proposta?", uk: "Що ти думаєш про цю пропозицію?" },
+      { pt: "Gosto de música.", uk: "Я люблю музику." },
+      { pt: "Preciso de ajuda.", uk: "Мені потрібна допомога." }
+    ],
+    mistakes: [
+      { wrong: "міняти прийменник лише тому, що український переклад має інший", right: "вивчати лексему разом із її рамкою та значенням", why: "Прийменник може бути частиною валентності або кодувати окрему семантичну роль." },
+      { wrong: "вважати кожну прийменникову групу після дієслова керуванням", right: "розрізняти вибраний комплемент і вільний обставинний модифікатор", why: "Вибір може належати лексемі або описувати додаткову ситуаційну обставину." },
+      { wrong: "переносити рамку одного значення дієслова на всі його значення", right: "перевіряти керування для конкретного лексичного значення", why: "Полісемічне дієслово може мати різні аргументні структури." }
+    ],
+    ukrainian: "Український відмінок часто кодує роль без прийменника, а українські прийменники не збігаються з португальськими один до одного. Перевіряйте, хто є співрозмовником, темою, джерелом або ціллю, і чи вибирає прийменник саме керівне слово.",
+    brPt: "Регіональні відмінності можливі не лише в частотності прийменника, а й у реалізації аргументів. Наприклад, дослідження дативних конструкцій описує в PT-BR варіанти з para або без прийменника там, де в PT-PT типовим є a. Це не підстава механічно замінювати всі a на para.",
+    regional: "Варіантність у прикладах позначена лише там, де джерело дозволяє прив'язати її до різновиду. Для інших рамок не виводьте географічний розподіл із загальної інтуїції.",
+    sources: [
+      { label: "Linguagem.pt — Agreement and government", url: "https://linguagem.pt/en/gramatica/concordancia-e-regencia/", note: "Розрізняє вибране керування, зміну рамки залежно від значення та іменне керування." },
+      { label: "A Diachronic Overview of the Prepositional Accusative in Portuguese (Languages, 2024)", url: "https://www.mdpi.com/2226-471X/9/6/194", note: "Порівнює дативні та інші аргументні реалізації PT-PT і PT-BR." },
+      { label: "Ciberdúvidas — A regência do verbo respeitar", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/a-regencia-do-verbo-respeitar/26874", note: "Показує, як значення respeitar змінює транзитивність і прийменникову рамку." },
+      { label: "Ciberdúvidas — Verbos e preposições", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/a-regencia-de-alguns-verbos/18371", note: "Додатковий довідковий матеріал з дієслівного керування." }
+    ]
+  },
