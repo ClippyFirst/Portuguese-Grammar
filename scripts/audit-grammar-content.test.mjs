@@ -1339,3 +1339,31 @@ test("pragmatic uses of negation distinguish propositional denial from interacti
   assert.match(page, /Cardoso/);
   assert.match(page, /Mendes/);
 });
+
+
+test("constituent guide teaches multiple diagnostics and their limits", () => {
+  const source = fs.readFileSync("src/content/pages/fundamentals.ts", "utf8");
+  const start = source.indexOf('id: "phrase-constituents"');
+  assert.notEqual(start, -1);
+  const end = source.indexOf('id: "clause-structure"', start);
+  const page = source.slice(start, end > start ? end : undefined).toLowerCase();
+  for (const term of [
+    "substitution", "movement", "coordination", "cleft", "question",
+    "constituency test", "not infallible", "grammaticality", "context",
+    "os alunos chegaram", "chegaram",
+  ]) assert.ok(page.includes(term), "missing constituent diagnostic: " + term);
+});
+
+test("attachment ambiguity guide presents distinct parses and cautious diagnostics", () => {
+  const source = fs.readFileSync("src/content/pages/semantics.ts", "utf8");
+  const start = source.indexOf('id: "ambiguity-diagnostics"');
+  assert.notEqual(start, -1);
+  const end = source.indexOf('\n  {\n    id:', start + 8);
+  const page = source.slice(start, end > start ? end : undefined).toLowerCase();
+  for (const term of [
+    "vi o homem com o telescópio", "instrumento", "modificador do nome",
+    "adjunto do verbo", "adjunto do nome", "estrutura 1", "estrutura 2",
+    "pp attachment", "coordination ambiguity", "relative clause",
+    "contexto", "prosódia", "constituency",
+  ]) assert.ok(page.includes(term), "missing attachment ambiguity analysis: " + term);
+});
