@@ -98,7 +98,9 @@ export const pages: GrammarPage[] = [
       { label: "Ciberdúvidas — Palavras denotativas", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/palavras-denotativas/3559" },
       { label: "Dicionário Caldas Aulete — Palavras e locuções denotativas", url: "https://www.aulete.com.br/gram/cap12-05-palavras_e_locucoes_denotativas" },
       { label: "Evanildo Bechara — Moderna Gramática Portuguesa, secção sobre palavras denotativas", url: "https://www.ispsn.org/sites/default/files/documentos-virtuais/pdf/bechara_evanildo_moderna_gramatica_portu.pdf" }
-    ],
+    ]
+  },
+  {
     id: "register-and-directness", slug: "register", category: "pragmatics",
     titleUk: "Регістр, прямота і стиль", titlePt: "Registo, grau de diretividade e estilo", titleEn: "Register and directness",
     summary: "Нейтральне, розмовне, формальне та письмове формулювання однієї функції.",
