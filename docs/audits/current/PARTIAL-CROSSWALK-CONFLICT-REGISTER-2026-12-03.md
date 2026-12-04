@@ -12,7 +12,7 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 - **97** inventory IDs have more than one distinct Status value after the current page-first adjudication passes (141 in the original 2026-12-03 baseline).
 - **0** IDs remain with both `mapped — …` and Partial-family statuses (all 44 original mapped-vs-Partial conflicts have now been adjudicated).
-- **47** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
+- **44** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -543,7 +543,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ## Повний актуальний реєстр Partial (звірено з crosswalk на 2026-12-04)
 
-Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. **Залишилося 47 Partial-family ID**: 34 зі статусом `partial` та 13 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
+Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. **Залишилося 44 Partial-family ID**: 31 зі статусом `partial` та 13 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
 
 | Unit | Inventory topic | Current status | Candidate owner(s) |
 |---:|---|---|---|
@@ -552,9 +552,6 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 | 208 | comparison | partial | comparison constructions and `prep-com` / `prep-de` |
 | 213 | noun government | partial / unmapped candidate | noun complements / nominal syntax candidates |
 | 215 | preposition choice as a meaning contrast | partial | `por-para`, `prep-a`, `prep-de`, `prep-em`, government alternations |
-| 243 | suppletive/irregular paradigms | partial | irregular-verbs; ser; ir-vir; pôr |
-| 252 | fazer | partial | stem-changing; irregular-verbs |
-| 253 | dizer | partial | irregular-verbs; reported-speech/syntax examples |
 | 263 | lexical aspect | partial | tense-aspect; aspect-overview; periphrases |
 | 288 | tense interpretation with temporal adverbials | partial | ja-ainda; adverb-position; adverb-scope |
 | 289 | indicative overview | partial | indicative-vs-subjunctive; presente; verb-system |
@@ -601,9 +598,9 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 - **213** — unmapped candidate; перед створенням сторінки потрібно завершити перевірку всього дерева номінального синтаксису.
 - **830, 842, 882 і 888** зберігають кваліфіковані draft/review/alias-статуси. Їх не можна рахувати як повністю закриті.
 - **804 і 805** уже зіставлено з `syntactic-rhetorical-figures` як dedicated draft; **854–859** тепер мають окремого dedicated draft-власника `phrase-internal-structure`. Усі ці одиниці структурно зіставлені, але claim-level review і редакційне затвердження залишаються відкритими.
-- Перелік не є списком 47 відсутніх сторінок: частина одиниць потребує поглиблення чинних сторінок, джерел, варіантних контрастів, прикладів або спеціалістичної перевірки.
+- Перелік не є списком 44 відсутніх сторінок: частина одиниць потребує поглиблення чинних сторінок, джерел, варіантних контрастів, прикладів або спеціалістичної перевірки.
 
-**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **47 Partial-family ID**.
+**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **44 Partial-family ID**.
 
 ## 2026-12-03: numeral topics now have dedicated draft owners
 
@@ -667,3 +664,12 @@ Added and catalogued `compounding-and-lexical-creation` in `src/content/pages/wo
 The regression test was committed first and produced the expected RED on test-only HEAD `99b60dc`: 266 passed, 1 failed because the dedicated guide was absent (Validate static site run [47312709346](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47312709346)). The content and catalog owner were then added. All repeated crosswalk rows for the five IDs now point to the draft owner. This is structural coverage only; claim-level verification, regional/lexical review and editorial approval remain open.
 
 Current Partial-family count: **47** (from 52). Aggregate crosswalk remains 1,320 rows / 889 unique inventory IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts. No base-branch changes.
+
+
+## 2026-12-04: irregular and suppletive verb paradigms — units 243, 252 and 253
+
+Expanded the existing canonical `irregular-verbs` page in `src/content/pages/verbs.ts` rather than creating a duplicate topic. The guide distinguishes irregularity in stems/endings from orthographic accommodation; explains suppletivism and the historical stem series of `ser` and `ir`; and gives the major forms of `fazer` and `dizer`, including present, strong preterite, subjunctive, future subjunctive and participle. Sources: Ciberdúvidas on ser/ir and regular vs irregular verbs; Linguagem.pt on irregular paradigms; Priberam conjugation tables for fazer and dizer.
+
+TDD RED: test-only HEAD `33b59ee` failed exactly because the expanded canonical guide was absent (267/268 passed; Validate static site run [47313864027](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47313864027)). The page expansion followed that failure. This is structural mapping only; the page remains draft pending claim-level, regional and editorial review.
+
+Current Partial-family inventory: **44**. Crosswalk aggregate: 1,320 rows / 889 unique IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts. No new catalog identity or route was created.
