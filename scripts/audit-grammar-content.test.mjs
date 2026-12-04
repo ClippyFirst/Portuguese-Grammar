@@ -883,7 +883,7 @@ test("determiner contrast guide distinguishes nenhum, cada, ambos, mesmo and prÃ
 test("adjective coordination guide teaches shared modification, order and agreement ambiguity", () => {
   const source = fs.readFileSync("src/content/pages/adjectives-production-2.ts", "utf8");
   const start = source.indexOf('id: "adjective-coordination"');
-  const end = source.indexOf("\\n  }),", start);
+  const end = source.indexOf("\n  }),", start);
   assert.notEqual(start, -1);
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
