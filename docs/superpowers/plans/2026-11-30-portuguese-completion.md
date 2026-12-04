@@ -901,3 +901,15 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Added a regression test contract before the content edit, then corrected its source boundary and Ukrainian terminology selectors. The contract assertions were checked against the fetched current source and all 9 checks passed in-memory. This is not a local `node --test` run; no current-HEAD CI run was returned by the available workflow lookup, so do not claim full CI verification or a captured TDD RED run.
 - Updated both repeated unit-451 crosswalk rows to `mapped — dedicated (draft); claim-level review open`, recorded the adjudication, and removed 451 from the active Partial register. Structural coverage moves from **119/143 to 120/143 (83.9%)**; **23 Partial-family IDs** remain (11 exact `partial`, 12 qualified).
 - The page remains `draft`; independent specialist review, claim-level approval, full corpus verification and publication readiness remain open. PR #14 remains Draft and unmerged; `main` is untouched.
+
+
+### Units 458 and 460 — subject and predicative clauses (2026-12-04)
+
+- Added canonical draft page `subject-predicative-clauses` to `src/content/pages/syntax-production-3.ts` and registered it in the catalog. It reuses the existing complement-clause architecture rather than creating another generic complement overview.
+- Unit 458: distinguishes completive clauses functioning as grammatical subjects from direct-object completives; covers postverbal extraposition, preposed finite subjects, infinitival subjects, and why postverbal position alone does not diagnose object function.
+- Unit 460: adds predicative completives after copular verbs and contrasts them with subject clauses and direct-object clauses; flags inverse copular/equative structures where surface order is not a safe diagnostic.
+- Added examples including `É importante que todos participem`, `Que todos participem é importante`, `A verdade é que não temos tempo`, and `Quero que venhas`; included Ukrainian functional contrast and a cautious PT-PT/PT-BR note without unsupported frequency claims.
+- Sources linked in-page: four Ciberdúvidas responses (subject function, subject vs predicative distinction, completive clause functions, and preposing) plus Fundação Calouste Gulbenkian, *Gramática do Português*, Vol. III.
+- Added one regression test checking the page/catalog identity, structural contrasts, examples and source trail. No separate TDD RED run was captured before implementation; do not claim strict TDD.
+- Reconciled both repeated crosswalk rows for 458 and 460 and removed both from the active Partial register. Partial-family count moves from **23 to 21**. Both new mappings remain draft and do not imply claim-level approval or publication readiness.
+- Fresh exact-HEAD Reference QA and static-site validation are required before treating the batch as CI-verified.
