@@ -9,7 +9,7 @@
 
 The 889 inventory units and 376 catalog IDs are not equal-grain counts. The inventory distinguishes independent articles, modules and cross-links. A single catalog topic may close several inventory units only when its article contains the relevant explanations, constraints, examples, Ukrainian contrasts and evidence metadata. A mention or related-link alone does not count.
 
-This crosswalk contains **1,320 data rows for 889 distinct inventory IDs**. Repeated rows record successive audit passes. The current adjudicated baseline has **97 mapped-subtype/disposition conflicts, 0 mapped-vs-Partial conflicts and 47 unique Partial-family IDs**. Treat all mapped statuses as structural dispositions only: they do not certify claim-level accuracy, source sufficiency, or publication readiness. Statuses:
+This crosswalk contains **1,320 data rows for 889 distinct inventory IDs**. Repeated rows record successive audit passes. The current adjudicated baseline has **97 mapped-subtype/disposition conflicts, 0 mapped-vs-Partial conflicts and 44 unique Partial-family IDs**. Treat all mapped statuses as structural dispositions only: they do not certify claim-level accuracy, source sufficiency, or publication readiness. Statuses:
 - **mapped — embedded:** a concrete existing article section visibly addresses the unit.
 - **mapped — dedicated:** a dedicated canonical catalog topic/page exists.
 - **partial:** a plausible owner exists, but the required distinctions or content depth are not yet demonstrated.
@@ -432,7 +432,7 @@ This pass compared the inventory with the live verbs, fundamentals, valency, inf
 | 240 | stem-changing verbs | stem-changing | mapped — dedicated | Covers vowel alternations and distinguishes lexical stem change from orthographic adjustment. |
 | 241 | spelling-changing verbs | spelling-changing | mapped — dedicated | Explains c/qu, g/gu and related orthographic adjustments, including ficar/pagar/começar examples; separates spelling from morphological irregularity. |
 | 242 | irregular verbs | irregular-verbs | mapped — dedicated | Provides a high-level irregular-verb framework and links to high-frequency paradigms; individual lexical frames still need separate verification. |
-| 243 | suppletive/irregular paradigms | irregular-verbs; ser; ir-vir; pôr | partial | The main irregular verbs have owners, but no inspected page explicitly classifies suppletion and the full set of suppletive paradigms as a distinct system. Verify the inventory's intended scope and paradigms such as ser/ir. |
+| 243 | suppletive/irregular paradigms | `irregular-verbs` — expanded canonical draft | mapped — dedicated (draft); claim-level review open | The canonical irregular-verbs guide distinguishes local stem/inflection irregularity from suppletion and explains the different historical stem series in ser/ir, including the shared fui forms. |
 | 244 | ser | ser; ser-estar | mapped — dedicated | Dedicated page covers identification/classification and predication; contrast page warns against a simplistic permanent/temporary rule. |
 | 245 | estar | estar; ser-estar | mapped — dedicated | Dedicated page covers state, location and progressive constructions; contrast page provides minimal contexts. |
 | 246 | ficar | ficar; ser-estar-ficar | mapped — dedicated | Dedicated lexical page and three-verb contrast cover location, persistence, change of state and resultative readings. |
@@ -441,8 +441,8 @@ This pass compared the inventory with the live verbs, fundamentals, valency, inf
 | 249 | ir | ir-vir; ir-infinitive | mapped — embedded | The ir/vir contrast gives deictic movement; ir + infinitive has a separate future/periphrastic owner. |
 | 250 | vir | ir-vir; levar-trazer | mapped — embedded | The ir/vir and levar/trazer pages distinguish direction relative to a deictic centre. |
 | 251 | pôr | por-verb | mapped — dedicated | Dedicated full paradigm includes present, perfeito simples and future forms, derivatives and the pôr/por orthographic contrast. |
-| 252 | fazer | stem-changing; irregular-verbs | partial | Appears as an example of faço and as a member of the irregular class, but no dedicated paradigm or full inventory of its principal irregular forms was identified. |
-| 253 | dizer | irregular-verbs; reported-speech/syntax examples | partial | Named as an irregular verb and appears in syntactic examples, but no dedicated lexical paradigm or systematic principal-parts treatment was identified. |
+| 252 | fazer | `irregular-verbs` — expanded canonical draft | mapped — dedicated (draft); claim-level review open | The expanded guide covers faço, fiz/fez, faça, fizesse, fizer, farei and feito, with dictionary-backed paradigmatic examples and a learner-oriented principal-forms strategy. |
+| 253 | dizer | `irregular-verbs` — expanded canonical draft | mapped — dedicated (draft); claim-level review open | The expanded guide covers digo, disse, diga, dissesse, disser, direi and dito, distinguishing its stem series from fazer and linking the relevant conjugation table. |
 | 254 | modal verbs | poder-dever-querer | mapped — dedicated | Covers possibility, obligation, desire and context-sensitive modal interpretation. |
 | 255 | pronominal verbs | pronominal-verbs | mapped — dedicated | Explains lexical pronominal frames and distinguishes them from simple reflexivity; links to clitic placement. |
 | 256 | transitivity | valency-overview; verb-complement-types | mapped — dedicated/embedded | Valency examples distinguish intransitive, transitive and ditransitive frames; complement types include NP, PP, finite clause and infinitive. |
