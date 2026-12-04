@@ -1512,7 +1512,7 @@ test("minimal-answers guide covers non-polar answer fragments and recoverable el
 test("syntactic-rhetorical-figures guide distinguishes construction, rhetorical effect and related syntax", () => {
   const source = fs.readFileSync("src/content/pages/syntax.ts", "utf8");
   const start = source.indexOf('id: "syntactic-rhetorical-figures"');
-  const end = source.indexOf("\\n  },", start);
+  const end = source.indexOf("\n  },", start);
   assert.notEqual(start, -1, "missing canonical syntactic-rhetorical-figures page");
   assert.notEqual(end, -1, "missing canonical rhetorical page boundary");
   const page = source.slice(start, end);
