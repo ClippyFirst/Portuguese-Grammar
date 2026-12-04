@@ -1508,3 +1508,17 @@ test("minimal-answers guide covers non-polar answer fragments and recoverable el
     "Sintaxe do Português", "37858",
   ]) assert.ok(page.includes(term), "missing answer-fragment diagnostic: " + term);
 });
+
+test("syntactic-rhetorical-figures guide distinguishes construction, rhetorical effect and related syntax", () => {
+  const source = fs.readFileSync("src/content/pages/syntax-advanced.ts", "utf8");
+  const start = source.indexOf('id: "syntactic-rhetorical-figures"');
+  assert.notEqual(start, -1, "missing canonical syntactic-rhetorical-figures page");
+  const page = source.slice(start, source.lastIndexOf("\n  },"));
+  for (const term of [
+    "pleonasmo", "hipérbato", "anástrofe", "anacoluto", "assíndeto", "polissíndeto",
+    "A mim, parece-me", "Subiu para cima", "As pernas parecia que tinham desaprendido de andar.",
+    "A Maria, ninguém a viu.", "Entrou, sentou-se, abriu a carta",
+    "sintаксис", "Ciberdúvidas", "7037", "29436", "15745",
+    "пара таксис", "стилістичн"
+  ]) assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing rhetorical-figure distinction: " + term);
+});
