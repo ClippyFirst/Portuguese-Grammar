@@ -1050,3 +1050,22 @@ test("compounding and lexical-creation guide distinguishes compound classes, lex
     assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing compounding/lexical-creation coverage: " + term);
   }
 });
+
+
+test("irregular verb guide distinguishes suppletion, stem irregularity and spelling alternations", () => {
+  const source = fs.readFileSync("src/content/pages/verbs.ts", "utf8");
+  const start = source.indexOf('id: "irregular-verbs"');
+  assert.notEqual(start, -1, "missing expanded irregular-verbs canonical guide");
+  const end = source.indexOf('id: "', start + 8);
+  const page = source.slice(start, end > start ? end : undefined);
+
+  assert.match(page, /status: "draft"/);
+  for (const term of [
+    "supletivismo verbal", "ser", "ir", "sou", "fui", "vou", "ia",
+    "fazer", "faço", "fiz", "feito", "fizer",
+    "dizer", "digo", "disse", "dito", "disser",
+    "orthographic", "regular vs irregular", "Ciberdúvidas", "Priberam", "linguagem.pt",
+  ]) {
+    assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing irregular-verb coverage: " + term);
+  }
+});
