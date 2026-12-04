@@ -708,7 +708,7 @@ This pass distinguishes sentence negation, constituent negation, negative concor
 | 387 | contrastive negation | negation-nao; pragmatics-overview; sim-nao-emphasis | mapped — embedded | `negation-nao` gives explicit contrastive constituent negation (`Quero café, não chá`) and corrective `Não, não foi ontem; foi hoje`; `information-structure` supplies the topic/focus distinction. A full scope/contrastive-focus system remains a depth check. |
 | 388 | negation and clitic placement | negation-nao; clitic-placement; proclisis | mapped — embedded | The `não` page explicitly states that negation triggers proclisis; the clitic page provides the wider placement system. |
 | 389 | negation and mood | subjunctive-not; indicative-vs-subjunctive; subjunctive-logic | mapped — embedded | Subjunctive pages explicitly show that negated opinion predicates such as `não acho que` can change assertion status and mood selection. |
-| 390 | pragmatic uses of negation | pragmatics-overview; sim-nao-emphasis; politeness | partial | The pragmatics overview treats `não` as correction/repair, and sim/não has response/emphasis functions. Refusal, mitigation, disagreement, face-work and register-sensitive indirect negation are not systematically mapped. |
+| 390 | pragmatic uses of negation | pragmatics-overview; refusals; agreement-disagreement; conversational-implicature; negation-nao | mapped — dedicated (draft) | The canonical pragmatics overview now distinguishes propositional correction, metalinguistic rejection, interactional rejection of a speech act, direct/indirect refusal, mitigation and PT-BR multimodal/variant-negation findings. Existing refusal/disagreement/implicature and syntactic-negation guides remain linked as focused owners. PT-BR findings are not generalised to PT-PT/PALOP. |
 
 ### Section P interim result
 
@@ -718,7 +718,7 @@ This pass distinguishes sentence negation, constituent negation, negative concor
 - Main partial areas: constituent negation, contrastive focus/scope, and the pragmatic range of negation.
 - No claim-level closure is implied by the existence of the four negation pages.
 
-**Cumulative structural crosswalk progress:** sections A–P now cover units 1–390. Running totals: **279 dedicated/plausible embedded candidate owners and 111 partial units**. These totals sum to 390 inspected units and remain structural dispositions, not a quality score or claim-level closure.
+**Cumulative structural crosswalk progress:** sections A–P now cover units 1–390. Running totals: **280 dedicated/plausible embedded candidate owners and 110 partial units**. These totals sum to 390 inspected units and remain structural dispositions, not a quality score or claim-level closure.
 
 **Next sequence:** section Q, questions and interrogatives (units 391–412). Separate interrogative forms, question types, word order, inversion, `é que`, echo/alternative/rhetorical questions, intonation and PT-BR/PT-PT variation.
 
@@ -1558,7 +1558,7 @@ The repository has four dedicated negation pages plus important cross-links into
 | 387 | contrastive negation | negation-nao; information-structure; pragmatics-overview | mapped — embedded | `negation-nao` gives explicit contrastive constituent negation (`Quero café, não chá`) and corrective `Não, não foi ontem; foi hoje`; `information-structure` supplies the topic/focus distinction. A full scope/contrastive-focus system remains a depth check. |
 | 388 | negation and clitic placement | negation-nao; clitic-placement; proclisis | mapped — dedicated/embedded | The não page identifies proclisis; the clitic-placement page explicitly lists negative operators (não, nunca, jamais, nem, ninguém, nada, nenhum) as triggers and shows the NEG + CL + V pattern. |
 | 389 | negation and mood | subjunctive-not; indicative-vs-subjunctive; imperative-negative | mapped — dedicated/embedded | Dedicated mood pages explain how negated opinion predicates (e.g. não acho que) can select subjunctive; negative imperative uses the subjunctive form. |
-| 390 | pragmatic uses of negation | pragmatics-overview; speech-acts; questions-yesno | partial | The pragmatics overview treats Não as a corrective response and questions can use negative forms, but no systematic account of refusal, correction, mitigation, denial, rhetorical effect and interactional force was identified. |
+| 390 | pragmatic uses of negation | pragmatics-overview; refusals; agreement-disagreement; conversational-implicature; negation-nao | mapped — dedicated (draft) | The canonical pragmatics overview now distinguishes propositional correction, metalinguistic rejection, interactional rejection of a speech act, direct/indirect refusal, mitigation and PT-BR multimodal/variant-negation findings. Existing refusal/disagreement/implicature and syntactic-negation guides remain linked as focused owners. PT-BR findings are not generalised to PT-PT/PALOP. |
 
 ### Section P interim result
 
@@ -1568,7 +1568,7 @@ The repository has four dedicated negation pages plus important cross-links into
 - Partial areas: constituent scope, a full contrastive-negation system and pragmatic/interactional uses beyond a brief correction example.
 - Do not conflate negative concord with logical cancellation, or constituent negation with sentence negation.
 
-**Cumulative structural crosswalk progress:** sections A–P now cover units 1–390. Running totals: **272 dedicated/plausible embedded candidate owners and 118 partial units**. Totals sum to 390 inspected units and remain structural dispositions, not claim-level closure.
+**Cumulative structural crosswalk progress:** sections A–P now cover units 1–390. Running totals: **273 dedicated/plausible embedded candidate owners and 117 partial units**. Totals sum to 390 inspected units and remain structural dispositions, not claim-level closure.
 
 **Next sequence:** section Q, questions and interrogatives (units 391–412). Keep question form, interrogative word class, word order, intonation and pragmatic question types distinct.
 
@@ -3149,3 +3149,10 @@ All four matching crosswalk rows now map to dedicated draft owners. Partial-fami
 - **289** → added the dedicated draft `indicative-overview` page and catalog entry, covering the function of indicativo, its tense map, compound forms, future/epistemic readings, and terminology variation.
 - All three units now have visible dedicated draft owners. The register falls from **34 to 31 Partial-family IDs**: **19 exact `partial` and 12 qualified**. Structural progress against the 143-unit Partial worklist: **112/143 (78.3%)**, with 31 remaining. Catalog: **424 unique IDs**. Crosswalk remains 1,320 rows / 889 inventory IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts.
 - **TDD RED:** test-only HEAD `d31609f` failed exactly at the three missing content contracts (271 passed, 3 failed; [Validate static site run 47369995186](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47369995186)). Reference QA on that test-only HEAD passed [run 47369995120](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47369995120). Final implementation requires fresh exact-HEAD CI; draft status and claim-level review remain open.
+
+
+## 2026-12-04 resolution — unit 390 (pragmatic uses of negation)
+
+Expanded the existing canonical `pragmatics-overview` page in `src/content/pages/pragmatics.ts`; no duplicate catalog ID or route was created. The page now distinguishes propositional correction/repair, metalinguistic rejection, interactional rejection of a prior speech act, direct and indirect refusals, mitigation and PT-BR findings on variant negation and multimodal cues. It links to the existing `refusals`, `agreement-disagreement`, `conversational-implicature` and syntactic-negation owners. PT-BR word-order and gesture findings are explicitly scoped and are not generalised to PT-PT or PALOP.
+
+Both repeated crosswalk rows for unit 390 now agree on `mapped — dedicated (draft)`. This is structural ownership only; claim-level verification, PT-PT/PALOP evidence and specialist review remain open. Partial-family inventory decreases from **28 to 27 IDs** (15 exact `partial`, 12 qualified); structural progress is **116/143 (81.1%)**. Aggregate crosswalk remains 1,320 rows / 889 unique IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts.

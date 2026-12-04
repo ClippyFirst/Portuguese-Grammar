@@ -12,7 +12,7 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 - **97** inventory IDs have more than one distinct Status value after the current page-first adjudication passes (141 in the original 2026-12-03 baseline).
 - **0** IDs remain with both `mapped — …` and Partial-family statuses (all 44 original mapped-vs-Partial conflicts have now been adjudicated).
-- **31** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
+- **27** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -543,7 +543,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ## Повний актуальний реєстр Partial (звірено з crosswalk на 2026-12-04)
 
-Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333, 408 і 421 **залишилося 28 Partial-family ID**: 16 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
+Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333, 408, 421 і 390 **залишилося 27 Partial-family ID**: 15 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
 
 | Unit | Inventory topic | Current status | Candidate owner(s) |
 |---:|---|---|---|
@@ -592,7 +592,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 - **804 і 805** уже зіставлено з `syntactic-rhetorical-figures` як dedicated draft; **854–859** тепер мають окремого dedicated draft-власника `phrase-internal-structure`. Усі ці одиниці структурно зіставлені, але claim-level review і редакційне затвердження залишаються відкритими.
 - Перелік не є списком 39 відсутніх сторінок: частина одиниць потребує поглиблення чинних сторінок, джерел, варіантних контрастів, прикладів або спеціалістичної перевірки.
 
-**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **28 Partial-family ID**.
+**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **27 Partial-family ID**.
 
 ## 2026-12-03: numeral topics now have dedicated draft owners
 
@@ -744,3 +744,10 @@ The canonical crosswalk rows for unit 408 now agree on **mapped — dedicated (d
 Expanded the existing `predicative-complements` page in `src/content/pages/valency.ts`; no duplicate page or catalog route was created. The guide now distinguishes `predicativo do sujeito` from `predicativo do complemento direto`, defines copular and transitive-predicative frames, illustrates nominal/adjectival/prepositional/adverbial forms, and gives a direct-object clitic-substitution diagnostic (`Considero a Ana competente → Considero-a competente`). It contrasts participant predication with manner modification and flags secondary-predication and context-sensitive copular analyses rather than overstating them.
 
 Both canonical crosswalk rows for unit 421 now agree on **mapped — dedicated (draft)**. The current Partial list above removes 421. Current Partial-family inventory: **28 IDs** (16 exact `partial`, 12 qualified). Structural progress: **115/143 (80.4%)**. This is structural ownership only; framework-specific analysis and specialist/source review remain open.
+
+
+## 2026-12-04 resolution — unit 390 (pragmatic uses of negation)
+
+Expanded the existing `pragmatics-overview` page rather than creating a duplicate owner. The integrated section now separates truth-conditional negation from correction/repair, metalinguistic rejection and interactional rejection of a prior speech act; distinguishes explicit refusal from contextually inferred indirect refusal; and explains mitigation without equating directness with impoliteness. PT-BR studies on pre-/double/post-verbal `não` and multimodal cues are variety-scoped. Existing dedicated pages for refusals, agreement/disagreement and conversational implicature remain the focused references.
+
+Both repeated crosswalk rows are reconciled to `mapped — dedicated (draft)`. The active Partial register removes 390. Remaining inventory: **27 IDs** (15 exact `partial`, 12 qualified); progress **116/143 (81.1%)**. This is a structural draft mapping, not claim-level or publication approval. Independent specialist review and separate PT-PT/PALOP evidence remain open.
