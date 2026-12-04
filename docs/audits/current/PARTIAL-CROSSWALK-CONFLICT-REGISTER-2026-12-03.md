@@ -12,7 +12,7 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 - **97** inventory IDs have more than one distinct Status value after the current page-first adjudication passes (141 in the original 2026-12-03 baseline).
 - **0** IDs remain with both `mapped — …` and Partial-family statuses (all 44 original mapped-vs-Partial conflicts have now been adjudicated).
-- **39** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
+- **38** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -155,7 +155,7 @@ The three Partial-family rows were updated to these evidence-backed structural d
 | 341 — aspectual periphrases overview | **retain Partial** | `aspect-overview` gives a phase formula (`começar a / continuar a / acabar de`) but lacks an integrated map with explained examples and boundaries for the phase system. |
 | 343 — continuative constructions | **retain Partial** | `other-periphrases` covers `andar a` and `ficar a`, while `aspect-overview` merely names `continuar a`; no actual explanation/example of `continuar a` was found. |
 | 349 — `continuar a` | **retain Partial** | No construction-specific treatment was found in the periphrases module; a bare mention in the aspect formula is not substantive coverage. |
-| 357 — `ter de / ter que` | **retain Partial** | `ter-de` explains `ter de`; the regional note in `impersonal-infinitive` says PT-BR more often uses `ter que`, but no paired examples or register/usage comparison establishes the full inventory unit. |
+
 | 368 — anticausative `se` | **retain Partial** | `se-middle` explicitly labels itself middle/anticausative and gives causative alternations, but the inventory separately lists middle and anticausative; the page does not yet establish whether these are distinct intended units or overlapping labels with separate diagnostics. |
 
 These six cases were not promoted. Their Partial status is an evidence-based scope decision, not a claim that no related material exists.
@@ -557,7 +557,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 | 289 | indicative overview | partial | indicative-vs-subjunctive; presente; verb-system |
 | 320 | infinitival clauses | partial | infinitive-vs-subjunctive; personal-infinitive; infinitive-prepositions |
 | 333 | regular participles | partial | participle |
-| 357 | ter de / ter que | partial | ter-de |
+
 | 390 | pragmatic uses of negation | partial | pragmatics-overview; speech-acts; questions-yesno |
 | 408 | alternative questions | partial | questions-yesno; wh-questions |
 | 421 | predicative complement | partial | ser-estar; verb-complement-types |
@@ -679,3 +679,20 @@ The examples distinguish PT-PT infinitival patterns from frequent PT-BR gerundia
 
 All repeated crosswalk rows for units 341, 343, 344, 349 and 350 now point to the existing expanded draft owners. Unit 357 (ter de / ter que) remains Partial for separate modal-construction and regional/register review. The Partial-family count decreases from 44 to **39**: 26 exact Partial and 13 qualified Partial IDs. Aggregate crosswalk remains 1,320 rows / 889 unique IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts. This is structural draft mapping, not final claim-level approval or publication readiness.
 
+
+
+## 2026-12-04: modal necessity and ter de / ter que — unit 357
+
+Expanded the existing canonical `ter-de` page in `src/content/pages/periphrases.ts`; no duplicate page, catalog ID or route was created. The guide now distinguishes:
+- modal `ter de + infinitivo` and modal `ter que + infinitivo` as current variants for necessity/obligation;
+- the separate relative-`que` reading in examples such as `Tenho muito que fazer` and `Não tenho nada que comer`;
+- tense/person inflection on `ter`, with the lexical verb remaining in the infinitive;
+- PT-PT/PT-BR frequency tendencies and register caveats, without treating either form as geographically exclusive or automatically incorrect.
+
+The 70% / 30% ratio is explicitly limited to one reported PT-PT journalistic sample from 2012–2019. The cited author notes that the sample did not filter spoken vs written language or register, omitted some verb forms, and should not be generalized to all varieties. The PT-BR frequency statement is presented as a qualified tendency, not as a quantified result from that same sample.
+
+Source trail: Ciberdúvidas (2016) on the historical normative distinction and actual modal use; Ciberdúvidas (2025) on contemporary usage and the limited corpus sample; Direção-Geral da Educação learning resource; Dicio lexical entry for the contemporary Brazilian description.
+
+**TDD RED:** test-only HEAD `3df27e9` failed exactly because the canonical page did not yet contain the paired modal example `Tenho que trabalhar` (269/270 passed; Validate static site [run 47331212080](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47331212080)). The initial test locator was corrected after its first run exposed a test-selector mismatch; the subsequent RED failure reached the intended missing-content assertion. The content expansion followed that expected failure. The test was then aligned to the exact learner-facing examples and Ukrainian terminology in the expanded page.
+
+All repeated crosswalk rows for unit 357 now point to the expanded canonical draft owner. Partial-family inventory decreases from 39 to **38** (25 exact `partial`, 13 qualified Partial statuses). Aggregate crosswalk remains 1,320 rows / 889 unique IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts. The page remains draft; claim-level and specialist review remain open.
