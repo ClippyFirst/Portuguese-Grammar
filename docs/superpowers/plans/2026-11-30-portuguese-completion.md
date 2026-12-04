@@ -913,3 +913,13 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Added one regression test checking the page/catalog identity, structural contrasts, examples and source trail. No separate TDD RED run was captured before implementation; do not claim strict TDD.
 - Reconciled both repeated crosswalk rows for 458 and 460 and removed both from the active Partial register. Partial-family count moves from **23 to 21**. Both new mappings remain draft and do not imply claim-level approval or publication readiness.
 - Fresh exact-HEAD Reference QA and static-site validation are required before treating the batch as CI-verified.
+
+
+### Units 497 and 505 — passive agents and meteorological predicates (2026-12-04)
+
+- Expanded the existing `agent-expression` and `impersonal-constructions` owners in `src/content/pages/passive.ts`; no duplicate page or catalog identity.
+- Unit 497: distinguishes `por` passive agents (normally corresponding to the active subject) from restricted/context-sensitive `de` agent phrases, cause, instrument and adjective complements. Adds active/passive pairs and source links to Ciberdúvidas and Dúvidário.
+- Unit 505: inventories literal impersonal meteorological predicates `chover, nevar, trovejar, ventar, relampejar`; explains third-person singular, `fazer` weather expressions, `estar` + adjective, PT-PT `estar a + infinitive`, PT-BR `estar + gerund`, existential `haver`, and figurative personal uses with agreement (`Choveram críticas`). Sources include Ciberdúvidas and Instituto Federal Sul-rio-grandense.
+- Added two regression tests before the content edit. No completed test-only RED run was captured.
+- Reconciled all repeated crosswalk rows and removed 497 and 505 from the Partial register. Partial-family count decreases from **21 to 19** (7 exact, 12 qualified). Zero mapped-vs-Partial conflicts.
+- Both owners remain draft. Exact-HEAD CI and specialist/claim-level review remain necessary.
