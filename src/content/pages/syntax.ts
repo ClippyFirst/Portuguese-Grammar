@@ -103,7 +103,7 @@ export const pages: GrammarPage[] = [
     titleEn: "Topicalization",
     summary: "Ліва дислокація, повтор займенника та межа з prolepse.",
     aliases: ["топік", "dislocation", "quanto a", "prolepse"],
-    related: ["clefts", "emphasis-focus", "word-order", "direct-object", "syntactic-rhetorical-figures"],
+    related: ["clefts", "emphasis-focus", "word-order", "direct-object", "syntactic-rhetorical-figures", "right-dislocation"],
     intro: "Топік — те, про що речення. Його можна винести ліворуч: Quanto ao dinheiro, eu não sei. Часто топік дублюється займенником.\n\nЦе не те саме, що фокус. Фокус відповідає на питання «саме хто / саме що?»; топік задає рамку.\n\nТермін prolepse неоднозначний у риториці й граматичних описах. У частині навчальних класифікацій ним називають випереджальне винесення компонента, але в португальських джерелах він також позначає наративне випередження майбутньої події. Тому для синтаксичної конструкції точніше називати спостережувану структуру: topicalização, deslocação à esquerda або tópico pendente; не виводьте її назву лише з терміна prolepse.",
     uses: [
       { title: "Ліва дислокація з резумптивним займенником", body: "Винесена іменна група задає тему, а клитик усередині клаузи відновлює її синтаксичну функцію. Це регулярна конструкція інформаційної структури, а не автоматично анаколуф.", examples: [{ pt: "A Maria, ninguém a viu.", uk: "Марію ніхто не бачив.", variety: "PT" }, { pt: "Esse livro, eu já o li.", uk: "Цю книжку я вже прочитав/прочитала." }] },
@@ -125,6 +125,67 @@ export const pages: GrammarPage[] = [
       { label: "Ciberdúvidas — Redundância e reforço de pronomes pessoais", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/redundancia-e-reforco-de-pronomes-pessoais/32338" }
     ]
   },
+  {
+    id: "right-dislocation",
+    slug: "right-dislocation",
+    category: "syntax",
+    titleUk: "Права дислокація (antitópico)",
+    titlePt: "Deslocação à direita (antitópico)",
+    titleEn: "Right dislocation",
+    summary: "Винесення вже доступного референта в праву периферію речення та його зв'язок із внутрішнім корелятом.",
+    aliases: ["права дислокація", "right dislocation", "deslocação à direita", "deslocamento à direita", "antitópico", "contratópico", "tópico tardio"],
+    related: ["topicalization", "information-structure", "word-order", "subject-placement", "clitic-placement", "ellipsis"],
+    status: "draft",
+    depth: "high",
+    register: "spoken",
+    variety: ["PT", "BR"],
+    intro: "Права дислокація (deslocação à direita; у частині португаломовної літератури — antitópico або contratópico) — це конструкція, у якій іменна чи прийменникова група з'являється після основної клаузи, але має референційний зв'язок із компонентом усередині неї. Вона не просто додає новий додаток наприкінці: внутрішній корелят уже забезпечує синтаксичну позицію, а периферійна група уточнює, відновлює або підтверджує референт.\n\nДля розпізнавання важливі разом три ознаки: правопериферійне положення, зв'язок із внутрішнім корелятом (вираженим займенником або нульовим підметом) і окрема просодична межа. Кома може передавати цю межу на письмі, але сама по собі не доводить наявності конструкції.",
+    formulas: [
+      { label: "Корелят у клаузі + antitópico", pattern: "clause [pronoun / null subject] + prosodic boundary + definite NP / PP", note: "Права група ідентифікує референт, уже представлений внутрішнім корелятом." },
+      { label: "Порівняння периферій", pattern: "left dislocation: NP, clause + correlate  /  right dislocation: clause + correlate, NP", note: "Ліва й права дислокації не є дзеркальними операціями: вони мають різні інформаційні та просодичні профілі." }
+    ],
+    uses: [
+      {
+        title: "Права дислокація підмета в PT-PT",
+        body: "У європейській португальській праворуч може з'являтися означена група, пов'язана з підметом усередині клаузи. Корелят може бути вираженим займенником або нульовим (що типово для pro-drop мови). У дослідженні Abalada приклад подано як «(Ela) conhece bem a região de Tomar, essa tua amiga»: кінцева група уточнює, хто саме добре знає регіон.",
+        examples: [ex("(Ela) conhece bem a região de Tomar, essa tua amiga.", "Твоя подруга добре знає регіон Томара.", { variety: "PT", note: "Приклад у дослідженні Abalada (2011); ela може бути вираженим корелятом або не реалізуватися. Це не звичайна інверсія підмета без просодичного відокремлення." })]
+      },
+      {
+        title: "Кореляція з додатком у прикладах PT-BR",
+        body: "Опис antitópico у De Rosa (2021) наводить групи, пов'язані з прямим, непрямим і прийменниковим додатком. У цих ілюстраціях займенник у клаузі встановлює кореференційний зв'язок із кінцевою означеною групою. Приклади показують можливу будову, але не є доказом високої частотності: у письмовому корпусі носіїв мови спадщини, проаналізованому в цій статті, випадків antitópico не було.",
+        examples: [
+          ex("A Maria já o conhece bem, o teu irmão.", "Марія добре його знає — твого брата.", { variety: "BR", note: "Ілюстративний приклад antitópico у De Rosa (2021): o корелює з кінцевою іменною групою." }),
+          ex("Ainda não lhe telefonei, aquele teu amigo.", "Я ще не телефонував/телефонувала йому — тому твоєму другові.", { variety: "BR", note: "Ілюстративний приклад у De Rosa (2021): lhe пов'язане з кінцевою групою aquele teu amigo." }),
+          ex("O João gosta dela desesperadamente, da tua prima.", "Жуан її шалено любить — твою двоюрідну сестру.", { variety: "BR", note: "Прийменниковий корелят dela пов'язаний із кінцевою групою da tua prima." })
+        ]
+      },
+      {
+        title: "Інформаційний статус і просодія",
+        body: "Для правої периферії в описах PT-PT характерний уже доступний, означений референт, який підтримує тяглість теми, а не вводить цілком новий контрастивний фокус. У дослідженні Abalada обговорено низьку або спадну просодичну реалізацію правого матеріалу та його відмінність від більш помітного лівого винесення. Це узагальнення описаної конструкції, а не універсальне правило для кожного різновиду чи кожного аналізу.",
+        examples: [ex("Conhece bem a região de Tomar, essa tua amiga.", "Твоя подруга добре знає регіон Томара.", { variety: "PT", note: "Правий компонент уточнює вже доступний референт; у мовленні межа перед ним є частиною діагностики." })]
+      }
+    ],
+    examples: [
+      ex("(Ela) conhece bem a região de Tomar, essa tua amiga.", "Твоя подруга добре знає регіон Томара.", { variety: "PT" }),
+      ex("A Maria já o conhece bem, o teu irmão.", "Марія добре його знає — твого брата.", { variety: "BR" }),
+      ex("Ainda não lhe telefonei, aquele teu amigo.", "Я ще не телефонував/телефонувала йому — тому твоєму другові.", { variety: "BR" })
+    ],
+    mistakes: [
+      mistake("Treating every postverbal subject as right dislocation", "Check for a clause-peripheral prosodic break and an already represented correlate", "Звичайна інверсія підмета не стає antitópico лише через позицію після дієслова."),
+      mistake("Adding a final NP without a resumptive or referential link", "Identify the pronoun, clitic or null subject that the final phrase specifies", "Кінцева група має бути пов'язана з референтом усередині клаузи; проста післямова не обов'язково є дислокацією."),
+      mistake("Assuming every comma-final NP is right dislocation", "Check syntax, coreference, information status and prosody together", "Кома лише позначає можливу межу; вона не замінює синтаксичної та дискурсивної діагностики."),
+      mistake("Confusing right dislocation with heavy-NP shift", "Look for a resumptive correlate and an independent prosodic unit", "Heavy-NP shift переміщує повну аргументну групу без займенникового дублювання; права дислокація має окрему периферійну групу та корелят.")
+    ],
+    ukrainian: "Українська також дозволяє післямовне уточнення референта, але не переносіть механічно португальські моделі клитикового дублювання. Для перекладу важливіше зберегти інформаційну функцію — уточнення вже активного референта — ніж копіювати позицію кожного компонента.",
+    regional: "Для PT-PT використано дослідження Abalada (2011), де описано antitópicos/contratópicos, зокрема правопериферійні підмети. Для PT-BR наведено типологічні приклади De Rosa (2021), але його письмовий корпус мовців спадщини не містив засвідчених antitópicos. Тому сторінка не робить висновку про однакову частотність конструкції в PT-PT і PT-BR або про її типовість для всіх регістрів.",
+    sources: [
+      { label: "Silvana Inês da Silva Abalada (2011) — Aquisição de Estruturas com Constituintes nas Periferias Esquerda e Direita da Frase em Português Europeu", url: "https://www.academia.edu/92777892/Aquisi%C3%A7%C3%A3o_de_Estruturas_com_Constituintes_nas_Periferias_Esquerda_e_Direita_da_Frase_em_Portugu%C3%AAs_Europeu", note: "Дисертація Universidade de Lisboa: antitópicos/contratópicos, означеність, кореференція, правопериферійні підмети та просодія." },
+      { label: "Gian Luigi De Rosa (2021) — Construções de tópico marcado na escrita de falantes de herança de português brasileiro", url: "https://iris.uniroma3.it/retrieve/e397d80e-f269-b0de-e053-6605fe0a1c76/DE%20ROSA%20Construc%CC%A7o%CC%83es%20de%20to%CC%81pico%20marcado%20no%20PBLH.pdf", note: "Типологічно розрізняє topicalização, deslocamento à esquerda та antitópico; подає приклади правої дислокації, але в дослідженому письмовому корпусі antitópico не трапився." },
+      { label: "Davide Garassino (2024) — Dislocation in the Romance Languages: Syntax, Semantics, Discourse, Acquisition", url: "https://doi.org/10.1093/acrefore/9780199384655.013.651", note: "Рецензований огляд правої/лівої дислокації в романських мовах; підкреслює варіативність синтаксичних і прагматичних властивостей." },
+      { label: "Evani de Carvalho Viotti (2005) — O Caso default no português do Brasil: revisitando o Caso dos inacusativos", url: "https://doi.org/10.17851/2237-2083.13.2.53-71", note: "Додаткове джерело щодо BP; права дислокація згадується в межах аналізу форм відмінка, не як основна тема статті." }
+    ]
+  },
+
   {
     id: "inversion",
     slug: "inversion",
