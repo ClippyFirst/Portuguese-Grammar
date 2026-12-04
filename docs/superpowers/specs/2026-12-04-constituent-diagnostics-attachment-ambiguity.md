@@ -20,9 +20,9 @@ Unit 442 was only partially supported by isolated valency/argument-adjunct diagn
 
 ## Evidence base
 
-- André Eliseu, *Sintaxe do Português*, section “Testes de diagnóstico de constituintes”: movement and substitution as diagnostic procedures, with the hypothesis/test method. [Source](https://www.ispsn.org/sites/default/files/documentos-virtuais/pdf/sintaxe_do_portugues_andre_eliseu_z-library.pdf)
-- Carla Viana Coscarelli (2002), “Entendendo a leitura”, *Revista de Estudos da Linguagem* 10(1), 7–27: syntactic ambiguity example “Eu vi o homem com o telescópio” and the two attachment interpretations. [UFMG PDF](https://periodicos.ufmg.br/index.php/relin/article/download/28880/22796)
-- Andrade Peres & Mascarenhas, “Notes on sentential connections (predominantly) in Portuguese”: demonstrates that syntactic tests may produce different profiles across construction types, supporting a non-mechanical approach. [ResearchGate record](https://www.researchgate.net/publication/331976360_Notes_on_sentential_connections_predominantly_in_Portuguese_Revised_2009)
+- André Eliseu, *Sintaxe do Português* (2008), section “Estrutura de constituintes”: Portuguese movement and substitution examples, plus an explicit warning that a positive test result may be false and that alternative hypotheses should be tested. [Text and pages 31–34 / glossary p. 144](https://www.ispsn.org/sites/default/files/documentos-virtuais/pdf/sintaxe_do_portugues_andre_eliseu_z-library.pdf)
+- Carla Viana Coscarelli (2002), “Entendendo a leitura”, *Revista de Estudos da Linguagem* 10(1), 7–27: the example “Eu vi o homem com o telescópio” and its verbal-adjunct vs nominal-adjunct readings. [UFMG PDF](https://periodicos.ufmg.br/index.php/relin/article/download/28880/22796)
+- Publisher metadata for Eliseu's book: [Editorial Caminho / Leya](https://caminho.leya.com/pt/gramatica-e-vocabulario/sintaxe-do-portugues/).
 
 ## Acceptance criteria
 
