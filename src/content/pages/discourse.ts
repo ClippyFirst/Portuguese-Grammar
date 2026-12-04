@@ -52,7 +52,7 @@ export const pages: GrammarPage[] = [
     titleUk: "Тема, рема і фокус", titlePt: "Estrutura informacional", titleEn: "Information structure",
     summary: "Дане, нове й контрастивне в португальському реченні.",
     aliases: ["інформаційна структура","topic","focus","тема","рема","фокус"],
-    related: ["topicalization","clefts","emphasis-focus","discourse-overview"],
+    related: ["topicalization","right-dislocation","clefts","emphasis-focus","discourse-overview"],
     intro: "Тема — те, про що говоримо; рема — інформація, яку про неї повідомляємо; фокус — елемент, який виділяється як новий або контрастивний. Португальська використовує порядок слів, інтонацію, clefts і займенники.",
     uses: [
       { title: "Тема", body: "Тема може бути винесена ліворуч і задавати рамку.", examples: [ex("Quanto ao projeto, ainda não sei.","Щодо проєкту, я ще не знаю.")] },
