@@ -9,7 +9,7 @@
 
 The 889 inventory units and 376 catalog IDs are not equal-grain counts. The inventory distinguishes independent articles, modules and cross-links. A single catalog topic may close several inventory units only when its article contains the relevant explanations, constraints, examples, Ukrainian contrasts and evidence metadata. A mention or related-link alone does not count.
 
-This crosswalk contains **1,320 data rows for 889 distinct inventory IDs**. Repeated rows record successive audit passes. The current adjudicated baseline has **97 mapped-subtype/disposition conflicts, 0 mapped-vs-Partial conflicts and 27 unique Partial-family IDs**. Treat all mapped statuses as structural dispositions only: they do not certify claim-level accuracy, source sufficiency, or publication readiness. Statuses:
+This crosswalk contains **1,320 data rows for 889 distinct inventory IDs**. Repeated rows record successive audit passes. The current adjudicated baseline has **97 mapped-subtype/disposition conflicts, 0 mapped-vs-Partial conflicts and 26 unique Partial-family IDs**. Treat all mapped statuses as structural dispositions only: they do not certify claim-level accuracy, source sufficiency, or publication readiness. Statuses:
 - **mapped — embedded:** a concrete existing article section visibly addresses the unit.
 - **mapped — dedicated:** a dedicated canonical catalog topic/page exists.
 - **partial:** a plausible owner exists, but the required distinctions or content depth are not yet demonstrated.
@@ -790,7 +790,7 @@ This pass maps core clause structure, argument/complement roles, word order, inf
 | 425 | inversion | inversion; subject-placement | mapped — dedicated | Dedicated inversion page distinguishes stylistic/genre/lexically licensed V–S from a general English-style question rule. |
 | 426 | topicalisation | topicalization | mapped — dedicated | Dedicated page covers leftward topic placement, clitic resumption and topic vs focus. |
 | 427 | left dislocation | topicalization; information-structure | mapped — embedded | Topicalization page gives left-dislocated constituents with clitic resumption (e.g. `A Maria, ninguém a viu`) and distinguishes topic from focus. |
-| 428 | right dislocation | information-structure; discourse-overview | partial | The inspected information-structure page explains leftward topic framing and focus, but no systematic right-dislocation owner, right-edge placement diagnostics or resumptive patterns were identified. |
+| 428 | right dislocation | right-dislocation; topicalization; information-structure | mapped — dedicated (draft) | New dedicated draft distinguishes right-peripheral antitopics from left dislocation, inverted subjects and heavy-NP shift; covers PT-PT subject correlates, PT-BR illustrative object-correlate patterns, prosodic boundary and evidence limits. |
 | 429 | cleft constructions | clefts | mapped — dedicated | Dedicated page covers `é X que`, `é X quem`, focus interpretation and contrasts with neutral clauses. |
 | 430 | pseudo-clefts | clefts | mapped — dedicated | The same page explicitly labels and exemplifies `o que ... é X` pseudo-clefts. |
 | 431 | focus | emphasis-focus; information-structure; clefts | mapped — dedicated/embedded | Dedicated pages distinguish topic, new focus and contrastive focus and show cleft and lexical emphasis strategies. |
@@ -1634,7 +1634,7 @@ This pass separates clause skeleton and argument structure from information stru
 | 425 | inversion | inversion; subject-placement | mapped — dedicated | Dedicated page distinguishes stylistic/genre-sensitive and constructionally licensed V–S order from a universal question rule. |
 | 426 | topicalisation | topicalization | mapped — dedicated | Dedicated page explains left-peripheral topic placement, clitic doubling and the distinction between topic and focus. |
 | 427 | left dislocation | topicalization; emphasis-focus | mapped — embedded | The topicalization page explicitly describes left dislocation and clitic resumption (A Maria, ninguém a viu); check the boundary between hanging topics and integrated topicalization. |
-| 428 | right dislocation | information-structure; emphasis-focus | partial | The information-structure pages cover topic/focus and word order, but no explicit right-dislocation construction or diagnostic account was found. |
+| 428 | right dislocation | right-dislocation; topicalization; information-structure | mapped — dedicated (draft) | Dedicated draft covers right-edge placement, referential correlation (clitic/full/null subject), given-topic status and prosodic diagnostics; variety-specific evidence and corpus limits are explicit. |
 | 429 | cleft constructions | clefts | mapped — dedicated | Dedicated page covers é X que / é X quem patterns and explains contrastive focus. |
 | 430 | pseudo-clefts | clefts | mapped — embedded | The same page explicitly covers O que ... é ... and identifies the “what ... is ...” frame as pseudo-cleft. |
 | 431 | focus | information-structure; emphasis-focus; clefts | mapped — dedicated | Dedicated discourse and syntax pages distinguish new, contrastive and corrective focus and show cleft/emphatic strategies. |
@@ -3156,3 +3156,12 @@ All four matching crosswalk rows now map to dedicated draft owners. Partial-fami
 Expanded the existing canonical `pragmatics-overview` page in `src/content/pages/pragmatics.ts`; no duplicate catalog ID or route was created. The page now distinguishes propositional correction/repair, metalinguistic rejection, interactional rejection of a prior speech act, direct and indirect refusals, mitigation and PT-BR findings on variant negation and multimodal cues. It links to the existing `refusals`, `agreement-disagreement`, `conversational-implicature` and syntactic-negation owners. PT-BR word-order and gesture findings are explicitly scoped and are not generalised to PT-PT or PALOP.
 
 Both repeated crosswalk rows for unit 390 now agree on `mapped — dedicated (draft)`. This is structural ownership only; claim-level verification, PT-PT/PALOP evidence and specialist review remain open. Partial-family inventory decreases from **28 to 27 IDs** (15 exact `partial`, 12 qualified); structural progress is **116/143 (81.1%)**. Aggregate crosswalk remains 1,320 rows / 889 unique IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts.
+
+
+## 2026-12-04 resolution — unit 428 (right dislocation)
+
+Added a dedicated `right-dislocation` draft page in `src/content/pages/syntax.ts`, registered it in `src/content/catalog.ts`, and cross-linked it from `topicalization` and `information-structure`. The guide defines right dislocation / `deslocação à direita` / `antitópico` as a right-peripheral phrase with a referential correlate inside the clause, and requires syntax, information status and prosody to be considered together. It distinguishes the construction from left dislocation, ordinary postverbal subjects, unintegrated afterthoughts and heavy-NP shift.
+
+Evidence is variety-scoped. Abalada (2011) discusses PE antitopics/contractopics, including right-peripheral subjects and overt/null correlates; De Rosa (2021) gives illustrative PB examples for subject/object/indirect/prepositional correlates but reports no antitopic tokens in the analysed written heritage-speaker corpus. Garassino (2024) provides a peer-reviewed Romance overview. The page does not infer equal frequency or a universal clitic template across varieties.
+
+Both repeated rows for 428 now agree on `mapped — dedicated (draft)`. This is structural ownership only; the page remains draft pending claim-level verification and specialist review. Partial-family inventory decreases from **27 to 26 IDs** (14 exact `partial`, 12 qualified); structural progress is **117/143 (81.8%)**. Aggregate crosswalk remains 1,320 rows / 889 unique IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts.
