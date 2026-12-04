@@ -818,7 +818,7 @@ Added one regression test for non-polar fragments and recoverable ellipsis. The 
 
 ## Adjudication pass 14 — syntactic and rhetorical construction figures (2026-12-04)
 
-Units **866, 867, 868, 870, 872, 873 and 875** now map to the module-backed canonical draft page `syntactic-rhetorical-figures` in `src/content/pages/syntax-advanced.ts`. The catalog entry already existed, but a page-body audit found no corresponding module-backed body; the new page closes that owner gap rather than relying on the catalog record alone.
+Units **866, 867, 868, 870, 872, 873 and 875** now map to the existing module-backed canonical draft page `syntactic-rhetorical-figures` in `src/content/pages/syntax.ts`. The page already existed; this pass strengthened its diagnostic coverage. An initial duplicate copy was briefly added to `syntax-advanced.ts`, but the exact-head content audit caught the duplicate ID; that copy was removed and the regression test now targets the canonical page.
 
 - **866:** integrated taxonomy of repetition, omission, inversion and construction break; syntax-before-style diagnostic.
 - **867:** distinguishes emphatic/contextual pleonasm from unmotivated redundancy and treats topic–clitic doubling as a construction-sensitive case, not automatically a stylistic error.
@@ -827,7 +827,7 @@ Units **866, 867, 868, 870, 872, 873 and 875** now map to the module-backed cano
 - **872–873:** contrasts asyndeton and polysyndeton and separates asyndeton from the broader relation of parataxis.
 - **875:** adds a four-step diagnostic: parse syntax, check variety/register, identify markedness, then infer only a context-supported stylistic effect.
 
-The page cites Ciberdúvidas on the taxonomy, anacoluthon vs hipérbato, and asyndeton/polysyndeton, plus the Museu da Língua Portuguesa. A regression test checks the core distinctions. The page remains `draft`; these are structural mappings, not claim-level approval or publication readiness.
+The page cites Ciberdúvidas on the taxonomy, anacoluthon vs hipérbato, and asyndeton/polysyndeton. This pass adds a clear distinction between asyndeton and parataxis, a neutral postverbal-subject counterexample to overbroad hyperbaton labelling, and a pleonastic-redundancy example. A regression test checks the canonical page. The page remains `draft`; these are structural mappings, not claim-level approval or publication readiness.
 
 **Unit 869 remains Partial.** The term `prolepsis/prolepse` is used inconsistently for syntactic fronting and narrative anticipation. The existing topicalization page distinguishes left dislocation with resumptive clitics from narrative prolepsis, but does not establish a separate syntactic construction. Specialist terminology reconciliation is still required.
 
