@@ -1443,8 +1443,9 @@ test("degree-adverb guide distinguishes NP-scope quase, focus particles and quan
     "quase todos os desportos", "quase incide sobre o grupo nominal",
     "até o professor se riu", "mesmo", "muito trabalho",
     "trabalhar muito", "advérbios quantificacionais",
-    "Ciberdúvidas", "35220", "24475", "1657",
+    
   ]) assert.ok(page.includes(term), "missing NP-scope adverb distinction: " + term);
+  for (const sourceId of ["35220", "24475", "35696", "1657"]) assert.ok(source.includes(sourceId), "missing degree-adverb source: " + sourceId);
 });
 
 test("adverbial-locutions guide includes evidence-based regional and register contrasts", () => {
