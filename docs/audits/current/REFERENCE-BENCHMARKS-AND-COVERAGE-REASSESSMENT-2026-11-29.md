@@ -717,5 +717,16 @@ All seven currently report mergeable, but #18 and #19 are demonstrably behind/di
 - Expanded the existing `stress-phonology` page in `src/content/pages/phonetics.ts`; no new page or catalog ID was created.
 - The page now distinguishes secondary prominence from primary lexical stress and orthographic accent, and scopes the rhythmic pattern across varieties: Major (2026) for PT-BR; Abaurre & Galves (1998) for comparative PT-BR/PT-PT variation; and Vigário & Martínez-Paricio (2024) for the limits of rhythmic secondary stress in current PT-PT speech.
 - Unit **888** now maps to the existing embedded draft owner. The page is explicitly `draft`; acoustic, style-specific and claim-level specialist review remain open.
-- Added a regression test for the variety distinction and source locators. Exact-head Reference QA and static-site validation are pending for this source update.
+- Added a regression test for the variety distinction and source locators. Exact-head Reference QA and static-site validation passed on `df4d127`; the static workflow completed 294/294 tests, build, sitemap generation and artifact verification.
 - Structural coverage of the 143-unit Partial-family worklist rises from **137/143 (95.8%) to 138/143 (96.5%)**; **5** remain Partial: 198, 320, 583, 830 and 869 (3 exact `partial`, 2 qualified).
+
+
+## 2026-12-04 follow-up — infinitival clauses (unit 320)
+
+- Expanded the existing `infinitival-reduced-clauses` page in `src/content/pages/subordinate-production-4.ts`; no duplicate page or catalog ID was created.
+- Added a function-based typology of argument/nominal infinitival clauses (subject, object and selected complements) and adverbial infinitival clauses (purpose, time, cause, concession, condition and manner).
+- Added subject-relation diagnostics for shared/controlled subjects vs independently expressed subjects with the personal infinitive; distinguished purpose `para + infinitivo` from verbal-complement `pedir para + infinitivo`; and compared infinitival with finite/subjunctive alternatives.
+- Added Bick, *Portuguese Syntax*, §7.2.1, and Silvano & Cunha (2020) on completive/final infinitives with `para` in European Portuguese. A regression test checks the core typology and contrasts.
+- Unit **320** now maps to a dedicated draft owner. The page remains `draft`; claim-level verification and specialist review remain open.
+- Exact-head Reference QA and static-site validation passed on source HEAD `e75f8e3`; static validation completed **295/295 tests**, build, sitemap generation and artifact verification.
+- Structural coverage of the 143-unit Partial-family worklist rises from **138/143 (96.5%) to 139/143 (97.2%)**; **4** remain Partial: 198, 583, 830 and 869 (2 exact `partial`, 2 qualified).
