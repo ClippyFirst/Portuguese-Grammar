@@ -1349,8 +1349,8 @@ test("constituent guide teaches multiple diagnostics and their limits", () => {
   const page = source.slice(start, end > start ? end : undefined).toLowerCase();
   for (const term of [
     "заміна", "переміщення", "координація", "cleft", "питання",
-    "тести на складники", "не є механічними правилами", "граматичності", "контексту",
-    "os alunos chegaram", "chegaram", "André Eliseu",
+    "тести на складники", "не механічними правилами", "граматичності", "контексту",
+    "os alunos chegaram", "chegaram", "andré eliseu",
   ]) assert.ok(page.includes(term), "missing constituent diagnostic: " + term);
 });
 
