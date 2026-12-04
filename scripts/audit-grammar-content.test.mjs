@@ -880,6 +880,22 @@ test("determiner contrast guide distinguishes nenhum, cada, ambos, mesmo and pr�
 });
 
 
+test("adjective coordination guide teaches shared modification, order and agreement ambiguity", () => {
+  const source = fs.readFileSync("src/content/pages/adjectives-production-2.ts", "utf8");
+  const start = source.indexOf('id: "adjective-coordination"');
+  const end = source.indexOf("\\n  }),", start);
+  assert.notEqual(start, -1);
+  assert.notEqual(end, -1);
+  const page = source.slice(start, end);
+  assert.match(page, /As literaturas brasileira e portuguesa/);
+  assert.match(page, /nos domingos anterior e posterior ao Natal/);
+  assert.match(page, /antepos|pré-nomin/i);
+  assert.match(page, /pospos|pós-nomin/i);
+  assert.match(page, /mais próximo|найближч/i);
+  assert.match(page, /ambiguidade|неоднознач/i);
+  assert.match(page, /Ciberdúvidas/);
+});
+
 test("adjective degree and compound guides cover analytic patterns, irregular alternatives and inflection", () => {
   const production = fs.readFileSync("src/content/pages/adjectives-production-2.ts", "utf8");
   const compoundSource = fs.readFileSync("src/content/pages/coverage-closure-production-3.ts", "utf8");
