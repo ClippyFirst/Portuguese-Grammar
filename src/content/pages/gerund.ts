@@ -122,7 +122,7 @@ p("progressive-br-pt","progressive-br-pt","Прогресив: PT-BR і PT-PT","
     { label: "Sobre a forma do particípio do português e o estatuto dos traços formais (SciELO / DELTA)", url: "https://www.scielo.br/j/delta/a/sFbFXbDbv3swMdRgTMT636d/?lang=pt" },
     { label: "Ciberdúvidas — Verbos com particípio passado duplo (II)", url: "https://ciberduvidas-ql.iscte-iul.pt/consultorio/perguntas/verbos-com-participio-passado-duplo-ii/12951" },
   ],
-};
+},
 p("irregular-participles","irregular-participles","Нерегулярні participles","Particípios irregulares","Irregular participles","feito, dito, visto, escrito та інші.","Частотні дієслова мають нерегулярні participles. Їх треба вчити як окремі форми, особливо для складених часів.","Не виводьте participle лише з інфінітива.",[{pt:"fazer → feito",uk:"робити → зроблений"},{pt:"dizer → dito",uk:"казати → сказаний"},{pt:"ver → visto",uk:"бачити → побачений"}],["participle","irregular-verbs"]),
 {
  id:"double-participles",slug:"double-participles",category:"gerund",
