@@ -354,6 +354,7 @@ const ROWS: Row[] = [
   ["relative-onde", "relative", "onde", "onde / em que", "onde", "onde", "Місце: onde vs em que vs aonde.", "onde,aonde,em que", "relative-que,prep-em", "medium"],
   ["relative-restrictive", "relative", "restrictive", "Обмежувальні та необмежувальні", "Restritivas e explicativas", "Restrictive vs non-restrictive", "Кома змінює референцію.", "обмежувальні,explicativa,кома", "relative-que,punctuation", "medium"],
 
+  ["subject-predicative-clauses", "subordinate", "subject-predicative-clauses", "Підметові й предикативні підрядні", "Orações subjetivas e predicativas", "Subject and predicative clauses", "Підметова completiva, предикатив підмета та діагностика проти об’єктної.", "підметові підрядні,subject clauses,orações subjetivas,predicative clauses", "complement-clauses,complement-clauses-advanced,sentence-basics,predicate-structure", "high"],
   ["complement-clauses", "subordinate", "complement", "Додаткові підрядні", "Completivas", "Complement clauses", "dizer que, querer que, achar que.", "додаткові,completivas,que", "indicative-vs-subjunctive,infinitive-vs-subjunctive", "high"],
   ["causal-clauses", "subordinate", "causal", "Причинові речення", "Causais", "Causal clauses", "porque, pois, já que, como, devido a.", "причина,porque,já que,pois", "prep-por,porque-forms", "medium"],
   ["purpose-clauses", "subordinate", "purpose", "Речення мети", "Finais", "Purpose clauses", "para + inf vs para que + conjuntivo.", "мета,para que,a fim de", "infinitive-vs-subjunctive,prep-para", "high"],
