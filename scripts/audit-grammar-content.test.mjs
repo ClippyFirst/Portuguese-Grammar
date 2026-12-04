@@ -1470,8 +1470,8 @@ test("free-indirect discourse guide contrasts direct, indirect and free indirect
   const page = source.slice(start, source.indexOf("\n  },", start));
   for (const term of [
     "discurso direto", "discurso indireto", "discurso indireto livre",
-    "third person", "imperfeito", "deixis", "narrator", "character",
-    "Amanhã já era tarde.", "Onde estaria Ana?",
+    "третя особа", "імперфект", "дейктич", "оповідача", "персонажа",
+    "Já era tarde.", "Onde estaria o Rui?",
     "Ciberdúvidas", "34345", "34470", "Dicionário Terminológico",
   ]) assert.ok(page.includes(term), "missing free-indirect discourse diagnostic: " + term);
 });
