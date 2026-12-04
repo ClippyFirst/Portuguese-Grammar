@@ -1142,7 +1142,7 @@ test("spatial, nominal-government, comparison and preposition-choice guides cove
     assert.ok(prepositions.includes(term), "spatial/preposition guides must distinguish " + term);
   }
   for (const term of [
-    "falar com", "falar de", "falar sobre", "roubar", "ao João", "do João",
+    "Falei com a Ana.", "Falei da Ana.", "Falei sobre o projeto.", "roubar", "ao João", "do João",
   ]) {
     assert.ok(prepositions.includes(term), "preposition-meaning guide must distinguish " + term);
   }
