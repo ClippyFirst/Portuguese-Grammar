@@ -436,8 +436,7 @@ markers: [
       "cópula",
       "predicação"
     ]
-  }
-
+  },
   {
     id: "nominal-government", slug: "nominal-government", category: "valency",
     titleUk: "Керування іменників, прикметників і прислівників",
@@ -503,3 +502,4 @@ markers: [
       { label: "CESAD/UFS — Introdução à Sintaxe: A Regência", url: "https://cesad.ufs.br/ORBI/public/uploadCatalago/13201528042015Lingua_Portuguesa_I_Aula_7.pdf#page=5", note: "Розрізнення regência nominal і verbal та приклади." }
     ]
   },
+];
