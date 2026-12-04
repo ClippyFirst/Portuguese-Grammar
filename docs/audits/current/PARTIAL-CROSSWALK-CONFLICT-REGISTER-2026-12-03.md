@@ -543,7 +543,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ## Повний актуальний реєстр Partial (звірено з crosswalk на 2026-12-04)
 
-Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333, 408, 421, 390, 428, 442, 443 і 451 **залишилося 21 Partial-family ID**: 9 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
+Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333, 408, 421, 390, 428, 442, 443 і 451 **залишилося 19 Partial-family ID**: 7 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
 
 | Unit | Inventory topic | Current status | Candidate owner(s) |
 |---:|---|---|---|
@@ -557,8 +557,8 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 
 
-| 497 | por vs other agent expressions | partial | agent-expression; prep-por |
-| 505 | meteorological predicates | partial | impersonal-constructions |
+
+
 | 583 | regional pronunciation variation | partial | regional; phonetics-overview; consonants-phonetics |
 | 771 | adverbial modification of the noun phrase | partial | adverbs-degree; quantifiers-overview |
 | 781 | adverbial register variation | partial | register-and-directness; adverbial-locutions |
@@ -585,7 +585,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 - **804 і 805** уже зіставлено з `syntactic-rhetorical-figures` як dedicated draft; **854–859** тепер мають окремого dedicated draft-власника `phrase-internal-structure`. Усі ці одиниці структурно зіставлені, але claim-level review і редакційне затвердження залишаються відкритими.
 - Перелік не є списком 39 відсутніх сторінок: частина одиниць потребує поглиблення чинних сторінок, джерел, варіантних контрастів, прикладів або спеціалістичної перевірки.
 
-**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **21 Partial-family ID**.
+**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **19 Partial-family ID**.
 
 ## 2026-12-03: numeral topics now have dedicated draft owners
 
@@ -777,3 +777,14 @@ The canonical crosswalk's two repeated rows for unit 451 now agree on `mapped �
 ### Adjudication pass 9 — subject and predicative clauses (2026-12-04)
 
 Units 458 and 460 are now structurally mapped to the new canonical draft page `subject-predicative-clauses` in `src/content/pages/syntax-production-3.ts`. The guide distinguishes a completive clause functioning as subject from a direct-object completive and from a predicative complement after a copular verb. It covers postverbal and preposed subject clauses, infinitival subjects, the limits of `isso` substitution, and inverse copular structures. Four Ciberdúvidas responses and the Gulbenkian *Gramática do Português* are linked in the page. Both units remain draft pending claim-level and specialist review; they are removed from the active Partial register. Partial-family count decreases from 23 to **21** (9 exact `partial`, 12 qualified), recalculated from the last disposition of each of the 889 unique inventory IDs.
+
+
+### Adjudication pass 10 — passive agents and meteorological predicates (2026-12-04)
+
+Units **497** and **505** now map to expanded existing canonical owners in `src/content/pages/passive.ts`; no duplicate page or catalog route was created.
+
+- **497:** `agent-expression` now distinguishes the passive agent from cause, instrument, adjective complement and other prepositional dependents. It explains the usual `por` marker, contractions (`pelo/pela/pelos/pelas`), the context-sensitive/restricted `de` alternative, and the active-subject correspondence diagnostic. Sources: Ciberdúvidas on the passive agent and adjective complement vs passive agent; Dúvidário on oblique vs agent complements.
+- **505:** `impersonal-constructions` now inventories meteorological verbs (`chover, nevar, trovejar, ventar, relampejar`), third-person singular in literal impersonal uses, `fazer` + weather noun, `estar` + adjective, PT-PT `estar a + infinitive`, PT-BR `estar + gerund`, existential `haver`, and personal figurative uses such as `Choveram críticas`. Sources: Ciberdúvidas (PLE impersonal verbs; fazer for weather) and Instituto Federal Sul-rio-grandense.
+- Added two regression tests for the agent-function contrasts and meteorological inventory/variety distinctions. The tests were committed before the content expansion, but no completed test-only RED workflow was observed; do not claim a captured RED.
+- All four repeated crosswalk rows for 497 and 505 now point to the expanded draft owners. Both units are removed from the active Partial list. Partial-family count moves from 21 to **19** (7 exact `partial`, 12 qualified), with zero mapped-vs-Partial conflicts.
+- Both pages remain draft; source-claim verification, specialist review and editorial approval remain open. Exact-HEAD Reference QA and static-site validation are required.
