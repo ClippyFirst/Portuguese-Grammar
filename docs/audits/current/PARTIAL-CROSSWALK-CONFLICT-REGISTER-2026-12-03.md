@@ -555,7 +555,6 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 | 320 | infinitival clauses | partial | infinitive-vs-subjunctive; personal-infinitive; infinitive-prepositions |
 
 
-| 390 | pragmatic uses of negation | partial | pragmatics-overview; speech-acts; questions-yesno |
 
 
 | 428 | right dislocation | partial | information-structure; emphasis-focus |
