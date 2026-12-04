@@ -138,6 +138,13 @@ export const pages: GrammarPage[] = [
       { label: "Завершуваний процес", pattern: "process + inherent endpoint", note: "ler um livro, construir uma casa." },
       { label: "Досягнення", pattern: "near-punctual change / culmination", note: "chegar, encontrar, reconhecer." },
     ],
+    uses: [
+      { title: "Стан — estado", body: "Стан описує властивість, відношення або психічний стан без внутрішнього динамічного розвитку. Він зазвичай тривалий і ателічний: saber, conhecer, pertencer, estar doente. Прогресивна форма зі стативним предикатом часто потребує спеціального контексту або примусового динамічного прочитання.", examples: [ex("A Marta sabe a resposta.", "Марта знає відповідь."), ex("O Rui conhece bem a cidade.", "Руй добре знає місто.")] },
+      { title: "Діяльність — atividade", body: "Діяльність динамічна й триває, але сам предикат не задає природної кінцевої межі. Працювати або бігати можна довше чи коротше без обов'язкового досягнення результату. Тому durante uma hora природно вимірює тривалість, тоді як em uma hora зазвичай потребує контексту результату або іншого прочитання.", examples: [ex("O Rui trabalhou durante uma hora.", "Руй працював одну годину."), ex("A Marta correu durante uma hora.", "Марта бігала протягом години.")] },
+      { title: "Завершуваний процес — accomplishment", body: "Цей клас поєднує динамічний процес із природною цільовою межею. Конкретний об'єкт може створити або посилити телічність: ler o relatório / escrever uma carta. Em uma hora вимірює час до досягнення межі; durante uma hora повідомляє про тривалість інтервалу, але сам по собі не гарантує завершення.", examples: [ex("A Marta leu o relatório em uma hora.", "Марта прочитала звіт за одну годину."), ex("A Marta leu o relatório durante uma hora.", "Марта читала звіт протягом години; завершення не стверджується.")] },
+      { title: "Досягнення — achievement", body: "Досягнення профілює зміну або кульмінацію, що концептуалізується як майже миттєва: chegar, encontrar, reconhecer, cair. Воно телічне, але не має звичайного тривалого внутрішнього процесу. Тривалий контекст може описувати підготовку, повторення або наближення до межі, а не обов'язково розтягувати саме досягнення.", examples: [ex("O comboio chegou às oito.", "Потяг прибув о восьмій."), ex("A Marta reconheceu-o imediatamente.", "Марта відразу його впізнала.")] },
+      { title: "Клас належить предикату, а не лише дієслову", body: "Не класифікуйте дієслово ізольовано. Аргументна структура й контекст змінюють прочитання: ler без вираженого об'єкта може бути діяльністю, а ler um relatório — завершуваним процесом; comer maçãs не задає тієї самої межі, що comer uma maçã. Це композиційна діагностика, а не жорстка словникова мітка.", examples: [ex("A Marta leu durante uma hora.", "Марта читала годину."), ex("A Marta leu o relatório em uma hora.", "Марта прочитала звіт за годину.")] },
+    ],
     examples: [
       ex("A Marta sabe a resposta.", "Марта знає відповідь.", { note: "saber — типовий стан." }),
       ex("O Rui trabalhou durante duas horas.", "Руй працював дві години.", { note: "trabalhar — діяльність; часова межа задається зовні." }),
@@ -149,7 +156,14 @@ export const pages: GrammarPage[] = [
       mistake("Classifying a verb in isolation without its arguments", "Classify the whole predicate in context", "Ler може бути діяльністю без об’єкта або завершуваним процесом із конкретним об’єктом."),
       mistake("Assuming every durative event is atelic", "Check for an inherent endpoint", "Будувати будинок триває довго, але має природну межу завершення."),
     ],
-    ukrainian: "Український вид дієслова частково перетинається з лексичним аспектом, але не тотожний йому. Доконаність/недоконаність — граматична категорія; стан, діяльність, досягнення й завершуваний процес — класи часової структури предиката.",
+    ukrainian: "Український вид дієслова частково перетинається з лексичним аспектом, але не тотожний йому. Доконаність/недоконаність — граматична категорія; стан, діяльність, досягнення й завершуваний процес — класи часової структури предиката. Не перекладайте український вид як готову класифікацію португальського предиката.",
+    brPt: "Чотири базові класи є аналітичною моделлю для PT-PT і PT-BR; конкретні лексичні приклади та їх частотність можуть відрізнятися. Не переносіть висновок про одну форму або корпусний приклад на всі різновиди.",
+    regional: "Класи лексичного аспекту не є окремими PT-PT чи PT-BR категоріями. Відмінності можуть виникати в конструкціях прогресиву та виборі перифраз, а також у контексті й лексичних перевагах.",
+    sources: [
+      { label: "SciELO — Verbos de transferência do tipo locatum: propriedades e aspecto lexical (2023)", url: "https://www.scielo.br/scielo.php?pid=S0102-44502023000400420&script=sci_arttext" },
+      { label: "Cadernos de Linguística — O estado enquanto um aspecto derivado (2025)", url: "https://cadernos.abralin.org/index.php/cadernos/article/view/795" },
+      { label: "Linguateca — Diana Santos, Chapter 4: Tense and aspect semantics", url: "https://www.linguateca.pt/Diana/download/cap4.pdf" },
+    ],
     tables: [{ caption: "Чотири основні класи", headers: ["Клас", "Динамічність", "Тривалість", "Внутрішня межа", "Приклад"], rows: [["стан", "ні", "так", "ні", "saber a resposta"], ["діяльність", "так", "так", "ні", "trabalhar"], ["завершуваний процес", "так", "так", "так", "ler o relatório"], ["досягнення", "так", "майже ні", "так", "chegar"]] }],
   },
   {
