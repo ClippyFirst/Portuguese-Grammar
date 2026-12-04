@@ -812,3 +812,8 @@ Section C units 49–88 now have 40 mapped / 0 partial. Units 56, 57, 65, 66, 69
 - Reconciled all six crosswalk rows for units 854–859 to `mapped — dedicated (draft); claim-level review open`. Refreshed the Partial register and current summary.
 - Current structural inventory: **1,320 rows / 889 unique IDs / 97 IDs with differing repeated statuses / 0 mapped-vs-Partial conflicts / 52 Partial-family IDs**. These are structural dispositions, not publication readiness.
 - PR #14 remains draft and unmerged; `main` is untouched.
+
+
+**Static-test correction and review (2026-12-04):** Validate static site on intermediate HEAD `a06d2b7` failed 265/266 tests because the regression test required the explicit Portuguese label `modificador restritivo`, while the guide then only used the Ukrainian equivalent. Added the Portuguese labels `modificador restritivo` and `modificador apositivo` in source commit `449fb53`. On that source HEAD, Reference QA [run 47297945162](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47297945162) passed typecheck, lint, content audit and production build; static-site validation [run 47297945279](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47297945279) was still running at dependency installation. The documentation update below requires a fresh exact-HEAD CI check.
+
+**Self-review:** reviewed the five-file diff against the phrase-structure scope. No critical or important implementation defect identified in the inspected diff. Minor follow-up remains intentionally open: claim-level source checking, more region-labelled examples and editorial/learner review. This is a self-review; no separate reviewer agent was available. The page remains draft, not publication-approved.
