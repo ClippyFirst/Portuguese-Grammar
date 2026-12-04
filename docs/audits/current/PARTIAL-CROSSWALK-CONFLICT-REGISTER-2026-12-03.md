@@ -12,7 +12,7 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 - **97** inventory IDs have more than one distinct Status value after the current page-first adjudication passes (141 in the original 2026-12-03 baseline).
 - **0** IDs remain with both `mapped — …` and Partial-family statuses (all 44 original mapped-vs-Partial conflicts have now been adjudicated).
-- **34** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
+- **31** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -543,7 +543,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ## Повний актуальний реєстр Partial (звірено з crosswalk на 2026-12-04)
 
-Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. **Залишилося 34 Partial-family ID**: 22 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
+Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. **Залишилося 31 Partial-family ID**: 19 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
 
 | Unit | Inventory topic | Current status | Candidate owner(s) |
 |---:|---|---|---|
@@ -552,9 +552,6 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 
 
-| 263 | lexical aspect | partial | tense-aspect; aspect-overview; periphrases |
-| 288 | tense interpretation with temporal adverbials | partial | ja-ainda; adverb-position; adverb-scope |
-| 289 | indicative overview | partial | indicative-vs-subjunctive; presente; verb-system |
 | 320 | infinitival clauses | partial | infinitive-vs-subjunctive; personal-infinitive; infinitive-prepositions |
 | 333 | regular participles | partial | participle |
 
@@ -706,10 +703,23 @@ Added and catalogued four draft owners:
 - **213** — `nominal-government`: selected complements of nouns, adjectives and adverbs, distinct from possessive and free-modifier groups.
 - **215** — `preposition-meaning-contrasts`: meaning/participant-role changes, lexical government vs adjuncts, and qualified variety notes.
 
-All four current Partial rows have been reconciled to the new canonical draft owners. The active register now contains **34 IDs** (22 exact `partial`, 12 qualified), matching the crosswalk. Aggregate crosswalk: 1,320 rows / 889 unique IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts. Structural draft mapping only; source claim review, specialist review and publication readiness remain open.
+All four current Partial rows have been reconciled to the new canonical draft owners. The active register now contains **31 IDs** (19 exact `partial`, 12 qualified), matching the crosswalk. Aggregate crosswalk: 1,320 rows / 889 unique IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts. Structural draft mapping only; source claim review, specialist review and publication readiness remain open.
 
 **TDD RED:** test-only HEAD `fdabef1` failed exactly at the missing `spatial-prepositions` owner (270/271 passed; Validate static site [run 47333202306](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47333202306)). A subsequent test run caught a selector/fixture mismatch: it searched for the abstract string `falar de` instead of the concrete example `Falei da Ana.`; the assertion was aligned to the learner-facing examples rather than changing correct Portuguese content.
 
 **Exact source/test HEAD** `b7942b89ace8ed3e7c31b9cf93599a05f4546f17`: Reference QA [run 47334185904](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47334185904) passed typecheck, lint, `audit:content` and production build. Validate static site [run 47334185916](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47334185916) passed **271/271 tests**, typecheck, lint, static build, sitemap generation and artifact verification.
 
 **Self-review:** no Critical or Important issue identified. Deferred: specialist review of the a/para spatial distinction across varieties, corpus evidence for regional movement constructions, and a deeper comparison of syntactic frameworks for comparative clause ellipsis and nominal complement terminology. This was author self-review, not independent review; all four pages remain `draft`.
+
+
+## 2026-12-04 resolution — units 263, 288 and 289
+
+Removed these three exact Partial IDs from the active list after verifying their canonical page bodies and catalog routes:
+
+| Unit | Resolved owner | Evidence-based disposition |
+|---:|---|---|
+| 263 — lexical aspect | `lexical-aspect-classes` (existing canonical page) | **mapped — dedicated (draft)**; now includes four classes, argument-sensitive readings, telicity and duration/endpoint diagnostics |
+| 288 — tense interpretation with temporal adverbials | `time-adverbs` + `ja-ainda` | **mapped — dedicated (draft)**; now maps deictic/anaphoric time, frequency, duration, boundaries, reference time and tense/aspect interaction |
+| 289 — indicative overview | `indicative-overview` (new canonical page) | **mapped — dedicated (draft)**; now maps the indicative system, simple/compound forms, future/epistemic uses and variety terminology |
+
+These are structural mappings only. The three owners remain draft; source-claim verification, specialist review, regional evidence and publication readiness remain open. The active register now contains **31 IDs** (19 exact `partial`, 12 qualified). Crosswalk aggregate: 1,320 rows / 889 unique inventory IDs / 97 differing repeated-status IDs / 0 mapped-vs-Partial conflicts. Catalog: 377 unique IDs.
