@@ -3,6 +3,47 @@ import { ex, mistake } from "../helpers";
 
 export const pages: GrammarPage[] = [
   {
+    id: "subject-predicative-clauses",
+    slug: "subject-predicative-clauses", category: "subordinate",
+    titleUk: "Підметові й предикативні підрядні частини",
+    titlePt: "Orações completivas com função de sujeito e predicativo",
+    titleEn: "Subject and predicative complement clauses",
+    summary: "Як відрізнити completiva-підмет від об’єктного доповнення та completiva-предикатива.",
+    aliases: ["subject clauses", "subjective clauses", "orações subjetivas", "orações predicativas", "predicative clauses"],
+    related: ["complement-clauses", "complement-clauses-advanced", "sentence-basics", "predicate-structure", "predicative-complements", "ser-estar"],
+    status: "draft", origin: "handwritten", depth: "high", ukrainianContrast: "high",
+    intro: "Completiva може виконувати не лише роль об’єкта дієслова чи доповнення імені/прикметника, а й роль підмета або предикатива підмета. Те, що обидві конструкції часто стоять після матричного дієслова, не робить їх об’єктами: функцію визначає структура всієї матричної частини.",
+    definition: "Підметова completiva займає позицію граматичного підмета матричної предикації; предикативна completiva є предикативним компонентом при підметі та зв’язковому дієслові. Обидві є залежними частинами, але мають різні функції.",
+    uses: [
+      { title: "Completiva як підмет після предиката", body: "Типова модель — ser/estar/ficar + оцінний або модальний предикатив, а також безособові за формою предикати на кшталт convém, importa, parece, acontece. Підмет часто стоїть після присудка: це позиційне відтермінування, а не доказ об’єктної функції.", examples: [ex("É importante que todos participem.", "Важливо, щоб усі взяли участь."), ex("Convém que chegues cedo.", "Варто, щоб ти прийшов/прийшла рано."), ex("Parece que vai chover.", "Здається, буде дощ.")] },
+      { title: "Підметова completiva у препозиції та інфінітиві", body: "Підметова частина може стояти перед матричним присудком. У відповідних конструкціях ту саму функцію може виконувати нефінітна інфінітивна частина; не кожен інфінітив після ser автоматично є предикативом.", examples: [ex("Que todos participem é importante.", "Те, щоб усі взяли участь, важливо."), ex("Fazer uma pausa é aconselhável.", "Зробити перерву доцільно.")] },
+      { title: "Completiva як предикатив підмета", body: "Після зв’язкового ser completiva може ідентифікувати або розкривати зміст уже вираженого підмета. Вона відповідає не на питання про об’єкт дієслова, а заповнює предикативну позицію: що саме є правдою, метою, проблемою чи бажанням.", examples: [ex("A verdade é que não temos tempo.", "Правда полягає в тому, що ми не маємо часу."), ex("O meu desejo era que todos viessem.", "Моє бажання полягало в тому, щоб усі прийшли.")] },
+      { title: "Контраст із прямим об’єктом", body: "У Quero que venhas підрядна частина є аргументом-об’єктом querer; у É importante que venhas вона є підметом матричної предикації; у A verdade é que vens вона є предикативом до вираженого підмета a verdade. Сам сполучник que не визначає функції.", examples: [ex("Quero que venhas.", "Я хочу, щоб ти прийшов/прийшла.", { purpose: "contrast" }), ex("É bom que venhas.", "Добре, що / щоб ти прийшов/прийшла.", { purpose: "contrast" }), ex("A verdade é que vens.", "Правда в тому, що ти приходиш.", { purpose: "contrast" })] }
+    ],
+    examples: [
+      ex("É necessário que se faça a prevenção.", "Необхідно, щоб проводили профілактику."),
+      ex("Que tu tenhas estudado deu alegria aos teus pais.", "Те, що ти навчався/навчалася, потішило твоїх батьків."),
+      ex("A questão é que ninguém avisou.", "Річ у тім, що ніхто не попередив."),
+      ex("O problema parece ser que falta tempo.", "Проблема, здається, полягає в тому, що бракує часу.")
+    ],
+    mistakes: [
+      mistake("визначати підрядну як об’єкт лише тому, що вона стоїть після матричного дієслова", "перевіряти, чи матрична предикація вже має підмет і потрібні комплементи та яку позицію заповнює completiva", "Постпозиція типова і для підметових completivas; лінійний порядок не дорівнює синтаксичній функції.", "predicted-l1-transfer", "high"),
+      mistake("вважати всі частини з que об’єктними", "розрізняти суб’єктну, об’єктну та предикативну функції", "Que є маркером підрядності, а не назвою синтаксичної функції.", "editorial", "high"),
+      mistake("плутати підметову й предикативну completiva в реченнях із ser", "визначати, чи є окремий підмет до ser, і перевіряти канонічний порядок та можливу інверсію", "У copulativas identificadoras можливий зворотний порядок, тому потрібні структурні тести, а не лише позиція.", "documented", "high")
+    ],
+    ukrainian: "Українська також допускає підрядну частину як підмет («Що він прийде, очевидно») і як предикатив («Проблема в тому, що…»). Тому корисно порівнювати функції, а не перекладати que як «що» й автоматично призначати об’єкт. Португальська часто ставить підметову completiva після матричного присудка.",
+    regional: "Наведені структурні відмінності не подаються як протиставлення PT-PT і PT-BR: джерела підтверджують спільні моделі, але не дають підстав для кількісних тверджень про частотність між варіантами. У формальному описі можливі різні традиційні назви: completiva subjetiva/predicativa та oração subordinada substantiva subjetiva/predicativa.",
+    sources: [
+      { label: "Ciberdúvidas — Oração subordinada substantiva com função de sujeito", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/oracao-subordinada-substantiva-com-funcao-de-sujeito/28113" },
+      { label: "Ciberdúvidas — Orações subordinadas substantivas subjectiva e predicativa", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/oracoes-subordinadas-substantivas-subjectiva-e-predicativa/24141" },
+      { label: "Ciberdúvidas — Sobre as orações subordinadas completivas", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/sobre-as-oracoes-subordinadas-completivas/31454" },
+      { label: "Ciberdúvidas — Orações substantivas antes das principais", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/oracoes-substantivas-antes-das-principais/37334" },
+      { label: "Gramática do Português — Fundação Calouste Gulbenkian", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-iii/" }
+    ],
+    reviewedAt: "2026-12-04"
+  },
+
+  {
     id: "complement-clauses-advanced",
     slug: "complement-advanced", category: "subordinate",
     titleUk: "Складні додаткові речення: que, infinitivo та conjuntivo",
