@@ -1576,7 +1576,7 @@ test("interjections page distinguishes contextual equivalents from false pragmat
 test("prolepsis is disambiguated as syntactic anticipation, narrative prolepsis and rhetorical pre-emption", () => {
   const source = fs.readFileSync("src/content/pages/syntax.ts", "utf8");
   const start = source.indexOf('id: "syntactic-rhetorical-figures"');
-  const end = source.indexOf("\\n  },", start);
+  const end = source.indexOf("\n  },", start);
   assert.notEqual(start, -1, "missing canonical rhetorical figures page");
   assert.notEqual(end, -1, "missing rhetorical figures page boundary");
   const page = source.slice(start, end);
