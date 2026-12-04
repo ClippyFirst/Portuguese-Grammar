@@ -1208,3 +1208,28 @@ test("indicative overview has its own canonical page and maps the finite indicat
     assert.ok(page.toLowerCase().includes(term.toLowerCase()), "indicative overview must teach " + term);
   }
 });
+
+
+test("ja and ainda page distinguishes reference time, persistence and negated expectations", () => {
+  const source = fs.readFileSync("src/content/pages/adverbs.ts", "utf8");
+  const start = source.indexOf('id: "ja-ainda"');
+  const end = source.indexOf('p("sim-nao-emphasis"', start);
+  assert.notEqual(start, -1, "missing canonical ja-ainda page");
+  assert.notEqual(end, -1, "missing following adverb entry");
+  const page = source.slice(start, end);
+  for (const term of [
+    "Já não trabalho naquela empresa.", "Ainda não trabalho naquela empresa.",
+    "reference time", "expectativa", "presupposição", "PT-PT", "PT-BR",
+  ]) {
+    assert.ok(page.toLowerCase().includes(term.toLowerCase()), "ja-ainda page must distinguish " + term);
+  }
+});
+
+test("the three resolved Partial units are reconciled in the canonical crosswalk", () => {
+  const source = fs.readFileSync("docs/audits/current/INVENTORY-CATALOG-CROSSWALK-2026-11-29.md", "utf8");
+  for (const id of [263, 288, 289]) {
+    const row = source.split("\n").find(line => line.startsWith("| " + id + " |"));
+    assert.ok(row, "missing crosswalk row for " + id);
+    assert.match(row, /mapped — dedicated \(draft\)/, "unit " + id + " must be reconciled as a dedicated draft owner");
+  }
+});
