@@ -268,5 +268,9 @@ export const pages: GrammarPage[] = [
       { caption: "Діагностика неоднозначності", headers: ["Тип", "Джерело", "Перевірка"], rows: [["лексична", "одне слово має кілька значень", "замінити слово синонімом у кожному прочитанні"], ["сфера дії", "різний порядок інтерпретації операторів", "перефразувати «усі» / «не всі»"], ["структурна", "різне групування або прикріплення", "побудувати дві синтаксичні структури"]] },
       { caption: "PP-прикріплення в португальській", headers: ["Аналіз", "Структура", "Прочитання"], rows: [["1 — до дієслова", "[Vi [o homem] [PP com o telescópio]]", "мовець використав телескоп як інструмент"], ["2 — до іменника", "[Vi [o homem [PP com o telescópio]]]", "чоловік мав телескоп"]] },
     ],
+    sources: [
+      { label: "Carla Viana Coscarelli (2002) — Entendendo a leitura", url: "https://periodicos.ufmg.br/index.php/relin/article/download/28880/22796", note: "Синтаксична неоднозначність і два прочитання прикладу «Eu vi o homem com o telescópio»; авторка розрізняє прикріплення PP до vi та homem." },
+      { label: "André Eliseu (2008) — Sintaxe do Português", url: "https://www.ispsn.org/sites/default/files/documentos-virtuais/pdf/sintaxe_do_portugues_andre_eliseu_z-library.pdf", note: "Тести на складники, зокрема переміщення й заміна; використовується як додаткова синтаксична рамка." },
+    ],
   },
 ];
