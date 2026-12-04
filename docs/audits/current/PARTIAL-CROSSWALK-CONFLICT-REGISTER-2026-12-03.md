@@ -543,7 +543,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ## Повний актуальний реєстр Partial (звірено з crosswalk на 2026-12-04)
 
-Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333 і 408 **залишилося 29 Partial-family ID**: 17 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
+Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333, 408 і 421 **залишилося 28 Partial-family ID**: 16 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
 
 | Unit | Inventory topic | Current status | Candidate owner(s) |
 |---:|---|---|---|
@@ -557,7 +557,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 | 390 | pragmatic uses of negation | partial | pragmatics-overview; speech-acts; questions-yesno |
 
-| 421 | predicative complement | partial | ser-estar; verb-complement-types |
+
 | 428 | right dislocation | partial | information-structure; emphasis-focus |
 | 442 | constituent tests | partial | valency-overview; argument-vs-adjunct; verb-valency-frames |
 | 443 | ambiguity and attachment | partial | word-order; clefts; information-structure |
@@ -592,7 +592,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 - **804 і 805** уже зіставлено з `syntactic-rhetorical-figures` як dedicated draft; **854–859** тепер мають окремого dedicated draft-власника `phrase-internal-structure`. Усі ці одиниці структурно зіставлені, але claim-level review і редакційне затвердження залишаються відкритими.
 - Перелік не є списком 39 відсутніх сторінок: частина одиниць потребує поглиблення чинних сторінок, джерел, варіантних контрастів, прикладів або спеціалістичної перевірки.
 
-**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **29 Partial-family ID**.
+**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **28 Partial-family ID**.
 
 ## 2026-12-03: numeral topics now have dedicated draft owners
 
@@ -737,3 +737,10 @@ The canonical crosswalk rows for unit 333 now agree on **mapped — dedicated (d
 Added the dedicated `alternative-questions` guide in `src/content/pages/questions.ts` and registered the canonical route in `src/content/catalog.ts`. The page distinguishes choice questions with two or more explicit alternatives, the polar `A ou não?` pattern, indirect alternative questions introduced by `se`, optional correlative `ou...ou`, ordinary declarative disjunction, yes/no questions, wh-questions and confirmation tags. It avoids unsupported claims about region-wide prosodic patterns.
 
 The canonical crosswalk rows for unit 408 now agree on **mapped — dedicated (draft)**. The current Partial list above removes 408. Current Partial-family inventory: **29 IDs** (17 exact `partial`, 12 qualified). Structural progress: **114/143 (79.7%)**. This is structural ownership only; source/claim review, regional prosodic evidence and specialist approval remain open.
+
+
+## 2026-12-04 resolution — unit 421 (predicative complement)
+
+Expanded the existing `predicative-complements` page in `src/content/pages/valency.ts`; no duplicate page or catalog route was created. The guide now distinguishes `predicativo do sujeito` from `predicativo do complemento direto`, defines copular and transitive-predicative frames, illustrates nominal/adjectival/prepositional/adverbial forms, and gives a direct-object clitic-substitution diagnostic (`Considero a Ana competente → Considero-a competente`). It contrasts participant predication with manner modification and flags secondary-predication and context-sensitive copular analyses rather than overstating them.
+
+Both canonical crosswalk rows for unit 421 now agree on **mapped — dedicated (draft)**. The current Partial list above removes 421. Current Partial-family inventory: **28 IDs** (16 exact `partial`, 12 qualified). Structural progress: **115/143 (80.4%)**. This is structural ownership only; framework-specific analysis and specialist/source review remain open.
