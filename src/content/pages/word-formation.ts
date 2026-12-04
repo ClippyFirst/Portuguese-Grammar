@@ -157,7 +157,7 @@ export const pages: GrammarPage[] = [
         examples: [
           ex("um acordo luso-brasileiro / uma relação luso-brasileira", "португальсько-бразильська угода / португальсько-бразильські відносини", { purpose: "contrast" }),
           ex("uma análise político-social", "політико-соціальний аналіз", { purpose: "production" }),
-          ex("uma criança surda-muda / crianças surdas-mudas", "глухоніма дитина / глухонімі діти", { purpose: "contrast" }),
+          ex("uma criança surda-muda / crianças surdas-mudas", "традиційний граматичний приклад для узгодження складеного прикметника", { purpose: "contrast", note: "Приклад із граматичної літератури; у сучасному нейтральному описі людини віддавайте перевагу pessoa surda й не припускайте, що глухота означає відсутність мовлення." }),
           ex("uma realidade socioeconómica", "соціально-економічна реальність", { purpose: "production" }),
         ],
       },
