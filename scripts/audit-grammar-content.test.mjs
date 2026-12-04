@@ -1430,8 +1430,8 @@ test("impersonal-constructions page covers meteorological predicates and persona
     "chover", "nevar", "trovejar", "ventar", "relampejar",
     "Faz frio hoje.", "Está frio hoje.", "Está a chover.", "Está chovendo há horas.",
     "Choveram críticas depois do anúncio.", "terceira pessoa do singular", "PT-PT", "PT-BR",
-    "Ciberdúvidas", "5065", "22335",
   ]) assert.ok(page.includes(term), "missing meteorological predicate distinction: " + term);
+  assert.ok(source.includes("Ciberdúvidas") && source.includes("5065") && source.includes("22335"), "missing meteorological source metadata");
 });
 
 
