@@ -12,7 +12,7 @@ The crosswalk has 1,320 data rows for 889 distinct inventory IDs. Repeated rows 
 
 - **97** inventory IDs have more than one distinct Status value after the current page-first adjudication passes (141 in the original 2026-12-03 baseline).
 - **0** IDs remain with both `mapped — …` and Partial-family statuses (all 44 original mapped-vs-Partial conflicts have now been adjudicated).
-- **5** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
+- **4** unique IDs still have a Partial-family disposition in the current crosswalk; this count includes qualified Partial labels and does not imply 47 missing pages.
 - The other **97** conflicts are differences among mapped subtypes or candidate/disposition labels; these can still change interpretation and need reconciliation.
 - Do not use “last row wins” as a canonical resolution rule. Later evidence may be more specific, but it may also omit an earlier constraint.
 - Resolve each conflict by re-opening the actual canonical page(s), comparing the evidence notes, checking whether the page is draft/review/published, and deciding whether the unit's scope is fully met. Preserve an audit trail for each resolution.
@@ -552,7 +552,6 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 
 
-| 320 | infinitival clauses | partial | infinitive-vs-subjunctive; personal-infinitive; infinitive-prepositions |
 
 
 
@@ -845,3 +844,20 @@ The content was strengthened with comparative variety evidence:
 A regression test checks the canonical page, the variety caveat and the comparative source locators. The page is explicitly marked `draft`; no claim-level or publication status is implied. Acoustic evidence, style-specific distributions and specialist review remain open.
 
 The Partial-family count decreases from **6 to 5** (remaining IDs: 198, 320, 583, 830 and 869); structural coverage increases from **137/143 (95.8%) to 138/143 (96.5%)**. The remaining split is **3 exact `partial` and 2 qualified Partial**. No editorial status was upgraded.
+
+
+## Adjudication pass 16 — infinitival clauses (unit 320, 2026-12-04)
+
+Unit **320** now maps to the existing canonical draft page `infinitival-reduced-clauses` in `src/content/pages/subordinate-production-4.ts` as **mapped — dedicated (draft)**. The page was expanded from a narrow purpose/time/personal-infinitive overview into a function-based typology:
+
+- **Argument/nominal functions:** subject, direct object, and complements of verbs, nouns, adjectives and prepositions.
+- **Adverbial functions:** purpose, time, cause, concession, condition and manner.
+- **Subject relations:** shared/controlled subjects vs independently expressed subjects with the personal infinitive.
+- **`para` diagnostics:** purpose adjunct vs verbal complement, with a caution that connector form alone does not determine function.
+- **Finite comparison:** infinitival vs finite/subjunctive alternatives, with differences in subject expression and temporal/mood properties.
+
+Added sources include Bick, *Portuguese Syntax*, §7.2.1, and Silvano & Cunha (2020) on the temporal properties of completive and final infinitives with `para` in European Portuguese. A regression test checks the typology and key contrasts.
+
+The page remains `draft`; no claim-level or publication status is implied. Exact-head Reference QA and static-site validation passed on source HEAD `e75f8e3`; the static workflow completed **295/295 tests** plus build, sitemap and artifact verification.
+
+The Partial-family count decreases from **5 to 4** (remaining IDs: 198, 583, 830 and 869); structural coverage increases from **138/143 (96.5%) to 139/143 (97.2%)**. The remaining split is **2 exact `partial` and 2 qualified Partial**. No editorial status was upgraded.
