@@ -543,7 +543,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 ## Повний актуальний реєстр Partial (звірено з crosswalk на 2026-12-04)
 
-Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333, 408, 421, 390, 428, 442, 443 і 451 **залишилося 19 Partial-family ID**: 7 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
+Поточний перелік перераховано з останнього статусу кожного з 889 ID у канонічному crosswalk. Після звірки одиниць 333, 408, 421, 390, 428, 442, 443 і 451 **залишилося 17 Partial-family ID**: 5 зі статусом `partial` та 12 із кваліфікованими Partial-статусами. У таблиці збережено поточних кандидатів-власників; наявність кандидата не означає достатньої глибини або закриття одиниці.
 
 | Unit | Inventory topic | Current status | Candidate owner(s) |
 |---:|---|---|---|
@@ -560,8 +560,8 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 
 | 583 | regional pronunciation variation | partial | regional; phonetics-overview; consonants-phonetics |
-| 771 | adverbial modification of the noun phrase | partial | adverbs-degree; quantifiers-overview |
-| 781 | adverbial register variation | partial | register-and-directness; adverbial-locutions |
+
+
 | 830 | Ukrainian-Portuguese false equivalents of interjections | partial — draft candidate | interjections; false-friends |
 | 842 | answer fragments and elliptical responses | partial — review candidate | minimal-answers; ellipsis |
 | 862 | free indirect discourse | partial | direct-speech; discourse-overview (adjacent only) |
@@ -585,7 +585,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 - **804 і 805** уже зіставлено з `syntactic-rhetorical-figures` як dedicated draft; **854–859** тепер мають окремого dedicated draft-власника `phrase-internal-structure`. Усі ці одиниці структурно зіставлені, але claim-level review і редакційне затвердження залишаються відкритими.
 - Перелік не є списком 39 відсутніх сторінок: частина одиниць потребує поглиблення чинних сторінок, джерел, варіантних контрастів, прикладів або спеціалістичної перевірки.
 
-**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **19 Partial-family ID**.
+**Поточний контрольний підсумок:** 1,320 рядків / 889 унікальних ID / 97 ID із різними повторними статусами / 0 mapped-vs-Partial конфліктів / **17 Partial-family ID**.
 
 ## 2026-12-03: numeral topics now have dedicated draft owners
 
@@ -788,3 +788,14 @@ Units **497** and **505** now map to expanded existing canonical owners in `src/
 - Added two regression tests for the agent-function contrasts and meteorological inventory/variety distinctions. The tests were committed before the content expansion, but no completed test-only RED workflow was observed; do not claim a captured RED.
 - All four repeated crosswalk rows for 497 and 505 now point to the expanded draft owners. Both units are removed from the active Partial list. Partial-family count moves from 21 to **19** (7 exact `partial`, 12 qualified), with zero mapped-vs-Partial conflicts.
 - Both pages remain draft; source-claim verification, specialist review and editorial approval remain open. Exact-HEAD Reference QA and static-site validation are required.
+
+
+### Adjudication pass 11 — NP-scope adverbs and adverbial register variation (2026-12-04)
+
+Units **771** and **781** now map to expanded existing canonical owners; no duplicate page or catalog route was created.
+
+- **771:** expanded `adverbs-degree` with NP-scope `quase` (`quase todos os desportos`), its distinction from verbal scope, the three syntactic environments for `muito` (`muito trabalho`, `muito interessante`, `trabalhar muito`), and focus uses of `até` and `mesmo`. Sources: Ciberdúvidas (NP scope of quase; functions of mesmo; proclisis-attracting adverbs) and Gulbenkian *Gramática do Português*, Vol. II.
+- **781:** expanded `adverbial-locutions` with register and variety examples. Móia & Alves (2004) document corpus-based EP/BP differences in temporal adverbials: BP `cem anos atrás` vs the shared `há cem anos`, informal BP `tem + time`, and BP frequentative `vira e mexe`. Porcel Bueno (2019) reviews informal intensifiers such as `à beça` and `pra burro`. The page explicitly records the corpus limits and does not overgeneralise register/region labels.
+- Added two regression tests before implementation; updated the NP-scope source assertion to match citations attached through the existing helper.
+- Reconciled all repeated crosswalk rows and removed both units from the Partial register. Partial-family count moves from 19 to **17** (5 exact `partial`, 12 qualified), with zero mapped-vs-Partial conflicts.
+- Both owners remain draft pending claim-level and specialist review.
