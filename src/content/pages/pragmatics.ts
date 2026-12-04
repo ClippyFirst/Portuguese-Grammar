@@ -19,8 +19,6 @@ export const pages: GrammarPage[] = [
     ],
     mistakes: [mistake("перекладати кожне питання буквально","розрізняти форму й мовленнєву дію","Питальна форма може реалізувати прохання, пропозицію чи запрошення.")],
     ukrainian: "Українська теж широко використовує непрямі прохання, тому механізм не чужий. Важливо не переносити готові формули ввічливості з української буквально.",
-    brPt: "Інтонація, частки та звертання особливо важливі в розмовному PT-BR; значення не слід описувати лише словниковим перекладом.",
-    regional: "Прагматична інтерпретація залежить від ситуації, соціальних норм і регіону.",
     sources: [
       { label: "Eliana Amarante Mendonça Mendes (1996) — Aspectos da recusa (negação) na conversação em português-brasileiro", url: "https://doi.org/10.17851/2237-2083.4.1.31-41", note: "Роль прагматичних чинників у відмові в розмовній бразильській португальській." },
       { label: "Paloma Batista Cardoso (2024) — Fala, gestos das mãos e face: uma proposta de abordagem multimodal para descrever estruturas negativas com não no Português Brasileiro", url: "https://doi.org/10.17851/2237-2083.31.2.719-763", note: "PT-BR: препозиційне, подвійне й постпозиційне não; дискурсивні функції та жести рук/обличчя." },
