@@ -1566,7 +1566,7 @@ test("interjections page distinguishes contextual equivalents from false pragmat
   assert.notEqual(end, -1, "missing interjections page boundary");
   const page = source.slice(start, end);
   for (const term of [
-    "хибна прагматична еквівалентність", "ой!", "гей!", "хм", "ai!", "puxa!",
+    "хибну прагматичну еквівалентність", "ой!", "гей!", "хм", "ai!", "puxa!",
     "ei!", "hum", "hã?", "olá!", "PT-BR", "PT-PT",
     "Потенційні ризики перенесення", "не зафіксовані помилки студентів",
     "Ciberdúvidas", "21975", "23514", "subjectum", "Só Português"
