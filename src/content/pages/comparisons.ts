@@ -215,3 +215,4 @@ export const pages: GrammarPage[] = [
       { label: "Eckhard Bick — Portuguese Syntax, Comparatives", url: "https://www.linguateca.pt/Repositorio/Bick_Portuguese_Syntax3.pdf#page=89", note: "Таксономія рівності, нерівності, суперлатива та маркерів порівняння." }
     ]
   },
+];
