@@ -2457,12 +2457,11 @@ This batch separates lexicalised prepositional frames from syntactic analysis an
 ### Section AK interim result
 
 - 12 inventory units inspected (864–875).
-- **1** has a dedicated published owner and **3** have plausible embedded published owners (prepositional locutions, silepsis, rhetorical anaphora); **7** now have dedicated draft ownership through the existing `syntactic-rhetorical-figures` page in `syntax.ts`; **1** remains Partial.
+- **1** has a dedicated published owner and **3** have plausible embedded published owners (prepositional locutions, silepsis, rhetorical anaphora); **8** now have dedicated draft ownership through the existing `syntactic-rhetorical-figures` page in `syntax.ts`; **0** remain Partial in this section.
 - The locution page is a strong owner for unit 864; the lexicalisation/semantics distinction supports unit 865 without claiming a complete taxonomy of borderline locutions.
 - The published special-agreement and cohesion pages provide plausible embedded owners for units 871 and 874.
-- The existing rhetorical-figures guide now covers units 866–868, 870, 872–873 and 875. It remains draft; these are structural mappings, not editorial or publication closure.
-- Unit 869 remains partial because syntactic prolepsis is terminologically unstable and must not be equated with narrative prolepsis or ordinary topicalisation.
-- Cumulative structural crosswalk progress: units 1–875, with **614 dedicated/plausible embedded candidate owners and 261 partial units**. These are structural dispositions, not claim-level linguistic closure.
+- The rhetorical-figures guide now covers units 866–870, 872–873 and 875. Its prolepsis subsection separates traditional syntactic anticipation from narrative prolepsis and rhetorical pre-emption; the page remains draft, not editorial or publication closure.
+- Cumulative structural crosswalk progress: units 1–875, with **615 dedicated/plausible embedded candidate owners and 260 partial units**. These are structural dispositions, not claim-level linguistic closure.
 
 ## 17. Inventory section AL — Additional syntax, reference and variation structures (units 876–889)
 
@@ -2490,7 +2489,7 @@ This final batch checks the explicit closure identities added to the canonical i
 - 14 inventory units inspected (876–889); all **14** now have a visible structural owner.
 - Units 876–887 and 889 retain their existing dedicated/embedded draft or introductory owners. Unit **888** now maps to the existing `stress-phonology` section as **mapped — embedded (draft)** after adding comparative PT-BR/PT-PT evidence and an explicit caution about the limits of rhythmic secondary stress in current EP speech.
 - The null-object, null-possessor, VP-ellipsis, bare-nominal, Brazilian topic-subject and null-subject subtype pages remain draft candidates; their licensing, variety scope and claims still require specialist review. The minimal-answer compatibility alias remains a content/status reconciliation item, not a second grammar system.
-- Cumulative structural crosswalk progress: units **1–889 of 889**, with **628 dedicated/plausible embedded candidate owners and 261 partial units**. This completes the structural mapping pass; it does not mean all 889 units have been linguistically reviewed or published.
+- Cumulative structural crosswalk progress: units **1–889 of 889**, with **629 dedicated/plausible embedded candidate owners and 260 partial units**. This completes the structural mapping pass; it does not mean all 889 units have been linguistically reviewed or published.
 
 ---
 
