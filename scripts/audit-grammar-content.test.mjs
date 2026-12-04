@@ -1201,7 +1201,8 @@ test("indicative overview has its own canonical page and maps the finite indicat
   const page = source.slice(start, end === -1 ? undefined : end);
   for (const term of [
     "Presente do indicativo", "Pretérito perfeito", "Pretérito imperfeito",
-    "Mais-que-perfeito", "Futuro do indicativo", "Condicional",
+    "Pretérito perfeito composto", "Mais-que-perfeito", "Mais-que-perfeito composto",
+    "Futuro do indicativo", "Futuro composto", "Condicional", "Condicional composto",
     "assertion", "пропозицію", "indicative-vs-subjunctive",
     "PT-PT", "PT-BR", "epistémico",
   ]) {
