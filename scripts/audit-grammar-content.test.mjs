@@ -1637,5 +1637,8 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("cl.up.pt/arquivo/como/tabela_fenomenos.pdf"));
   assert.ok(page.includes("cl.up.pt/arquivo/arquivo/fenomenostexto.pdf"));
   assert.ok(page.includes("ARQUIVO_DIALETAL_28%20ENAPL_FARO_UNIV_ALGARVE.pdf"));
+  for (const coverage of ["Географічний склад 69 публічних зразків AD-CLUP", "Porto", "Braga", "Viseu", "Aveiro", "63/69", "6/69"]) {
+    assert.ok(page.includes(coverage), "missing AD-CLUP geographic coverage: " + coverage);
+  }
   assert.ok(page.includes("зіставити 20 стимульних фраз із цими ID"));
 });
