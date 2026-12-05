@@ -237,7 +237,7 @@ The following 24 repeated-row conflicts were resolved conservatively by aligning
 | 451 — coordinated adjectives | **partial** | No systematic coverage of attributive coordination, shared modification, ambiguity and agreement diagnostics. |
 | 541 — compounding | **partial** | Compound nouns are covered, but a general account across word classes and structures is absent. |
 | 545 — lexicalisation | **partial** | Lexicalisation is mentioned, but semantic opacity and productivity loss are not taught systematically. |
-| 583 — regional pronunciation variation | **partial** | The `pronunciation-variation` draft links AD-CLUP, CORAA NURC-SP (21 aligned audio files), the Braga sociolinguistic corpus (90 hours), PORTULAN and PALMA. The 2012 IJA poster lists all 20 exact stimuli; public transcripts confirm eight phrase-level matches: #2 and #11 in sample 20 (Marinha Grande, Leiria), #3 in sample 139 (Santa Maria da Feira, Aveiro), #8 and #19 in sample 23 (Sé, Porto), #13 in sample 37 (Cinfães, Viseu), #4 in sample 121 (Ermesinde, Porto), and #12 in sample 92 (Castelo, Lisboa). One-word #17 (`livros`) occurs in sample 119 (Santa Maria Maior, Vila Real), while #16 (`porque`) occurs in multiple records; these are ambiguous occurrences, not unique mappings. Ten stimulus strings remain without a located occurrence; all audio timecodes are unresolved. Keep Partial: sample-level joins, speaker/context metadata and specialist review remain open. |
+| 583 — regional pronunciation variation | **partial** | The `pronunciation-variation` draft links AD-CLUP, CORAA NURC-SP (21 aligned audio files), the Braga sociolinguistic corpus (90 hours), PORTULAN and PALMA. The 2012 IJA poster lists all 20 exact stimuli; public transcripts confirm seven phrase-level matches: #2 and #11 in sample 20 (Marinha Grande, Leiria), #3 in sample 139 (Santa Maria da Feira, Aveiro), #8 and #19 in sample 23 (Sé, Porto), #13 in sample 37 (Cinfães, Viseu), and #12 in sample 92 (Castelo, Lisboa). The candidate #4 in sample 121 was rejected after checking the full transcript: it contains repetitions (`é … é muito … é diferente`), not the exact stimulus phrase. One-word #17 (`livros`) occurs in sample 119 (Santa Maria Maior, Vila Real), while #16 (`porque`) occurs in multiple records; these are ambiguous occurrences, not unique mappings. Eleven stimulus strings remain without a located occurrence; all audio timecodes are unresolved. Keep Partial: sample-level joins, speaker/context metadata and specialist review remain open. |
 | 601 — dash | **partial** | The sign is listed, but dialogue, parenthetical/emphatic uses and dash/hyphen distinction are not systematically taught. |
 | 609 — punctuation and information structure | **partial** | The relationship is stated, but comma/dash placement is not mapped to topic, focus, dislocation and prosodic boundaries. |
 | 628 — continuation | **partial** | Continuation is named; `continuar a` lacks focused explanation and diagnostics. |
@@ -995,7 +995,7 @@ The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 
 
 - AD-CLUP sample **20** (Marinha Grande, Leiria) contains two exact stimuli: **#2** `também tem as suas desvantagens` and **#11** `gostei mais da cidade`.
 - Evidence: `https://id.letras.up.pt/clup/wp-content/uploads/2024/01/20.pdf`, with sample header identifying Marinha Grande, Leiria.
-- Phrase-level mappings now cover **8 of 20** stimuli across six public archive records: #2/#11 → sample 20; #3 → 139; #8/#19 → 23; #13 → 37; #4 → 121; #12 → 92. Ambiguous one-word occurrences #16 `porque` and #17 `livros` remain separate; ten stimulus strings still have no located occurrence. All timecodes remain unresolved.
+- Phrase-level mappings now cover **7 of 20** stimuli across five public archive records: #2/#11 → sample 20; #3 → 139; #8/#19 → 23; #13 → 37; #12 → 92. Ambiguous one-word occurrences #16 `porque` and #17 `livros` remain separate; eleven stimulus strings still have no located occurrence. All timecodes remain unresolved.
 
 
 ### Unit 830 — additional ua008 transition marker (2026-12-05)
@@ -1003,3 +1003,11 @@ The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 
 - Rechecked the COPLE2 ua008 transcript and retained the separately time-aligned **02:06.12–02:08.57** turn `ah, e é assim`, which introduces the next point in the learner's account.
 - This adds another contextualized Portuguese `ah` use to the learner-evidence table; it is not a false-equivalence error. The two Ukrainian-L1 speakers remain the entire directly inspected spoken subset available in this source, so the evidence is still too small to generalize.
 - Regression coverage now asserts the new timecode and phrase. Unit 830 remains Partial.
+
+
+### Unit 583 — sample 121 candidate rejected after full transcript check (2026-12-05)
+
+- Re-opened the full official transcript for sample **121** (Ermesinde, Porto). The relevant sequence is `é … é muito … é diferente`, with repeated copula/self-repair; the exact stimulus **#4 `é muito diferente`** is not present as a contiguous phrase.
+- Removed #4 → sample 121 from the confirmed phrase-level mapping and marked sample 121 as a near-match only in the canonical page. The sample's locality remains documented from its PDF header, but it is not counted as a stimulus match.
+- Phrase-level matches therefore stand at **7/20**; ambiguous one-word occurrences #16 `porque` and #17 `livros` remain separate; **11** stimulus strings have no located occurrence. Timecodes remain unresolved.
+- Evidence: `https://id.letras.up.pt/clup/wp-content/uploads/2024/01/121.pdf`.
