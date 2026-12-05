@@ -913,3 +913,12 @@ The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 
 - The page now links these resources directly, updates its audio matrix, and distinguishes corpus-level availability from token-level evidence. It also retains PORTULAN's cross-variety aligned audio and PALMA's African corpus entry point.
 - **Retain Partial.** The key remaining task is no longer to find any audio corpus: it is to map each selected phonetic target to a stable recording/sample ID, exact timecode, speaker/region/context metadata and verified reuse conditions. The AD-CLUP article does not provide permanent URIs for the 20 stimuli, so the public archive must be inspected sample by sample. Do not invent file names or timestamps.
 - Added regression assertions for the direct corpus references and the explicit sample-link limitation. Unit 583 remains draft/Partial; no coverage count changes.
+
+
+### Unit 583 — AD-CLUP sample-level navigation update (2026-12-05)
+
+- Located the live public AD-CLUP sample index: `https://cl.up.pt/arquivo/arquivo/indice.html`. It lists numbered sample pages with location labels; individual sample pages are linked from the index.
+- Located the archive's phenomenon atlas (`tabela_fenomenos.pdf`) and descriptive guide (`fenomenostexto.pdf`). They document the archive's attested vowel devoicing/deletion, intervocalic /b d g/ fricativization, rhotics and other dialectal phenomena.
+- The archive's own 2013 description states that each public sample page includes a WAV recording, speaker sociodemographic information, orthographic, phonetic and aligned transcriptions, cartographic information and a linguistic description.
+- This improves the status from "only corpus-level entry points" to **stable sample-index and phenomenon-atlas access**. The remaining join is specific: match the 20 short stimulus strings in the 2012 inter-judge poster (e.g. `cinco equações matemáticas`, `correr`, `gostei mais da cidade`, `porque`, `livros`) to exact numbered AD-CLUP sample IDs and timecodes. The poster itself does not state those IDs; no match is guessed.
+- Regression assertions now require the index, phenomenon table, descriptive guide and archive-methodology link. Unit 583 remains Partial until that sample-level mapping and metadata review are complete.
