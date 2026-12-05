@@ -237,7 +237,7 @@ The following 24 repeated-row conflicts were resolved conservatively by aligning
 | 451 — coordinated adjectives | **partial** | No systematic coverage of attributive coordination, shared modification, ambiguity and agreement diagnostics. |
 | 541 — compounding | **partial** | Compound nouns are covered, but a general account across word classes and structures is absent. |
 | 545 — lexicalisation | **partial** | Lexicalisation is mentioned, but semantic opacity and productivity loss are not taught systematically. |
-| 583 — regional pronunciation variation | **partial** | The `pronunciation-variation` draft now links direct corpus access routes for AD-CLUP (public audio samples, phonetic transcription and maps), CORAA NURC-SP (21 aligned audio files), the Braga sociolinguistic corpus (90 hours), PORTULAN Spoken Portuguese and PALMA. Keep Partial: the AD-CLUP study lists 20 actual short stimuli but no stable per-stimulus URI; exact sample-to-file/timecode/speaker metadata still need mapping, and regional coverage needs specialist review. |
+| 583 — regional pronunciation variation | **partial** | The `pronunciation-variation` draft now links AD-CLUP, CORAA NURC-SP (21 aligned audio files), the Braga sociolinguistic corpus (90 hours), PORTULAN and PALMA. The 2012 IJA poster lists all 20 exact stimuli; the public aligned transcript for AD-CLUP sample 23 (Sé, Porto) confirms two exact matches: stimulus 8 (`pronto e regressar novamente ao carro`) and stimulus 19 (`comer umas bolachinhas`). The remaining 18 IDs and all audio timecodes are unresolved. Keep Partial: sample-level joins, speaker/context metadata and specialist review remain open. |
 | 601 — dash | **partial** | The sign is listed, but dialogue, parenthetical/emphatic uses and dash/hyphen distinction are not systematically taught. |
 | 609 — punctuation and information structure | **partial** | The relationship is stated, but comma/dash placement is not mapped to topic, focus, dislocation and prosodic boundaries. |
 | 628 — continuation | **partial** | Continuation is named; `continuar a` lacks focused explanation and diagnostics. |
@@ -955,3 +955,13 @@ The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 
 - The index itself warns that some samples are read testimonies rather than fully spontaneous speech, and that the precision of locality metadata varies. This must be retained as a coverage/representativeness caveat.
 - Added the 17-locality count table to the canonical page and regression assertions. This is a descriptive snapshot of the public index, not a population-representative sampling frame.
 - **Unit 583 remains Partial:** the 20 short stimulus phrases from the inter-judge study still need a phrase-to-sample-ID/timecode join, and coverage is heavily concentrated in a few mainland localities.
+
+
+### Unit 583 — two stimulus-to-sample matches verified (2026-12-05)
+
+- The primary 2012 inter-judge poster lists 20 short stimuli, five for each of four phonetic phenomena (schwa, rhotics, intervocalic voiced stops and final-syllable devoicing).
+- The public aligned/orthographic transcript for **AD-CLUP sample 23 (Sé, Porto)** contains two exact stimulus strings: **#8** `pronto e regressar novamente ao carro` and **#19** `comer umas bolachinhas`.
+- Source transcript: `https://id.letras.up.pt/clup/wp-content/uploads/2024/01/23-2.pdf`; sample index: `https://id.letras.up.pt/clup/?page_id=3977`; IJA poster: `https://id.letras.up.pt/clup/wp-content/uploads/2024/01/Poster_SLE.pdf`.
+- The transcript PDF has no time alignment, so no audio timestamps can be extracted from it. Exact IDs for the remaining 18 phrases are not yet established.
+- The archive-count note now distinguishes the project's presentation count (71 selected samples) from the current live public index (69 entries); do not conflate these snapshots.
+- **Unit 583 remains Partial.** Two phrase matches improve reproducibility but do not close the 20-item mapping, timestamp join or geographic/speaker metadata review.
