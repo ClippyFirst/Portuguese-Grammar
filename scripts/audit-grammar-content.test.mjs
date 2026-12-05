@@ -1620,7 +1620,7 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
     "Сан-Томе і Принсіпі", "[h, ɦ]", "[x, ɣ]", "[tʃ, dʒ]",
     "просодичної позиції", "ненаголошених голосних",
     "18 соціолінгвістичних інтерв'ю", "46 мовців", "5 413 токенів",
-    "контрольовані цілі для запису/пошуку в корпусі",
+    "контрольовані цілі для пошуку/запису",
     "не готові універсальні транскрипції", "не є сам по собі аудіокорпусом",
     "Corpus África", "PORTULAN CLARIN", "PALMA", "BIPA", "status:\"draft\""
   ]) assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing regional pronunciation evidence/qualification: " + term);
