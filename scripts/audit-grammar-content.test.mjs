@@ -1638,7 +1638,7 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/139.pdf"));
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/20.pdf"));
   assert.ok(page.includes("зразку №92 (Castelo, Lisboa)"));
-  assert.ok(page.includes("зразку AD-CLUP №139 (Santa Maria da Feira, Aveiro)"));
+  assert.ok(page.includes("зразку №139 (Santa Maria da Feira, Aveiro)"));
   assert.ok(page.includes("зразку AD-CLUP №20 (Marinha Grande, Leiria)"));
   assert.ok(page.includes("стимул №2 «também tem as suas desvantagens»"));
   assert.ok(page.includes("стимул №11 «gostei mais da cidade»"));
