@@ -1612,7 +1612,8 @@ test("interjections page distinguishes contextual equivalents from false pragmat
     "Ucranianas no Brasil: Aquisição do Português", "Halya", "Natalya", "Liudmyla",
     "Nossa, não sei seu nome, como você me chama — Oi amiga!", "Ui, não obrigada!",
     "uau, eu entendo", "Para mim foi tipo uau!", "не встановлює індивідуальну першу мову",
-    "не демонструють прагматичної помилки", "có có có"
+    "не демонструють прагматичної помилки", "có có có",
+    "Priberam — nossa", "Michaelis — ui", "Michaelis — uau"
   ]) assert.ok(page.includes(term), "missing Ukrainian interview discourse evidence: " + term);
 });
 
