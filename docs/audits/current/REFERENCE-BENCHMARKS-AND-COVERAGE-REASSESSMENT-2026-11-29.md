@@ -788,3 +788,12 @@ All seven currently report mergeable, but #18 and #19 are demonstrably behind/di
 - A corpus-wide CQL query for `[form="ai"]` returned 12 matches, none in the two Ukrainian-L1 transcript files. The transcript markup also encodes some forms in a vocalization-description tier, so the two XML files were checked directly rather than relying only on lexical CQL.
 - The empirical sample is only two learners and cannot establish a population-wide absence of errors. **Unit 830 remains Partial** until a specific erroneous Ukrainian–Portuguese interjection mapping is observed in a larger sample or documented error dataset.
 - Structural totals remain **141/143 (98.6%)**; genuine Partial items remain **583 and 830**.
+
+
+### Unit 583 — public AD-CLUP sample geography quantified (2026-12-05)
+
+- The live public index contains 69 sample entries across 17 locality labels.
+- Counts: Porto 18, Braga 10, Viseu 6, Aveiro 6, Lisboa 5, Viana do Castelo 4, Vila Real/Bragança/Faro 3 each, Leiria/Coimbra/Funchal 2 each, and São Miguel/Ribeira Brava/Porto Santo/Portalegre/Terceira 1 each.
+- 63/69 entries (91.3%) are mainland localities; 6/69 (8.7%) are island localities. Porto and Braga alone account for 28/69 (40.6%); the four largest localities account for 40/69 (58.0%).
+- The archive index warns that some entries are read testimonies and locality precision varies. Therefore this distribution is descriptive of the public sample index, not a representative dialect survey.
+- Added the locality table and regression assertions to the draft. The target-stimulus-to-sample-ID/timecode join is still missing; Partial remains.
