@@ -1597,10 +1597,10 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.notEqual(end, -1, "missing regional pronunciation page boundary");
   const page = source.slice(start, end);
   for (const term of [
-    "PT-PT", "PT-BR", "AFR", "São Paulo", "Rio de Janeiro",
-    "João Pessoa", "Cabo Verde", "Guiné-Bissau", "Moçambique",
-    "São Tomé e Príncipe", "[h, ɦ]", "[x, ɣ]", "[tʃ, dʒ]",
-    "просодичної межі", "ненаголошених голосних",
+    "PT-PT", "PT-BR", "AFR", "Сан-Паулу", "Ріо-де-Жанейро",
+    "João Pessoa", "Кабо-Верде", "Гвінеї-Бісау", "Мозамбіку",
+    "Сан-Томе і Принсіпі", "[h, ɦ]", "[x, ɣ]", "[tʃ, dʒ]",
+    "просодичної позиції", "ненаголошених голосних",
     "18 соціолінгвістичних інтерв'ю", "46 мовців", "5 413 токенів",
     "контрольовані цілі для запису/пошуку в корпусі",
     "не готові універсальні транскрипції", "не є сам по собі аудіокорпусом",
