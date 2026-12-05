@@ -1020,3 +1020,11 @@ The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 
 - Exact phrase-level mappings now cover **13/20** stimuli across nine archive records: #1/#14/#20 → 63; #2/#11 → 20; #3 → 139; #5 → 65; #8/#19 → 23; #12 → 92; #13 → 37; #15 → 76; #18 → 93. Candidate #4 → sample 121 remains rejected as a near-match only. Ambiguous one-word occurrences #16 `porque` and #17 `livros` remain separate; five stimuli (#4, #6, #7, #9, #10) still lack exact phrase-level mappings.
 - The additional 68-row Hugging Face transcript export was useful for discovering candidate localities, but its rows expose no archive sample IDs and its README declares no licence. It was not treated as primary evidence; all six new mappings above were checked against the official numbered PDF transcripts.
 - None of the transcript PDFs supplies audio time alignment. All 20 stimulus timecodes remain unresolved. Unit 583 remains Partial pending audio-level joins, speaker/context metadata and specialist review.
+
+
+### Unit 583 — stimulus #7 verified in primary transcript (2026-12-05)
+
+- IJA stimulus **#7 `arreligiosa`** occurs verbatim in official AD-CLUP sample **38**, in the phrase `apesar de ser arreligiosa`.
+- The primary PDF header identifies the locality as **S. José, Viseu**: `https://id.letras.up.pt/clup/wp-content/uploads/2024/01/38.pdf`. The separate Hugging Face row index is not an archive ID; its locality helped identify the candidate, and the official PDF establishes the sample number.
+- Exact phrase-level mappings now cover **14/20** stimuli. Four stimuli (#4, #6, #9, #10) still lack exact phrase-level mappings; #4/sample 121 remains a rejected near-match. #9 `quando isto encerra` appears in a third-party 68-row transcript export labelled Santa Marinha, Porto, but the official archive sample ID has not yet been independently mapped. #10 `correr` is a common word with multiple occurrences and cannot identify a unique sample. #6 `e estava tudo revoltado` was not located in that export.
+- All 20 audio timecodes remain unresolved. Unit 583 remains Partial.
