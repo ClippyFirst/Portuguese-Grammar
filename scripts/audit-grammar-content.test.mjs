@@ -1647,5 +1647,8 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.equal(localityRows.reduce((sum, row) => sum + Number(row[2]), 0), 69, "AD-CLUP locality counts should sum to 69");
   const islands = new Map(localityRows.map(([, locality, count]) => [locality, Number(count)]));
   assert.equal((islands.get("São Miguel") || 0) + (islands.get("Terceira") || 0) + (islands.get("Funchal") || 0) + (islands.get("Ribeira Brava") || 0) + (islands.get("Porto Santo") || 0), 6, "AD-CLUP island entries should total 6");
-  assert.ok(page.includes("зіставити 20 стимульних фраз із цими ID"));
+  assert.ok(page.includes("pronto e regressar novamente ao carro"));
+  assert.ok(page.includes("comer umas bolachinhas"));
+  assert.ok(page.includes("зразка №23 (Sé, Porto)"));
+  assert.ok(page.includes("Для решти 18 стимулів точний ID ще не встановлено"));
 });
