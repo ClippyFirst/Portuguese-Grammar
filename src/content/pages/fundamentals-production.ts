@@ -68,6 +68,13 @@ export const pages: GrammarPage[] = [
           ["ua006 · 08:59.31–09:01.37", "seis coisas, hã?", "Перепитування/перевірка розуміння; контекст сумісний із функцією hã?."],
           ["ua006 · 09:05.32–09:07.42", "ah, como, como?", "Запит на повторення/уточнення; не підтверджує хибного відповідника."]
         ]
+      },
+      {
+        caption: "Окремий опублікований шкільний кейс: українсько-португальська двомовна учениця (транскрипт інтерв’ю, без доступного аудіо)",
+        headers: ["Джерело / учасниця", "Засвідчена форма й контекст", "Функція та інтерпретація"],
+        rows: [
+          ["Alves (2015), aluna I · 8 років; удома українська й португальська", "Hum…gosto de tudo; Ah…palavras um bocado difíceis", "Заповнювач паузи та маркер пошуку слова в опублікованій транскрипції. Не можна перевірити просодію чи часові межі; це не свідчення помилки або репрезентативна оцінка української L1."]
+        ]
       }
     ],
     examples: [
@@ -119,6 +126,7 @@ export const pages: GrammarPage[] = [
       { label: "COPLE2 — audio ua008", url: "http://teitok.clul.ul.pt/cople2//Audio/es062-CU_ua008.wav", note: "Аудіо до транскрипції es062-CU_ua008.xml; ліцензійні умови перевіряти на сторінці корпусу перед повторним розповсюдженням." },
       { label: "COPLE2 — spoken transcript ua006 (with aligned audio)", url: "http://teitok.clul.ul.pt/cople2/index.php?action=file&id=Spoken/ua006_md001.xml", note: "Анонімізований запис учасника ua006; приклади ah, hum, hã? та eh pá мають часові межі в транскрипції." },
       { label: "COPLE2 — audio ua006", url: "http://teitok.clul.ul.pt/cople2//Audio/ua006_md001.wav", note: "Аудіо до транскрипції ua006_md001.xml; ліцензійні умови перевіряти на сторінці корпусу перед повторним розповсюдженням." },
+      { label: "Alves (2015), Prática de Ensino Supervisionada e Trabalho de Investigação: Ensino/aprendizagem de Português Língua Não Materna", url: "https://repositorio.ipv.pt/bitstreams/db402f51-2379-4ac2-960e-492db886b7d8/download", note: "Окреме шкільне дослідження з транскриптом інтерв’ю восьмирічної двомовної українсько-португальської учениці (aluna I); не матеріал DLEP/COPLE2, аудіо не опубліковане в перевіреному джерелі." },
       { label: "COPLE2 — CQL search for ai", url: "http://teitok.clul.ul.pt/cople2/index.php?action=cqp&cql=%5Bform%3D%22ai%22%5D", note: "Пошук за формою ai повертає 12 збігів у корпусі; серед них немає двох українськомовних усних записів. Результат не виключає інші варіанти транскрипції чи вокалізаційний шар." }
     ],
   }
