@@ -1587,3 +1587,25 @@ test("prolepsis is disambiguated as syntactic anticipation, narrative prolepsis 
     "10.4312/linguistica.64.2.47-59", "Cadernos de Linguística"
   ]) assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing prolepsis distinction: " + term);
 });
+
+
+test("regional pronunciation map scopes phonetic claims by region, conditioning and evidence limits", () => {
+  const source = fs.readFileSync("src/content/pages/phonetics.ts", "utf8");
+  const start = source.indexOf('id:"pronunciation-variation"');
+  const end = source.indexOf("\\n  },", start);
+  assert.notEqual(start, -1, "missing canonical regional pronunciation page");
+  assert.notEqual(end, -1, "missing regional pronunciation page boundary");
+  const page = source.slice(start, end);
+  for (const term of [
+    "PT-PT", "PT-BR", "AFR", "São Paulo", "Rio de Janeiro",
+    "João Pessoa", "Cabo Verde", "Guiné-Bissau", "Moçambique",
+    "São Tomé e Príncipe", "[h, ɦ]", "[x, ɣ]", "[tʃ, dʒ]",
+    "просодичної межі", "ненаголошених голосних",
+    "18 соціолінгвістичних інтерв'ю", "46 мовців", "5 413 токенів",
+    "контрольовані цілі для запису/пошуку в корпусі",
+    "не готові універсальні транскрипції", "не є сам по собі аудіокорпусом",
+    "Corpus África", "BIPA", "status:\"draft\""
+  ]) assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing regional pronunciation evidence/qualification: " + term);
+  assert.match(page, /url:"https:\\/\\/periodicos\\.ufba\\.br\\/index\\.php\\/estudos\\/article\\/view\\/55618"/);
+  assert.match(page, /url:"https:\\/\\/www\\.mdpi\\.com\\/2226-471X\\/9\\/12\\/364"/);
+});
