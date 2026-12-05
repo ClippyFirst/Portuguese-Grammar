@@ -1647,7 +1647,7 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("зразку №65 (Ribeira Brava)"));
   assert.ok(page.includes("зразку №76 (Vitória, Porto)"));
   assert.ok(page.includes("зразку №93 (Mangualde, Viseu)"));
-  assert.ok(page.includes("зразку №38 (S. José, Viseu)"));
+  assert.ok(page.includes("sample 38 transcript (S. José, Viseu)"));
   assert.ok(page.includes("14 стимулів мають точні фразові зіставлення"));
   assert.ok(page.includes("4 стимули не мають точного фразового зіставлення"));
   for (const phrase of ["cinco equações matemáticas", "não é nada de fabuloso", "um livro sobre matemática", "como refeição", "para entregar até", "eu acho que é mesmo desenho", "apesar de ser arreligiosa"]) assert.ok(page.includes(phrase));
