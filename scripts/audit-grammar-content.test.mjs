@@ -1611,7 +1611,7 @@ test("interjections page distinguishes contextual equivalents from false pragmat
     "не збільшують кількість незалежних вибірок", "аудіо й часові мітки",
     "Ucranianas no Brasil: Aquisição do Português", "Halya", "Natalya", "Liudmyla",
     "Nossa", "ui",
-    "uau", "uau", "не встановлює індивідуальну першу мову",
+    "uau", "uau", "не встановлює індивідуальну першу мову", "говорила з братами українською", "російськомовне домашнє середовище", "L1 невизначеною",
     "не демонструють прагматичної помилки", "có có có",
     "Priberam — nossa", "Michaelis — ui", "Michaelis — uau"
   ]) assert.ok(page.includes(term), "missing Ukrainian interview discourse evidence: " + term);
