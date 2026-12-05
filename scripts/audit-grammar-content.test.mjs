@@ -1607,7 +1607,7 @@ test("interjections page distinguishes contextual equivalents from false pragmat
     "não sei, não posso dizer de política.", "аудіо й часові мітки",
     "не додають підтвердженого вживання первинного вигуку", "не слід автоматично позначати як Ukrainian-L1", "рідну мову саме цих двох мовців встановити не можна",
     "Das representações às práticas", "один назвав українську рідною мовою, двоє — російську",
-    "V.148", "V.146", "sei lá", "pronto організує перебіг розповіді",
+    "V.148", "V.146", "sei lá", "дискурсивний маркер перебігу розповіді",
     "не збільшують кількість незалежних вибірок", "аудіо й часові мітки",
     "Ucranianas no Brasil: Aquisição do Português", "Halya", "Natalya", "Liudmyla",
     "Nossa", "ui",
