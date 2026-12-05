@@ -1636,11 +1636,15 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/92.pdf"));
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/119.pdf"));
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/139.pdf"));
+  assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/20.pdf"));
   assert.ok(page.includes("зразку №92 (Castelo, Lisboa)"));
   assert.ok(page.includes("зразку AD-CLUP №139 (Santa Maria da Feira, Aveiro)"));
+  assert.ok(page.includes("зразку AD-CLUP №20 (Marinha Grande, Leiria)"));
+  assert.ok(page.includes("стимул №2 «também tem as suas desvantagens»"));
+  assert.ok(page.includes("стимул №11 «gostei mais da cidade»"));
   assert.ok(page.includes("однослівний стимул №17 «livros»"));
-  assert.ok(page.includes("6 стимулів мають фразові зіставлення"));
-  assert.ok(page.includes("12 стимулів поки не зіставлено"));
+  assert.ok(page.includes("8 стимулів мають фразові зіставлення"));
+  assert.ok(page.includes("10 стимулів поки не зіставлено"));
   assert.ok(page.includes("id.letras.up.pt/clup/?page_id=4918"));
   assert.ok(page.includes("141 зразок у повному архіві"));
   assert.ok(page.includes("69 публічних"));
