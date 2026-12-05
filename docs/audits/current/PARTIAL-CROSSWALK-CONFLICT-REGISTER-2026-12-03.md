@@ -945,3 +945,13 @@ The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 
 - **Interpretation:** these are real learner productions with audio and time alignment. The contexts are compatible with ordinary hesitation, turn-opening, clarification and colloquial PT-PT discourse functions; none is a defensible example of an interjection false-equivalence error. The small sample (two learners) cannot establish absence of errors in the wider Ukrainian learner population.
 - The interjections page now contains a compact evidence table with file IDs, timecodes, contexts and explicit caution against treating surrounding grammatical errors as interjection errors. Tests assert the corpus references and sample-level timecodes.
 - **Unit 830 remains Partial.** Next step, if more evidence is needed: query the remaining corpus material or obtain a larger Ukrainian-L1 sample, then have the contexts reviewed by a Portuguese pragmatics specialist. Do not manufacture errors from non-target-like syntax.
+
+
+### Unit 583 — quantified public AD-CLUP geographic coverage (2026-12-05)
+
+- Parsed the live AD-CLUP sample index: **69 public sample entries across 17 exact locality labels**.
+- Largest concentrations: Porto 18/69 (26.1%), Braga 10/69 (14.5%), Viseu 6/69 (8.7%), Aveiro 6/69 (8.7%). These four localities account for 40/69 (58.0%) of the public index.
+- Mainland localities account for 63/69 (91.3%); island localities (São Miguel, Terceira, Funchal, Ribeira Brava and Porto Santo) account for 6/69 (8.7%).
+- The index itself warns that some samples are read testimonies rather than fully spontaneous speech, and that the precision of locality metadata varies. This must be retained as a coverage/representativeness caveat.
+- Added the 17-locality count table to the canonical page and regression assertions. This is a descriptive snapshot of the public index, not a population-representative sampling frame.
+- **Unit 583 remains Partial:** the 20 short stimulus phrases from the inter-judge study still need a phrase-to-sample-ID/timecode join, and coverage is heavily concentrated in a few mainland localities.
