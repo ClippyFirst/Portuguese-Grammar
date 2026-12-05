@@ -1665,7 +1665,7 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("sample 121 transcript (Ermesinde, Porto)"));
   assert.ok(page.includes("не зараховано"));
   assert.ok(page.includes("розірвану послідовність «é … é muito … é diferente»"));
-  assert.ok(page.includes("стимул №12 — у зразку №92 (Castelo, Lisboa)"));
+  assert.ok(page.includes("№12 «a ver os concertos à borla» — у зразку №92 (Castelo, Lisboa)"));
   assert.ok(page.includes("географічний підсумок як N=71"));
   assert.ok(page.includes("таблиця 3 та вступ прямо вказують N=69"));
   assert.ok(page.includes("hdl.handle.net/21.11129/0000-000F-73CA-C"));
