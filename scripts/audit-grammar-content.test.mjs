@@ -1604,8 +1604,10 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
     "18 соціолінгвістичних інтерв'ю", "46 мовців", "5 413 токенів",
     "контрольовані цілі для запису/пошуку в корпусі",
     "не готові універсальні транскрипції", "не є сам по собі аудіокорпусом",
-    "Corpus África", "BIPA", "status:\"draft\""
+    "Corpus África", "PORTULAN CLARIN", "PALMA", "BIPA", "status:\"draft\""
   ]) assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing regional pronunciation evidence/qualification: " + term);
   assert.ok(page.includes("periodicos.ufba.br/index.php/estudos/article/view/55618"));
   assert.ok(page.includes("www.mdpi.com/2226-471X/9/12/364"));
+  assert.ok(page.includes("portulanclarin.net/repository/browse/spoken-portuguese-geographical-and-social-varieties"));
+  assert.ok(page.includes("aclanthology.org/2022.lrec-1.539"));
 });
