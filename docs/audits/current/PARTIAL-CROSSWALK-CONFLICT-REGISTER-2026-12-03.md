@@ -1079,3 +1079,12 @@ The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 
 
 - Exact-head workflows for documentation-inclusive HEAD `0f84f3fbbb89b2e7294eded43606ac1d75afc1ab` have completed successfully: Reference QA **47536160831** and Validate static site **47536160836**. This confirms the audit-register-only update and supersedes the prior in-progress status.
 - No grammar-page source or test file changed in the verified commits.
+
+
+### Unit 830 — COral-Co corpus-size snapshot and pragmatic-use study (2026-12-05)
+
+- Located a corpus-based study of the discourse marker **então** in COral-Co (Duarte, *Portuguese Language Journal*, 2023). It reports a corpus snapshot of **128 adult informants**, 29 Spanish-L1 informants, and 288 occurrences of *então* across the corpus; 67 informants used the marker. The analysis groups use by L1 and proficiency and examines context/cotext, demonstrating that COral-Co has supported pragmatic-discourse research and that participant L1 metadata are operationally available in at least one research workflow.
+- This is a later/different corpus snapshot from the 2023 corpus-construction paper's **112 informants / 28 L1s**. The available sources do not explain the difference; do not merge the counts or assume the 16-person increase is a verified cohort expansion without checking versions/dates. The 2023 study of *então* reports 16 L1 groups among users of *então*, but this is **not** a complete L1 inventory of all corpus participants and cannot establish Ukrainian absence or presence.
+- *Então* is treated here as a discourse marker, not as an interjection. The study therefore supports the corpus's potential for pragmatic-discourse work, but it adds no direct interjection token or Ukrainian-L1 error evidence to unit 830.
+- Sources: Duarte, “Então em produções orais de aprendentes hispanofalantes de PLNM”, *Portuguese Language Journal* 17 (2023), `https://www.portugueselanguagejournal.com/index.php/home/article/view/98`; Ferreira et al. (2023), COral-Co corpus description, `https://digilib.phil.muni.cz/_flysystem/fedora/pdf/ERB_44_2023_1_16.pdf`.
+- **Evidence decision:** record the differing corpus snapshots as an unresolved metadata/version question. No Ukrainian-L1 inclusion is inferred, and no interjection risk-ledger item is upgraded. Unit 830 remains Partial.
