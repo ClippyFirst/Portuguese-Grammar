@@ -57,6 +57,19 @@ export const pages: GrammarPage[] = [
         ]
       }
     ],
+      {
+        caption: "Фактичні вживання двох українськомовних учасників COPLE2 (мала вибірка; не помилки за замовчуванням)",
+        headers: ["Запис / таймкод", "Засвідчена форма й контекст", "Функція та інтерпретація"],
+        rows: [
+          ["ua008 · 01:07.19–01:10.48", "ah, boa tarde, o meu nome é…", "Початок репліки перед привітанням і самопредставленням; явної прагматичної помилки не видно."],
+          ["ua008 · 01:15.72–01:27.10", "hum… cinco para aí cinco anos; … hum sobre mim", "Вагання/планування мовлення; форма hum функціонує як заповнювач паузи."],
+          ["ua008 · 02:06.12–02:08.57", "ah, e é assim", "Маркер переходу до наступної думки."],
+          ["ua006 · 03:54.47–04:02.52; 04:02.52–04:07.37", "hum, não sei como dizer; hum, como falar", "Експліцитне вагання під час добору формулювання."],
+          ["ua006 · 06:16.05–06:19.82", "eh pá, não sei nada português", "Розмовна PT-PT формула перед самооцінкою; можливу граматичну проблему решти фрази не слід приписувати вигуку."],
+          ["ua006 · 08:59.31–09:01.37", "seis coisas, hã?", "Перепитування/перевірка розуміння; контекст сумісний із функцією hã?."],
+          ["ua006 · 09:05.32–09:07.42", "ah, como, como?", "Запит на повторення/уточнення; не підтверджує хибного відповідника."]
+        ]
+      },
     examples: [
       ex("Oh, não!", "О ні!", { purpose: "comprehension" }),
       ex("Ai! Isso dói.", "Ой! Це боляче.", { purpose: "production" }),
@@ -99,7 +112,14 @@ export const pages: GrammarPage[] = [
       { label: "O. O. Dudka (2010) — Групи вигуків за значенням, Довідник з української мови", url: "https://subjectum.eu/ukrmova/dovidnik/190.html" },
       { label: "Só Português — Classificação das Interjeições (functional categories and examples)", url: "https://www.soportugues.com.br/secoes/morf/morf90.php" },
       { label: "Gomes & Silva (2014), Mecanismos de atenuação e intensificação no ensino-aprendizagem do PLE", url: "https://ler.letras.up.pt/uploads/ficheiros/12963.pdf", note: "Дані шести учнів рівня C; у письмовому діалозі зараховано дві interjeições, включно з Umm!, але автори описують загалом правильне й ефективне використання, а не помилки." },
-      { label: "Duarte & Carvalho (2018), Treino da oralidade na aula de PLE", url: "https://cloud.elearning.ubbcluj.ro/index.php/subbphilologia/issue/download/282/259#page=165", note: "14 транскрипцій неформальних розмов, 164 анкети й дві групи учнів (одна з українським L1-учасником); ai як маркер початку переказу визначено як перешкоду розуміння. Неправильні pronto/tipo стосуються дискурсивних маркерів, не вигуків." }
+      { label: "Duarte & Carvalho (2018), Treino da oralidade na aula de PLE", url: "https://cloud.elearning.ubbcluj.ro/index.php/subbphilologia/issue/download/282/259#page=165", note: "14 транскрипцій неформальних розмов, 164 анкети й дві групи учнів (одна з українським L1-учасником); ai як маркер початку переказу визначено як перешкоду розуміння. Неправильні pronto/tipo стосуються дискурсивних маркерів, не вигуків." },
+      { label: "Mendes et al. (2016), The COPLE2 Corpus: A Learner Corpus for Portuguese", url: "https://aclanthology.org/L16-1511/", note: "12 усних транскрипцій, 24 учасники; двоє з українською L1. Корпус має аудіо, часово вирівняні транскрипції, метадані L1 та CQP-пошук." },
+      { label: "COPLE2 — public spoken transcript list", url: "http://teitok.clul.ul.pt/cople2/index.php?action=files&folder=xmlfiles/Spoken", note: "Публічний список 12 усних XML-транскрипцій; два українськомовні учасники ідентифіковані в назвах записів ua006 та ua008." },
+      { label: "COPLE2 — spoken transcript ua008 (with aligned audio)", url: "http://teitok.clul.ul.pt/cople2/index.php?action=file&id=Spoken/es062-CU_ua008.xml", note: "Анонімізований запис учасника ua008; приклади ah і hum мають часові межі в транскрипції." },
+      { label: "COPLE2 — audio ua008", url: "http://teitok.clul.ul.pt/cople2//Audio/es062-CU_ua008.wav", note: "Аудіо до транскрипції es062-CU_ua008.xml; ліцензійні умови перевіряти на сторінці корпусу перед повторним розповсюдженням." },
+      { label: "COPLE2 — spoken transcript ua006 (with aligned audio)", url: "http://teitok.clul.ul.pt/cople2/index.php?action=file&id=Spoken/ua006_md001.xml", note: "Анонімізований запис учасника ua006; приклади ah, hum, hã? та eh pá мають часові межі в транскрипції." },
+      { label: "COPLE2 — audio ua006", url: "http://teitok.clul.ul.pt/cople2//Audio/ua006_md001.wav", note: "Аудіо до транскрипції ua006_md001.xml; ліцензійні умови перевіряти на сторінці корпусу перед повторним розповсюдженням." },
+      { label: "COPLE2 — CQL search for ai", url: "http://teitok.clul.ul.pt/cople2/index.php?action=cqp&cql=%5Bform%3D%22ai%22%5D", note: "Пошук за формою ai повертає 12 збігів у корпусі; серед них немає двох українськомовних усних записів. Результат не виключає інші варіанти транскрипції чи вокалізаційний шар." }
     ],
   }
 ];
