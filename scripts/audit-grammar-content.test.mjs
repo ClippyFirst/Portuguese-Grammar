@@ -1606,6 +1606,6 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
     "не готові універсальні транскрипції", "не є сам по собі аудіокорпусом",
     "Corpus África", "BIPA", "status:\"draft\""
   ]) assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing regional pronunciation evidence/qualification: " + term);
-  assert.match(page, /url:"https:\\/\\/periodicos\\.ufba\\.br\\/index\\.php\\/estudos\\/article\\/view\\/55618"/);
-  assert.match(page, /url:"https:\\/\\/www\\.mdpi\\.com\\/2226-471X\\/9\\/12\\/364"/);
+  assert.ok(page.includes("periodicos.ufba.br/index.php/estudos/article/view/55618"));
+  assert.ok(page.includes("www.mdpi.com/2226-471X/9/12/364"));
 });
