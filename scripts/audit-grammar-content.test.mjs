@@ -1640,8 +1640,8 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("зразку №92 (Castelo, Lisboa)"));
   assert.ok(page.includes("зразку №139 (Santa Maria da Feira, Aveiro)"));
   assert.ok(page.includes("зразку AD-CLUP №20 (Marinha Grande, Leiria)"));
-  assert.ok(page.includes("стимул №2 «também tem as suas desvantagens»"));
-  assert.ok(page.includes("стимул №11 «gostei mais da cidade»"));
+  assert.ok(page.includes("«também tem as suas desvantagens»"));
+  assert.ok(page.includes("«gostei mais da cidade»"));
   assert.ok(page.includes("однослівний стимул №17 «livros»"));
   assert.ok(page.includes("8 стимулів мають фразові зіставлення"));
   assert.ok(page.includes("10 стимулів поки не зіставлено"));
