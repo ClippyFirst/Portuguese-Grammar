@@ -143,3 +143,20 @@
 
 - Validate static site at HEAD `74c442c6465bcbc953eac349531864113c07ee78` failed only one of 298 tests: the test expected the former prose wording `pronto організує перебіг розповіді`, while the page had intentionally been shortened to `дискурсивний маркер перебігу розповіді`. Typecheck and lint passed; 297/298 tests passed. Reference QA at that HEAD passed typecheck, lint, content audit and production build.
 - Corrected the regression literal in commit `904c9e11386b5749ed1c923d9dcb22dd852a4ab0`. Subsequent participant-language metadata clarification and its regression assertions are in commits `56908e5` and `fddd937`; exact-head CI is required before claiming the static suite passes.
+
+### Unit 830 — COral-CO identified as a targeted next-step corpus (2026-12-05)
+
+- Ferreira & Santos (2026), “Transcrição de dados orais produzidos por aprendentes de português como língua não materna: o POPL2”, describes COral-CO as an open oral learner corpus containing audio, TEITOK-aligned transcripts and participant metadata for 112 adult PL2 learners across 28 L1s and five proficiency levels (A1–C1+). The corpus interface supports filtering by L1 and task, plus lexical searches by lemma and grammatical category.
+- Particularly relevant tasks are semi-structured interviews (106 audio files) and elicitation of illocutionary acts (104 audio files). The latter is a targeted route for spontaneous reactions and pragmatic formulas, not merely a generic speech corpus.
+- The public article confirms the corpus structure and search dimensions, but the corpus interface could not be inspected in this session and the presence of Ukrainian-L1 participants has not yet been verified. Do not claim Ukrainian participants, interjection tokens or learner errors from COral-CO until the participant metadata and actual recordings/transcripts are inspected.
+- Added a dedicated qualified research-route section, a bibliographic link and regression assertions to the interjections page. This is a concrete follow-up route, not an additional empirical sample and does not change Unit 830's Partial status.
+
+### Unit 830 — participant language-use clarification in Caltabiano (2024) (2026-12-05)
+
+- Re-read the complete recorded-interview article. Halya reports speaking Ukrainian with her brothers during her first six to seven months in Brazil (direct evidence of family use, not explicit L1 self-identification); Natalya reports Russian at home and in eastern Ukraine, using Ukrainian when needed; Liudmyla describes her family language as “língua soviética”, with Russian-language clarification, but her individual L1 remains unresolved.
+- The page and tests now distinguish those profiles rather than treating all three participants as Ukrainian-L1. This is metadata precision only; it does not add an error or an independent sample.
+
+### CI follow-up — exact-head validation after COral-CO research-route addition (2026-12-05)
+
+- The stale `pronto` regression assertion was corrected in `904c9e1`. Participant-language metadata and tests followed in `56908e5`/`fddd937`. The COral-CO research route and assertions were added in `e12859b`/`b6aa41b`, then a Latin-character spelling in one test literal was normalized in `d7354db`.
+- Exact source/test-head CI is required after `d7354db9ed7f7c511b89498e2f84dd0fa6b9a565`; earlier CI results do not validate this new COral-CO section.
