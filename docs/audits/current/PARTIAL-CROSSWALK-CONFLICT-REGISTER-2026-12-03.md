@@ -90,3 +90,15 @@
 - For the wider Ukrainian questionnaire group, the proceedings report 49% Ukrainian only, 19% Russian only and 31% Ukrainian and Russian together. Therefore, the ED.34 and EJ.38 excerpts cannot safely be labelled Ukrainian-L1. Revised the page title/body/source note and regression test to state this participant-level attribution limit explicitly.
 - This correction does not change the linguistic interpretation: `É assim` and `pronto` are discourse-organizing forms, while `não sei` is a predicative expression; none is counted as a primary interjection or learner error. No audio or timecodes are available.
 - **Evidence decision:** retain the excerpts as community-context qualitative evidence, not confirmed Ukrainian-L1 tokens. Unit 830 remains Partial.
+
+
+### Unit 830 — adult Ukrainian learner dissertation screened and excluded from oral evidence (2026-12-05)
+
+- Screened Ana Catarina Rodrigues dos Santos, *Estudo de caso de adultos ucranianos em contexto formal: uma abordagem lexical* (Universidade Nova de Lisboa, 2011), open repository PDF: https://run.unl.pt/bitstream/10362/7254/1/ana.pdf.
+- Although the author observed Ukrainian adults in a Português para Todos classroom and discusses classroom interaction in general, the dissertation explicitly says its research corpus is written, chosen to avoid oral-test anxiety; it consists of a questionnaire and free-topic written texts. It expressly excludes oral discourse from the analysed corpus (PDF pp. 34–35 / repository PDF text around lines 1505–1530). The learner texts are written productions, not transcribed speech.
+- **Evidence decision:** valuable background on adult Ukrainian learners and Portuguese L2 classroom context, but not an oral corpus, interview transcript, or source of interjection tokens. Do not add it to the page's empirical interjection evidence table or infer spoken usage from classroom observations.
+
+### CI correction — stale assertion after participant-level L1 qualification (2026-12-05)
+
+- Reference QA on HEAD `59099a8966a817fdf31d481deb8dcc6167e6cd4c` passed. Validate static site failed only at the test step: `interjections page distinguishes contextual equivalents from false pragmatic equivalence` expected the superseded phrases `75 українських респондентів` and `чотирма українськими учасниками`.
+- Updated those regression assertions to match the qualified page wording (`75 респондентів з України в анкетуванні`; `чотирма учасниками української спільноти`). No production content was weakened or reverted; the revised test continues to assert the explicit limit that ED/EJ speakers cannot be automatically labelled Ukrainian-L1.
