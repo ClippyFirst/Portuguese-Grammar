@@ -760,3 +760,11 @@ All seven currently report mergeable, but #18 and #19 are demonstrably behind/di
 - Expanded the learner-facing audio matrix and added regression assertions for the resource links and the unresolved clip-URI requirement.
 - **Unit 583 remains Partial.** Next evidence task: inspect the public AD-CLUP archive and the relevant downloadable corpus packages, map each target to an exact sample ID/file and timecode, verify speaker/region/context metadata and licensing, and attach stable source links. No filenames or timestamps are inferred.
 - Structural totals remain **141/143 (98.6%)**; genuine Partial items remain **583 and 830**.
+
+
+### Unit 583 — AD-CLUP sample index and phenomenon atlas located (2026-12-05)
+
+- The live AD-CLUP archive exposes a public sample index at `https://cl.up.pt/arquivo/arquivo/indice.html`, with numbered sample pages and location labels.
+- The archive also publishes a phenomenon table (`https://cl.up.pt/arquivo/como/tabela_fenomenos.pdf`) and detailed descriptions (`https://cl.up.pt/arquivo/arquivo/fenomenostexto.pdf`). Its 2013 methodology paper says each public sample page includes WAV, sociodemographic metadata, orthographic/phonetic/aligned transcription, maps and a linguistic description.
+- This means stable sample IDs and per-sample audio pages exist. The unresolved task is to join the 20 stimulus phrases listed in the 2012 inter-judge study to the exact archive sample IDs and within-recording timecodes, then check speaker/region metadata. The poster itself gives phrases but no archive IDs; no mapping has been invented.
+- The canonical draft and regression test now link/assert the index, phenomenon atlas and methodology paper. Unit 583 remains Partial until the phrase-to-sample join and specialist review are completed.
