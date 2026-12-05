@@ -82,3 +82,11 @@
 - Added a separate explanatory section and source entry to the draft interjections page, with regression assertions for the sample scope, participant codes, examples and evidence limits.
 - Source: *Língua portuguesa e integração: actas do seminário* (2007), https://www.academia.edu/101551514/L%C3%ADngua_portuguesa_e_integra%C3%A7%C3%A3o_actas_do_semin%C3%A1rio; methodology at pp. 3–5 / online lines 123–149; transcript excerpts at pp. 27–30 / online lines 313–327 and 420–427.
 - **Evidence decision:** expands the independent adult Ukrainian interview material and improves the boundary between interjections and discourse markers; it does not establish an interjection false-equivalence error. Unit 830 remains Partial.
+
+
+### Unit 830 — participant-level L1 attribution qualified for Projecto Aproximações (2026-12-05)
+
+- A closer read of the Projecto Aproximações methodology and sample profile shows that the four interviewees are identified as members of the Ukrainian community, but the published excerpts do not map interview codes ED/EJ to each participant's self-reported mother tongue.
+- For the wider Ukrainian questionnaire group, the proceedings report 49% Ukrainian only, 19% Russian only and 31% Ukrainian and Russian together. Therefore, the ED.34 and EJ.38 excerpts cannot safely be labelled Ukrainian-L1. Revised the page title/body/source note and regression test to state this participant-level attribution limit explicitly.
+- This correction does not change the linguistic interpretation: `É assim` and `pronto` are discourse-organizing forms, while `não sei` is a predicative expression; none is counted as a primary interjection or learner error. No audio or timecodes are available.
+- **Evidence decision:** retain the excerpts as community-context qualitative evidence, not confirmed Ukrainian-L1 tokens. Unit 830 remains Partial.
