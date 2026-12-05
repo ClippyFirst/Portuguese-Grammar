@@ -1615,5 +1615,9 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("hdl.handle.net/21.11129/0000-000F-73CA-C"));
   assert.ok(page.includes("cehum.ilch.uminho.pt/fala_bracarense"));
   assert.ok(page.includes("clup.pt/arquivodialetal/"));
-  assert.ok(page.includes("стабільних URI для кожного зіставленого кліпу"));
+  assert.ok(page.includes("cl.up.pt/arquivo/arquivo/indice.html"));
+  assert.ok(page.includes("cl.up.pt/arquivo/como/tabela_fenomenos.pdf"));
+  assert.ok(page.includes("cl.up.pt/arquivo/arquivo/fenomenostexto.pdf"));
+  assert.ok(page.includes("ARQUIVO_DIALETAL_28%20ENAPL_FARO_UNIV_ALGARVE.pdf"));
+  assert.ok(page.includes("зіставити 20 стимульних фраз із цими ID"));
 });
