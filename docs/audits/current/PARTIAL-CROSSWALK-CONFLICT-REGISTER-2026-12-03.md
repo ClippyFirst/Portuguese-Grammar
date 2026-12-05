@@ -996,3 +996,10 @@ The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 
 - AD-CLUP sample **20** (Marinha Grande, Leiria) contains two exact stimuli: **#2** `também tem as suas desvantagens` and **#11** `gostei mais da cidade`.
 - Evidence: `https://id.letras.up.pt/clup/wp-content/uploads/2024/01/20.pdf`, with sample header identifying Marinha Grande, Leiria.
 - Phrase-level mappings now cover **8 of 20** stimuli across six public archive records: #2/#11 → sample 20; #3 → 139; #8/#19 → 23; #13 → 37; #4 → 121; #12 → 92. Ambiguous one-word occurrences #16 `porque` and #17 `livros` remain separate; ten stimulus strings still have no located occurrence. All timecodes remain unresolved.
+
+
+### Unit 830 — additional ua008 transition marker (2026-12-05)
+
+- Rechecked the COPLE2 ua008 transcript and retained the separately time-aligned **02:06.12–02:08.57** turn `ah, e é assim`, which introduces the next point in the learner's account.
+- This adds another contextualized Portuguese `ah` use to the learner-evidence table; it is not a false-equivalence error. The two Ukrainian-L1 speakers remain the entire directly inspected spoken subset available in this source, so the evidence is still too small to generalize.
+- Regression coverage now asserts the new timecode and phrase. Unit 830 remains Partial.
