@@ -952,6 +952,19 @@ test("partial interjection owner preserves pragmatic distinctions, regional labe
   }
   assert.ok(page.includes("ler.letras.up.pt/uploads/ficheiros/12963.pdf"));
   assert.ok(page.includes("cloud.elearning.ubbcluj.ro/index.php/subbphilologia/issue/download/282/259"));
+  for (const corpusEvidence of [
+    "Mendes et al. (2016)",
+    "xmlfiles/Spoken",
+    "Spoken/es062-CU_ua008.xml",
+    "Spoken/ua006_md001.xml",
+    "Audio/es062-CU_ua008.wav",
+    "Audio/ua006_md001.wav",
+    "cql=%5Bform%3D%22ai%22%5D",
+    "ua008 · 01:07.19–01:10.48",
+    "ua006 · 03:54.47–04:02.52",
+    "ua006 · 06:16.05–06:19.82",
+    "ua006 · 08:59.31–09:01.37"
+  ]) assert.ok(page.includes(corpusEvidence), "missing COPLE2 learner evidence: " + corpusEvidence);
   assert.match(page, /не робиться твердження про єдину норму всіх лузофонних країн/);
 });
 
