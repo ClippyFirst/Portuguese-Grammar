@@ -1057,3 +1057,12 @@ The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 
 
 - Documentation-inclusive HEAD `f7f3ab1aaae6b4835af77fa19784d47d511b1463` has now passed both workflows: Reference QA [47535805895](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47535805895) and Validate static site [47535805852](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47535805852).
 - Both runs completed successfully. This supersedes the earlier note that the documentation-only commit had no associated workflow runs. No grammar-page source or tests changed in the commit being verified.
+
+
+### Unit 830 — COral-Co query capabilities established from corpus paper (2026-12-05)
+
+- Recovered the 2023 corpus-construction paper by Ferreira et al. (*ÉTUDES ROMANES DE BRNO* 44/1; DOI `10.5817/ERB2023-1-14`) and inspected its COral-Co description. It confirms **112 informants / 28 L1s / five CEFR levels**, with audio and aligned TEITOK transcripts; task distribution includes 106 semi-structured interviews, 104 illocutionary-act elicitation files, 109 narratives, 109 picture-naming files and three reading tasks (104–107 files each).
+- Crucially, the paper states that the corpus interface supports filtering by **task, proficiency level and L1**, while transcript searches can use lemma, grammatical category or ending. This supplies a concrete next-step method: select Ukrainian in the L1 metadata filter, then inspect relevant task transcripts and aligned audio. It does **not** establish that Ukrainian is one of the 28 L1s; that filter still needs to be queried on the live corpus.
+- The paper also explains that learners state their assigned ID, L1 and proficiency at the start of recordings to help transcript identification, but these spoken details are not part of the released audio; the published TEITOK metadata is the appropriate route for L1 screening.
+- Source: Ferreira et al. (2023), *Construção do corpus “Produção Oral em Provas de Português L2” (POPL2)*, DOI `https://doi.org/10.5817/ERB2023-1-14`; inspected PDF `https://dialnet.unirioja.es/descarga/articulo/8983442.pdf` (pp. 249–250).
+- **Evidence decision:** COral-Co is now a more concrete and higher-priority candidate than the earlier generic screening suggested, but no participant-level L1 result or interjection token has been observed. No learner evidence or risk-ledger item is upgraded. Unit 830 remains Partial.
