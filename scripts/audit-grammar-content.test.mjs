@@ -1631,7 +1631,8 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("VELOSO_MARTINS_2013.pdf"));
   assert.ok(page.includes("Poster_SLE.pdf"));
   assert.ok(page.includes("hdl.handle.net/21.11129/0000-000F-73CA-C"));
-  assert.ok(page.includes("cehum.ilch.uminho.pt/fala_bracarense"));
+  assert.ok(page.includes("clarin.eu/resource-families/perfil-sociolinguistico-da-fala-bracarense"));
+  assert.ok(page.includes("sites.google.com/site/projectofalabracarense/corpus/descarregar"));
   assert.ok(page.includes("clup.pt/arquivodialetal/"));
   assert.ok(page.includes("cl.up.pt/arquivo/arquivo/indice.html"));
   assert.ok(page.includes("cl.up.pt/arquivo/como/tabela_fenomenos.pdf"));
