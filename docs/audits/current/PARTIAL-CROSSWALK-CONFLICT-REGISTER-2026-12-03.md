@@ -181,3 +181,14 @@
 - **Disposition:** keep unit 830 Partial. The expanded page now documents Ukrainian-L1 oral usage and distinguishes hesitation/response markers from interjections, but no Ukrainian–Portuguese false-equivalence misuse has been demonstrated. The target error claim cannot be marked complete by inventing an example or treating absence in selected excerpts as proof of absence.
 
 - Updated the canonical page, regression test, both repeated unit-583 crosswalk rows, and the unit-830 crosswalk row. The exact-HEAD CI run after these changes is required before validation can be claimed.
+
+
+### Correction and expanded primary evidence — Marques (2015), unit 830 (2026-12-06)
+
+- Corrects the previous note that full transcripts were only available on CD. An open repository PDF exists: **Appendix 4, “Dados das entrevistas do Grupo II”**, [official repository bitstream](https://repositorio.ulisboa.pt/bitstream/10451/18458/13/ulfl183092_tm_Anexo%204-%20dados%20do%20grupo%20II.pdf). Its first-page table identifies all five group-II participants E2.1–E2.5 as Ukrainian L1.
+- The appendix contains thematic, selected transcript excerpts for all five speakers. It is not a continuous full transcript of each interview and does not provide the audio or timestamps. The distinction matters: it is stronger and more directly inspectable than the dissertation's selected main-text quotations, but does not justify claiming access to the full raw corpus.
+- Directly checked learner-produced examples include E2.2 `oh minha querida` and `oh marido` (vocative/emotive address), `ã: ah todos dias` (hesitation plus response onset), `hum hum` (backchannel/acknowledgement), and E2.5 `ah não` (response onset/self-repair). Filled-pause `ã` is frequent across the excerpts.
+- Exclude apparent hits that are embedded quotations: `ai aqui tem muito...` is attributed to a Portuguese-speaking bus passenger, and `ah, já vou` is reported speech from friends. Neither is a Ukrainian-L1 learner token.
+- These five interviews strengthen the evidence for natural, context-appropriate Portuguese interjectional/vocative and response forms among Ukrainian-L1 speakers. They still do **not** provide a confirmed Ukrainian–Portuguese false-equivalence error. Unit 830 therefore remains Partial for the narrower target claim, not because the interview material is unavailable.
+- Corrected the canonical interjections page, added the public Appendix 4 link, strengthened regression assertions, and updated the unit-830 crosswalk disposition.
+
