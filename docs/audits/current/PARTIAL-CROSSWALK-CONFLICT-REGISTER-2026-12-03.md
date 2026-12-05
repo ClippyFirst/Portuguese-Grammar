@@ -1011,3 +1011,12 @@ The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 
 - Removed #4 → sample 121 from the confirmed phrase-level mapping and marked sample 121 as a near-match only in the canonical page. The sample's locality remains documented from its PDF header, but it is not counted as a stimulus match.
 - Phrase-level matches therefore stand at **7/20**; ambiguous one-word occurrences #16 `porque` and #17 `livros` remain separate; **11** stimulus strings have no located occurrence. Timecodes remain unresolved.
 - Evidence: `https://id.letras.up.pt/clup/wp-content/uploads/2024/01/121.pdf`.
+
+
+### Unit 583 — six additional exact IJA phrase-to-sample mappings (2026-12-05)
+
+- Continued matching the 20 numbered experimental stimuli against the primary AD-CLUP transcript PDFs. The new exact mappings are: **#1** `cinco equações matemáticas`, **#14** `não é nada de fabuloso`, and **#20** `um livro sobre matemática` in sample **63** (Leça da Palmeira, Porto); **#5** `como refeição` in sample **65** (Ribeira Brava); **#15** `para entregar até` in sample **76** (Vitória, Porto); and **#18** `eu acho que é mesmo desenho` in sample **93** (Mangualde, Viseu).
+- Primary transcript PDFs: `63.pdf`, `65.pdf`, `76.pdf` and `93.pdf` under `https://id.letras.up.pt/clup/wp-content/uploads/2024/01/`. Each PDF header supplies the locality; sample 63 contains three distinct stimulus strings, not one repeated match.
+- Exact phrase-level mappings now cover **13/20** stimuli across nine archive records: #1/#14/#20 → 63; #2/#11 → 20; #3 → 139; #5 → 65; #8/#19 → 23; #12 → 92; #13 → 37; #15 → 76; #18 → 93. Candidate #4 → sample 121 remains rejected as a near-match only. Ambiguous one-word occurrences #16 `porque` and #17 `livros` remain separate; five stimuli (#4, #6, #7, #9, #10) still lack exact phrase-level mappings.
+- The additional 68-row Hugging Face transcript export was useful for discovering candidate localities, but its rows expose no archive sample IDs and its README declares no licence. It was not treated as primary evidence; all six new mappings above were checked against the official numbered PDF transcripts.
+- None of the transcript PDFs supplies audio time alignment. All 20 stimulus timecodes remain unresolved. Unit 583 remains Partial pending audio-level joins, speaker/context metadata and specialist review.
