@@ -121,3 +121,9 @@
 - Liudmyla’s “có có có” is an imitation of a chicken sound in a narrative, not counted as an autonomous interjection. The published article provides edited transcripts but no audio files or acoustic timecodes.
 - Added a separate evidence section and official PDF source to the interjections draft, plus regression assertions for the three participants, exact tokens, recorded/interview provenance and L1 attribution caveat.
 - **Evidence decision:** this is an independent learner-interview source and adds direct natural examples of `nossa`, `ui` and `uau` in Brazilian Portuguese. It improves empirical coverage of interjection use, but demonstrates no false-equivalence error or negative transfer. Keep Unit 830 Partial pending participant-level language metadata and actual error evidence.
+
+### CI follow-up — stale exact wording in audio/timecode regression assertion (2026-12-05)
+
+- Reference QA at HEAD `5ff54edcdf3bdf816b1d6df9dfd0349df3118462` passed typecheck, lint, content audit and build (run 47572093861).
+- Validate static site run 47572093851 passed typecheck and lint, then failed one assertion in the interjections regression test: it expected the exact phrase `аудіо й часових міток`, while the page correctly used `аудіо й часові мітки`. All other 297 tests passed; the failure was a stale test literal, not a content, typecheck or build defect.
+- Corrected the test literal to the page's actual wording in commit `94d96dedb8d4f33aaf7d4670011bcded71ee40ca`. The later 2024 interview evidence and additional dictionary references are also included in the latest branch head; exact-head CI must be checked before claiming validation.
