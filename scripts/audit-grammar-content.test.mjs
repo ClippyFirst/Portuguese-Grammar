@@ -1633,6 +1633,9 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/23.pdf"));
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/37.pdf"));
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/121.pdf"));
+  assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/92.pdf"));
+  assert.ok(page.includes("зразку №92 (Castelo, Lisboa)"));
+  assert.ok(page.includes("Для решти 15 стимулів унікальний ID ще не встановлено"));
   assert.ok(page.includes("id.letras.up.pt/clup/?page_id=4918"));
   assert.ok(page.includes("141 зразок у повному архіві"));
   assert.ok(page.includes("69 публічних"));
@@ -1640,7 +1643,7 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("експериментальних стимулів"));
   assert.ok(page.includes("зразку №37 (Cinfães, Viseu)"));
   assert.ok(page.includes("зразку №121 (Porto)"));
-  assert.ok(page.includes("Для решти 16 стимулів унікальний ID ще не встановлено"));
+  assert.ok(page.includes("стимул №12 — у зразку №92 (Castelo, Lisboa)"));
   assert.ok(page.includes("географічний підсумок як N=71"));
   assert.ok(page.includes("таблиця 3 та вступ прямо вказують N=69"));
   assert.ok(page.includes("hdl.handle.net/21.11129/0000-000F-73CA-C"));
