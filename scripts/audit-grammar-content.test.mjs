@@ -961,6 +961,8 @@ test("partial interjection owner preserves pragmatic distinctions, regional labe
     "Audio/ua006_md001.wav",
     "cql=%5Bform%3D%22ai%22%5D",
     "ua008 · 01:07.19–01:10.48",
+    "ua008 · 02:06.12–02:08.57",
+    "ah, e é assim",
     "ua006 · 03:54.47–04:02.52",
     "ua006 · 06:16.05–06:19.82",
     "ua006 · 08:59.31–09:01.37"
