@@ -2,6 +2,48 @@ import type { GrammarPage } from "../types";
 import { ex, mistake } from "../helpers";
 const p=(id:string,slug:string,titleUk:string,titlePt:string,titleEn:string,summary:string,intro:string,teachingNote:string,examples:GrammarPage["examples"],related:string[]=[]):GrammarPage=>({id,slug,category:"nouns",titleUk,titlePt,titleEn,summary,aliases:[titleUk,slug],related,intro:teachingNote ? `${intro}\n\n${teachingNote}` : intro,examples,markers:[],mistakes:[]});
 export const pages:GrammarPage[]=[
+{
+  id: "abstract-nouns",
+  slug: "abstract-nouns",
+  category: "nouns",
+  titleUk: "Абстрактні іменники",
+  titlePt: "Nomes abstratos",
+  titleEn: "Abstract nouns",
+  summary: "Абстрактні й конкретні значення, типи абстрактних іменників та їхня злічуваність.",
+  aliases: ["абстрактні іменники", "abstract nouns", "nomes abstratos"],
+  related: ["articles-abstract-nouns", "noun-number", "articles-mass-nouns", "nominalization"],
+  status: "draft",
+  origin: "handwritten",
+  depth: "high",
+  ukrainianContrast: "high",
+  intro: "Абстрактний іменник називає не фізичний предмет як такий, а поняття, властивість, стан, почуття, процес, подію або відношення: liberdade, coragem, medo, infância, chegada, amizade. Конкретний іменник зазвичай називає фізичний об'єкт чи істоту: mesa, árvore, criança. Це семантичне розрізнення, а не окрема граматична форма: воно не визначається лише закінченням слова.",
+  definition: "Абстрактність — спосіб концептуалізації референта. До абстрактних іменників належать назви якостей і властивостей (beleza, coragem), станів і почуттів (medo, alegria), процесів та подій (crescimento, chegada), понять і відношень (liberdade, amizade). Межа з конкретністю може залежати від контексту: одна лексема здатна позначати абстрактне поняття або його конкретний вияв.",
+  uses: [
+    { title: "Якість або властивість", body: "Іменник називає ознаку, яку можна приписати людині чи предмету, а не сам фізичний об'єкт.", examples: [ex("A coragem é importante.", "Сміливість важлива."), ex("A beleza da paisagem impressiona.", "Краса краєвиду вражає.")] },
+    { title: "Стан або почуття", body: "Назви емоцій і станів можуть уживатися як абстрактні поняття; їхня злічуваність залежить від значення та конструкції.", examples: [ex("Tenho medo.", "Мені страшно."), ex("A alegria durou pouco.", "Радість тривала недовго.")] },
+    { title: "Процес або подія", body: "Частина абстрактних іменників називає перебіг або факт дії. Деякі утворені від дієслів, але не кожен абстрактний іменник є результатом номіналізації.", examples: [ex("A chegada do comboio foi anunciada.", "Про прибуття потяга оголосили."), ex("O crescimento foi rápido.", "Зростання було швидким.")] },
+    { title: "Поняття, ідея або відношення", body: "Абстрактний референт може бути індивідуалізований і рахований: абстрактність не означає автоматично незлічуваність.", examples: [ex("Tenho duas ideias.", "У мене є дві ідеї."), ex("Foi uma surpresa.", "Це було несподіванкою.")] },
+    { title: "Абстрактність і злічуваність — різні осі", body: "Порівнюйте значення та конструкцію, а не виводьте count/mass із семантичної абстрактності. Поняття може подаватися як маса, окремий випадок або конкретний вияв.", examples: [ex("Preciso de paciência.", "Мені потрібне терпіння."), ex("Ela demonstrou muita paciência.", "Вона виявила велике терпіння.")] }
+  ],
+  examples: [
+    ex("A liberdade exige responsabilidade.", "Свобода вимагає відповідальності."),
+    ex("A amizade deles começou na escola.", "Їхня дружба почалася в школі."),
+    ex("A chegada foi inesperada.", "Прибуття було несподіваним."),
+    ex("A mesa está junto à janela.", "Стіл стоїть біля вікна.")
+  ],
+  mistakes: [
+    mistake("вважати всі абстрактні іменники незлічуваними", "перевіряти, чи позначає іменник поняття, масу або окремий вияв", "Абстрактність і злічуваність описують різні властивості."),
+    mistake("вважати, що кожен абстрактний іменник утворено від прикметника або дієслова", "відрізняти семантичний клас від словотвірного походження", "Абстрактні іменники можуть бути непохідними або історично лексикалізованими.")
+  ],
+  ukrainian: "Українська також має абстрактні іменники на позначення якостей, станів, подій і понять. Важлива відмінність для україномовного учня — не переносити на португальську автоматичне уявлення, що абстрактне слово не потребує артикля: вибір детермінатива залежить від референції та конструкції.",
+  brPt: "Базове семантичне розрізнення абстрактних і конкретних іменників спільне для PT-BR та PT-PT. Регіональні відмінності в артиклі описуються окремо, а не виводяться з абстрактності.",
+  regional: "Абстрактність сама по собі не задає регіонального правила. Вибір артикля та конкретні лексичні читання перевіряйте в окремих сторінках про детермінацію.",
+  sources: [
+    { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. I", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-i/" },
+    { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-ii/" },
+    { label: "Camões — Referencial Camões PLE", url: "https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple" }
+  ]
+},
 p("noun-gender","noun-gender","Рід іменників","Género dos nomes","Noun gender","Чоловічий і жіночий рід.","Рід у португальській — граматична властивість іменника, від якої залежать артиклі та узгодження. Закінчення допомагають, але не гарантують рід: ` o problema `, ` a mão `.","Вивчайте іменник разом з артиклем, особливо для винятків.",[{pt:"o problema",uk:"проблема"},{pt:"a mão",uk:"рука"},{pt:"o mapa",uk:"карта"}],["gender-vs-ukrainian","articles-definite","adjective-agreement"]),
 p("gender-vs-ukrainian","gender-vs-ukrainian","Португальський рід vs український","Género e ucraniano","Gender vs Ukrainian","Розбіжності граматичного роду.","Рід португальського іменника не завжди збігається з українським. Це впливає на артикль, прикметник і займенник, а не лише на переклад.","Корисна стратегія — запам'ятовувати лексему як ` o/a + іменник `.",[{pt:"o problema é sério",uk:"проблема серйозна"},{pt:"a foto está pronta",uk:"фото готове"}],["noun-gender","agreement-na"]),
 {
@@ -18,11 +60,11 @@ p("gender-vs-ukrainian","gender-vs-ukrainian","Португальський рі
   definition: "Граматичне число протиставляє однину (singular) і множину (plural). Для іменника форма числа взаємодіє з артиклем, прикметником, займенником і дієсловом. Наявність множини не означає, що слово завжди отримує окремий новий суфікс: частина форм змінює фінальну графему, частина має ту саму графічну форму, а деякі лексеми мають особливу модель.",
   formation: "Після голосного найтиповіша модель — додавання -s: casa → casas, livro → livros. Після -r і -z зазвичай з'являється -es: flor → flores, rapaz → rapazes. Кінцеве -m переходить у -ns: homem → homens. Для -al/-el/-ol/-ul характерні моделі на -ais/-éis/-óis/-uis: animal → animais, papel → papéis, farol → faróis, azul → azuis. Слова на -ão не мають одного універсального шаблону: nação → nações, pão → pães, irmão → irmãos. Тому «додати -s» — стартова модель, а не повний алгоритм.",
   uses: [
-    { title: "Після голосного", body: "До більшості іменників, що закінчуються на голосний, додається -s. Це найпрозоріша модель і добра відправна точка для нової лексики.", examples: [{pt:"casa → casas",uk:"дім → будинки"},{pt:"livro → livros",uk:"книжка → книжки"},{pt:"café → cafés",uk:"кава → кави"}] },
+    { title: "Після голосного", body: "До більшості іменників, що закінчуються на голосний, додається -s. Це найпрозоріша модель і добра відправна точка для нової лексики.", examples: [{pt:"casa → casas",uk:"дім → будинки"},{pt:"livro → livros",uk:"книжка → книжки"},{pt:"café → cafés",uk:"кава → кави"},{pt:"crise → crises",uk:"криза → кризи"}] },
     { title: "Після -r, -z та -m", body: "Фінальне закінчення не просто копіюється: -r і -z зазвичай отримують -es, а -m переходить у -ns.", examples: [{pt:"flor → flores",uk:"квітка → квіти"},{pt:"rapaz → rapazes",uk:"хлопець → хлопці"},{pt:"homem → homens",uk:"чоловік → чоловіки"}] },
     { title: "Фіналі -al, -el, -ol, -ul", body: "У цих групах часто відбувається зміна фінальної голосної разом із додаванням s. Написання треба вчити як модель, а не як механічне додавання -s.", examples: [{pt:"animal → animais",uk:"тварина → тварини"},{pt:"papel → papéis",uk:"папір → папери"},{pt:"farol → faróis",uk:"ліхтар → ліхтарі"},{pt:"azul → azuis",uk:"синій → сині"}] },
     { title: "Слова на -ão", body: "Найвідоміша група з кількома моделями множини. Форма залежить від конкретної лексеми, а не від простого правила за останніми трьома літерами.", examples: [{pt:"nação → nações",uk:"нація → нації"},{pt:"pão → pães",uk:"хліб → хліби"},{pt:"irmão → irmãos",uk:"брат → брати"},{pt:"questão → questões",uk:"питання → питання"}] },
-    { title: "Фінальне -s та незмінювані форми", body: "Деякі іменники вже закінчуються на -s і в множині не змінюють графічної форми; в інших незмінюваність пов'язана з конкретною лексемою. Число тоді видно з детермінатива та узгодження.", examples: [{pt:"o lápis → os lápis",uk:"олівець → олівці"},{pt:"o vírus → os vírus",uk:"вірус → віруси"},{pt:"uma crise → duas crises",uk:"криза → дві кризи"}] },
+    { title: "Фінальне -s та незмінювані форми", body: "Деякі іменники вже закінчуються на -s і в множині не змінюють графічної форми; в інших незмінюваність пов'язана з конкретною лексемою. Число тоді видно з детермінатива та узгодження.", examples: [{pt:"o lápis → os lápis",uk:"олівець → олівці"},{pt:"o vírus → os vírus",uk:"вірус → віруси"}] },
     { title: "Число видно не лише з іменника", body: "Артикль, квантор, прикметник і дієслово дають додаткові сигнали числа. Це особливо важливо, коли форма іменника не змінюється або коли учень не впізнав орфографічну модель.", examples: [{pt:"Os lápis novos estão aqui.",uk:"Нові олівці тут."},{pt:"Dois animais chegaram.",uk:"Дві тварини / двоє тварин прийшли."}] },
     { title: "Наголос і написання", body: "У частині множин змінюється не тільки фінальне написання, а й акцентована графіка: папéis/animais/faróis мають власні нормативні форми. Не переносіть наголос однини автоматично.", examples: [{pt:"papel → papéis",uk:"папір → папери"},{pt:"farol → faróis",uk:"ліхтар → ліхтарі"},{pt:"avô → avôs",uk:"дідусь → дідусі"}] }
   ],
@@ -61,7 +103,7 @@ p("ao-plurals","ao-plurals","Множина на -ão","Plural em -ão","-ão pl
   uses:[
    {title:"Зміна основи",body:"Форма множини може змінювати основу або фінальну голосну, а не лише додавати закінчення.",examples:[ex("cão → cães","собака → собаки"),ex("mão → mãos","рука → руки"),ex("mal → males","зло → зла")]},
    {title:"Різні моделі -ão",body:"Закінчення -ão не визначає одну-єдину множину. Форму треба пов'язувати з конкретною лексемою.",examples:[ex("nação → nações","нація → нації"),ex("pão → pães","хліб → хліби"),ex("irmão → irmãos","брат → брати"),ex("questão → questões","питання → питання")]},
-   {title:"Незмінювана графічна форма",body:"У частини іменників написання однини й множини збігається. Це не означає, що число відсутнє: його видно з артикля, квантора, прикметника або дієслова.",examples:[ex("o lápis → os lápis","олівець → олівці"),ex("o vírus → os vírus","вірус → віруси"),ex("uma crise → duas crises","криза → дві кризи")]},
+   {title:"Незмінювана графічна форма",body:"У частини іменників написання однини й множини збігається. Це не означає, що число відсутнє: його видно з артикля, квантора, прикметника або дієслова.",examples:[ex("o lápis → os lápis","олівець → олівці"),ex("o vírus → os vírus","вірус → віруси")]},
    {title:"Лексикалізована множина",body:"Деякі іменники мають форми, які частіше або природніше функціонують у множині, іноді з окремим лексичним значенням.",examples:[ex("as férias","канікули / відпустка"),ex("os óculos","окуляри"),ex("as costas","спина")]},
    {title:"Множина як словникова властивість",body:"Якщо форма не прогнозується з надійного правила, найкраща стратегія — вчити однину разом із множиною та перевіряти словникову норму.",examples:[ex("o caráter → os caracteres","характер → характери"),ex("o papel → os papéis","папір / роль → папери / ролі")]}
   ],
@@ -112,4 +154,36 @@ p("common-epicene","common-epicene","Спільний рід і назви ст�
 p("professions-gender","professions-gender","Назви професій і рід","Género das profissões","Gender of professions","Форми назв професій у чоловічому та жіночому роді.","Португальська має як парні форми, так і спільнорідні назви. Жіночі форми не слід механічно будувати одним суфіксом.","Сучасна нормативна практика приймає багато жіночих назв професій, але конкретна форма може бути лексичною.",[{pt:"o professor / a professora",uk:"викладач / викладачка"},{pt:"o estudante / a estudante",uk:"студент / студентка"},{pt:"a médica",uk:"лікарка"}],["common-epicene","noun-gender"]),
 p("diminutives","diminutives","Зменшувальні форми","Diminutivos","Diminutives","Зменшення, пестливість і прагматичні відтінки.","Суфікси ` -inho/-inha ` та ` -zinho/-zinha ` можуть виражати не лише фізичний малий розмір, а й пестливість, близькість або інші контекстні відтінки.","Значення зменшувального визначається контекстом; не перекладайте його завжди як «маленький».",[{pt:"casa → casinha",uk:"дім → хатинка / будиночок"},{pt:"café → cafezinho",uk:"кава → кавка / чашка кави"}],["word-formation-affixes","register"]),
 p("augmentatives","augmentatives","Збільшувальні форми","Aumentativos","Augmentatives","Збільшення та оцінні суфікси.","Суфікси на кшталт ` -ão/-ona `, ` -zão/-zona ` можуть виражати великий розмір, інтенсивність або оцінку. Значення залежить від слова й контексту.","Аугментатив може бути схвальним, іронічним або негативним.",[{pt:"casa → casarão",uk:"дім → великий будинок / хоромина"},{pt:"calor → calorzão",uk:"сильна спека"}],["word-formation-affixes","register"])
+
+,
+p("noun-gender-classes","noun-gender-classes","Граматичний рід: стать, запозичення й власні назви","Género gramatical: sexo, empréstimos e nomes próprios","Grammatical gender: sex, loanwords and proper names","Як розрізняти граматичний рід і стать референта, класи іменників, рід запозичень та власних назв.","У португальській кожен іменник має граматичний рід — чоловічий або жіночий. Це властивість лексеми та система узгодження, а не надійне повідомлення про стать людини чи тварини. Порівняйте три різні типи: спільний рід (o/a estudante), надспільний (a vítima, незалежно від статі референта) й епіцени (a cobra, де стать тварини можна уточнити словами macho/fêmea). Не змішуйте ці типи з парними лексемами на кшталт o homem / a mulher.","Для незнайомого іменника перевіряйте словникову позначку роду й узгодження в контексті. Закінчення -o/-a — лише тенденція, не універсальне правило; стать референта не скасовує граматичного роду. Джерела: [Linguagem.pt про класи іменників](https://linguagem.pt/en/gramatica/substantivo-e-genero/); [дослідження граматичного роду в європейській португальській](https://www.scielo.pt/scielo.php?pid=S2182-13722020000100004&script=sci_arttext); [Skahill про рід англіцизмів у PT-BR](https://scholarsarchive.byu.edu/etd/8524/).",
+[
+{pt:"O estudante chegou cansado. / A estudante chegou cansada.",uk:"Спільний рід: форма іменника незмінна, рід показують артикль та узгодження."},
+{pt:"A criança é inteligente, quer seja menino quer seja menina.",uk:"Надспільний рід: criança лишається жіночого роду незалежно від статі дитини."},
+{pt:"A cobra macho é venenosa. / A cobra fêmea é venenosa.",uk:"Епіцена: граматичний рід назви виду сталий; стать уточнюється окремим словом."},
+{pt:"O software é útil; a internet é rápida; o hambúrguer está frio.",uk:"Запозичення отримують рід у португальській системі; орієнтуйтеся на узус і словник, а не на рід у мові-джерелі."},
+{pt:"O João chegou cansado. / A Maria chegou cansada.",uk:"У власних особових назвах рід узгодження зазвичай відповідає імені/референту; артикль перед особовим ім'ям залежить від регіональної норми й стилю."},
+{pt:"O Porto antigo; a Madeira antiga.",uk:"Топоніми мають лексично закріплений рід; наявність артикля залежить від конкретної назви та вживання."}
+],
+["noun-gender","common-epicene","professions-gender","gender-vs-ukrainian","articles-proper-names","adjective-agreement"])
+,
+p("noun-number-classes","noun-number-classes","Класи числа іменників: чергування, незмінність і pluralia tantum","Classes de número dos nomes: alternâncias e nomes defectivos","Noun number classes: alternations and defective nouns","Як відрізняти зміну основи, незмінну графічну форму, singularia tantum і pluralia tantum.","Не всі множини утворюються простим додаванням -s. У частини іменників змінюється основа або наголос (cão → cães; anel → anéis; caráter → caracteres); в інших написання однини й множини збігається (o lápis / os lápis), але число видно з детермінатива та узгодження. Окремо існують лексеми, які звичайно вживаються переважно в однині (singularia tantum) або множині (pluralia tantum). Це не одне й те саме явище.","Не робіть висновок про число лише за фінальною літерою -s. Перевіряйте артикль, прикметник, дієслово та значення. Для pluralia tantum враховуйте різновид і регістр: óculos та férias можуть мати нестандартне/розмовне узгодження в окремих різновидах PT-BR. Джерела: [Fundamentos de Gramática do Português — flexão de número](https://content.fimsschools.com/French%20books%20new/Fundamentos%20de%20Gram%C3%A1tica%20do%20Portugu%C3%AAs.pdf#page=142); [USP study on óculos/férias agreement variation](https://revistas.usp.br/flp/pt_BR/article/download/117112/120235#page=13); [Ciberdúvidas on nominal agreement](https://linguagem.pt/en/gramatica/concordancia-e-regencia/).",
+[
+{pt:"cão → cães; mão → mãos; pão → pães.",uk:"Чергування основи/суфіксального форманта в множині; моделі не можна звести до одного правила."},
+{pt:"anel → anéis; papel → papéis; animal → animais.",uk:"Зміна фінальної частини основи та/або наголосу разом із формою множини."},
+{pt:"o lápis novo / os lápis novos.",uk:"Графічно іменник незмінний, але число виражають артикль, прикметник і дієслово."},
+{pt:"a fé, a sede, o ouro; as férias, as núpcias, os arredores.",uk:"Типові лексеми з переважно однинним або множинним уживанням; множина/однина може з'являтися в спеціалізованому значенні."},
+{pt:"Os meus óculos estão partidos. / Limpei meu óculos hoje.",uk:"Нормативне узгодження множини зіставлено з зафіксованим розмовним варіантом однини; не переносити його без позначки регістру."}
+],
+["noun-number","plural-formation","irregular-plurals","ao-plurals","noun-gender-classes"]),
+p("noun-classes-and-collectives","noun-classes-and-collectives","Колективні, загальні й власні іменники; групи з кількома іменниками","Nomes coletivos, comuns e próprios; grupos nominais","Collective, common and proper nouns; multi-noun phrases","Як розрізняти класи іменників, колективне значення, узгодження та структуру груп із кількома іменниками.","Загальний іменник називає клас або тип (cidade, livro); власний — індивідуалізовану назву (Lisboa, Ana, Portugal). Колективний іменник граматично стоїть в однині, але позначає множину учасників (a equipa, a família, a multidão). Не плутайте його з кількісною конструкцією на зразок a maioria dos alunos: у ній можливі синтаксичне узгодження з ядром однини та, в певних контекстах, смислове узгодження з множинним компонентом.","У групі з кількома іменниками з'ясуйте, чи маємо координацію (Portugal e Espanha), прикладку (o escritor Machado de Assis), іменниковий комплемент (o livro de história) чи складний іменник (guarda-chuva). Сам факт сусідства двох іменників не означає, що обидва є головами однієї групи. Джерела: [Linguagem.pt — verbal agreement and collectives](https://linguagem.pt/en/gramatica/concordancia-e-regencia/); [Ciberdúvidas — um grupo de / a maioria de](https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/concordancia-com-um-total-de-vs-um-grupo-de/36011).",
+[
+{pt:"A família chegou cedo. / A multidão gritava.",uk:"Колективне значення з граматичним ядром в однині; дієслово узгоджується з ядром."},
+{pt:"A maioria dos alunos votou. / A maioria dos alunos votaram.",uk:"Перше — синтаксичне узгодження з maioria; друге може бути смисловим у контекстах, де виділено учасників, але стилістична прийнятність варіює."},
+{pt:"Um grupo de estudantes chegou.",uk:"У нейтральному формальному аналізі ядро групи — grupo, тому однина є базовим узгодженням."},
+{pt:"Portugal e Espanha assinaram o acordo.",uk:"Координація двох власних іменників утворює складений підмет множини."},
+{pt:"O livro de história da Ana está aqui.",uk:"Кілька іменників у вкладеній структурі: livro — голова; de história — комплемент; da Ana — залежний генітивний/прийменниковий компонент."},
+{pt:"O escritor Machado de Assis nasceu no Rio de Janeiro.",uk:"Власна назва може стояти в прикладці до загального іменника; це не складений іменник."}
+],
+["parts-of-speech","noun-gender","compound-nouns","noun-phrase","agreement-special","articles-proper-names","noun-gender-classes"])
 ];
