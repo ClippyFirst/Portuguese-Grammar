@@ -1640,5 +1640,11 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   for (const coverage of ["Географічний склад 69 публічних зразків AD-CLUP", "Porto", "Braga", "Viseu", "Aveiro", "63/69", "6/69"]) {
     assert.ok(page.includes(coverage), "missing AD-CLUP geographic coverage: " + coverage);
   }
+  const localityRows = [...page.matchAll(/^\s*\["([^"]+)", "(\d+)", "[\d,]+%"\],?$/gm)]
+    .filter(([, locality]) => locality !== "Разом");
+  assert.equal(localityRows.length, 17, "AD-CLUP public index should expose 17 locality labels");
+  assert.equal(localityRows.reduce((sum, row) => sum + Number(row[2]), 0), 69, "AD-CLUP locality counts should sum to 69");
+  const islands = new Map(localityRows.map(([, locality, count]) => [locality, Number(count)]));
+  assert.equal((islands.get("São Miguel") || 0) + (islands.get("Terceira") || 0) + (islands.get("Funchal") || 0) + (islands.get("Ribeira Brava") || 0) + (islands.get("Porto Santo") || 0), 6, "AD-CLUP island entries should total 6");
   assert.ok(page.includes("зіставити 20 стимульних фраз із цими ID"));
 });
