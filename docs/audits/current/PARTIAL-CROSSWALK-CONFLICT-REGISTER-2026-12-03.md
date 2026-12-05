@@ -1066,3 +1066,16 @@ The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 
 - The paper also explains that learners state their assigned ID, L1 and proficiency at the start of recordings to help transcript identification, but these spoken details are not part of the released audio; the published TEITOK metadata is the appropriate route for L1 screening.
 - Source: Ferreira et al. (2023), *Construção do corpus “Produção Oral em Provas de Português L2” (POPL2)*, DOI `https://doi.org/10.5817/ERB2023-1-14`; inspected PDF `https://dialnet.unirioja.es/descarga/articulo/8983442.pdf` (pp. 249–250).
 - **Evidence decision:** COral-Co is now a more concrete and higher-priority candidate than the earlier generic screening suggested, but no participant-level L1 result or interjection token has been observed. No learner evidence or risk-ledger item is upgraded. Unit 830 remains Partial.
+
+
+### Unit 830 — TEITOK catalogue expansion and endpoint access check (2026-12-05)
+
+- Re-opened the public TEITOK project catalogue and followed its project links. It lists **COralCo** (Universidade de Coimbra; Portuguese spoken corpus; indicative 743 documents / 63k tokens) and **PEAPL2** (Universidade de Coimbra; Portuguese learner corpus; indicative 1,000 documents / 216k tokens). These are distinct catalogue entries: COralCo is the oral-corpus candidate; PEAPL2 is a separate learner corpus and must not be cited as oral evidence.
+- The catalogue's COralCo link resolves to `https://teitok2.iltec.pt/coralco`; PEAPL2 resolves to `https://teitok2.iltec.pt/peapl2`. Direct page retrieval for both hosts failed in this inspection route. No participant list, L1 filter options, transcript, or audio was retrieved. The earlier paper-based description of COral-Co's L1/task/proficiency filters remains the documented search strategy, not a completed query.
+- Evidence: public TEITOK project catalogue, `https://www.teitok.org/index.php?action=projects` (COralCo and PEAPL2 rows). The catalogue explicitly warns that project sizes are indicative and may be outdated.
+- **Evidence decision:** PEAPL2 is recorded only as a possible supplementary written learner corpus, not as spoken/interjection evidence. No Ukrainian-L1 participant is inferred for either corpus. Unit 830 remains Partial.
+
+### CI completion confirmation (2026-12-05)
+
+- Exact-head workflows for documentation-inclusive HEAD `0f84f3fbbb89b2e7294eded43606ac1d75afc1ab` have completed successfully: Reference QA **47536160831** and Validate static site **47536160836**. This confirms the audit-register-only update and supersedes the prior in-progress status.
+- No grammar-page source or test file changed in the verified commits.
