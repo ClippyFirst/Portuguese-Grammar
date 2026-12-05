@@ -1630,6 +1630,9 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("aclanthology.org/2022.lrec-1.539"));
   assert.ok(page.includes("VELOSO_MARTINS_2013.pdf"));
   assert.ok(page.includes("Poster_SLE.pdf"));
+  assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/23-2.pdf"));
+  assert.ok(page.includes("71 відібраний зразок"));
+  assert.ok(page.includes("актуальний публічний індекс містить 69"));
   assert.ok(page.includes("hdl.handle.net/21.11129/0000-000F-73CA-C"));
   assert.ok(page.includes("clarin.eu/resource-families/perfil-sociolinguistico-da-fala-bracarense"));
   assert.ok(page.includes("sites.google.com/site/projectofalabracarense/corpus/descarregar"));
