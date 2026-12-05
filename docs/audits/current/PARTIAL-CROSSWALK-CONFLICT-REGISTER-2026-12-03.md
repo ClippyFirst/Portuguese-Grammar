@@ -963,5 +963,13 @@ The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 
 - Public AD-CLUP transcripts now confirm four exact stimulus matches: **#8** `pronto e regressar novamente ao carro` and **#19** `comer umas bolachinhas` in sample **23** (Sé, Porto); **#13** `e basicamente fui` in sample **37** (Cinfães, Viseu); and **#4** `é muito diferente` in sample **121** (Ermesinde, Porto).
 - Source transcripts: `https://id.letras.up.pt/clup/wp-content/uploads/2024/01/23-2.pdf`, `https://id.letras.up.pt/clup/wp-content/uploads/2024/01/37.pdf`, `https://id.letras.up.pt/clup/wp-content/uploads/2024/01/121.pdf`; sample index: `https://id.letras.up.pt/clup/?page_id=3977`; IJA poster: `https://id.letras.up.pt/clup/wp-content/uploads/2024/01/Poster_SLE.pdf`.
 - The transcript PDFs have no time alignment. Exact IDs for the remaining 16 phrases and audio timestamps are not yet established.
-- The archive-count note now distinguishes the project's presentation count (71 selected samples) from the current live public index (69 entries); do not conflate these snapshots.
+- Corrected the archive-count note against the primary CLUP informants page: it states 141 total samples and 69 public, but Table 4 is internally inconsistent (its heading says N=71, while Table 3 and the introduction say N=69). The 71 figure is not treated as a verified alternative snapshot.
 - **Unit 583 remains Partial.** Two phrase matches improve reproducibility but do not close the 20-item mapping, timestamp join or geographic/speaker metadata review.
+
+
+### AD-CLUP inventory-count adjudication (2026-12-05)
+
+- Primary source: `https://id.letras.up.pt/clup/?page_id=4918`. The page states that the complete archive held **141 samples** (December 2012) and that **69** are publicly available; Table 3 also labels the public subset N=69.
+- The same page's Table 4 labels the geographic public-subset breakdown N=71, although its rows sum to 71 and conflict with the explicit N=69 statement and Table 3. This is an internal inconsistency in the source page, not evidence for a second release snapshot.
+- The live public index independently contains 69 sample entries. Preserve the 69-entry descriptive count; record N=71 as source QA, not as a separate population estimate.
+- A 2018 chapter describes approximately 120 publicly available samples, a historical approximate statement that does not override the more explicit archive inventory page.
