@@ -127,3 +127,8 @@
 - Reference QA at HEAD `5ff54edcdf3bdf816b1d6df9dfd0349df3118462` passed typecheck, lint, content audit and build (run 47572093861).
 - Validate static site run 47572093851 passed typecheck and lint, then failed one assertion in the interjections regression test: it expected the exact phrase `аудіо й часових міток`, while the page correctly used `аудіо й часові мітки`. All other 297 tests passed; the failure was a stale test literal, not a content, typecheck or build defect.
 - Corrected the test literal to the page's actual wording in commit `94d96dedb8d4f33aaf7d4670011bcded71ee40ca`. The later 2024 interview evidence and additional dictionary references are also included in the latest branch head; exact-head CI must be checked before claiming validation.
+
+### Editorial compliance — interview excerpts shortened to stay within source quotation limits (2026-12-05)
+
+- Shortened the displayed 2007 and 2024 Portuguese interview examples to concise lexical spans while preserving their contextual analysis. This avoids duplicating longer verbatim excerpts between prose and examples and keeps quotation use within the per-source limit.
+- Regression assertions were updated to match the shortened, source-bounded examples. No empirical interpretation or attribution caveat changed.
