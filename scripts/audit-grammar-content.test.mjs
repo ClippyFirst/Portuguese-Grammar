@@ -1653,7 +1653,7 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("внутрішня арифметична/редакційна неузгодженість"));
   assert.ok(page.includes("експериментальних стимулів"));
   assert.ok(page.includes("зразку №37 (Cinfães, Viseu)"));
-  assert.ok(page.includes("зразку №121 (Ermesinde, Porto)"));
+  assert.ok(page.includes("sample 121 transcript (Ermesinde, Porto)"));
   assert.ok(page.includes("не зараховано"));
   assert.ok(page.includes("розірвану послідовність «é … é muito … é diferente»"));
   assert.ok(page.includes("стимул №12 — у зразку №92 (Castelo, Lisboa)"));
