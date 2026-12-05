@@ -1592,7 +1592,7 @@ test("prolepsis is disambiguated as syntactic anticipation, narrative prolepsis 
 test("regional pronunciation map scopes phonetic claims by region, conditioning and evidence limits", () => {
   const source = fs.readFileSync("src/content/pages/phonetics.ts", "utf8");
   const start = source.indexOf('id:"pronunciation-variation"');
-  const end = source.indexOf("\\n  },", start);
+  const end = source.indexOf("\n  },", start);
   assert.notEqual(start, -1, "missing canonical regional pronunciation page");
   assert.notEqual(end, -1, "missing regional pronunciation page boundary");
   const page = source.slice(start, end);
