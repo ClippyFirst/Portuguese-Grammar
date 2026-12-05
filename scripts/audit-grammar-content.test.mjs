@@ -1610,4 +1610,10 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("www.mdpi.com/2226-471X/9/12/364"));
   assert.ok(page.includes("portulanclarin.net/repository/browse/spoken-portuguese-geographical-and-social-varieties"));
   assert.ok(page.includes("aclanthology.org/2022.lrec-1.539"));
+  assert.ok(page.includes("VELOSO_MARTINS_2013.pdf"));
+  assert.ok(page.includes("Poster_SLE.pdf"));
+  assert.ok(page.includes("hdl.handle.net/21.11129/0000-000F-73CA-C"));
+  assert.ok(page.includes("cehum.ilch.uminho.pt/fala_bracarense"));
+  assert.ok(page.includes("clup.pt/arquivodialetal/"));
+  assert.ok(page.includes("стабільних URI кліпів"));
 });
