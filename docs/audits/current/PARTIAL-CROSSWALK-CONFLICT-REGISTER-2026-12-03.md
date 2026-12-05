@@ -425,7 +425,7 @@ Inspected the full `interjections` body in `fundamentals-production.ts` (13,351 
 | 829 | mapped — dedicated candidate | Regional/register section distinguishes PT-PT ó pá!/epá/opá from PT-BR ué/nossa and Priberam's fixe/legal labels, supported by 10 sources. PALOP coverage and claim-level review remain absent. |
 
 **Retained Partial:**
-- **830 — Ukrainian-Portuguese false equivalents of interjections:** the page now includes two empirical PLNM studies, but neither confirms the proposed interjection errors. Gomes & Silva (2014) record two interjection occurrences in a six-learner C1 written task (including `Umm!`) and report overall correct/effective use. Duarte & Carvalho (2018) identify `ai` as a comprehension obstacle and include one Ukrainian-L1 learner in a 14-transcript study group, but do not attribute an interjection error to that learner; the marked misuses of `pronto` and `tipo` are discourse markers. Keep Partial until an observed erroneous interjection use or reproducible learner-corpus query supports a specific transfer claim.
+- **830 — Ukrainian-Portuguese false equivalents of interjections:** the page now includes direct COPLE2 evidence from both Ukrainian-L1 participants in the spoken subset (`ua006` and `ua008`), with audio-linked turns containing `ah`, `hum`, `hã?` and `eh pá`. The observed functions are turn opening, hesitation, clarification and colloquial discourse; no clear pragmatic misuse is demonstrated. A corpus-wide CQL query for `ai` returns 12 hits, none in the two Ukrainian-L1 transcript files. Gomes & Silva (2014) and Duarte & Carvalho (2018) remain contextual evidence, not proof of a false-equivalence error. Keep Partial: two speakers are a small sample and no incorrect Ukrainian–Portuguese interjection mapping has been observed.
 
 The crosswalk now totals **1,320 data rows / 889 unique IDs / 97 repeated-status conflicts / 0 mapped-vs-Partial conflicts / 145 Partial-family IDs**. The 97 remaining conflicts concern mapped subtype/label variants.
 
@@ -561,7 +561,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 | 583 | regional pronunciation variation | partial — audio corpora linked; token-level alignment pending | pronunciation-variation; regional; phonetics-overview; consonants-phonetics |
 
 
-| 830 | Ukrainian-Portuguese false equivalents of interjections | partial — learner studies located; no target error confirmed | interjections; false-friends |
+| 830 | Ukrainian-Portuguese false equivalents of interjections | partial — two Ukrainian-L1 transcripts inspected; no target error confirmed | interjections; false-friends |
 
 
 
@@ -932,3 +932,16 @@ The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 
 - The interjections page now distinguishes learner production, comprehension obstacles and actual errors, cites both studies, and explicitly states the limits of attribution. Regression assertions cover the source links and evidence caveats.
 - **Unit 830 remains Partial.** The evidence supports the pedagogical relevance of pragmatics/interjections but does not substantiate the specific Ukrainian–Portuguese false-equivalence patterns in the risk ledger. Next step: query an accessible learner corpus (e.g. COPLE2/COral-Co) for interjection tokens with context and L1 metadata, or obtain a documented learner-error dataset; do not infer errors from translation predictions.
 - Structural totals remain **141/143 (98.6%)**; genuine Partial items remain **583 and 830**.
+
+
+### Unit 830 — direct COPLE2 inspection of Ukrainian-L1 spoken turns (2026-12-05)
+
+- The public COPLE2 spoken directory lists 12 XML transcripts. The 2016 corpus paper reports 24 spoken informants, including two Ukrainian-L1 learners; the corresponding public files are `ua006_md001.xml` and `es062-CU_ua008.xml`.
+- Inspected the XML/TEITOK turn markup, not just the flattened transcript. The `who` attributes identify the Ukrainian participants (`ua006`, `ua008`); each utterance has start/end times and a corresponding WAV link.
+- Observed forms in the Ukrainian-L1 turns:
+  - `ua008`: `ah` before `boa tarde` (01:07.19–01:10.48); `hum` as a hesitation marker (01:15.72–01:27.10); `ah, e é assim` as a turn transition (02:06.12–02:08.57).
+  - `ua006`: `hum, não sei como dizer` / `hum, como falar` (03:54.47–04:07.37); `eh pá` before `não sei nada português` (06:16.05–06:19.82); `hã?` in `seis coisas, hã?` (08:59.31–09:01.37); `ah, como, como?` as a request for repetition (09:05.32–09:07.42).
+- The corpus-wide CQL query `[form="ai"]` returned 12 hits, none from either Ukrainian-L1 transcript. Some interjections are encoded as vocalization-description tiers rather than ordinary lexical tokens, so the two transcript XML files were also inspected directly.
+- **Interpretation:** these are real learner productions with audio and time alignment. The contexts are compatible with ordinary hesitation, turn-opening, clarification and colloquial PT-PT discourse functions; none is a defensible example of an interjection false-equivalence error. The small sample (two learners) cannot establish absence of errors in the wider Ukrainian learner population.
+- The interjections page now contains a compact evidence table with file IDs, timecodes, contexts and explicit caution against treating surrounding grammatical errors as interjection errors. Tests assert the corpus references and sample-level timecodes.
+- **Unit 830 remains Partial.** Next step, if more evidence is needed: query the remaining corpus material or obtain a larger Ukrainian-L1 sample, then have the contexts reviewed by a Portuguese pragmatics specialist. Do not manufacture errors from non-target-like syntax.
