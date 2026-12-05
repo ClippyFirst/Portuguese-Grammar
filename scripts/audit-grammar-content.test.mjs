@@ -1608,7 +1608,7 @@ test("interjections page distinguishes contextual equivalents from false pragmat
     "не додають підтвердженого вживання первинного вигуку", "не слід автоматично позначати як Ukrainian-L1", "рідну мову саме цих двох мовців встановити не можна",
     "Das representações às práticas", "один назвав українську рідною мовою, двоє — російську",
     "V.148", "V.146", "sei lá", "pronto організує перебіг розповіді",
-    "не збільшують кількість незалежних вибірок", "аудіо й часових міток",
+    "не збільшують кількість незалежних вибірок", "аудіо й часові мітки",
     "Ucranianas no Brasil: Aquisição do Português", "Halya", "Natalya", "Liudmyla",
     "Nossa, não sei seu nome, como você me chama — Oi amiga!", "Ui, não obrigada!",
     "uau, eu entendo", "Para mim foi tipo uau!", "не встановлює індивідуальну першу мову",
