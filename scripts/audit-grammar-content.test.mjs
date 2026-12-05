@@ -1642,7 +1642,7 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   for (const sample of ["38", "63", "65", "76", "93"]) assert.ok(page.includes(`id.letras.up.pt/clup/wp-content/uploads/2024/01/${sample}.pdf`));
   assert.ok(page.includes("зразку №92 (Castelo, Lisboa)"));
   assert.ok(page.includes("зразку №139 (Santa Maria da Feira, Aveiro)"));
-  assert.ok(page.includes("зразку AD-CLUP №20 (Marinha Grande, Leiria)"));
+  assert.ok(page.includes("зразку №20 (Marinha Grande, Leiria)"));
   assert.ok(page.includes("зразку AD-CLUP №63 (Leça da Palmeira, Porto)"));
   assert.ok(page.includes("зразку №65 (Ribeira Brava)"));
   assert.ok(page.includes("зразку №76 (Vitória, Porto)"));
