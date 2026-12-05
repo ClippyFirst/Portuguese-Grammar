@@ -1634,8 +1634,11 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/37.pdf"));
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/121.pdf"));
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/92.pdf"));
+  assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/119.pdf"));
   assert.ok(page.includes("зразку №92 (Castelo, Lisboa)"));
-  assert.ok(page.includes("Для решти 15 стимулів унікальний ID ще не встановлено"));
+  assert.ok(page.includes("однослівний стимул №17 «livros»"));
+  assert.ok(page.includes("5 стимулів мають фразові зіставлення"));
+  assert.ok(page.includes("13 стимулів поки не зіставлено"));
   assert.ok(page.includes("id.letras.up.pt/clup/?page_id=4918"));
   assert.ok(page.includes("141 зразок у повному архіві"));
   assert.ok(page.includes("69 публічних"));
