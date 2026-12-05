@@ -1653,7 +1653,7 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("внутрішня арифметична/редакційна неузгодженість"));
   assert.ok(page.includes("експериментальних стимулів"));
   assert.ok(page.includes("зразку №37 (Cinfães, Viseu)"));
-  assert.ok(page.includes("зразку №121 (Porto)"));
+  assert.ok(page.includes("зразку №121 (Ermesinde, Porto)"));
   assert.ok(page.includes("стимул №12 — у зразку №92 (Castelo, Lisboa)"));
   assert.ok(page.includes("географічний підсумок як N=71"));
   assert.ok(page.includes("таблиця 3 та вступ прямо вказують N=69"));
