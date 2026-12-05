@@ -1605,7 +1605,7 @@ test("interjections page distinguishes contextual equivalents from false pragmat
     "Projecto Aproximações", "75 українських респондентів", "чотирма українськими учасниками",
     "ED.34", "EJ.38", "É assim… eu nasci no tempo de União Soviético.",
     "não sei, não posso dizer de política.", "аудіо й часові мітки",
-    "не додають підтвердженого вживання первинного вигуку"
+    "не додають підтвердженого вживання первинного вигуку", "не слід автоматично позначати як Ukrainian-L1", "рідну мову саме цих двох мовців встановити не можна"
   ]) assert.ok(page.includes(term), "missing Ukrainian interview discourse evidence: " + term);
 });
 
