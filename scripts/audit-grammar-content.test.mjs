@@ -1615,5 +1615,5 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("hdl.handle.net/21.11129/0000-000F-73CA-C"));
   assert.ok(page.includes("cehum.ilch.uminho.pt/fala_bracarense"));
   assert.ok(page.includes("clup.pt/arquivodialetal/"));
-  assert.ok(page.includes("стабільних URI кліпів"));
+  assert.ok(page.includes("стабільних URI для кожного зіставленого кліпу"));
 });
