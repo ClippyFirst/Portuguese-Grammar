@@ -739,3 +739,13 @@ All seven currently report mergeable, but #18 and #19 are demonstrably behind/di
 - Added sources: Kleppa (2020), Müller (2024) and Infopédia for prolepsis; Ciberdúvidas, Dudka (2010) and Só Português for interjection functions and variety/register caveats.
 - Added regression tests for the interjection matrix and the three-way prolepsis distinction. Exact-head Reference QA and static-site validation passed on source/test HEAD `2c02db8`: **297/297 tests**, typecheck, lint, content audit, production build, sitemap and artifact verification.
 - Unit **869** now maps to a dedicated draft owner. Unit **830** remains Partial. Structural coverage rises from **139/143 (97.2%) to 140/143 (97.9%)**; **3** remain Partial: 198, 583 and 830 (1 exact `partial`, 2 qualified).
+
+
+## 2026-12-05 adjudication — duplicate inventory label (unit 198)
+
+- Compared `docs/CANONICAL-GRAMMAR-INVENTORY.md` on `main`, at the audit baseline `a0ddc6db8580aa93e8d14bcf1154d23d3788013b`, and on the audit branch. All three contain the same consecutive inventory sequence: 191 `sobre`, 192 `entre`, 193 `até`, 194 `desde`, 195 `contra`, 196 `perante`, 197 `sob`, 198 `sobre`, 199 `trás`.
+- Unit 198 is therefore a source-level duplicate label, not a newly discovered grammatical sense. No evidence in the canonical inventory or current owner page identifies a different intended preposition for 198.
+- **Disposition:** retain the canonical inventory byte-for-byte; do not renumber or silently replace the label. In the crosswalk, unit 198 is now a `cross-link` alias to unit 191, with an explicit note that it does not require an independent article. The existing `prep-other` page remains the sole content owner.
+- This resolves the inventory-accounting anomaly without claiming a new grammatical concept. The 889 numbered IDs remain traceable; the two IDs 191/198 refer to one repeated label. The 199 `trás` classification remains a separate terminology question and is not silently folded into this decision.
+- Partial-family disposition: **141/143 accounted for (98.6%)**, with **2 genuine Partial items remaining: 583 and 830**. Unit 198 is removed from the active Partial list as an adjudicated duplicate alias, not counted as a new page closure. Historical snapshots above are retained as dated records.
+- No grammar content page, catalog entry or source-inventory line was changed in this adjudication. This is a crosswalk/governance correction only.
