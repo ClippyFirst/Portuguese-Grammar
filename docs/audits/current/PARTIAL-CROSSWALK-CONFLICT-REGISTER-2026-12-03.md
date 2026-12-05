@@ -132,3 +132,14 @@
 
 - Shortened the displayed 2007 and 2024 Portuguese interview examples to concise lexical spans while preserving their contextual analysis. This avoids duplicating longer verbatim excerpts between prose and examples and keeps quotation use within the per-source limit.
 - Regression assertions were updated to match the shortened, source-bounded examples. No empirical interpretation or attribution caveat changed.
+
+### Unit 830 — participant-level language-use clarification in the 2024 Brazilian interviews (2026-12-05)
+
+- Re-read the complete recorded-interview article by Caltabiano (2024), especially the language-use section. It supports a more differentiated description than the earlier blanket caveat: Halya says she spoke Ukrainian with her brothers during her first six to seven months in Brazil, while initially using English with Brazilians; this is direct evidence of family use of Ukrainian, but not an explicit self-identification of Ukrainian as her L1. Natalya says that she and her son used Russian at home and that in eastern Ukraine they spoke Russian, using Ukrainian when needed. Liudmyla describes the language used with her granddaughter as “língua soviética” and the interview includes Russian-language clarification, but her individual L1 profile is not resolved.
+- Updated the page to distinguish reported language use from L1 attribution: Halya = confirmed Ukrainian family use, L1 not explicitly declared; Natalya = Russian-speaking home environment; Liudmyla = L1 unresolved. The four short interjection examples remain attached to the speakers as published. Regression assertions now protect these distinctions.
+- This is a metadata refinement, not a new sample or a new error finding. The interview still demonstrates natural PT-BR uses of `nossa`, `ui` and `uau`, not false equivalence or negative transfer.
+
+### CI follow-up — corrected stale `pronto` wording assertion (2026-12-05)
+
+- Validate static site at HEAD `74c442c6465bcbc953eac349531864113c07ee78` failed only one of 298 tests: the test expected the former prose wording `pronto організує перебіг розповіді`, while the page had intentionally been shortened to `дискурсивний маркер перебігу розповіді`. Typecheck and lint passed; 297/298 tests passed. Reference QA at that HEAD passed typecheck, lint, content audit and production build.
+- Corrected the regression literal in commit `904c9e11386b5749ed1c923d9dcb22dd852a4ab0`. Subsequent participant-language metadata clarification and its regression assertions are in commits `56908e5` and `fddd937`; exact-head CI is required before claiming the static suite passes.
