@@ -1645,8 +1645,8 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("«também tem as suas desvantagens»"));
   assert.ok(page.includes("«gostei mais da cidade»"));
   assert.ok(page.includes("однослівний стимул №17 «livros»"));
-  assert.ok(page.includes("8 стимулів мають фразові зіставлення"));
-  assert.ok(page.includes("10 стимулів поки не зіставлено"));
+  assert.ok(page.includes("7 стимулів мають фразові зіставлення"));
+  assert.ok(page.includes("11 стимулів поки не зіставлено"));
   assert.ok(page.includes("id.letras.up.pt/clup/?page_id=4918"));
   assert.ok(page.includes("141 зразок у повному архіві"));
   assert.ok(page.includes("69 публічних"));
@@ -1654,6 +1654,8 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("експериментальних стимулів"));
   assert.ok(page.includes("зразку №37 (Cinfães, Viseu)"));
   assert.ok(page.includes("зразку №121 (Ermesinde, Porto)"));
+  assert.ok(page.includes("не зараховано"));
+  assert.ok(page.includes("розірвану послідовність «é … é muito … é diferente»"));
   assert.ok(page.includes("стимул №12 — у зразку №92 (Castelo, Lisboa)"));
   assert.ok(page.includes("географічний підсумок як N=71"));
   assert.ok(page.includes("таблиця 3 та вступ прямо вказують N=69"));
