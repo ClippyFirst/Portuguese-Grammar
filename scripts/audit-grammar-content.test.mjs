@@ -1639,7 +1639,7 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("внутрішня арифметична/редакційна неузгодженість"));
   assert.ok(page.includes("експериментальних стимулів"));
   assert.ok(page.includes("зразку №37 (Cinfães, Viseu)"));
-  assert.ok(page.includes("зразку №121 (Ermesinde, Porto)"));
+  assert.ok(page.includes("зразку №121 (Porto)"));
   assert.ok(page.includes("Для решти 16 стимулів унікальний ID ще не встановлено"));
   assert.ok(page.includes("71 відібраний зразок"));
   assert.ok(page.includes("актуальний публічний індекс містить 69"));
