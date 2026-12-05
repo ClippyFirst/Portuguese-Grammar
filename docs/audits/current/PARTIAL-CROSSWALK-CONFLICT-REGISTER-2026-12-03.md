@@ -237,7 +237,7 @@ The following 24 repeated-row conflicts were resolved conservatively by aligning
 | 451 — coordinated adjectives | **partial** | No systematic coverage of attributive coordination, shared modification, ambiguity and agreement diagnostics. |
 | 541 — compounding | **partial** | Compound nouns are covered, but a general account across word classes and structures is absent. |
 | 545 — lexicalisation | **partial** | Lexicalisation is mentioned, but semantic opacity and productivity loss are not taught systematically. |
-| 583 — regional pronunciation variation | **partial** | Selected variation is acknowledged, but no structured regional map with conditioning and social/register distribution exists. |
+| 583 — regional pronunciation variation | **partial** | The new `pronunciation-variation` draft now provides a structured, source-linked map and conditioning environments for selected PT-PT, PT-BR and African phenomena, plus a recording protocol. Keep Partial: no traceable variety-labelled audio clips are embedded or linked yet; the map's regional coverage and claims still need specialist review. |
 | 601 — dash | **partial** | The sign is listed, but dialogue, parenthetical/emphatic uses and dash/hyphen distinction are not systematically taught. |
 | 609 — punctuation and information structure | **partial** | The relationship is stated, but comma/dash placement is not mapped to topic, focus, dislocation and prosodic boundaries. |
 | 628 — continuation | **partial** | Continuation is named; `continuar a` lacks focused explanation and diagnostics. |
@@ -881,3 +881,14 @@ The page contrasts syntactic anticipation with anacoluthon and supplies construc
 The page remains `draft`; this is a structural mapping, not specialist or publication approval. Exact-head Reference QA and static-site validation passed on source/test HEAD `2c02db8`, including **297/297 tests**, typecheck, lint, content audit, production build, sitemap generation and artifact verification.
 
 The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 830); structural coverage increases from **139/143 (97.2%) to 140/143 (97.9%)**. The remaining split is **1 exact `partial` and 2 qualified Partial**. No editorial status was upgraded.
+
+
+## Unit 583 follow-up — regional pronunciation map (2026-12-05)
+
+- Added the canonical draft page `pronunciation-variation` in `src/content/pages/phonetics.ts` and registered its unique catalog row.
+- The map distinguishes PT-PT unstressed-vowel reduction and Faial vowel deletion; PT-BR rhotics, /t,d/ palatalization and final-vowel devoicing/deletion; and rhotic patterns documented across five African Portuguese macro-varieties.
+- Each claim is scoped to its study sample and conditioning environment. The page avoids presenting São Paulo, Rio de Janeiro, João Pessoa or an 18-interview African sample as nationally representative.
+- Added a separate audio-collection matrix with controlled target words and required metadata. The page links to Corpus África, the Spoken Portuguese Corpus and research sources, but it does **not** pretend that corpus descriptions or IPA datasets are playable audio examples.
+- **Retain Partial.** The structured map now exists, but actual traceable audio clips for the target tokens, labelled by variety/region/speaker/context, are still missing; African and subnational coverage also remains uneven.
+- Added a regression test for the canonical page, catalog evidence, regional scope and audio-evidence caveat. Exact-head Reference QA and static-site validation are pending; no passing CI is claimed yet.
+- Structural/Partial totals are unchanged until audio evidence and specialist review resolve the remaining scope.
