@@ -944,9 +944,14 @@ test("partial interjection owner preserves pragmatic distinctions, regional labe
   ]) {
     assert.ok(page.includes(term), "missing interjection distinction: " + term);
   }
-  for (const sourceName of ["Infopédia", "Ciberdúvidas", "SciELO", "Priberam", "Universidade Aberta"]) {
+  for (const sourceName of ["Infopédia", "Ciberdúvidas", "SciELO", "Priberam", "Universidade Aberta", "Gomes & Silva (2014)", "Duarte & Carvalho (2018)"]) {
     assert.ok(page.includes(sourceName), "missing interjection source: " + sourceName);
   }
+  for (const evidence of ["Umm! Só de pensar nisso babo-me toda!", "14 транскрипцій", "164 студентів", "один студент з українською L1", "pronto", "tipo", "не доводять, що українські студенти плутають"]) {
+    assert.ok(page.includes(evidence), "missing learner-evidence qualification: " + evidence);
+  }
+  assert.ok(page.includes("ler.letras.up.pt/uploads/ficheiros/12963.pdf"));
+  assert.ok(page.includes("cloud.elearning.ubbcluj.ro/index.php/subbphilologia/issue/download/282/259"));
   assert.match(page, /не робиться твердження про єдину норму всіх лузофонних країн/);
 });
 
