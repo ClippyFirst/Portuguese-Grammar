@@ -63,3 +63,12 @@
 - This is a promising additional primary-audio route for screening naturally produced discourse tokens, but the audio/TextGrid files have not yet been retrieved or inspected. No interjection, transcript token, or timecode is inferred from the study's phonetic focus.
 - Added a scoped source entry and regression assertions to the existing interjections draft. The page still distinguishes this uninspected dataset from the verified COPLE2 and Alves examples. Unit 830 remains Partial.
 - Sources: CLUNL article notice, https://clunl.fcsh.unl.pt/en/new-article-an-acoustic-analysis-of-nasal-vowels-and-reduced-oral-vowels-produced-by-l1-ukrainian-speakers-of-l2-european-portuguese-on-intermediate-and-advanced-levels/; supplementary-data description, https://researchid.co/yolandazap; Gorilla Open Materials, https://app.gorilla.sc/openmaterials/783544.
+
+
+### Unit 830 — distinguish public experiment protocol from participant data (2026-12-05)
+
+- Rechecked the modern Xavier & Correia research lead against the public Gorilla Open Materials page for OSF preregistration zmk5c. The page exposes task protocols, stimuli and eligibility questionnaires; it describes a 59-person main stage (36 Ukrainian and 23 European Portuguese participants), but does not expose participant responses or their speech recordings.
+- Kept this 2024 preregistered study distinct from the 2026 Lingua article's reported sample (15 Ukrainian-L1 participants at each of two proficiency levels). Do not merge participant counts or treat experimental task materials as learner transcripts.
+- Corrected the interjections page source note: an assertion that the researcher profile pointed to anonymized audio/Praat TextGrid is now marked unverified pending direct file-level confirmation. No audio/TextGrid files have been retrieved, and no interjection example or timecode is claimed from this route.
+- Added the public Gorilla protocol page as a separate methodological reference and regression assertions to prevent confusing protocol access with participant-data access. Unit 830 remains Partial.
+- Sources: https://app.gorilla.sc/openmaterials/783544; https://doi.org/10.1016/j.lingua.2026.104121; https://clunl.fcsh.unl.pt/en/new-article-an-acoustic-analysis-of-nasal-vowels-and-reduced-oral-vowels-produced-by-l1-ukrainian-speakers-of-l2-european-portuguese-on-intermediate-and-advanced-levels/.
