@@ -1613,7 +1613,10 @@ test("interjections page distinguishes contextual equivalents from false pragmat
     "Nossa", "ui",
     "uau", "uau", "не встановлює індивідуальну першу мову", "говорила з братами українською", "російськомовне домашнє середовище", "L1 невизначеною",
     "не демонструють прагматичної помилки", "có có có",
-    "Priberam — nossa", "Michaelis — ui", "Michaelis — uau"
+    "Priberam — nossa", "Michaelis — ui", "Michaelis — uau",
+    "Перспективний корпусний маршрут: COral-CO", "112 дорослих учнів PL2",
+    "елiцитація іллокутивних актів", "наявність саме українськомовних учасників COral-CO ще не підтверджена",
+    "Ferreira & Santos (2026)", "104 аудіофайли", "106 файлів"
   ]) assert.ok(page.includes(term), "missing Ukrainian interview discourse evidence: " + term);
 });
 
