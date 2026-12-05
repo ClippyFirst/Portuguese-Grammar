@@ -1680,8 +1680,9 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("comer umas bolachinhas"));
   assert.ok(page.includes("зразку №23 (Sé, Porto)"));
   assert.ok(page.includes("зразку №37 (Cinfães, Viseu)"));
-  assert.ok(page.includes("зразку №121 (Ermesinde, Porto)"));
-  assert.ok(page.includes("Для решти 16 стимулів унікальний ID ще не встановлено"));
+  assert.ok(page.includes("sample 121 transcript (Ermesinde, Porto)"));
+  assert.ok(page.includes("не зараховано"));
+  assert.ok(page.includes("11 стимулів поки не зіставлено"));
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/23.pdf"));
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/37.pdf"));
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/121.pdf"));
