@@ -1630,7 +1630,7 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("aclanthology.org/2022.lrec-1.539"));
   assert.ok(page.includes("VELOSO_MARTINS_2013.pdf"));
   assert.ok(page.includes("Poster_SLE.pdf"));
-  assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/23-2.pdf"));
+  assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/23.pdf"));
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/37.pdf"));
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/121.pdf"));
   assert.ok(page.includes("id.letras.up.pt/clup/?page_id=4918"));
@@ -1666,7 +1666,7 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("зразку №37 (Cinfães, Viseu)"));
   assert.ok(page.includes("зразку №121 (Ermesinde, Porto)"));
   assert.ok(page.includes("Для решти 16 стимулів унікальний ID ще не встановлено"));
-  assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/23-2.pdf"));
+  assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/23.pdf"));
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/37.pdf"));
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/121.pdf"));
 });
