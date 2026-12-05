@@ -749,3 +749,14 @@ All seven currently report mergeable, but #18 and #19 are demonstrably behind/di
 - This resolves the inventory-accounting anomaly without claiming a new grammatical concept. The 889 numbered IDs remain traceable; the two IDs 191/198 refer to one repeated label. The 199 `trás` classification remains a separate terminology question and is not silently folded into this decision.
 - Partial-family disposition: **141/143 accounted for (98.6%)**, with **2 genuine Partial items remaining: 583 and 830**. Unit 198 is removed from the active Partial list as an adjudicated duplicate alias, not counted as a new page closure. Historical snapshots above are retained as dated records.
 - No grammar content page, catalog entry or source-inventory line was changed in this adjudication. This is a crosswalk/governance correction only.
+
+
+## 2026-12-05 follow-up — regional audio corpus access (unit 583)
+
+- Refined the evidence gap: usable audio corpora do exist; the remaining gap is token-level retrieval and provenance, not a lack of audio resources.
+- Added AD-CLUP as a key PT-PT source. Veloso & Martins (2013) describe 141 collected dialect samples, 69 publicly exposed samples at that time, with audio, narrow phonetic/orthographic transcription, maps and speaker/geographic metadata. Their 2012 inter-judge study lists 20 actual short audio stimuli (about 3 seconds each) for schwa deletion, rhotics, intervocalic stops and final-syllable devoicing, and reports seven trained transcribers' judgements. The paper gives the lexical strings but not stable per-stimulus file URIs.
+- Added CORAA NURC-SP (21 audio files with aligned multilevel transcripts, 1971–1977, CC BY-NC-ND) and Perfil Sociolinguístico da Fala Bracarense (90 hours of aligned spontaneous speech around Braga; WAV/EXB download route; CC BY-NC-ND).
+- Retained PORTULAN Spoken Portuguese as a multi-variety aligned audio source and PALMA as a contemporary African-variety corpus/search resource; the page now distinguishes direct audio access from transcript/search access and records licence limitations.
+- Expanded the learner-facing audio matrix and added regression assertions for the resource links and the unresolved clip-URI requirement.
+- **Unit 583 remains Partial.** Next evidence task: inspect the public AD-CLUP archive and the relevant downloadable corpus packages, map each target to an exact sample ID/file and timecode, verify speaker/region/context metadata and licensing, and attach stable source links. No filenames or timestamps are inferred.
+- Structural totals remain **141/143 (98.6%)**; genuine Partial items remain **583 and 830**.
