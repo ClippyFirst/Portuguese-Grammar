@@ -214,6 +214,9 @@ test("interjections guide distinguishes autonomous reactions, interjectional loc
   assert.match(page, /pragmатична частка|прагматична частка/);
   assert.match(page, /Ciberdúvidas — Interjeição ó/);
   assert.match(page, /Ciberdúvidas — «Ora essa!»/);
+  assert.match(page, /Xavier & Correia \(2026\)/);
+  assert.match(page, /Praat TextGrid/);
+  assert.match(page, /ще не перевірено|ще не перевірено/);
 });
 
 test("coordinating guide distinguishes conjunctions from connective adverbs", () => {
