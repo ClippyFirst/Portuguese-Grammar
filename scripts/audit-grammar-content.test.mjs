@@ -1601,6 +1601,12 @@ test("interjections page distinguishes contextual equivalents from false pragmat
     "Потенційні ризики перенесення", "не зафіксовані помилки студентів",
     "Ciberdúvidas", "21975", "23514", "subjectum", "Só Português"
   ]) assert.ok(page.toLowerCase().includes(term.toLowerCase()), "missing interjection equivalence distinction: " + term);
+  for (const term of [
+    "Projecto Aproximações", "75 українських респондентів", "чотирма українськими учасниками",
+    "ED.34", "EJ.38", "É assim… eu nasci no tempo de União Soviético.",
+    "não sei, não posso dizer de política.", "аудіо й часові мітки",
+    "не додають підтвердженого вживання первинного вигуку"
+  ]) assert.ok(page.includes(term), "missing Ukrainian interview discourse evidence: " + term);
 });
 
 test("prolepsis is disambiguated as syntactic anticipation, narrative prolepsis and rhetorical pre-emption", () => {
