@@ -237,7 +237,7 @@ The following 24 repeated-row conflicts were resolved conservatively by aligning
 | 451 — coordinated adjectives | **partial** | No systematic coverage of attributive coordination, shared modification, ambiguity and agreement diagnostics. |
 | 541 — compounding | **partial** | Compound nouns are covered, but a general account across word classes and structures is absent. |
 | 545 — lexicalisation | **partial** | Lexicalisation is mentioned, but semantic opacity and productivity loss are not taught systematically. |
-| 583 — regional pronunciation variation | **partial** | The new `pronunciation-variation` draft now provides a structured, source-linked map and conditioning environments for selected PT-PT, PT-BR and African phenomena, plus a recording protocol. Keep Partial: no traceable variety-labelled audio clips are embedded or linked yet; the map's regional coverage and claims still need specialist review. |
+| 583 — regional pronunciation variation | **partial** | The `pronunciation-variation` draft now links direct corpus access routes for AD-CLUP (public audio samples, phonetic transcription and maps), CORAA NURC-SP (21 aligned audio files), the Braga sociolinguistic corpus (90 hours), PORTULAN Spoken Portuguese and PALMA. Keep Partial: the AD-CLUP study lists 20 actual short stimuli but no stable per-stimulus URI; exact sample-to-file/timecode/speaker metadata still need mapping, and regional coverage needs specialist review. |
 | 601 — dash | **partial** | The sign is listed, but dialogue, parenthetical/emphatic uses and dash/hyphen distinction are not systematically taught. |
 | 609 — punctuation and information structure | **partial** | The relationship is stated, but comma/dash placement is not mapped to topic, focus, dislocation and prosodic boundaries. |
 | 628 — continuation | **partial** | Continuation is named; `continuar a` lacks focused explanation and diagnostics. |
@@ -558,7 +558,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 
 
 
-| 583 | regional pronunciation variation | partial | regional; phonetics-overview; consonants-phonetics |
+| 583 | regional pronunciation variation | partial — audio corpora linked; token-level alignment pending | pronunciation-variation; regional; phonetics-overview; consonants-phonetics |
 
 
 | 830 | Ukrainian-Portuguese false equivalents of interjections | partial — draft candidate | interjections; false-friends |
@@ -902,3 +902,14 @@ The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 
 - Unit 198 is removed from the active Partial list. The 143-item Partial-family worklist now has **141 accounted-for dispositions (98.6%)** and **2 genuine Partial items: 583 and 830**. This is an accounting resolution, not evidence of a new grammar topic or a change to the published content.
 - Unit 199 `trás` remains a separate terminology question; this adjudication does not resolve it.
 - No source page, catalog row, or runtime code changed. Only the crosswalk and audit documentation were updated.
+
+
+## Unit 583 follow-up — identified public audio corpora (2026-12-05)
+
+- Corrected the earlier overstatement that no audio examples/resources were available. There are usable audio corpora with aligned transcripts and documented access routes.
+- **AD-CLUP:** Veloso & Martins describe a dialect archive with 141 collected samples, 69 publicly exposed samples at the time of the paper, narrow phonetic and orthographic transcriptions, maps and speaker provenance. A separate 2012 study documents 20 real short audio stimuli (about 3 seconds each) for schwa realization/deletion, rhotics, intervocalic /b d g/ and final-syllable devoicing, including the exact lexical strings and seven independent trained transcribers' judgements.
+- **CORAA NURC-SP:** 21 audio files with multilevel audio-aligned transcripts for spontaneous São Paulo Portuguese; the corpus record specifies 1971–1977 and CC BY-NC-ND.
+- **Perfil Sociolinguístico da Fala Bracarense:** 90 hours of spontaneous speech around Braga, with aligned transcripts and WAV/EXB download instructions; interviews are stratified by gender, age and education.
+- The page now links these resources directly, updates its audio matrix, and distinguishes corpus-level availability from token-level evidence. It also retains PORTULAN's cross-variety aligned audio and PALMA's African corpus entry point.
+- **Retain Partial.** The key remaining task is no longer to find any audio corpus: it is to map each selected phonetic target to a stable recording/sample ID, exact timecode, speaker/region/context metadata and verified reuse conditions. The AD-CLUP article does not provide permanent URIs for the 20 stimuli, so the public archive must be inspected sample by sample. Do not invent file names or timestamps.
+- Added regression assertions for the direct corpus references and the explicit sample-link limitation. Unit 583 remains draft/Partial; no coverage count changes.
