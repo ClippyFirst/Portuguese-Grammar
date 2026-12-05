@@ -237,7 +237,7 @@ The following 24 repeated-row conflicts were resolved conservatively by aligning
 | 451 — coordinated adjectives | **partial** | No systematic coverage of attributive coordination, shared modification, ambiguity and agreement diagnostics. |
 | 541 — compounding | **partial** | Compound nouns are covered, but a general account across word classes and structures is absent. |
 | 545 — lexicalisation | **partial** | Lexicalisation is mentioned, but semantic opacity and productivity loss are not taught systematically. |
-| 583 — regional pronunciation variation | **partial** | The `pronunciation-variation` draft links AD-CLUP, CORAA NURC-SP (21 aligned audio files), the Braga sociolinguistic corpus (90 hours), PORTULAN and PALMA. The 2012 IJA poster lists all 20 exact stimuli; public transcripts confirm five exact matches: #8 and #19 in sample 23 (Sé, Porto), #13 in sample 37 (Cinfães, Viseu), #4 in sample 121 (Porto), and #12 in sample 92 (Castelo, Lisboa). The remaining 15 IDs and all audio timecodes are unresolved. Keep Partial: sample-level joins, speaker/context metadata and specialist review remain open. |
+| 583 — regional pronunciation variation | **partial** | The `pronunciation-variation` draft links AD-CLUP, CORAA NURC-SP (21 aligned audio files), the Braga sociolinguistic corpus (90 hours), PORTULAN and PALMA. The 2012 IJA poster lists all 20 exact stimuli; public transcripts confirm five phrase-level matches: #8 and #19 in sample 23 (Sé, Porto), #13 in sample 37 (Cinfães, Viseu), #4 in sample 121 (Porto), and #12 in sample 92 (Castelo, Lisboa). One-word #17 (`livros`) occurs in sample 119 (Santa Maria Maior, Vila Real), while #16 (`porque`) occurs in multiple records; these are ambiguous occurrences, not unique mappings. Thirteen stimulus strings remain without a located occurrence; all audio timecodes are unresolved. Keep Partial: sample-level joins, speaker/context metadata and specialist review remain open. |
 | 601 — dash | **partial** | The sign is listed, but dialogue, parenthetical/emphatic uses and dash/hyphen distinction are not systematically taught. |
 | 609 — punctuation and information structure | **partial** | The relationship is stated, but comma/dash placement is not mapped to topic, focus, dislocation and prosodic boundaries. |
 | 628 — continuation | **partial** | Continuation is named; `continuar a` lacks focused explanation and diagnostics. |
@@ -973,3 +973,12 @@ The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 
 - The same page's Table 4 labels the geographic public-subset breakdown N=71, although its rows sum to 71 and conflict with the explicit N=69 statement and Table 3. This is an internal inconsistency in the source page, not evidence for a second release snapshot.
 - The live public index independently contains 69 sample entries. Preserve the 69-entry descriptive count; record N=71 as source QA, not as a separate population estimate.
 - A 2018 chapter describes approximately 120 publicly available samples, a historical approximate statement that does not override the more explicit archive inventory page.
+
+
+### Unit 583 — ambiguous one-word IJA stimuli recorded (2026-12-05)
+
+- The five longer phrase-level matches remain: IJA #8/#19 → AD-CLUP sample 23; #13 → sample 37; #4 → sample 121; #12 → sample 92.
+- The one-word IJA stimulus **#17 `livros`** appears in sample **119** (Santa Maria Maior, Vila Real), in the transcript segment `trouxe os livros`. This is an observed occurrence, not a uniquely identifying phrase.
+- The one-word stimulus **#16 `porque`** appears repeatedly in multiple public transcripts, including samples 62, 111 and 119. It cannot identify a unique recording without audio-level/time-aligned evidence.
+- Current evidence therefore comprises **5 phrase-level sample mappings + 2 ambiguous one-word occurrences**; 13 stimulus strings have no located transcript occurrence yet. All 20 audio timecodes remain unresolved. Unit 583 stays Partial.
+- Sample 119 transcript: `https://id.letras.up.pt/clup/wp-content/uploads/2024/01/119.pdf`.
