@@ -778,3 +778,13 @@ All seven currently report mergeable, but #18 and #19 are demonstrably behind/di
 - Added both source records and a learner-evidence note to the interjections page; extended regression tests to require the exact caveats and source links.
 - **Unit 830 remains Partial:** empirical data now establish learner production and comprehension relevance, but no confirmed Ukrainian–Portuguese interjection false-equivalence error has been documented. A reproducible corpus query or learner-error dataset with contextual tokens and L1 metadata is still needed.
 - Structural totals remain **141/143 (98.6%)**; genuine Partial items remain **583 and 830**.
+
+
+### Unit 830 — direct COPLE2 Ukrainian-L1 transcript inspection (2026-12-05)
+
+- COPLE2's public spoken directory lists 12 XML transcripts; Mendes et al. (2016) report 24 spoken informants, including two Ukrainian-L1 learners. The corresponding records are `ua006_md001.xml` and `es062-CU_ua008.xml`.
+- Inspected turn-level XML: `who="ua006"` and `who="ua008"` identify the Ukrainian participants; utterances carry start/end times and link to WAV audio.
+- Observed `ah`, `hum`, `hã?` and `eh pá` in their turns, with contexts/times added to the canonical page. Examples are compatible with turn opening, hesitation, clarification and colloquial discourse; none is a defensible interjection error.
+- A corpus-wide CQL query for `[form="ai"]` returned 12 matches, none in the two Ukrainian-L1 transcript files. The transcript markup also encodes some forms in a vocalization-description tier, so the two XML files were checked directly rather than relying only on lexical CQL.
+- The empirical sample is only two learners and cannot establish a population-wide absence of errors. **Unit 830 remains Partial** until a specific erroneous Ukrainian–Portuguese interjection mapping is observed in a larger sample or documented error dataset.
+- Structural totals remain **141/143 (98.6%)**; genuine Partial items remain **583 and 830**.
