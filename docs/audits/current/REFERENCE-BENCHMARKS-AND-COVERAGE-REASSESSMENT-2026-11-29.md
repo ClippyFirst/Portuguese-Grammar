@@ -768,3 +768,13 @@ All seven currently report mergeable, but #18 and #19 are demonstrably behind/di
 - The archive also publishes a phenomenon table (`https://cl.up.pt/arquivo/como/tabela_fenomenos.pdf`) and detailed descriptions (`https://cl.up.pt/arquivo/arquivo/fenomenostexto.pdf`). Its 2013 methodology paper says each public sample page includes WAV, sociodemographic metadata, orthographic/phonetic/aligned transcription, maps and a linguistic description.
 - This means stable sample IDs and per-sample audio pages exist. The unresolved task is to join the 20 stimulus phrases listed in the 2012 inter-judge study to the exact archive sample IDs and within-recording timecodes, then check speaker/region metadata. The poster itself gives phrases but no archive IDs; no mapping has been invented.
 - The canonical draft and regression test now link/assert the index, phenomenon atlas and methodology paper. Unit 583 remains Partial until the phrase-to-sample join and specialist review are completed.
+
+
+## 2026-12-05 follow-up — learner evidence for interjections (unit 830)
+
+- Added two relevant empirical studies to the canonical interjections page, while preserving the distinction between learner use, comprehension difficulty and actual error.
+- Gomes & Silva (2014) report two interjection occurrences in a written intensification dialogue produced by six C1 learners, including the example “Umm! Só de pensar nisso babo-me toda!”. Their overall conclusion is that attenuation/intensification mechanisms were used correctly and effectively; this does not document a false-equivalent error.
+- Duarte & Carvalho (2018) analyze 14 informal-conversation transcripts and questionnaires from 164 PLE learners. One Ukrainian-L1 learner was in classroom group B. The study lists interjection “ai” at the start of reported speech as a comprehension obstacle, but does not attribute a misused interjection to the Ukrainian participant. The marked incorrect uses of “pronto” and “tipo” concern discourse markers, not interjections.
+- Added both source records and a learner-evidence note to the interjections page; extended regression tests to require the exact caveats and source links.
+- **Unit 830 remains Partial:** empirical data now establish learner production and comprehension relevance, but no confirmed Ukrainian–Portuguese interjection false-equivalence error has been documented. A reproducible corpus query or learner-error dataset with contextual tokens and L1 metadata is still needed.
+- Structural totals remain **141/143 (98.6%)**; genuine Partial items remain **583 and 830**.
