@@ -17,3 +17,11 @@
 - The Santarém catalogue result remains explicitly CD1 (2005), not CD2. The 2008 volume and CD1 holdings therefore do not resolve current access to the original CD2.
 - Sources: institutional 2008 book record, https://mafrica.web.ua.pt/Catalog/ShowRecord.aspx?MFN=250165; 2008 book-with-CD trade listing, https://www.castroesilva.com/store/sku/2009RS033/diversidade-linguistica-na-escola-portuguesa; ILTEC CD2 announcement, https://ciberduvidas.iscte-iul.pt/atualidades/noticias/diversidade-linguuistica-na-escola-portuguesa-ja-com-2-cd-rom/639; Santarém CD1 catalogue, https://biblioteca.ipsantarem.pt/Opac/Pages/Search/Results.aspx?Database=105200_GLOBAL&SearchText=ASS%3D%22Lingu%C3%ADstica--Diversidade+lingu%C3%ADstica--Escola+portuguesa--Portugal%22.
 - **Evidence decision:** no new DLEP utterance, Ukrainian speaker ID, audio, transcript segment, timestamp or interjection example was retrieved. Unit 830 remains Partial.
+
+
+### Unit 583 — exact-string re-search and IJA source limitation reconfirmed (2026-12-05)
+
+- Re-ran exact-string searches for stimuli #6 “e estava tudo revoltado” and #9 “quando isto encerra” across the public web and official CLUP/AD-CLUP domains. No new official transcript/sample mapping surfaced. Search results primarily returned the IJA paper and poster, which list these as experimental stimulus labels only.
+- Rechecked the complete IJA paper against the conference poster: each selected stimulus was a short audio excerpt (maximum c. 3 seconds), contextualized by approximately 1–3 words. The article does not publish original archive sample IDs, locality mappings, or audio offsets. The stimulus number must not be treated as an AD-CLUP sample ID.
+- No new primary archive mapping or audio timecode was established. Existing classification remains: 14/20 exact phrase-level transcript matches, four unresolved phrase-level mappings (#4, #6, #9, #10), and #16/#17 ambiguous non-unique single-word matches. All audio timecodes remain unresolved. Unit 583 remains Partial.
+- Sources: IJA paper, https://www.academia.edu/71441200/O_interjudge_Agreement_como_forma_de_valida%C3%A7%C3%A3o_de_trascricoes_de_amostras_dialetais; official CLUP conference poster, https://id.letras.up.pt/clup/wp-content/uploads/2024/01/Poster_SLE.pdf.
