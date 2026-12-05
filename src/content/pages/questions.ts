@@ -10,7 +10,7 @@ export const pages: GrammarPage[] = [
     titleEn: "Yes/no questions",
     summary: "Інтонація, питальні слова та порядок слів; окремі відмінності PT-PT.",
     aliases: ["загальні питання", "sim não"],
-    related: ["question-word-order", "questions-br-pt", "inversion"],
+    related: ["question-word-order", "questions-br-pt", "inversion", "biased-polar-questions", "question-tags"],
     intro:
       "Питання так/ні в португальській часто має той самий порядок, що й розповідь, плюс питальна інтонація і `?` на письмі: `Você vem?` / `Vens?`\n\nІнверсія на кшталт `Vem o João?` засвідчена в PT-PT та в певних письмових/стилістичних контекстах; розподіл залежить від типу конструкції й різновиду. Окремий еквівалент українського «чи» для звичайного питання так/ні не є обов'язковим; конструкція `é que` широко вживається в питальних моделях і може організовувати фокус: `Onde é que tu estás?`",
     formulas: [
@@ -22,12 +22,30 @@ export const pages: GrammarPage[] = [
       { pt: "Chegou o correio?", uk: "Пошта вже прийшла?" },
       { pt: "Não queres café?", uk: "Не хочеш кави?" },
     ],
+    uses: [
+      {
+        title: "Полярне питання з очікуваною відповіддю",
+        body: "Полярне питання може бути орієнтоване на позитивну або негативну відповідь: мовець сигналізує очікування, здивування чи сумнів. У PT-BR негативне питання на кшталт Você não vem amanhã? може бути biased polar question. Проте сама частка não не доводить, що мовець має фіксоване очікування: важливі контекст, просодія та попередній дискурс.",
+        examples: [
+          { pt: "Você não vem amanhã?", uk: "Ти завтра не прийдеш?", variety: "BR", note: "Може бути орієнтованим на очікувану відповідь; інтерпретація залежить від контексту." },
+          { pt: "Ainda não acabaste?", uk: "Ти ще не закінчив/закінчила?", variety: "PT", note: "Може передавати очікування, що дія вже мала завершитися; це не окрема граматична форма питання." },
+          { pt: "Já acabaste?", uk: "Ти вже закінчив/закінчила?", note: "Нейтральна перевірка факту можлива без виразного очікування щодо відповіді." }
+        ]
+      },
+      {
+        title: "Не плутайте з питальним хвостиком",
+        body: "Biased polar question не обов'язково має окремий хвостик. У конструкціях на кшталт não é? або pois não? є додатковий маркер підтвердження; звичайне негативне полярне питання може виражати очікування без нього."
+      }
+    ],
     mistakes: [
       {
         wrong: "Estás bem? Чи ти добре?",
         right: "Estás bem?",
         why: "Не калькуйте українське «чи» окремим словом у кожне загальне питання.",
       },
+    ],
+    sources: [
+      { label: "Mary A. Kato, Ana Maria Martins & Jairo Nunes — The Syntax of Portuguese, Chapter 7: Affirmation, Negation, and yes/no Questions and Answers", url: "https://www.cambridge.org/core/books/abs/syntax-of-portuguese/affirmation-negation-and-yesno-questions-and-answers/61259157C530EA23AD2B4869C1A8A044" }
     ],
 
   },
@@ -102,6 +120,95 @@ export const pages: GrammarPage[] = [
     ],
     brPt: "Препозиція `a` vs `em` у напрямку (ao cinema / no cinema) часто йде в пакеті з цими питальними схемами. Див. прийменники.",
 
+  },
+  {
+    id: "alternative-questions",
+    slug: "alternative-questions",
+    category: "questions",
+    titleUk: "Альтернативні питання: вибір між варіантами",
+    titlePt: "Interrogativas alternativas",
+    titleEn: "Alternative questions",
+    summary: "Питання, у якому мовець пропонує дві або більше альтернатив і просить вибрати одну з них або відповісти так/ні.",
+    aliases: ["альтернативні питання", "interrogativas alternativas", "perguntas alternativas", "disjunctive questions"],
+    related: ["questions-yesno", "wh-questions", "question-tags", "coordinating", "question-word-order"],
+    status: "draft",
+    origin: "handwritten",
+    depth: "high",
+    ukrainianContrast: "high",
+    intro: "Interrogativas alternativas — це pergunta alternativa з координацією disjuntiva (coordenação disjuntiva), у якому слухачеві пропонують дві або більше явно названі альтернативи. Типовий сполучник — ou. У звичайному випадку відповідь обирає один із запропонованих варіантів: Queres queijo ou preferes fruta?; A aula é às 10h ou às 11h?\n\nНе кожне речення з ou є питанням: disjunctive coordination трапляється і в розповідних реченнях. Визначайте тип за комунікативною функцією, синтаксисом і контекстом, а не лише за наявністю сполучника.",
+    definition: "Альтернативне питання (interrogativa alternativa) — interrogative construction, у якій disjunctive coordination подає набір можливих відповідей. Відповідь зазвичай є escolha — вибором одного з варіантів; у моделі A ou não? друга альтернатива заперечує першу, тому відповідь має форму sim ou não (sim/não).",
+    formation: "Базова схема: [альтернатива A] ou [альтернатива B]? Альтернативами можуть бути іменні групи, інші фрази або цілі пропозиції. Сполучник ou може з'являтися один раз або повторюватися в корелятивній моделі ou...ou; повторення не є обов'язковим. Для непрямого питання використовується підрядна конструкція з se: Não sei se queres café ou chá.",
+    uses: [
+      {
+        title: "Вибір між двома чи кількома варіантами",
+        body: "Мовець називає набір варіантів і просить слухача вибрати. Альтернативами можуть бути предмети, час, місце, дія або цілі пропозиції; у відповіді називають бажаний варіант.",
+        examples: [
+          { pt: "Queres queijo ou preferes fruta?", uk: "Хочеш сир чи віддаєш перевагу фруктам?" },
+          { pt: "A aula é às 10h ou às 11h?", uk: "Заняття о 10-й чи об 11-й?" },
+          { pt: "Preferem viajar de comboio, de autocarro ou de avião?", uk: "Ви волієте подорожувати потягом, автобусом чи літаком?" },
+        ],
+      },
+      {
+        title: "Альтернатива «так чи ні»",
+        body: "У конструкції A ou não? друга частина є запереченням першої. Попри слово ou, це не вибір між двома різними предметами: очікувана відповідь має полярний тип — sim або não.",
+        examples: [
+          { pt: "Prometes-me isso ou não?", uk: "Ти мені це обіцяєш чи ні?" },
+          { pt: "Vens connosco ou não?", uk: "Ти йдеш із нами чи ні?" },
+        ],
+      },
+      {
+        title: "Непряме альтернативне питання",
+        body: "У непрямому питанні (pergunta indireta / interrogativa indireta) se вводить вбудоване питання, а ou з'єднує можливі відповіді. Таке речення не оформлюється як пряме питання лише через те, що містить альтернативи.",
+        examples: [
+          { pt: "Não sei se queres café ou chá.", uk: "Я не знаю, хочеш ти кави чи чаю." },
+          { pt: "Perguntaram-me se a reunião seria hoje ou amanhã.", uk: "Мене запитали, чи нарада буде сьогодні, чи завтра." },
+        ],
+      },
+      {
+        title: "Повторене ou...ou",
+        body: "Корелятивне ou...ou може виразно позначати кожен член вибору. Воно споріднене з disjunctive coordination у розповідних реченнях; сам повтор не перетворює будь-яку конструкцію на питання.",
+        examples: [
+          { pt: "Ou apanhamos o comboio das oito ou esperamos pelo das nove.", uk: "Або сідаємо на потяг о восьмій, або чекаємо на потяг о дев'ятій." },
+          { pt: "Ou ficas em casa ou vens connosco.", uk: "Або залишаєшся вдома, або йдеш із нами.", note: "Корелятивне повторення ou...ou в розповідній диз'юнкції." },
+        ],
+      },
+      {
+        title: "Не плутати з іншими типами питання",
+        body: "Полярне питання (pergunta polar) без названих альтернатив просить підтвердити істинність пропозиції; wh-question запитує про відкриту змінну; question-tag шукає підтвердження або реакцію на вже висловлене твердження. Альтернативне питання, навпаки, подає самі варіанти відповіді.",
+        examples: [
+          { pt: "Vens amanhã?", uk: "Ти прийдеш завтра?", note: "Полярне питання: відповідь sim/não." },
+          { pt: "Quando vens?", uk: "Коли ти прийдеш?", note: "Wh-question: відкрита часова інформація." },
+          { pt: "Vens amanhã, não vens?", uk: "Ти прийдеш завтра, так?", note: "Питальний хвостик просить підтвердження." },
+        ],
+      },
+      {
+        title: "Відмінність від розповідної диз'юнкції",
+        body: "Розповідне речення також може містити ou, але не обов'язково просить адресата вибрати. Не ототожнюйте синтаксичну disjunction з illocutionary force питання.",
+        examples: [
+          { pt: "Podes vir de comboio ou de autocarro.", uk: "Ти можеш приїхати потягом або автобусом.", note: "Розповідне повідомлення про можливості, не обов'язково питання." },
+          { pt: "Queres vir de comboio ou de autocarro?", uk: "Ти хочеш приїхати потягом чи автобусом?", note: "Альтернативне питання з вибором." },
+        ],
+      },
+    ],
+    examples: [
+      { pt: "Queres queijo ou preferes fruta?", uk: "Хочеш сир чи віддаєш перевагу фруктам?" },
+      { pt: "A aula é às 10h ou às 11h?", uk: "Заняття о 10-й чи об 11-й?" },
+      { pt: "Prometes-me isso ou não?", uk: "Ти мені це обіцяєш чи ні?" },
+      { pt: "Não sei se queres café ou chá.", uk: "Я не знаю, хочеш ти кави чи чаю." },
+    ],
+    mistakes: [
+      { wrong: "вважати кожне речення з ou альтернативним питанням", right: "перевіряти, чи мовець справді просить вибрати відповідь", why: "Диз'юнкція можлива і в розповідних реченнях." },
+      { wrong: "відповідати лише sim/não на Queres queijo ou preferes fruta?", right: "назвати вибраний варіант", why: "Це вибір між явно запропонованими альтернативами, а не нейтральне полярне питання." },
+      { wrong: "плутати Prometes-me isso ou não? з вибором між двома предметами", right: "розпізнавати полярну альтернативу A ou não?", why: "Друга частина заперечує першу, тому відповідь має тип sim/não." },
+    ],
+    ukrainian: "Українські «каву чи чай?», «сьогодні чи завтра?» та «підеш чи ні?» передають близькі функції. Проте розрізняйте вибір серед названих варіантів і полярну відповідь так/ні; це впливає на те, якої відповіді очікує мовець.",
+    brPt: "Наведені приклади і базова структура не подаються як виняткова риса одного національного різновиду. Не переносіть опис просодії з одного джерела на всі PT-BR та PT-PT контексти.",
+    regional: "Основні структурні приклади в джерелах охоплюють передусім європейську португальську. Для точних відмінностей інтонації, частотності та розмовних шаблонів PT-BR, PT-PT і PALOP потрібні окремі корпусні або акустичні дані; тут таких узагальнень не робимо.",
+    sources: [
+      { label: "Ana Cristina Macário Lopes — Pragmática: uma introdução, section on alternative questions, p. 180", url: "https://ap1.sib.uc.pt/bitstream/10316.2/77373/1/pragmatica.pdf#page=180" },
+      { label: "Associação Portuguesa de Linguística — Análise de interrogativas em diferentes domínios", url: "https://apl.pt/wp-content/uploads/2017/09/27_Moniz_Batista_Trancoso_Mata.pdf#page=2" },
+      { label: "Ciberdúvidas — «Ou… ou»: conjunções coordenativas correlativas disjuntivas", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/ou-ou-conjuncoes-coordenativas-correlativas-disjuntivas/38923" },
+    ],
   },
   {
     id: "porque-forms",

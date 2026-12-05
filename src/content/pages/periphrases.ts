@@ -1,7 +1,84 @@
 import type { GrammarPage } from "../types";
 const p=(id:string,slug:string,t:string,pt:string,en:string,s:string,i:string,teachingNote:string,e:GrammarPage["examples"],r:string[]=[]):GrammarPage=>({id,slug,category:"periphrases",titleUk:t,titlePt:pt,titleEn:en,summary:s,aliases:[t,slug],related:r,intro:teachingNote ? `${i}\n\n${teachingNote}` : i,examples:e});
 export const pages:GrammarPage[]=[
-p("ter-de","ter-de","ter de + infinitivo","Ter de + infinitivo","ter de + infinitive","Необхідність і обов'язок.","ter de + infinitivo виражає необхідність або обов'язок. Час допоміжного дієслова змінює часову перспективу.","Порівнюйте з dever: значення частково перетинаються, але конструкції не тотожні.",[{pt:"Tenho de trabalhar.",uk:"Я мушу працювати."},{pt:"Tive de sair.",uk:"Мені довелося піти."}],["modality-overview","infinitive-prepositions"]),
+{
+  id: "ter-de",
+  slug: "ter-de",
+  category: "periphrases",
+  titleUk: "ter de / ter que + infinitivo",
+  titlePt: "Ter de / ter que + infinitivo",
+  titleEn: "ter de / ter que + infinitive",
+  summary: "Модальна необхідність та обов'язок; варіантність ter de / ter que і конструкція з відносним que.",
+  aliases: ["ter de", "ter que", "ter de + infinitivo", "ter que + infinitivo", "necessidade", "obrigação"],
+  related: ["modality-overview", "haver-de", "poder-dever-querer", "infinitive-prepositions"],
+  intro: "Ter de + infinitivo виражає необхідність, обов'язок або вимушеність: Tenho de sair. У сучасній португальській ter que + infinitivo також широко вживається з тим самим модальним значенням: Tenho que sair. Не оголошуйте цей варіант автоматично помилковим: історичні прескриптивні застереження співіснують із сучасним узусом і граматичними описами, які визнають обидві форми.",
+  definition: "Модальна перифраза ter + de/que + infinitivo, що подає дію як необхідну, обов'язкову або таку, яку мовець вважає належною до виконання. Окремо існує конструкція ter + (algo/muito/nada) + que + infinitivo, де que може бути відносним елементом зі значенням «що / яке треба зробити».",
+  formation: "Особова форма ter + de або que + простий інфінітив: tenho de/que sair; tiveste de/que esperar; terá de/que decidir; teríamos de/que conversar. Відмінюється ter, а основне дієслово залишається в інфінітиві.",
+  uses: [
+    {
+      title: "Необхідність або обов'язок: ter de",
+      body: "Ter de + infinitivo — прозорий і традиційно рекомендований спосіб виразити необхідність, обов'язок чи вимушеність. У формальному тексті це часто безпечний нейтральний вибір, але не єдина можлива форма.",
+      examples: [
+        { pt: "Tenho de entregar o relatório hoje.", uk: "Я маю / мушу сьогодні здати звіт.", variety: "PT" },
+        { pt: "Tivemos de cancelar a viagem.", uk: "Нам довелося скасувати подорож." }
+      ]
+    },
+    {
+      title: "Модальне ter que",
+      body: "Ter que + infinitivo також може виражати обов'язок або необхідність і в багатьох сучасних контекстах функціонує як варіант ter de. Його не слід автоматично виправляти як помилку; оцінка залежить від норми, жанру та редакційної політики.",
+      examples: [
+        { pt: "Tenho que entregar o relatório hoje.", uk: "Я маю / мушу сьогодні здати звіт.", variety: "BR" },
+        { pt: "Temos que conversar com calma.", uk: "Нам треба спокійно поговорити." }
+      ]
+    },
+    {
+      title: "Que як відносний елемент: «мати що зробити»",
+      body: "Не кожне ter que + infinitivo є модальною перифразою. У Tenho muito que fazer слово que має відносне прочитання: «маю багато [справ], які треба зробити». Кількісне слово або заперечний компонент допомагає побачити цю структуру.",
+      examples: [
+        { pt: "Tenho muito que fazer.", uk: "У мене багато чого треба зробити." },
+        { pt: "Não tenho nada que comer.", uk: "Мені нічого їсти / у мене немає нічого, що можна з'їсти." },
+        { pt: "Ainda há três tarefas que temos que concluir.", uk: "Є ще три завдання, які ми маємо завершити." }
+      ]
+    },
+    {
+      title: "Регіональне поширення та регістр",
+      body: "Обидві модальні форми засвідчені в PT-PT і PT-BR. У загальних описах для Бразилії часто відзначають перевагу ter que, тоді як у європейському різновиді в багатьох формальних контекстах помітніше ter de; це тенденції частотності, а не географічні заборони. В одному обмеженому підрахунку журналістських текстів PT-PT за 2012–2019 роки автор отримав співвідношення 70% ter de і 30% ter que. Це не універсальна статистика: вибірка не охоплює всі часи, не розділяє усне й писемне мовлення та не контролює регістр. Не переносіть ці відсотки на всю мову або на PT-BR.",
+      examples: [
+        { pt: "No português europeu, tenho de sair é uma escolha muito corrente.", uk: "У європейській португальській tenho de sair — дуже звичний вибір.", variety: "PT" },
+        { pt: "No português brasileiro, tenho que sair é uma formulação muito frequente.", uk: "У бразильській португальській tenho que sair — дуже частотне формулювання.", variety: "BR" }
+      ]
+    },
+    {
+      title: "Час і спосіб",
+      body: "Часова перспектива задається формою ter, а не інфінітивом. Модальна інтерпретація зберігається в різних часах і способах, якщо її підтримує контекст.",
+      examples: [
+        { pt: "Tive de / tive que sair mais cedo.", uk: "Мені довелося піти раніше." },
+        { pt: "Se tivesse de / tivesse que escolher, ficaria aqui.", uk: "Якби мені довелося обирати, я залишився / залишилася б тут." }
+      ]
+    }
+  ],
+  examples: [
+    { pt: "Tenho de estudar hoje.", uk: "Я мушу сьогодні вчитися.", variety: "PT" },
+    { pt: "Tenho que estudar hoje.", uk: "Я мушу сьогодні вчитися.", variety: "BR" },
+    { pt: "Tenho muito que estudar.", uk: "Мені ще багато чого вчити." }
+  ],
+  mistakes: [
+    { wrong: "вважати ter que + infinitivo завжди помилкою", right: "розрізняти модальне ter que та відносне que; враховувати сучасний узус і регістр", why: "Модальне ter que давно засвідчене, а сучасні граматичні описи визнають його вживання поряд із ter de." },
+    { wrong: "вважати ter de і ter que завжди різними за значенням", right: "у модальному вживанні визнавати їхню значну семантичну близькість", why: "Різниця часто стосується переваги форми, регістру або редакційної традиції; окреме відносне que має іншу структуру." },
+    { wrong: "Tenho muito que fazer = Tenho de fazer muito", right: "читати кількісне muito як частину конструкції «багато справ, які треба зробити»", why: "Тут que має відносне прочитання, а не є сполучним елементом модальної перифрази." },
+    { wrong: "переносити 70% / 30% на всі різновиди португальської", right: "обмежувати цифри конкретною журналістською вибіркою PT-PT 2012–2019 років", why: "Підрахунок не охоплює всі часи, стилі, усне мовлення або всі регіони." }
+  ],
+  ukrainian: "Українські «мусити», «мати», «доводитися», «треба» передають модальне значення залежно від контексту. Не перекладайте de або que окремо: спершу визначте, чи йдеться про необхідність, чи про «щось, що треба зробити».",
+  brPt: "У PT-BR ter que часто є звичним варіантом вираження обов'язку; ter de також можливе, зокрема в окремих формальніших контекстах. Не подавайте жодну з форм як єдину правильну для всіх мовців.",
+  regional: "Обидві модальні конструкції відомі в PT-PT і PT-BR. Частотні переваги залежать від жанру, часу, регіону та редакційної норми; доступний підрахунок 70% / 30% стосується лише обмеженої журналістської вибірки PT-PT.",
+  sources: [
+    { label: "Ciberdúvidas — «Ter de» vs. «ter que» (2016), історія та нормативні оцінки", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/ter-de-vs-ter-que/34000" },
+    { label: "Ciberdúvidas — «Ter de» x «ter que» (2025), обмежений корпусний підрахунок і сучасний узус", url: "https://ciberduvidas.iscte-iul.pt/artigos/rubricas/idioma/ter-de-x-ter-que/5707" },
+    { label: "Direção-Geral da Educação — «Ter que…» ou «ter de…?»", url: "https://estudoautonomo.dge.mec.pt/recurso/portugues-num-minuto-ter-que-ou-ter-de" },
+    { label: "Dicio — «Ter de ou ter que», сучасний бразильський лексикографічний опис", url: "https://www.dicio.com.br/ter-de-ou-ter-que/" }
+  ],
+  depth: "high"
+},
 {
   id: "haver-de",
   slug: "haver-de",

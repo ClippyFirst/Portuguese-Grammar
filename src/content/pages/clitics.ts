@@ -283,12 +283,13 @@ export const pages: GrammarPage[] = [
     uses: [
       {
         title: "Спочатку знайти тригер проклізи",
-        body: `Практичний алгоритм один для обох норм у писемному стандарті: якщо ліворуч від дієслова стоїть заперечення, сполучник \`que\`, відносний чи питальний елемент, неозначений займенник на кшталт \`tudo/alguém\` або прислівник на кшталт \`já/ainda/sempre/também/talvez\` — клитик іде **перед** дієсловом. Тригер пояснює проклізу не списком винятків, а синтаксичним притяганням до оператора.`,
+        body: `Практичний алгоритм для PT-PT: перевірте, чи перед дієслівним комплексом є тригер проклізи — заперечення, сполучник que, відносний або питальний елемент, певна кванторна чи фокусна група (alguém, ninguém, todos, só ele) або відповідний прислівник (já/ainda/sempre/também/talvez). У таких середовищах клитик зазвичай стоїть **перед** дієсловом. У PT-BR прокліза значно ширша й не обмежується тим самим набором тригерів.`,
         examples: [
           ex("Não me telefonou.", "Він мені не зателефонував."),
           ex("O filme que te recomendei esgotou.", "Фільм, який я тобі радив, уже не йде."),
           ex("Quem nos avisou?", "Хто нас попередив?"),
           ex("Já se sabe o resultado.", "Результат уже відомий."),
+          ex("Só ele a entende.", "Лише він її розуміє.", { purpose: "contrast", variety: "PT" }),
         ],
       },
       {
@@ -991,6 +992,29 @@ PT-PT письмо: у цих контекстах *Ele chamou-me*, *Chama-me de
     mistakes: [mistake("Não diz-me isso.", "Não me digas isso. / Não me diga isso.", "Заперечний імператив вимагає проклізи та форми кон'юнктива."), mistake("Diz me a verdade.", "Diz-me a verdade. / Me diz a verdade (BR, розмовне).", "Енкліза потребує дефіса; бразильська прокліза пишеться без нього.")],
     ukrainian: "У перекладі «скажи мені» / «не кажи мені» займенник однаковий, але португальська змінює його позицію: diz-me ↔ não me digas.",
     brPt: "Для PT-BR варто окремо вивчити живу модель Me diz / Me espera / Me ajuda.",
+    sources: [
+      {
+        label: "Martins, A.-M. (2013). A posição dos pronomes pessoais clíticos. In Gramática do Português, vol. II.",
+        note: "Основне довідкове джерело для системи проклізи, енклізи та мезоклізи в PT-PT.",
+      },
+      {
+        label: "Galves, C. & Sandalo, F. (2012). From intonational phrase to syntactic phase: The grammaticalization of enclisis in the history of Portuguese. Lingua 122(8), 952–974.",
+        url: "https://doi.org/10.1016/j.lingua.2012.03.005",
+      },
+      {
+        label: "Costa, J., Fiéis, A. & Lobo, M. (2015). Input variability and late acquisition: clitic misplacement in European Portuguese. Lingua 161, 10–26.",
+        url: "https://doi.org/10.1016/j.lingua.2014.05.009",
+      },
+      {
+        label: "Andrade, A. L. & Carneiro, Z. O. N. (2015). A posição e a colocação de clíticos em predicados complexos: o português brasileiro visto a partir de duas vertentes.",
+        url: "https://doi.org/10.11606/issn.2176-9419.v16ispep125-161",
+      },
+      {
+        label: "Sheehan, M. (2024). Clitic placement in European Portuguese: an anti-V2 requirement.",
+        url: "https://www.dgfs2024.ruhr-uni-bochum.de/dgfs/mam/ag8_sheehan.pdf",
+        note: "Додатковий огляд тригерів проклізи; конференційна доповідь, не нормативний довідник.",
+      },
+    ],
   }),
 
   page({

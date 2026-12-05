@@ -38,12 +38,25 @@ const catalogIds = catalog.map((x) => x.id);
 assertUnique(catalogIds, "catalog", failures);
 
 const files = (await readdir(PAGES)).filter((name) => name.endsWith(".ts")).sort();
-const dedicatedIds = [];
+const dedicatedEntries = [];
 for (const file of files) {
   const text = await readFile(join(PAGES, file), "utf8");
-  dedicatedIds.push(...idsFromPageSource(text));
+  dedicatedEntries.push(...idsFromPageSource(text).map((id) => ({ id, file })));
 }
-assertUnique(dedicatedIds, "dedicated pages", failures);
+const duplicatePageFiles = new Map();
+for (const { id, file } of dedicatedEntries) {
+  const owners = duplicatePageFiles.get(id) ?? [];
+  owners.push(file);
+  duplicatePageFiles.set(id, owners);
+}
+const duplicatePageIds = [...duplicatePageFiles].filter(([, owners]) => owners.length > 1);
+if (duplicatePageIds.length) {
+  failures.push(
+    "dedicated pages: duplicate IDs: " +
+      duplicatePageIds.map(([id, owners]) => id + " (" + owners.join(", ") + ")").join("; "),
+  );
+}
+const dedicatedIds = dedicatedEntries.map(({ id }) => id);
 
 const generatedText = await readFile(GENERATED, "utf8");
 const hasGeneratedLayer = generatedText.includes("export const GENERATED_PAGES");
