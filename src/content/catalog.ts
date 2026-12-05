@@ -66,6 +66,7 @@ const ROWS: Row[] = [
   ["generic-reference", "semantics", "generic", "Узагальнення та родове значення", "Referência genérica", "Generic reference", "Як говорити про клас або вид без конкретного референта.", "узагальнення,generic,referência genérica", "articles-definite,zero-article,scope-and-reference", "medium"],
 
 
+  ["pronunciation-variation", "phonetics", "regional-pronunciation-variation", "Регіональна карта вимови португальської", "Variação regional da pronúncia do português", "Regional pronunciation variation in Portuguese", "Фонетичні процеси за різновидами, регіонами й умовами реалізації; межі аудіодоказів.", "регіональна вимова,діалектна вимова,pronunciation variation,variação fonética", "phonetics-overview,phonological-system,consonants-phonetics,vowels-phonetics,ipa-pronunciation-workflow,angola,mozambique,other-lusophone", "high"],
   ["phonetics-overview", "phonetics", "overview", "Фонетика: карта португальської вимови", "Fonética do português", "Portuguese phonetics overview", "Голосні, приголосні, наголос, редукція та назалізація як система.", "фонетика,вимова,fonética,pronúncia", "vowels-phonetics,nasal-vowels,consonants-phonetics,stress-phonology", "high"],
 
   ["phonological-system", "phonetics", "phonological-system", "Фонеми, алофони й система приголосних", "Fonemas, alofones e sistema consonântico", "Phonemes and consonants", "Фонемний контраст, алофонія та опис приголосних.", "фонема,алофон,phoneme,allophone", "phonetics-overview,consonants-phonetics", "high"],
