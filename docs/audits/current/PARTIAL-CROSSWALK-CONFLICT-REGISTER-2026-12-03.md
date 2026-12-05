@@ -425,7 +425,7 @@ Inspected the full `interjections` body in `fundamentals-production.ts` (13,351 
 | 829 | mapped — dedicated candidate | Regional/register section distinguishes PT-PT ó pá!/epá/opá from PT-BR ué/nossa and Priberam's fixe/legal labels, supported by 10 sources. PALOP coverage and claim-level review remain absent. |
 
 **Retained Partial:**
-- **830 — Ukrainian-Portuguese false equivalents of interjections:** the current page gives functional correspondences (ой → ai/ah/oh, гей → ei, хм → hum), but there is no learner-evidence ledger and no basis for treating these as stable one-to-one false friends. Keep Partial until learner evidence and context-specific boundaries are documented.
+- **830 — Ukrainian-Portuguese false equivalents of interjections:** the page now includes two empirical PLNM studies, but neither confirms the proposed interjection errors. Gomes & Silva (2014) record two interjection occurrences in a six-learner C1 written task (including `Umm!`) and report overall correct/effective use. Duarte & Carvalho (2018) identify `ai` as a comprehension obstacle and include one Ukrainian-L1 learner in a 14-transcript study group, but do not attribute an interjection error to that learner; the marked misuses of `pronto` and `tipo` are discourse markers. Keep Partial until an observed erroneous interjection use or reproducible learner-corpus query supports a specific transfer claim.
 
 The crosswalk now totals **1,320 data rows / 889 unique IDs / 97 repeated-status conflicts / 0 mapped-vs-Partial conflicts / 145 Partial-family IDs**. The 97 remaining conflicts concern mapped subtype/label variants.
 
@@ -561,7 +561,7 @@ No mapping or publication status changed. Aggregate remains 1,320 rows, 889 uniq
 | 583 | regional pronunciation variation | partial — audio corpora linked; token-level alignment pending | pronunciation-variation; regional; phonetics-overview; consonants-phonetics |
 
 
-| 830 | Ukrainian-Portuguese false equivalents of interjections | partial — draft candidate | interjections; false-friends |
+| 830 | Ukrainian-Portuguese false equivalents of interjections | partial — learner studies located; no target error confirmed | interjections; false-friends |
 
 
 
@@ -922,3 +922,13 @@ The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 
 - The archive's own 2013 description states that each public sample page includes a WAV recording, speaker sociodemographic information, orthographic, phonetic and aligned transcriptions, cartographic information and a linguistic description.
 - This improves the status from "only corpus-level entry points" to **stable sample-index and phenomenon-atlas access**. The remaining join is specific: match the 20 short stimulus strings in the 2012 inter-judge poster (e.g. `cinco equações matemáticas`, `correr`, `gostei mais da cidade`, `porque`, `livros`) to exact numbered AD-CLUP sample IDs and timecodes. The poster itself does not state those IDs; no match is guessed.
 - Regression assertions now require the index, phenomenon table, descriptive guide and archive-methodology link. Unit 583 remains Partial until that sample-level mapping and metadata review are complete.
+
+
+## Unit 830 follow-up — empirical PLNM evidence located, false-equivalence claim still unproven (2026-12-05)
+
+- Added Gomes & Silva (2014), “Mecanismos de atenuação e intensificação no ensino-aprendizagem do PLE”. In a written intensification dialogue produced by six C1 learners, the authors count two interjection occurrences and quote “Umm! Só de pensar nisso babo-me toda!”. Crucially, they report generally correct and effective use of attenuation/intensification mechanisms; this is learner production evidence, not evidence of an error.
+- Added Duarte & Carvalho (2018), “Treino da oralidade na aula de PLE”. The study draws on 14 recorded informal-conversation transcripts and questionnaires from 164 learners; the two classroom groups included one Ukrainian-L1 participant in group B. It lists the interjection “ai” at the beginning of reported speech as a potential comprehension obstacle. It does not report that the Ukrainian participant misused “ai” or confused it with Ukrainian “ой”.
+- The same study marks “pronto” and “tipo” as inadequately used in learner interaction. These are discourse markers, not interjections; they must not be counted as empirical interjection errors.
+- The interjections page now distinguishes learner production, comprehension obstacles and actual errors, cites both studies, and explicitly states the limits of attribution. Regression assertions cover the source links and evidence caveats.
+- **Unit 830 remains Partial.** The evidence supports the pedagogical relevance of pragmatics/interjections but does not substantiate the specific Ukrainian–Portuguese false-equivalence patterns in the risk ledger. Next step: query an accessible learner corpus (e.g. COPLE2/COral-Co) for interjection tokens with context and L1 metadata, or obtain a documented learner-error dataset; do not infer errors from translation predictions.
+- Structural totals remain **141/143 (98.6%)**; genuine Partial items remain **583 and 830**.
