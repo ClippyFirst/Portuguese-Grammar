@@ -1641,8 +1641,8 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("зразку №37 (Cinfães, Viseu)"));
   assert.ok(page.includes("зразку №121 (Porto)"));
   assert.ok(page.includes("Для решти 16 стимулів унікальний ID ще не встановлено"));
-  assert.ok(page.includes("71 відібраний зразок"));
-  assert.ok(page.includes("актуальний публічний індекс містить 69"));
+  assert.ok(page.includes("географічний підсумок як N=71"));
+  assert.ok(page.includes("таблиця 3 та вступ прямо вказують N=69"));
   assert.ok(page.includes("hdl.handle.net/21.11129/0000-000F-73CA-C"));
   assert.ok(page.includes("clarin.eu/resource-families/perfil-sociolinguistico-da-fala-bracarense"));
   assert.ok(page.includes("sites.google.com/site/projectofalabracarense/corpus/descarregar"));
