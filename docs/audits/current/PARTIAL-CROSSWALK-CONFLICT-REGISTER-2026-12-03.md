@@ -1038,3 +1038,22 @@ The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 
 - **POPL2:** the same article discusses this as a corpus/project under development at the time of description. No accessible participant-level Ukrainian-L1 inventory or usable new interjection example was verified in this screening.
 - Sources: Ferreira & Santos, *DELTA* article (SciELO): `https://www.scielo.br/j/delta/a/cwcS3VW65hy7dwVMMRsjzMc/`; COral-CO project description: `http://teitok2.iltec.pt/coralco/index.php?action=descricao`; CAL2 access page: `https://cal2.clunl.fcsh.unl.pt/imlogin.php`.
 - **Evidence decision:** no new learner examples are added and no risk-ledger item is upgraded. COPLE2 remains the only directly inspected source in this audit with two identified Ukrainian-L1 oral participants and turn-level audio timecodes. Unit 830 remains Partial. Next useful step is to inspect COral-CO participant metadata (if the resource permits it) for Ukrainian L1, then query the corresponding transcripts/audio for context-sensitive interjection uses.
+
+
+### Unit 830 — public TEITOK catalogue cross-check (2026-12-05)
+
+- The public TEITOK project catalogue independently lists **COralCo** under host `teitok2.iltec.pt`, hosted by Universidade de Coimbra, classified as a Portuguese **spoken corpus**, with an indicative size of **743 documents / 63k tokens**. This supports the existence of a publicly listed corpus endpoint, but the catalogue does not expose participant-level metadata or enumerate L1s.
+- The 2026 DELTA overview describes **COral-CO** as 112 PL2 learners across 28 L1s with audio, annotated transcripts and learner metadata. The catalogue entry is consistent with the same project naming/host, but the TEITOK index alone does not establish which of the 743 documents are learner records or whether Ukrainian is among the 28 L1s. The corpus endpoint and description endpoint remain inaccessible to the current inspection route.
+- Sources: TEITOK project catalogue, `https://www.teitok.org/index.php?action=projects` (COralCo row); Ferreira & Santos, *DELTA* overview, `https://new.scielo.br/j/delta/a/cwcS3VW65hy7dwVMMRsjzMc/?format=html&ilang=es&lang=pt`.
+- **Evidence decision:** no participant is assigned Ukrainian L1, no new transcript is cited, and no new interjection example is added. COPLE2 remains the only directly inspected learner corpus in this audit with two identified Ukrainian-L1 oral participants and time-aligned audio. Unit 830 remains Partial.
+
+### Unit 583 — official-source follow-up on unresolved stimuli (2026-12-05)
+
+- Repeated exact-phrase searches for IJA stimuli **#6** `e estava tudo revoltado` and **#9** `quando isto encerra` against the official AD-CLUP host did not return a verifiable transcript PDF. Direct retrieval of candidate numbered PDFs and the archive index was unavailable in this inspection route.
+- The third-party transcript-export locality lead for #9 (Santa Marinha, Porto) remains only a discovery hint. It is not converted into an AD-CLUP sample ID; no numbered sample PDF with the exact phrase has been verified.
+- No new exact mapping is added. The confirmed set remains **14/20** phrase-level stimuli across ten official sample PDFs; #4 is a rejected near-match, #6 and #9 remain unverified, and #10 `correr` remains non-unique. All 20 audio timecodes remain unresolved. Unit 583 remains Partial.
+
+### Exact-head CI confirmation (2026-12-05)
+
+- Documentation-inclusive HEAD `f7f3ab1aaae6b4835af77fa19784d47d511b1463` has now passed both workflows: Reference QA [47535805895](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47535805895) and Validate static site [47535805852](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47535805852).
+- Both runs completed successfully. This supersedes the earlier note that the documentation-only commit had no associated workflow runs. No grammar-page source or tests changed in the commit being verified.
