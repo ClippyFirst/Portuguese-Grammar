@@ -892,3 +892,13 @@ The Partial-family count decreases from **4 to 3** (remaining IDs: 198, 583 and 
 - **Retain Partial.** The structured map now exists, but actual traceable audio clips for the target tokens, labelled by variety/region/speaker/context, are still missing; African and subnational coverage also remains uneven.
 - Added a regression test for the canonical page, catalog evidence, regional scope and audio-evidence caveat. Exact documentation-inclusive HEAD `75e3b67a504257feee084d6962bd7cf982799cf1` passed Reference QA [47494170809](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47494170809) and Validate static site [47494170857](https://github.com/ClippyFirst/Portuguese-Grammar/actions/runs/47494170857). Reference QA passed typecheck, lint, content audit and production build; static validation passed 298 + 60 tests, static build, sitemap generation (470 URLs) and artifact verification (429 catalog pages + 41 shell routes; 471 index files).
 - Structural/Partial totals are unchanged until audio evidence and specialist review resolve the remaining scope.
+
+
+## Unit 198 adjudication — duplicate inventory label (2026-12-05)
+
+- Checked the canonical `docs/CANONICAL-GRAMMAR-INVENTORY.md` on `main`, at baseline `a0ddc6db8580aa93e8d14bcf1154d23d3788013b`, and on the audit branch. Each source has the same sequence: 191 `sobre` … 197 `sob`, 198 `sobre`, 199 `trás`.
+- No evidence supports interpreting 198 as a distinct preposition or separate sense. The existing `prep-other` page already covers the attested spatial, topical and other uses of `sobre` for unit 191.
+- **Resolved as an inventory alias, not as a grammar-page closure:** crosswalk unit 198 now points to unit 191 with status `cross-link — duplicate inventory alias`. The canonical inventory itself is unchanged; numbering and source text are preserved for traceability.
+- Unit 198 is removed from the active Partial list. The 143-item Partial-family worklist now has **141 accounted-for dispositions (98.6%)** and **2 genuine Partial items: 583 and 830**. This is an accounting resolution, not evidence of a new grammar topic or a change to the published content.
+- Unit 199 `trás` remains a separate terminology question; this adjudication does not resolve it.
+- No source page, catalog row, or runtime code changed. Only the crosswalk and audit documentation were updated.
