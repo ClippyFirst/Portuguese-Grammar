@@ -160,3 +160,24 @@
 
 - The stale `pronto` regression assertion was corrected in `904c9e1`. Participant-language metadata and tests followed in `56908e5`/`fddd937`. The COral-CO research route and assertions were added in `e12859b`/`b6aa41b`, then a Latin-character spelling in one test literal was normalized in `d7354db`.
 - Exact source/test-head CI is required after `d7354db9ed7f7c511b89498e2f84dd0fa6b9a565`; earlier CI results do not validate this new COral-CO section.
+
+
+### Final focused adjudication — units 583 and 830 (2026-12-06)
+
+**Unit 583 — regional pronunciation variation**
+
+- Reconciled the two section-Y crosswalk snapshots with the canonical pronunciation page and the source-level sample list: the verified total is **14/20 exact phrase-level IJA stimulus matches**, not 13. The omitted match in the older crosswalk wording was stimulus #7, `arreligiosa`, in AD-CLUP sample 38 (S. José, Viseu).
+- The 14 confirmed matches are #1/#14/#20 → sample 63; #2/#11 → 20; #3 → 139; #5 → 65; #7 → 38; #8/#19 → 23; #12 → 92; #13 → 37; #15 → 76; #18 → 93.
+- Four stimuli remain without exact phrase-level mappings: #4 (sample 121 is only a discontinuous near-match), #6 (no official transcript match found), #9 (third-party lead only, no official archive ID), and #10 (non-unique common word). #16 `porque` and #17 `livros` remain ambiguous one-word occurrences, not unique mappings.
+- All 20 audio offsets/timecodes remain unresolved. The poster and article do not publish source sample IDs or offsets; orthographic transcripts omit acoustic timing, and the archive restricts 72 of its 141 samples to case-by-case in-person consultation. Do not infer timestamps or silently substitute transcript occurrences for the original experimental clips.
+- **Disposition:** keep unit 583 Partial. The regional pronunciation guide is a substantial dedicated draft owner, but the remaining stimulus/audio provenance and specialist acoustic review are genuine evidence gaps, not editorial chores that can be marked complete by assertion.
+
+**Unit 830 — Ukrainian-Portuguese false equivalents of interjections**
+
+- Added a new independent source: Marta Luísa Torres dos Santos Marques, *A imigração e a língua de acolhimento em Portugal: questões de identidade e integração* (Universidade de Lisboa, 2015), handle [10451/18458](http://hdl.handle.net/10451/18458). The dissertation describes ten semi-structured interviews, five in group II; it explicitly states that all five group-II interviewees identified Ukrainian as their mother tongue.
+- Accessible excerpts include participant E2.1's `ã: claro` (filled pause/hesitation before an assessment) and `pois` (response/agreement marker). These are genuine oral-interview excerpts from Ukrainian-L1 participants, but not autonomous primary interjections or demonstrated false-equivalence errors. The interviewer’s `ah` in one quoted exchange is not learner evidence and is not counted.
+- The dissertation states that full interview transcripts are supplied as PDFs on an accompanying CD. The web-accessible copy exposes selected analytic excerpts, not those full transcript PDFs or audio recordings; no timing or prosodic claim is inferred.
+- This adds five Ukrainian-L1 interviewees at the study level beyond the two directly inspected COPLE2 speakers. It does not make the full five-person transcript corpus available for systematic interjection screening. The 2024 Caltabiano interviews remain separately described as Ukrainian-origin learners with incomplete individual L1 metadata.
+- **Disposition:** keep unit 830 Partial. The expanded page now documents Ukrainian-L1 oral usage and distinguishes hesitation/response markers from interjections, but no Ukrainian–Portuguese false-equivalence misuse has been demonstrated. The target error claim cannot be marked complete by inventing an example or treating absence in selected excerpts as proof of absence.
+
+- Updated the canonical page, regression test, both repeated unit-583 crosswalk rows, and the unit-830 crosswalk row. The exact-HEAD CI run after these changes is required before validation can be claimed.
