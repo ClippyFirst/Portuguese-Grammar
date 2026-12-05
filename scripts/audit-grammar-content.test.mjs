@@ -1614,7 +1614,7 @@ test("interjections page distinguishes contextual equivalents from false pragmat
     "uau", "uau", "не встановлює індивідуальну першу мову", "говорила з братами українською", "російськомовне домашнє середовище", "L1 невизначеною",
     "не демонструють прагматичної помилки", "có có có",
     "Priberam — nossa", "Michaelis — ui", "Michaelis — uau",
-    "A imigração e a língua de acolhimento em Portugal", "Marta Luísa Torres dos Santos Marques", "10451/18458", "Dados das entrevistas do Grupo II", "oh minha querida", "oh marido", "ã: ah todos dias", "ah não", "hum hum", "E2.1–E2.5", "citações de terceiros", "п’ятьох учасників групи II", "E2.1", "тематично відібрані транскрибовані фрагменти всіх п’ятьох учасників групи II", "не доказом хибної еквівалентності первинного вигуку",
+    "A imigração e a língua de acolhimento em Portugal", "Marta Luísa Torres dos Santos Marques", "10451/18458", "Dados das entrevistas do Grupo II", "oh minha querida", "oh marido", "ã: ah todos dias", "ah não", "hum hum", "E2.1–E2.5", "citações de terceiros", "п’ятьох учасників групи II", "E2.1", "тематично відібрані транскрибовані фрагменти всіх п’ятьох учасників групи II", "але не доказ помилки",
     "Перспективний корпусний маршрут: COral-CO", "112 дорослих учнів PL2",
     "еліцитація іллокутивних актів", "наявність саме українськомовних учасників COral-CO ще не підтверджена",
     "Ferreira & Santos (2026)", "104 аудіофайли", "106 файлів"
