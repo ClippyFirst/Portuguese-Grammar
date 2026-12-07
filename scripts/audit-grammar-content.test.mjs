@@ -554,6 +554,7 @@ test("AL Brazilian topic-subject guide contrasts topic-subject with left disloca
   const page = source.slice(start, end);
   assert.match(page, /Essa casa bate muito sol/);
   assert.match(page, /O carro furou o pneu/);
+  assert.match(page, /Os meus carros furaram o pneu/);
   assert.match(page, /генітивн.*topic-subject|genitive.*topic-subject/i);
   assert.match(page, /Bate muito sol nessa casa/);
   assert.match(page, /left dislocation|ліва дислокац/);
