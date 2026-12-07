@@ -1734,6 +1734,7 @@ test("present subjunctive uses current spelling and correct trigger spelling", (
   const page = source.slice(start, end < 0 ? undefined : end);
   assert.match(page, /dê, dês, dê, demos, deis, deem/);
   assert.doesNotMatch(page, /dêem|recomendrar/);
+  assert.doesNotMatch(source, /dêem/);
   assert.match(page, /recomendar que/);
 });
 
