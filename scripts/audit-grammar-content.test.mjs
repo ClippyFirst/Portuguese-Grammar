@@ -1799,3 +1799,22 @@ test("core production pages preserve clitic and determiner variation", () => {
   assert.match(articleOmission, /variety: "PT"/);
   assert.match(articleOmission, /vou para casa/);
 });
+
+
+test("clitic cluster production page links to canonical combination pages", () => {
+  const page = fs.readFileSync("src/content/pages/syntax-production-3.ts", "utf8");
+  const start = page.indexOf('id: "clitic-clusters"');
+  assert.notEqual(start, -1);
+  const end = page.indexOf("\n  {", start + 1);
+  const block = page.slice(start, end < 0 ? undefined : end);
+  for (const target of ["clitic-combinations", "lhe-vs-o-a", "clitic-placement"]) {
+    assert.ok(block.includes(target), "clitic-clusters page missing " + target);
+  }
+
+  const catalog = fs.readFileSync("src/content/catalog.ts", "utf8");
+  const row = catalog.split("\n").find((line) => line.includes('["clitic-clusters"'));
+  assert.ok(row);
+  for (const target of ["clitic-combinations", "lhe-vs-o", "lhe-vs-o-a"]) {
+    assert.ok(row.includes(target), "clitic-clusters catalog row missing " + target);
+  }
+});
