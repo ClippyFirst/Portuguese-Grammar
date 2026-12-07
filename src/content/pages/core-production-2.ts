@@ -44,7 +44,8 @@ export const pages: GrammarPage[] = [
     definition: "Lhe — клітична форма третьої особи для типових непрямих додатків; o, a, os, as — форми прямого додатка.",
     uses: [
       { title: "Непрямий додаток", body: "Lhe відповідає аргументу, який у відповідній дієслівній рамці є непрямим.", examples: [ex("Dei-lhe o livro.", "Я дав/дала йому/їй книжку.")] },
-      { title: "Прямий додаток", body: "O/a замінює прямий додаток.", examples: [ex("Vi-o ontem.", "Я бачив/бачила його вчора.", { variety: "PT" })] }
+      { title: "Прямий додаток", body: "O/a замінює прямий додаток у стандартній парадигмі третьої особи.", examples: [ex("Vi-o ontem.", "Я бачив/бачила його вчора.", { variety: "PT" })] },
+      { title: "Варіантне lhe як прямий додаток у PT-BR", body: "У частині бразильських різновидів lhe може позначати адресата você як прямий додаток: це не канонічне датівне вживання, а варіантна перебудова системи звертання. Вона не поширена однаково в усій Бразилії.", examples: [ex("Eu lhe vi ontem.", "Я бачив/бачила вас учора.", { variety: "BR", register: "colloquial", note: "Варіант accusative lhe, засвідчений у частині різновидів PT-BR; не узагальнюйте на всю Бразилію." })] }
     ],
     examples: [ex("Expliquei-lhe o problema.", "Я пояснив/пояснила йому/їй проблему."), ex("Conheço-o bem.", "Я добре його знаю.", { variety: "PT" })],
     mistakes: [mistake("замінювати будь-яке «йому/його» одним португальським займенником","визначати синтаксичну роль аргумента та керування дієслова","Український відмінок не є прямою таблицею португальських клітик.","predicted-l1-transfer","high")],
@@ -52,7 +53,8 @@ export const pages: GrammarPage[] = [
     sources: [
       { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. I", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-i/" },
       { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-ii/" },
-      { label: "Camões — Referencial Camões PLE", url: "https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple" }
+      { label: "Camões — Referencial Camões PLE", url: "https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple" },
+      { label: "Thiago Laurentino de Oliveira (2020) — O processamento dos clíticos te e lhe no português brasileiro", url: "https://doi.org/10.5935/2079-312X.20200016" }
     ],
     regional: "У базовій європейській нормі lhe/lhes — непрямі клітики, а o/a/os/as — прямі. У частині різновидів PT-BR, однак, lhe може функціонувати і як прямий додаток 2-ї особи (наприклад, Eu lhe vi), паралельно з te та você. Це регіонально й соціолінгвістично варіативне вживання, а не універсальна бразильська модель і не нейтральна заміна o/a в усіх контекстах.",
   }),
@@ -303,7 +305,9 @@ export const pages: GrammarPage[] = [
     sources: [
       { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. I", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-i/" },
       { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-ii/" },
-      { label: "Camões — Referencial Camões PLE", url: "https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple" }
+      { label: "Camões — Referencial Camões PLE", url: "https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple" },
+      { label: "Ana Castro (2006) — Sobre possessivos simples em português", url: "https://apl.pt/wp-content/uploads/2018/01/ana_castro_2_2006.pdf" },
+      { label: "Associação Portuguesa de Linguística (2000) — Os possessivos em português europeu e português brasileiro", url: "https://apl.pt/wp-content/uploads/2017/12/2000-48.pdf" }
     ],
     regional: "У PT-PT препозитивний присвійний зазвичай уживається з означеним артиклем (o meu livro); у PT-BR артикль перед таким присвійним часто факультативний (meu livro / o meu livro). Комбінації вказівного з препозитивним присвійним, як este meu livro, засвідчені; не поширюйте заборону o este livro на всі поєднання вказівного й присвійного."
   }),
