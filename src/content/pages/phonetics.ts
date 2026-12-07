@@ -63,7 +63,7 @@ export const pages: GrammarPage[] = [
     titleUk: "Наголос як фонологічна властивість", titlePt: "Acento e prosódia", titleEn: "Stress and prosody",
     summary: "Наголошений склад, ритм і зв'язок наголосу з акцентуацією.",
     aliases: ["наголос","stress","prosody","acento","prosódia"],
-    related: ["stress-phonology","phonetics-overview","vowels-phonetics"],
+    related: ["phonetics-overview","vowels-phonetics"],
     status: "draft",
     intro: "Графічний акцент і фонетичний наголос — різні речі. Повнозначні лексеми зазвичай мають лексичний наголос, але не кожен наголос позначений на письмі. Клітики та деякі багатослівні конструкції треба аналізувати окремо. Діакритика допомагає показати місце наголосу або якість голосного там, де це потрібно правилами орфографії.",
     formulas: [{ label: "Класи", pattern: "oxítona / paroxítona / proparoxítona", note: "Назви описують положення наголосу від кінця слова." }],
