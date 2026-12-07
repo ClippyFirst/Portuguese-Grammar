@@ -357,7 +357,7 @@ export const pages: GrammarPage[] = [
           ["ir", "vá", "vás", "vamos", "vão"],
           ["haver", "haja", "hajas", "hajamos", "hajam"],
           ["saber", "saiba", "saibas", "saibamos", "saibam"],
-          ["dar", "dê", "dês", "demos", "dêem"],
+          ["dar", "dê", "dês", "demos", "deem"],
           ["fazer", "faça", "faças", "façamos", "façam"],
           ["dizer", "diga", "digas", "digamos", "digam"],
           ["ter", "tenha", "tenhas", "tenhamos", "tenham"],
