@@ -1828,7 +1828,14 @@ test("valency examples distinguish selected arguments and government alternation
   const argumentPage = valency.slice(argumentStart, argumentEnd < 0 ? undefined : argumentEnd);
   assert.match(argumentPage, /A Ana pôs o livro\./);
   assert.match(argumentPage, /відновлюється з контексту/);
+  assert.match(argumentPage, /зазвичай неповна/);
   assert.match(argumentPage, /вибраний локативний аргумент/);
+  assert.match(argumentPage, /Modificador e complemento oblíquo/);
+
+  const catalog = fs.readFileSync("src/content/catalog.ts", "utf8");
+  const argumentRow = catalog.split("\\n").find((line) => line.includes('["argument-vs-adjunct"'));
+  assert.ok(argumentRow);
+  assert.ok(argumentRow.includes("oblique-complements"));
 
   const production = fs.readFileSync("src/content/pages/valency-production.ts", "utf8");
   const alternationStart = production.indexOf('id: "verb-government-alternations"');
