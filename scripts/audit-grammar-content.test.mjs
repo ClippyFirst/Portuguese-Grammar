@@ -499,6 +499,8 @@ test("AL null oblique arguments preserve verb-selected prepositions and distingu
   const page = source.slice(start, end);
   assert.match(page, /argument.*adjunct|аргумент.*обставин/);
   assert.match(page, /gostar de/);
+  assert.match(page, /не ототожнює його з непрямим додатком.*датівному сенсі/);
+  assert.match(page, /датівний OI.*прийменникові OI/);
   assert.match(page, /PT-PT.*PT-BR|PT-BR.*PT-PT/);
 });
 
