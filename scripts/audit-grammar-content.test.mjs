@@ -1736,3 +1736,22 @@ test("present subjunctive uses current spelling and correct trigger spelling", (
   assert.doesNotMatch(page, /dêem|recomendrar/);
   assert.match(page, /recomendar que/);
 });
+
+
+test("periphrase catalog navigation includes canonical page relationships", () => {
+  const source = fs.readFileSync("src/content/catalog.ts", "utf8");
+  const expected = {
+    "ter-de": ["modality-overview", "infinitive-prepositions"],
+    "haver-de": ["modality-overview", "futuro"],
+    "voltar-a": ["aspect-overview", "infinitive-prepositions"],
+    "comecar-a": ["aspect-overview", "infinitive-prepositions"],
+    "acabar-de": ["aspect-overview", "infinitive-prepositions"],
+    "ir-infinitive": ["verb-system"],
+    "other-periphrases": ["aspect-overview", "complex-predicates"],
+  };
+  for (const [id, related] of Object.entries(expected)) {
+    const row = source.split("\\n").find((line) => line.includes('["' + id + '"'));
+    assert.ok(row, "missing catalog row: " + id);
+    for (const target of related) assert.ok(row.includes(target), id + " missing related target " + target);
+  }
+});
