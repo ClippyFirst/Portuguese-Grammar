@@ -1750,7 +1750,7 @@ test("periphrase catalog navigation includes canonical page relationships", () =
     "other-periphrases": ["aspect-overview", "complex-predicates"],
   };
   for (const [id, related] of Object.entries(expected)) {
-    const row = source.split("\\n").find((line) => line.includes('["' + id + '"'));
+    const row = source.split("\n").find((line) => line.includes('["' + id + '"'));
     assert.ok(row, "missing catalog row: " + id);
     for (const target of related) assert.ok(row.includes(target), id + " missing related target " + target);
   }
