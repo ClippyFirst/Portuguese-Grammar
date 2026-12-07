@@ -1793,4 +1793,9 @@ test("core production pages preserve clitic and determiner variation", () => {
 
   const specificity = block("specificity");
   assert.match(specificity, /related: \["articles-definite","articles-indefinite","generic-reference-articles"\]/);
+
+  const articleOmission = block("article-omission");
+  assert.match(articleOmission, /Vou a casa/);
+  assert.match(articleOmission, /variety: "PT"/);
+  assert.match(articleOmission, /vou para casa/);
 });
