@@ -525,6 +525,8 @@ test("AL VP ellipsis is distinguished from null-object ellipsis and gapping", ()
   assert.match(page, /null object|нульов.*об'єкт/i);
   assert.match(page, /gapping/i);
   assert.match(page, /verbal sequences|дієслівн.*послідовност/);
+  assert.match(page, /неоднозначн.*поверхнев|ambiguous.*surface/i);
+  assert.match(page, /DP-об'єкту.*V-stranding VP-еліпсису/);
 });
 
 test("AL bare nominal guide contrasts generic, existential, institutional and predicative readings", () => {
@@ -549,9 +551,13 @@ test("AL Brazilian topic-subject guide contrasts topic-subject with left disloca
   assert.notEqual(end, -1);
   const page = source.slice(start, end);
   assert.match(page, /Essa casa bate muito sol/);
+  assert.match(page, /O carro furou o pneu/);
+  assert.match(page, /генітивн.*topic-subject|genitive.*topic-subject/i);
+  assert.match(page, /Bate muito sol nessa casa/);
   assert.match(page, /left dislocation|ліва дислокац/);
   assert.match(page, /Essa cidade tem muitos problemas/);
   assert.match(page, /agreement|узгоджен/);
+  assert.match(page, /Munhoz.*Naves|10\.5433\/2237-4876/);
   assert.match(page, /Brazilian Portuguese|PT-BR/);
 });
 
