@@ -249,11 +249,11 @@ export const pages: GrammarPage[] = [
       },
     ],
     formation:
-      "Регулярне правило: взяти 1-шу особу однини *presente do indicativo*, відкинути `-o`, додати закінчення «протилежної» дієвідміни.\n\n`-ar`: `fale, fales, fale, falemos, faleis, falem`\n`-er` / `-ir`: `coma, comas, coma, comamos, comais, comam`; `parta, partas, parta, partamos, partais, partam`\n\nТому `ouço` → `ouça`, `peço` → `peça`, `meço` → `meça`, `perco` → `perca`: основа вже чергується в індикативі.\n\nОрфографія: `ficar` → `fique`; `pagar` → `pague`; `começar` → `comece`; `averiguar` → `averigue`.\n\nСуплетивні / особливі основи треба знати як список: `ser` → `seja`; `estar` → `esteja`; `ir` → `vá`; `haver` → `haja`; `saber` → `saiba`; `dar` → `dê`; `querer` → `queira`; `poder` → `possa`; `ver` → `veja`; `vir` → `venha`; `ter` → `tenha`; `pôr` → `ponha`; `fazer` → `faça`; `dizer` → `diga`; `trazer` → `traga`; `caber` → `caiba`.\n\n`ir` у множині: `vamos, vades, vão`. `dar`: `dê, dês, dê, demos, deis, dêem`.",
+      "Регулярне правило: взяти 1-шу особу однини *presente do indicativo*, відкинути `-o`, додати закінчення «протилежної» дієвідміни.\n\n`-ar`: `fale, fales, fale, falemos, faleis, falem`\n`-er` / `-ir`: `coma, comas, coma, comamos, comais, comam`; `parta, partas, parta, partamos, partais, partam`\n\nТому `ouço` → `ouça`, `peço` → `peça`, `meço` → `meça`, `perco` → `perca`: основа вже чергується в індикативі.\n\nОрфографія: `ficar` → `fique`; `pagar` → `pague`; `começar` → `comece`; `averiguar` → `averigue`.\n\nСуплетивні / особливі основи треба знати як список: `ser` → `seja`; `estar` → `esteja`; `ir` → `vá`; `haver` → `haja`; `saber` → `saiba`; `dar` → `dê`; `querer` → `queira`; `poder` → `possa`; `ver` → `veja`; `vir` → `venha`; `ter` → `tenha`; `pôr` → `ponha`; `fazer` → `faça`; `dizer` → `diga`; `trazer` → `traga`; `caber` → `caiba`.\n\n`ir` у множині: `vamos, vades, vão`. `dar`: `dê, dês, dê, demos, deis, deem`.",
     uses: [
       {
         title: "Воля, прохання, заборона",
-        body: "`querer que`, `pedir que`, `exigir que`, `proibir que`, `sugerir que`, `recomendrar que`, `deixar que`.",
+        body: "`querer que`, `pedir que`, `exigir que`, `proibir que`, `sugerir que`, `recomendar que`, `deixar que`.",
         examples: [
           ex("Peço que esperes um pouco.", "Прошу тебе трохи зачекати."),
           ex("Não quero que saias sozinha.", "Не хочу, щоб ти виходила сама."),
