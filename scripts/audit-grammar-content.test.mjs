@@ -1765,3 +1765,32 @@ test("periphrase catalog navigation includes canonical page relationships", () =
     for (const target of related) assert.ok(row.includes(target), id + " missing related target " + target);
   }
 });
+
+
+test("core production pages preserve clitic and determiner variation", () => {
+  const source = fs.readFileSync("src/content/pages/core-production-2.ts", "utf8");
+  const block = (id) => {
+    const start = source.indexOf('id: "' + id + '"');
+    assert.notEqual(start, -1, "missing page: " + id);
+    const end = source.indexOf("\\n  page({", start + 1);
+    return source.slice(start, end < 0 ? undefined : end);
+  };
+
+  const lhe = block("lhe-vs-o-a");
+  assert.match(lhe, /Eu lhe vi ontem/);
+  assert.match(lhe, /частині бразильських різновидів/);
+  assert.match(lhe, /Laurentino de Oliveira \(2020\)/);
+  assert.match(lhe, /не універсальне бразильське вживання|не універсальна бразильська модель/);
+
+  const determiners = block("determiner-stacking");
+  assert.match(determiners, /este meu livro/);
+  assert.match(determiners, /este livro meu/);
+  assert.match(determiners, /o este livro/);
+  assert.match(determiners, /PT-PT/);
+  assert.match(determiners, /PT-BR/);
+  assert.match(determiners, /Castro \(2006\)/);
+  assert.match(determiners, /Os possessivos em português europeu e português brasileiro/);
+
+  const specificity = block("specificity");
+  assert.match(specificity, /related: \["articles-definite","articles-indefinite","generic-reference-articles"\]/);
+});
