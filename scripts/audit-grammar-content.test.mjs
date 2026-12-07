@@ -1772,7 +1772,7 @@ test("core production pages preserve clitic and determiner variation", () => {
   const block = (id) => {
     const start = source.indexOf('id: "' + id + '"');
     assert.notEqual(start, -1, "missing page: " + id);
-    const end = source.indexOf("\\n  page({", start + 1);
+    const end = source.indexOf("\n  page({", start + 1);
     return source.slice(start, end < 0 ? undefined : end);
   };
 
