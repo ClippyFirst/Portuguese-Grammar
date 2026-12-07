@@ -1833,7 +1833,7 @@ test("valency examples distinguish selected arguments and government alternation
   assert.match(argumentPage, /Modificador e complemento oblíquo/);
 
   const catalog = fs.readFileSync("src/content/catalog.ts", "utf8");
-  const argumentRow = catalog.split("\\n").find((line) => line.includes('["argument-vs-adjunct"'));
+  const argumentRow = catalog.split("\n").find((line) => line.includes('["argument-vs-adjunct"'));
   assert.ok(argumentRow);
   assert.ok(argumentRow.includes("oblique-complements"));
 
