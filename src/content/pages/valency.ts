@@ -290,8 +290,9 @@ url: "https://edu.visl.dk/visl/pt/info/syntaxmanual_2.html",
 note: "Clause constituents, valency and argument/adjunct distinction."
       },
       {
-label: "VISL — Clause types and argument/adjunct distinction",
-url: "https://edu.visl.dk/visl/pt/info/syntaxmanual_2.html"
+label: "Ciberdúvidas — Complemento indireto e complemento oblíquo",
+url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/complemento-indireto-e-complemento-obliquo/30590",
+note: "Критерії розрізнення непрямого додатка й облічного комплемента."
       }
     ],
 formulas: [
