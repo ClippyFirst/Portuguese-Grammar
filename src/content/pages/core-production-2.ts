@@ -11,7 +11,7 @@ export const pages: GrammarPage[] = [
     titleEn: "Definiteness and specificity",
     summary: "Чому означеність і специфічність — не те саме.",
     aliases: ["specificity","definitude","специфічність","означеність"],
-    related: ["articles-definite","articles-indefinite","articles-definite","generic-reference-articles"],
+    related: ["articles-definite","articles-indefinite","generic-reference-articles"],
     status: "draft", origin: "handwritten", depth: "high", ukrainianContrast: "high",
     intro: "Означеність відповідає на питання, чи референт ідентифікований у дискурсі; специфічність — чи мовець має на увазі певний конкретний референт. Не кожна специфічна іменна група є означеною, і переклад українською часто не показує цієї різниці.",
     definition: "Специфічність — властивість іменної групи стосуватися певного конкретного референта з погляду мовця; означеність стосується способу ідентифікації референта в дискурсі.",
@@ -54,7 +54,7 @@ export const pages: GrammarPage[] = [
       { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-ii/" },
       { label: "Camões — Referencial Camões PLE", url: "https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple" }
     ],
-    regional: "У PT-BR система об'єктних займенників у живому мовленні відрізняється від консервативних письмових моделей; не змішуйте нормативну форму клітики з розмовними займенниковими стратегіями.",
+    regional: "У базовій європейській нормі lhe/lhes — непрямі клітики, а o/a/os/as — прямі. У частині різновидів PT-BR, однак, lhe може функціонувати і як прямий додаток 2-ї особи (наприклад, Eu lhe vi), паралельно з te та você. Це регіонально й соціолінгвістично варіативне вживання, а не універсальна бразильська модель і не нейтральна заміна o/a в усіх контекстах.",
   }),
   page({
     id: "personal-infinitive-choice",
@@ -294,10 +294,10 @@ export const pages: GrammarPage[] = [
     definition: "Детермінативна система має власні правила сумісності: артикль, вказівний, присвійний, квантор або неозначений детермінатив можуть займати різні структурні позиції або конкурувати в одній.",
     uses: [
       { title: "Артикль + присвійний", body: "У багатьох стандартних моделях означений артикль і присвійний детермінатив поєднуються.", examples: [ex("o meu livro", "моя книжка"), ex("a nossa casa", "наш будинок")] },
-      { title: "Вказівний + іменна група", body: "Вказівні вже виконують детермінативну функцію, тому не можна механічно додавати ще один конкуруючий детермінатор.", examples: [ex("este livro", "ця книжка"), ex("aquele problema", "та проблема")] },
+      { title: "Вказівний + присвійний", body: "Вказівний не поєднується з артиклем у тій самій позиції (*o este livro*, *este o meu livro*), але може поєднуватися з препозитивним присвійним: *este meu livro*. Постпозиційний присвійний також можливий: *este livro meu*; його інтерпретація та інформаційний фокус можуть відрізнятися.", examples: [ex("este livro", "ця книжка"), ex("este meu livro", "ця моя книжка"), ex("este livro meu", "ця книжка моя / ця книжка з-поміж моїх", { note: "Постпозиція присвійного має окремі референційні та фокусні властивості." })] },
       { title: "Квантор як окрема модель", body: "todo, cada, algum, nenhum та інші елементи мають власну сумісність; вона залежить від лексеми, числа та структури.", examples: [ex("todos os livros", "усі книжки"), ex("cada livro", "кожна книжка"), ex("alguns livros", "деякі книжки")] }
     ],
-    examples: [ex("O meu livro está aqui.", "Моя книжка тут."), ex("Estes livros são novos.", "Ці книжки нові."), ex("Todos os alunos chegaram.", "Усі студенти прийшли.")],
+    examples: [ex("O meu livro está aqui.", "Моя книжка тут."), ex("Meu livro está aqui.", "Моя книжка тут.", { variety: "BR", note: "У PT-BR означений артикль перед препозитивним присвійним часто факультативний." }), ex("Estes livros são novos.", "Ці книжки нові."), ex("Todos os meus livros chegaram.", "Усі мої книжки прийшли."), ex("Todos os alunos chegaram.", "Усі студенти прийшли.")],
     mistakes: [mistake("додавати артикль перед кожним детермінативом або прибирати його перед усіма присвійними", "визначати тип детермінатива та його структурну позицію", "Сумісність не виводиться з українського порядку слів.", "predicted-l1-transfer", "high")],
     ukrainian: "Українська також має обмеження в поєднанні вказівних, присвійних і кількісних слів, але не має португальської артиклевої системи. Порівнювати треба структуру, а не окремі переклади.",
     sources: [
@@ -305,6 +305,6 @@ export const pages: GrammarPage[] = [
       { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-ii/" },
       { label: "Camões — Referencial Camões PLE", url: "https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple" }
     ],
-    regional: "Сумісність окремих детермінативів може залежати від конструкції та різновиду; конкретні варіанти варто фіксувати лише з джерелом."
+    regional: "У PT-PT препозитивний присвійний зазвичай уживається з означеним артиклем (o meu livro); у PT-BR артикль перед таким присвійним часто факультативний (meu livro / o meu livro). Комбінації вказівного з препозитивним присвійним, як este meu livro, засвідчені; не поширюйте заборону o este livro на всі поєднання вказівного й присвійного."
   }),
 ];
