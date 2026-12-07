@@ -113,7 +113,7 @@ export const pages: GrammarPage[] = [
       { title: "Контраст із gapping", body: "Якщо в паралельній частині зникає саме дієслово, це інша конструкція: не використовуйте її як доказ V-stranding VPE.", examples: [ex("A Ana foi de comboio e o Rui de carro.", "Ана поїхала потягом, а Руй — автомобілем.")] },
       { title: "Еліпсис після допоміжного дієслова", body: "Допоміжний компонент залишається, а зміст повної дієслівної групи відновлюється з попереднього контексту.", examples: [ex("Ontem ele não tinha ainda lido esse artigo, mas hoje, quando telefonei, já tinha.", "Учора він ще не прочитав цю статтю, але сьогодні, коли я зателефонував/зателефонувала, уже [прочитав].")] }
     ],
-    examples: [ex("A Ana trouxe o computador e a Paula também trouxe.", "Ана принесла комп'ютер, і Паула теж принесла [його].")],
+    examples: [ex("A Ana trouxe o computador e a Paula também trouxe.", "Ана принесла комп'ютер, і Паула теж принесла.", { note: "Без додаткового контексту це може бути нульовий об'єкт або V-stranding VP-еліпсис; поверхнева форма сама не розрізняє аналізи." })],
     mistakes: [mistake("називати VP ellipsis будь-який пропуск дієслова, наприклад Eu fui de comboio, e ele de carro","перевіряти, яка саме складова не вимовлена й чи залишається дієслово/допоміжний компонент; відрізняти VPE від gapping, null object і null complement anaphora","У прикладі Eu fui de comboio, e ele de carro пропущено дієслово в паралельній конструкції (gapping), а не показано той самий тип V-stranding VP ellipsis.","predicted-l1-transfer","high")],
     ukrainian: "Українська також використовує різні типи еліпсису. Не об'єднуйте їх під одним ярликом: визначте, чи пропущено прямий додаток, цілу VP після вимовленого дієслова/допоміжного компонента, чи саме дієслово в паралельній конструкції.",
     sources: [
@@ -182,6 +182,6 @@ export const pages: GrammarPage[] = [
       { label: "Alfa — «O celular acabou a bateria»: uma análise descritiva e formal para o tópico sujeito", url: "https://www.scielo.br/j/alfa/a/8QnqvHDfJmZzbb7zKnpRS6S/?lang=pt" },
       { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: GULBENKIAN_III }
     ],
-    regional: "Цей тип конструкції тут марковано як PT-BR. Не змішуйте його з ordinary topicalização, left dislocation із resumptive pronoun або неузгодженим порядком слів; для PALOP та PT-PT потрібні окремі дані."
+    regional: "Цей тип конструкції тут марковано як PT-BR. Не змішуйте його зі звичайною топікалізацією, лівобічною дислокацією із займенником-повтором або просто незвичним порядком слів; для PALOP та PT-PT потрібні окремі дані."
   })
 ];
