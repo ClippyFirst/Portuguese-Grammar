@@ -89,7 +89,7 @@ export const pages: GrammarPage[] = [
     titleEn: "Clitic clusters",
     summary: "Як поєднуються два ненаголошені займенники та чому форми на кшталт mo, lho, vo-lo не зводяться до простого додавання.",
     aliases: ["подвійні клітики", "clitic clusters", "clitic combinations", "combinação de pronomes"],
-    related: ["object-pronouns", "lhe-vs-o", "clitic-placement", "prepositional-pronouns", "clitics-infinitive"],
+    related: ["object-pronouns", "lhe-vs-o", "lhe-vs-o-a", "clitic-combinations", "clitic-placement", "prepositional-pronouns", "clitics-infinitive"],
     status: "draft", origin: "handwritten", depth: "high", ukrainianContrast: "high",
     intro: "Коли в одному дієслівному комплексі потрібно виразити непрямий і прямий об'єкт, португальська може мати комбінацію двох clitics. У нормативному письмовому PT-PT та історично формалізованих моделях зустрічаються форми на кшталт mo, to, lho, no-lo, vo-lo. Вони не є механічним записом двох незалежних займенників: відбуваються морфофонологічні зміни, а в сучасній PT-BR частина таких комбінацій значно менш продуктивна в живому мовленні.",
     definition: "Clitic cluster — послідовність двох ненаголошених займенникових форм, які реалізують дві аргументні ролі одного предикативного комплексу.",
