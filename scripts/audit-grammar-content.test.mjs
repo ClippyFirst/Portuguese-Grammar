@@ -1837,6 +1837,12 @@ test("valency examples distinguish selected arguments and government alternation
   assert.ok(argumentRow);
   assert.ok(argumentRow.includes("oblique-complements"));
 
+  const obliqueStart = valency.indexOf('id: "oblique-complements"');
+  assert.notEqual(obliqueStart, -1);
+  const obliqueEnd = valency.indexOf("\n  {", obliqueStart + 1);
+  const obliquePage = valency.slice(obliqueStart, obliqueEnd < 0 ? undefined : obliqueEnd);
+  assert.match(obliquePage, /Ciberdúvidas — Complemento indireto e complemento oblíquo/);
+
   const production = fs.readFileSync("src/content/pages/valency-production.ts", "utf8");
   const alternationStart = production.indexOf('id: "verb-government-alternations"');
   assert.notEqual(alternationStart, -1);
