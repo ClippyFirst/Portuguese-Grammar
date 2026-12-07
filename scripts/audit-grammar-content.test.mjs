@@ -1853,3 +1853,36 @@ test("valency examples distinguish selected arguments and government alternation
   assert.match(alternationPage, /Eu lembro do nome\./);
   assert.match(alternationPage, /Estudos Linguísticos \(2021\)/);
 });
+
+
+test("regional Portuguese profiles scope tu agreement and African varieties", () => {
+  const source = fs.readFileSync("src/content/pages/regional.ts", "utf8");
+  const block = (id) => {
+    const start = source.indexOf('id: "' + id + '"');
+    assert.notEqual(start, -1, "missing regional page: " + id);
+    const end = source.indexOf("\n  {", start + 1);
+    return source.slice(start, end < 0 ? undefined : end);
+  };
+
+  const comparison = block("pt-br-pt-pt");
+  assert.match(comparison, /tu \+ 3sg або 2sg залежно від регіону/);
+  assert.match(comparison, /Schwenter, Miranda, Pérez & Cataloni \(2024\)/);
+
+  const address = block("tu-voce-regional");
+  assert.match(address, /Ріу-Гранді-ду-Сул/);
+  assert.match(address, /Пара, Мараньян і Сеара/);
+  assert.match(address, /Tu vai hoje\?/);
+  assert.match(address, /частотність узгодження залежить від регіону/);
+  assert.match(address, /Ronan Pereira \(2022\)/);
+
+  const sentenceTypes = block("sentence-type-variation-pt-br-pt-pt");
+  assert.match(sentenceTypes, /tu \+ 2nd or 3rd person/);
+
+  const angola = block("angola");
+  assert.match(angola, /Angolan Portuguese: Its historical development/);
+  const mozambique = block("mozambique");
+  assert.match(mozambique, /Mozambique, The Oxford Handbook/);
+  assert.match(mozambique, /estar a \+ infinitivo не є специфічною рисою/);
+  const pluricentric = block("pluricentric");
+  assert.match(pluricentric, /Que estandardização para o português/);
+});
