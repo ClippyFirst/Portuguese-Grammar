@@ -1724,3 +1724,15 @@ test("regional pronunciation map scopes phonetic claims by region, conditioning 
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/37.pdf"));
   assert.ok(page.includes("id.letras.up.pt/clup/wp-content/uploads/2024/01/121.pdf"));
 });
+
+
+test("present subjunctive uses current spelling and correct trigger spelling", () => {
+  const source = fs.readFileSync("src/content/pages/moods.ts", "utf8");
+  const start = source.indexOf('id: "presente-subjuntivo"');
+  const end = source.indexOf('\n  {', start + 1);
+  assert.notEqual(start, -1);
+  const page = source.slice(start, end < 0 ? undefined : end);
+  assert.match(page, /dê, dês, dê, demos, deis, deem/);
+  assert.doesNotMatch(page, /dêem|recomendrar/);
+  assert.match(page, /recomendar que/);
+});
