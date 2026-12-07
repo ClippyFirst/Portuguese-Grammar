@@ -1818,3 +1818,25 @@ test("clitic cluster production page links to canonical combination pages", () =
     assert.ok(row.includes(target), "clitic-clusters catalog row missing " + target);
   }
 });
+
+
+test("valency examples distinguish selected arguments and government alternations", () => {
+  const valency = fs.readFileSync("src/content/pages/valency.ts", "utf8");
+  const argumentStart = valency.indexOf('id: "argument-vs-adjunct"');
+  assert.notEqual(argumentStart, -1);
+  const argumentEnd = valency.indexOf("\n  {", argumentStart + 1);
+  const argumentPage = valency.slice(argumentStart, argumentEnd < 0 ? undefined : argumentEnd);
+  assert.match(argumentPage, /A Ana pôs o livro\./);
+  assert.match(argumentPage, /відновлюється з контексту/);
+  assert.match(argumentPage, /вибраний локативний аргумент/);
+
+  const production = fs.readFileSync("src/content/pages/valency-production.ts", "utf8");
+  const alternationStart = production.indexOf('id: "verb-government-alternations"');
+  assert.notEqual(alternationStart, -1);
+  const alternationEnd = production.indexOf("\n  draft({", alternationStart + 1);
+  const alternationPage = production.slice(alternationStart, alternationEnd < 0 ? undefined : alternationEnd);
+  assert.match(alternationPage, /Lembro o nome\./);
+  assert.match(alternationPage, /Lembro-me do nome\./);
+  assert.match(alternationPage, /Eu lembro do nome\./);
+  assert.match(alternationPage, /Estudos Linguísticos \(2021\)/);
+});
