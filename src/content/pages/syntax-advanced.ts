@@ -61,7 +61,7 @@ export const pages: GrammarPage[] = [
     related: ["relative-pronouns","prepositions-overview","articles-definite","subordinating"],
     intro: "Відносне речення може обмежувати множину референтів або додавати коментар до вже ідентифікованого референта. Від цього залежить пунктуація та інтерпретація. У складніших моделях важливі прийменник + відносний займенник, cujo та o que.",
     uses: [
-      { title: "Обмежувальне", body: "Визначає, про яких саме членів множини йдеться.", examples: [ex("Os alunos que estudaram passaram.","Студенти, які вчилися, склали іспит.")] },
+      { title: "Обмежувальне", body: "Визначає, про яких саме членів множини йдеться.", examples: [ex("Os alunos que estudaram passaram.","Ті студенти, які вчилися, склали іспит.")] },
       { title: "Пояснювальне", body: "Додає інформацію про вже визначений референт і виділяється комами.", examples: [ex("A Ana, que mora em Lisboa, chegou ontem.","Ана, яка живе в Лісабоні, приїхала вчора.")] },
       { title: "Прийменник + relative", body: "Прийменник залежить від функції відносного компонента.", examples: [ex("A pessoa com quem falei chegou.","Людина, з якою я говорив/говорила, прийшла."),ex("O assunto de que falámos era importante.","Тема, про яку ми говорили, була важливою.")] },
       { title: "cujo", body: "cujo виражає належність і узгоджується з наступним іменником.", examples: [ex("O autor cujo livro li vive aqui.","Автор, чию книжку я прочитав/прочитала, живе тут.")] },
