@@ -174,7 +174,7 @@ export const pages: GrammarPage[] = [
       ex("Acho que ele vem.", "Думаю, що він прийде. (індикатив: судження як зміст думки)"),
       ex("Quero que ele venha.", "Хочу, щоб він прийшов. (кон'юнктив: бажання)"),
       ex("Quando chegares, liga.", "Як приїдеш, зателефонуй.", { variety: "PT" }),
-      ex("Quando você chegar, liga.", "Як приїдеш, зателефонуй.", { variety: "BR" }),
+      ex("Quando você chegar, liga.", "Як приїдеш, зателефонуй.", { variety: "BR", note: "Розмовне змішане узгодження, поширене в PT-BR: займенник você поєднано з формою наказового способу liga (формально узгоджена модель із você — ligue). Це не приклад узгодження tu." }),
       ex("Embora esteja cansada, continua.", "Хоч вона втомилася, продовжує."),
       ex("Falo devagar para que entendas.", "Говорю повільно, щоб ти зрозумів.", { variety: "PT" }),
       ex("Como estava frio, ficámos em casa.", "Оскільки було холодно, ми лишилися вдома.", { variety: "PT" }),
@@ -196,8 +196,8 @@ export const pages: GrammarPage[] = [
     mistakes: [
       mistake(
         "Quando você vai chegar, me liga. (як нейтральне майбутнє в підрядному)",
-        "Quando você chegar, liga. / Quando chegares, liga.",
-        "У часовому підрядному про майбутнє португальська ставить futuro do conjuntivo, не futuro do indicativo й не `ir` + inf як єдину норму.",
+        "Quando você chegar, ligue. (нейтральне узгодження з você) / Quando você chegar, liga. (розмовне змішане узгодження PT-BR) / Quando chegares, liga. (tu, PT-PT)",
+        "У часовому підрядному про майбутнє потрібен futuro do conjuntivo. У головному наказовому реченні узгоджуйте форму з обраним звертанням: `você — ligue`; `tu — liga`. У розмовному PT-BR поширене змішане `você — liga`, але його слід позначати як регістр/варіант, а не подавати як єдину нейтральну модель.",
       ),
       mistake(
         "Embora ela está cansada…",
