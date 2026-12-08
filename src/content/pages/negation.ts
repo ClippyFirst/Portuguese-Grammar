@@ -20,7 +20,7 @@ export const pages: GrammarPage[] = [
       { pt: "Não quero nada.", uk: "Я нічого не хочу." },
       { pt: "Ela não veio.", uk: "Вона не прийшла." },
       { pt: "Não o vi.", uk: "Я його не бачив/бачила.", variety: "PT" },
-      { pt: "Não me interessa.", uk: "Мені байдуже." },
+      { pt: "Não me interessa.", uk: "Мене це не цікавить." },
     ],
     mistakes: [
       {
