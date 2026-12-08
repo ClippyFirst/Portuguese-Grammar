@@ -219,7 +219,7 @@ export const pages: GrammarPage[] = [
     ],
     uses: [
       { title: "Регулярність", body: "sempre і normalmente позначають високу або типову регулярність.", examples: [ex("Ela sempre chega cedo.", "Вона завжди приходить рано.")] },
-      { title: "Нерегулярна повторюваність", body: "às vezes та de vez em quando позначають періодичні, але не постійні випадки.", examples: [ex("Às vezes trabalho de casa.", "Іноді я працюю з дому.")] },
+      { title: "Нерегулярна повторюваність", body: "às vezes та de vez em quando позначають періодичні, але не постійні випадки.", examples: [ex("Às vezes trabalho em casa.", "Іноді я працюю з дому.")] },
       { title: "Низька частотність", body: "raramente та quase nunca позначають рідкісні події.", examples: [ex("Ele raramente cozinha.", "Він рідко готує.")] },
       { title: "Нульова частотність", body: "nunca позначає відсутність випадків і взаємодіє з полярністю речення.", examples: [ex("Nunca fumo.", "Я ніколи не курю.")] }
     ],
