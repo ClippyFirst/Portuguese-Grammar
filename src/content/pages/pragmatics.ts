@@ -25,9 +25,9 @@ export const pages: GrammarPage[] = [
       { label: "Adriano Souza Marinho (2019) — O uso do não no português brasileiro: a atenuação da negação como estratégia de polidez", url: "https://repositorio.ufc.br/bitstream/riufc/54203/1/2019_art_asmarinho.pdf", note: "Огляд пом'якшення заперечення в PT-BR із прикладами, що спираються на Mendes (1996); не незалежне корпусне дослідження." }
     ],
     mistakes: [
-      mistake("Treating every standalone não as an impolite refusal", "Identify what the negative response targets: proposition, request, offer, wording or conversational move", "Саме слово não не визначає ані мовленнєву дію, ані ступінь грубості."),
-      mistake("Assuming indirect refusal is always a grammatical negative clause", "Separate an explicit negative form from a refusal inferred from context", "Відмова може бути непрямою й не містити слова não."),
-      mistake("Generalising PT-BR word-order and gesture findings to all Portuguese varieties", "Label the variety and consult independent PT-PT/PALOP evidence", "Наведені мультимодальні й варіантні спостереження мають чітку сферу джерел — PT-BR.")
+      mistake("Вважати кожне окреме «não» неввічливою відмовою", "Визначати, на що спрямована негативна відповідь: твердження, прохання, пропозицію, формулювання чи сам хід розмови", "Саме слово não не визначає ані мовленнєву дію, ані ступінь грубості."),
+      mistake("Вважати непряму відмову завжди граматично заперечною конструкцією", "Відрізняти явну заперечну форму від відмови, яку виводимо з контексту", "Відмова може бути непрямою й не містити слова não."),
+      mistake("Поширювати дані про порядок слів і жести в PT-BR на всі різновиди португальської", "Позначати різновид і перевіряти окремі дані PT-PT та PALOP", "Наведені мультимодальні й варіантні спостереження мають чітку сферу джерел — PT-BR.")
     ],
     brPt: "У PT-BR досліджено різні позиції clausal não, інтеракційне відхилення та мультимодальні сигнали. Це не означає, що всі мовці або регіони використовують ці моделі однаково.",
     regional: "Не переносіть конкретні функціональні узагальнення про подвійне/поствербальне não та жести з досліджень PT-BR на PT-PT або PALOP. Для PT-PT потрібні окремі дані про відмову, корекцію й інтеракційне заперечення.",
@@ -140,7 +140,7 @@ export const pages: GrammarPage[] = [
     markers: ["posso ajudar", "quer que eu", "aceita", "queres", "se precisar", "faço questão"],
     mistakes: [
       mistake("Quer que eu envio o ficheiro?", "Quer que eu envie o ficheiro?", "Після quer que у підрядній частині потрібен Presente do Conjuntivo."),
-      mistake("Confundir oferta com convite", "Posso levar o documento? / Quer vir comigo?", "У пропозиції мовець надає ресурс або виконує дію; у запрошенні адресата кличуть долучитися."),
+      mistake("Плутати пропозицію з запрошенням", "Posso levar o documento? / Quer vir comigo?", "У пропозиції мовець надає ресурс або виконує дію; у запрошенні адресата кличуть долучитися."),
     ],
     ukrainian: "Українське «можу допомогти?» часто має форму питання, але прагматично це пропозиція, а не запит про здібність. Португальське Posso ajudar? працює так само; контекст і готовність мовця виконати дію визначають акт.",
     tables: [{ caption: "Пропозиція, запрошення, прохання", headers: ["Форма", "Комунікативна дія", "Хто виконує дію?"], rows: [["Posso ajudar?", "пропозиція", "мовець"], ["Quer que eu ajude?", "пропозиція", "мовець для адресата"], ["Quer vir comigo?", "запрошення", "адресат долучається"], ["Pode ajudar-me?", "прохання", "адресат"]] }],
@@ -167,7 +167,7 @@ export const pages: GrammarPage[] = [
     markers: ["concordo", "exatamente", "sem dúvida", "não concordo", "não me parece", "em parte", "no entanto"],
     mistakes: [
       mistake("Sim, concordo não.", "Não, não concordo. / Sim, concordo.", "Відповідь sim/no і твердження про згоду мають бути логічно узгоджені."),
-      mistake("Usar está bem como prova de concordância total", "Distinguir aceitação prática de concordância com a opinião", "Está bem може означати прийняття домовленості, а не згоду з аргументом."),
+      mistake("Вважати está bem доказом повної згоди", "Розрізняти практичне прийняття пропозиції та згоду з думкою", "Está bem може означати прийняття домовленості, а не згоду з аргументом."),
     ],
     ukrainian: "Українське «так, але…» і португальське sim, mas… виконують подібну функцію часткової згоди. Для ввічливої незгоди корисні формули Percebo…, mas… та Não me parece que…, а не лише пряме Não.",
     tables: [{ caption: "Ступені згоди", headers: ["Функція", "Формула", "Тон"], rows: [["повна згода", "Concordo plenamente.", "прямий"], ["підтвердження", "Exatamente.", "сильний"], ["часткова згода", "Em parte, sim, mas…", "дипломатичний"], ["м’яка незгода", "Não me parece.", "обережний"], ["пряма незгода", "Não concordo.", "прямий"]] }],
@@ -219,8 +219,8 @@ export const pages: GrammarPage[] = [
     ],
     markers: ["alguns", "talvez", "bastante", "na verdade", "aliás", "de facto"],
     mistakes: [
-      mistake("Treating every contextual inference as literal meaning", "Separate what is said from what is inferred", "Імплікатура залежить від контексту й може скасовуватися; буквальний зміст лишається."),
-      mistake("Assuming alguns logically means not all", "Alguns can be compatible with todos", "Скалярний висновок «не всі» типовий, але не є логічним наслідком слова alguns."),
+      mistake("Вважати кожен контекстуальний висновок буквальним значенням", "Розрізняти сказане безпосередньо та те, що слухач виводить із контексту", "Імплікатура залежить від контексту й може скасовуватися; буквальний зміст лишається."),
+      mistake("Вважати, що alguns логічно означає «не всі»", "Пам’ятати, що alguns сумісне з todos", "Скалярний висновок «не всі» типовий, але не є логічним наслідком слова alguns."),
     ],
     ukrainian: "Українське «ти вже поїв?» — «я щойно прийшов» може бути непрямою відмовою або поясненням залежно від ситуації. Так само португальська допускає контекстуальний висновок, який не закодований граматично.",
     tables: [{ caption: "Буквальне значення та висновок", headers: ["Висловлення", "Буквально сказано", "Можлива імплікатура"], rows: [["Tenho de acordar cedo.", "Мені рано вставати.", "Не прийду / не залишуся допізна."], ["Alguns vieram.", "Принаймні деякі прийшли.", "Можливо, не всі."], ["Está bastante interessante.", "Досить цікаво.", "Обережна або стримана оцінка."]] }],
