@@ -135,7 +135,7 @@ export const pages: GrammarPage[] = [
     ],
     examples: [
       ex("A pessoa com quem falei chegou.", "Людина, з якою я говорив/говорила, прийшла.", { purpose: "production" }),
-      ex("Não sei a quem devo perguntar.", "Я не знаю, кого/до кого мені слід запитати.", { purpose: "comprehension" }),
+      ex("O colega a quem telefonei não respondeu.", "Колега, якому я телефонував/телефонувала, не відповів.", { purpose: "comprehension" }),
       ex("O professor de quem falei chegou.", "Викладач, про якого я говорив/говорила, прийшов.", { purpose: "contrast" }),
       ex("Quem quiser pode participar.", "Хто хоче, може взяти участь.", { purpose: "contrast" }),
     ],
