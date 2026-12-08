@@ -22,17 +22,26 @@ export const pages: GrammarPage[] = [
     formulas: [
       { pattern: "Declaração + pergunta de confirmação", note: "Спочатку твердження або припущення, потім окреме питання для перевірки." },
       { pattern: "É verdade que ...?", note: "Лексична модель, що прямо кодує перевірку істинності." },
-      { pattern: "..., não é?", note: "Короткий апендикс можливий у відповідних контекстах; його не слід прирівнювати до одного фіксованого англійського шаблону." }
+      { pattern: "..., não é?", note: "Короткий апендикс можливий у відповідних контекстах; його не слід прирівнювати до одного фіксованого англійського шаблону." },
+      { pattern: "Afirmativa + não + verbo", note: "У PT-PT після ствердження можливий повтор дієслова з não: A Joana saiu, não saiu?; це не англійська модель зі зміною полярності." },
+      { pattern: "Negativa + pois não?", note: "У стандартному PT-PT pois não? уживається після заперечного твердження: A Joana não saiu, pois não?; після ствердження ця модель не підходить." },
+      { pattern: "..., né?", note: "У розмовному PT-BR né? — поширений скорочений маркер підтвердження, пов'язаний із não é?; позначайте його регістр." }
     ],
     uses: [
       { title: "Перевірка припущення", body: "Мовець очікує певної відповіді, але залишає співрозмовникові можливість її підтвердити або заперечити.", examples: [ex("Você vem amanhã, não é?", "Ти прийдеш завтра, правда?")] },
       { title: "Уточнення спільного знання", body: "Питання може перевіряти факт, який мовець вважає ймовірним або вже частково відомим обом учасникам.", examples: [ex("A reunião é às três, não é?", "Зустріч о третій, правда?")] },
-      { title: "Обережне підтвердження", body: "Питальна форма може бути способом не нав'язувати твердження як безумовно правильне.", examples: [ex("Ele já saiu, não foi?", "Він уже пішов, чи не так?")] }
+      { title: "Обережне підтвердження", body: "Питальна форма може бути способом не нав'язувати твердження як безумовно правильне.", examples: [ex("Ele já saiu, não foi?", "Він уже пішов, чи не так?")] },
+      { title: "Після ствердження в PT-PT", body: "Можливий як незмінний апендикс não é?, так і повтор дієслова з não. У цій системі не треба механічно копіювати англійське правило про зміну полярності хвостика.", examples: [ex("A Joana saiu, não saiu?", "Жуана пішла, чи не так?"), ex("A Joana saiu, não é?", "Жуана пішла, правда?")] },
+      { title: "Після заперечення в PT-PT", body: "Pois não? може підтверджувати заперечне твердження; у нормативному описі це не універсальний хвостик після будь-якої фрази.", examples: [ex("A Joana não saiu, pois não?", "Жуана не пішла, чи не так?")] },
+      { title: "Розмовне підтвердження в PT-BR", body: "Né? (пов'язане з não é?) дуже поширене в усному бразильському мовленні. Не варто автоматично переносити його в нейтральний формальний текст або плутати з усіма функціями європейського pois não.", examples: [ex("Você vem amanhã, né?", "Ти завтра прийдеш, так?")] }
     ],
     examples: [
       ex("Você vem amanhã, não é?", "Ти прийдеш завтра, правда?", { purpose: "production" }),
       ex("A reunião é às três, não é?", "Зустріч о третій, правда?", { purpose: "comprehension" }),
-      ex("É verdade que ele já saiu?", "Правда, що він уже пішов?", { purpose: "contrast" })
+      ex("É verdade que ele já saiu?", "Правда, що він уже пішов?", { purpose: "contrast" }),
+      ex("A Joana saiu, não saiu?", "Жуана пішла, чи не так?", { purpose: "contrast", variety: "PT" }),
+      ex("A Joana não saiu, pois não?", "Жуана не пішла, чи не так?", { purpose: "comprehension", variety: "PT" }),
+      ex("Você vem amanhã, né?", "Ти завтра прийдеш, так?", { purpose: "production", variety: "BR" })
     ],
     mistakes: [
       mistake("шукати один португальський аналог англійського tag question", "визначати, чи йдеться про підтвердження, уточнення або звичайне полярне питання", "Португальська використовує кілька конструкцій, і їхня природність залежить від контексту."),
@@ -40,8 +49,8 @@ export const pages: GrammarPage[] = [
       mistake("механічно перекладати українське «правда?» однією часткою в усіх ситуаціях", "обирати конструкцію за типом взаємодії зі співрозмовником", "Формули підтвердження мають різну стилістичну та дискурсивну поведінку.")
     ],
     ukrainian: "Українське «правда?», «так?», «чи не так?» також може перевіряти вже висловлене припущення. Корисно переносити саме функцію підтвердження, а не припускати повну тотожність набору форм.",
-    regional: "Апендикси й частки підтвердження чутливі до регіону, регістру та усного/писемного каналу. Не слід подавати одну модель як єдиний стандарт для всього португаломовного простору.",
-    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Camões — Referencial Camões PLE", url: CAMOES }, { label: "Ciberdúvidas", url: CIB }]
+    regional: "У PT-PT нормативний опис розрізняє кілька апендиксів, зокрема повтор дієслова з não та pois não? після заперечення. У PT-BR розмовне né? дуже поширене; бразильське pois não? в обслуговуванні — окремий маркер готовності допомогти, а не еквівалент PT-PT хвостика після заперечення. Регіональне pois gostas? не слід подавати як загальну норму PT-PT: джерело описує його як обмежене групою або регіоном.",
+    sources: [{ label: "Ciberdúvidas — As interrogativas tag em português (PT-PT)", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/as-interrogativas-tag-em-portugues/31569" }, { label: "Linguagem.pt — Negation and interrogation (PT-BR né?)", url: "https://linguagem.pt/en/gramatica/negacao-e-interrogacao/" }, { label: "Célia Márcia Gonçalves Nunes Lôbo — A microconstrução pois não no Português Brasileiro (Universidade Federal de Goiás, 2017)", url: "https://repositorio.bc.ufg.br/tedeserver/api/core/bitstreams/ee545420-1867-4717-ae0b-d5c5b607b2f3/content" }, { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Camões — Referencial Camões PLE", url: CAMOES }, { label: "Ciberdúvidas", url: CIB }]
   }),
 
   page({
@@ -58,12 +67,16 @@ export const pages: GrammarPage[] = [
     uses: [
       { title: "Нерозчуте слово", body: "Повтор може виділяти компонент, який мовець не почув або не розпізнав.", examples: [ex("— Encontro às oito. — Às oito?", "— Зустріч о восьмій. — О восьмій?")] },
       { title: "Здивування", body: "Ехо-питання може сигналізувати, що почута інформація суперечить очікуванню мовця.", examples: [ex("— Ele saiu ontem. — Ontem?", "— Він пішов учора. — Учора?")] },
-      { title: "Уточнення референта або числа", body: "Повторений компонент може бути тим, щодо чого потрібна конкретизація.", examples: [ex("— Comprei três. — Três?", "— Я купив три. — Три?")] }
+      { title: "Уточнення референта або числа", body: "Повторений компонент може бути тим, щодо чого потрібна конкретизація.", examples: [ex("— Comprei três. — Três?", "— Я купив три. — Три?")] },
+      { title: "Wh-компонент на місці пропуску", body: "Якщо співрозмовник уже назвав подію, можна перепитати лише невідомий компонент, залишивши wh-слово в позиції відповідного члена. У PT-PT така wh-in-situ модель особливо пов'язана з попереднім контекстом і ехо-інтерпретацією; у PT-BR розподіл ширший, тому вирішальними є також інтонація й дискурс.", examples: [ex("— Vou chegar às três. — Vais chegar a que horas?", "— Я прибуду о третій. — О котрій ти прибудеш?"), ex("— Eu comi... — Você comeu o quê?", "— Я їв... — Ти їв що?")] },
+      { title: "Ехо чи нове інформаційне питання", body: "Порівняйте реактивне Moras onde? після попередньої репліки з нейтральним початковим Onde é que moras? У PT-PT wh-in-situ без попереднього контексту не є нейтральною моделлю; у PT-BR wh-in-situ має ширше вживання і не завжди означає ехо-питання.", examples: [ex("Onde é que moras?", "Де ти живеш?")] }
     ],
     examples: [
       ex("— Encontro às oito. — Às oito?", "— Зустріч о восьмій. — О восьмій?", { purpose: "comprehension" }),
       ex("— Ele saiu ontem. — Ontem?", "— Він пішов учора. — Учора?", { purpose: "production" }),
-      ex("— Comprei três. — Três?", "— Я купив три. — Три?", { purpose: "contrast" })
+      ex("— Comprei três. — Três?", "— Я купив три. — Три?", { purpose: "contrast" }),
+      ex("— Vou chegar às três. — Vais chegar a que horas?", "— Я прибуду о третій. — О котрій ти прибудеш?", { purpose: "comprehension", variety: "PT" }),
+      ex("— Eu comi... — Você comeu o quê?", "— Я їв... — Ти їв що?", { purpose: "contrast", variety: "BR" })
     ],
     mistakes: [
       mistake("вважати ехо-питання просто повторенням без граматичної функції", "розглядати повтор як реактивне питання з конкретною дискурсивною метою", "Інтонація та контекст визначають, що саме перепитується."),
@@ -71,8 +84,8 @@ export const pages: GrammarPage[] = [
       mistake("плутати ехо-питання з риторичним питанням", "визначати, чи мовець справді очікує уточнення", "Риторичне питання може не вимагати відповіді; ехо-питання зазвичай має реактивну інформаційну мету.")
     ],
     ukrainian: "Українська також активно використовує повторення: «— О восьмій. — О восьмій?». Тому функція добре переноситься. Водночас конкретна інтонація та порядок компонентів у португальській мають аналізуватися окремо.",
-    regional: "Ехо-питання особливо чутливі до усної інтонації. Письмовий приклад передає лише частину реактивного значення, тому переклад без контексту може бути неоднозначним.",
-    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Camões — Referencial Camões PLE", url: CAMOES }]
+    regional: "У PT-PT wh-слово в кінцевій позиції зазвичай потребує попереднього мовленнєвого контексту й часто має ехо-функцію. У PT-BR wh-in-situ можливе і в ширшому наборі питальних контекстів; не можна класифікувати кожен такий приклад як ехо. Інтонація допомагає, але її слід аналізувати разом зі структурою та попередньою реплікою.",
+    sources: [{ label: "Universitat Pompeu Fabra — Portuguese Questionnaire: European Portuguese echo questions", url: "https://prosodia.upf.edu/iari/documents/questionnaires/portuguese.pdf" }, { label: "Figueiredo Silva & Grolla — Obligatory WH in situ in Brazilian Portuguese", url: "https://www2.iel.unicamp.br/webdocs/iel/romanianova/abstracts%202010/Definitivos/FIGUEIREDO%20SILVA%20Maria%20Cristina%20%26%20GROLLA%20Elaine.pdf" }, { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Camões — Referencial Camões PLE", url: CAMOES }]
   }),
 
   page({
@@ -90,13 +103,16 @@ export const pages: GrammarPage[] = [
       { title: "Коротка відповідь", body: "У діалозі відповідь може містити лише інформаційно потрібний компонент.", examples: [ex("— Quem vem? — A Ana.", "— Хто прийде? — Ана.")] },
       { title: "Номінальна реакція", body: "Іменна група може функціонувати як самостійна репліка.", examples: [ex("Que surpresa!", "Яка несподіванка!")] },
       { title: "Заголовок або напис", body: "У писемному жанрі дієслово часто не потрібне для виконання номінативної функції.", examples: [ex("Entrada principal.", "Головний вхід.")] },
-      { title: "Еліптичний контекст", body: "Частину предикації можна не повторювати, якщо її легко відновити з попереднього висловлення.", examples: [ex("Eu, amanhã; ele, hoje.", "Я — завтра; він — сьогодні.")] }
+      { title: "Еліптичний контекст", body: "Частину предикації можна не повторювати, якщо її легко відновити з попереднього висловлення.", examples: [ex("Eu, amanhã; ele, hoje.", "Я — завтра; він — сьогодні.")] },
+      { title: "Прикметникова відповідь", body: "У діалозі коротка прикметникова група може оцінювати вже названий предмет: — Como é o autocarro novo? — Muito giro. Такий фрагмент функціонує як предикативна відповідь; не потрібно механічно вставляти в кожну подібну репліку одне й те саме пропущене дієслово.", examples: [ex("— Como é o autocarro novo? — Muito giro.", "— Який новий автобус? — Дуже гарний.")] },
+      { title: "Фрагмент не завжди означає еліпсис", body: "Самостійна номінальна реакція на зразок Que surpresa! може бути повноцінним висловленням у своєму жанрі, а не обов'язково реченням із доведеним нульовим дієсловом. Аналіз залежить від конструкції та контексту.", examples: [ex("Que surpresa!", "Яка несподіванка!")] }
     ],
     examples: [
       ex("— Quem vem? — A Ana.", "— Хто прийде? — Ана.", { purpose: "production" }),
       ex("Que surpresa!", "Яка несподіванка!", { purpose: "comprehension" }),
       ex("Entrada principal.", "Головний вхід.", { purpose: "contrast" }),
-      ex("Eu, amanhã; ele, hoje.", "Я — завтра; він — сьогодні.", { purpose: "comprehension" })
+      ex("Eu, amanhã; ele, hoje.", "Я — завтра; він — сьогодні.", { purpose: "comprehension" }),
+      ex("— Como é o autocarro novo? — Muito giro.", "— Який новий автобус? — Дуже гарний.", { purpose: "contrast" })
     ],
     mistakes: [
       mistake("виправляти кожне бездієслівне висловлення до повного речення", "визначати жанр, діалогічний контекст та відновлюваність пропущених компонентів", "Контекстуально повноцінний фрагмент не обов'язково є помилкою."),
@@ -105,7 +121,7 @@ export const pages: GrammarPage[] = [
     ],
     ukrainian: "Українська також має короткі відповіді, заголовки та еліптичні конструкції. Тому головна пастка — не відсутність самої категорії, а спокуса вважати повне речення єдиною нейтральною моделлю.",
     regional: "Частотність фрагментів сильно залежить від жанру й каналу. Розмовне мовлення, повідомлення, заголовки та вивіски мають різні норми повноти.",
-    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: G2 }, { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Ciberdúvidas", url: CIB }]
+    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: G2 }, { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Elon.io — Sentence fragments and verbless responses in European Portuguese", url: "https://elon.io/grammar/portuguese-portugal/sentences/sentence-fragments" }, { label: "Ciberdúvidas", url: CIB }]
   }),
 
   page({
@@ -127,12 +143,15 @@ export const pages: GrammarPage[] = [
     uses: [
       { title: "Побажання", body: "Мовець виражає бажану ситуацію без подання її як установленого факту.", examples: [ex("Que tudo corra bem!", "Нехай усе пройде добре!")] },
       { title: "Сильне бажання", body: "Oxalá та tomara que прямо маркують бажання або надію.", examples: [ex("Oxalá ele chegue a tempo.", "Хотілося б, щоб він вчасно приїхав.")] },
-      { title: "Експресивне побажання", body: "Формула може бути короткою й інтонаційно самодостатньою.", examples: [ex("Que seja feliz!", "Нехай буде щасливий!")] }
+      { title: "Експресивне побажання", body: "Формула може бути короткою й інтонаційно самодостатньою.", examples: [ex("Que seja feliz!", "Нехай буде щасливий!")] },
+      { title: "Бажання про себе або про іншу особу", body: "Формула Quem me dera може поєднуватися з інфінітивом, коли бажана дія стосується самого мовця: Quem me dera ter mais tempo! Якщо названо іншу особу, можливе підрядне речення з que: Quem me dera que fosses feliz! У випадку однакового суб'єкта інфінітив часто простіший і природніший, хоча варіант із que не слід оголошувати автоматично неграматичним.", examples: [ex("Quem me dera ter mais tempo!", "От би мені мати більше часу!"), ex("Quem me dera que fosses feliz!", "От би ти був/була щасливий/щаслива!")] }
     ],
     examples: [
       ex("Que tudo corra bem!", "Нехай усе пройде добре!", { purpose: "production" }),
       ex("Oxalá ele chegue a tempo.", "Хотілося б, щоб він вчасно приїхав.", { purpose: "comprehension" }),
-      ex("Tomara que não chova.", "Сподіваюся, що не буде дощу.", { purpose: "contrast" })
+      ex("Tomara que não chova.", "Сподіваюся, що не буде дощу.", { purpose: "contrast" }),
+      ex("Quem me dera ter mais tempo!", "От би мені мати більше часу!", { purpose: "contrast" }),
+      ex("Quem me dera que fosses feliz!", "От би ти був/була щасливий/щаслива!", { purpose: "comprehension" })
     ],
     mistakes: [
       mistake("вважати conjuntivo автоматично «способом бажання»", "визначати тригер і комунікативну функцію конструкції", "Conjuntivo має ширший спектр модальних і синтаксичних уживань."),
@@ -141,7 +160,7 @@ export const pages: GrammarPage[] = [
     ],
     ukrainian: "Українська має «нехай», «хай», «хотілося б», «сподіваюся, що» та інші засоби побажання. Тому корисно порівнювати функції, але не шукати прямого морфологічного відповідника conjuntivo.",
     regional: "Побажальні формули мають різну частотність і стилістичне забарвлення. Розмовні моделі не слід переносити як нейтральні у всі жанри; PT-BR/PT-PT відмінності треба описувати для конкретної формули.",
-    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: G2 }, { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Camões — Referencial Camões PLE", url: CAMOES }]
+    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: G2 }, { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. III", url: G3 }, { label: "Ciberdúvidas — «Quem me dera que fosses feliz» (frases optativas)", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/quem-me-dera-que-fosses-feliz/34970" }, { label: "Ciberdúvidas — «Quem me dera» + infinitivo vs. conjuntivo", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/quem-me-dera--infinitivo-vs-conjuntivosubjuntivo/19256" }, { label: "Universidade de Coimbra — Actos Ilocutórios Expressivos em Português (frases optativas)", url: "https://www.uc.pt/uid/celga/recursosonline/dissertacoes/dissertacoesdemestrado/silveriamariaramospalrilha" }, { label: "Camões — Referencial Camões PLE", url: CAMOES }]
   }),
 
   page({
@@ -163,12 +182,14 @@ export const pages: GrammarPage[] = [
     uses: [
       { title: "Пропозиція спільної дії", body: "Мовець включає себе до групи й пропонує виконати дію разом.", examples: [ex("Vamos começar.", "Почнімо.")] },
       { title: "Заклик", body: "Форма може набувати риторичного або публічного характеру, коли адресатів багато.", examples: [ex("Vamos trabalhar juntos.", "Працюймо разом.")] },
-      { title: "Організація наступного кроку", body: "У розмові хортативність може просто переходити до запропонованої дії.", examples: [ex("Vejamos o que acontece.", "Подивімося, що станеться.")] }
+      { title: "Організація наступного кроку", body: "У розмові хортативність може просто переходити до запропонованої дії.", examples: [ex("Vejamos o que acontece.", "Подивімося, що станеться.")] },
+      { title: "Не кожне vamos є хортативом", body: "Порівняйте Vamos ao mercado, де йдеться про рух до місця, з Vamos começar, де мовець пропонує спільну дію. Вирішальними є значення всієї конструкції та контекст, а не сама форма vamos. Деякі усталені сполуки на зразок vamos ver або vamos dizer можуть також організовувати дискурс, а не буквально описувати рух чи спільну дію.", examples: [ex("Vamos ao mercado.", "Ми йдемо на ринок."), ex("Vamos começar.", "Почнімо.")] }
     ],
     examples: [
       ex("Vamos começar.", "Почнімо.", { purpose: "production" }),
       ex("Vamos trabalhar juntos.", "Працюймо разом.", { purpose: "comprehension" }),
-      ex("Vejamos o que acontece.", "Подивімося, що станеться.", { purpose: "contrast" })
+      ex("Vejamos o que acontece.", "Подивімося, що станеться.", { purpose: "contrast" }),
+      ex("Vamos ao mercado.", "Ми йдемо на ринок.", { purpose: "contrast" })
     ],
     mistakes: [
       mistake("вважати vamos + infinitivo лише майбутнім часом", "визначати, чи конструкція прогнозує подію, чи пропонує спільну дію", "Той самий формальний матеріал може мати різну функцію залежно від контексту."),
@@ -177,7 +198,7 @@ export const pages: GrammarPage[] = [
     ],
     ukrainian: "Українська має «давайте почнемо», «почнімо», «ходімо» та інші спонукальні моделі. Аналогія особливо корисна для поняття спільної дії, але португальські конструкції не слід класифікувати лише за українським перекладом.",
     regional: "Частотність і стилістика моделей типу vamos та vejamos залежать від жанру, регіону й ситуації. Одна конструкція може мати директивне, пропозитивне або дискурсивне прочитання.",
-    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: G2 }, { label: "Camões — Referencial Camões PLE", url: CAMOES }, { label: "Ciberdúvidas", url: CIB }]
+    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: G2 }, { label: "Travis & Silveira — The Role of Frequency in First-Person Plural Variation in Brazilian Portuguese (hortative constructions in Fortaleza speech)", url: "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/e8011a61-5541-4b53-a5cf-7da712ea6f33/content" }, { label: "Camões — Referencial Camões PLE", url: CAMOES }, { label: "Ciberdúvidas", url: CIB }]
   }),
 
   page({
@@ -198,7 +219,7 @@ export const pages: GrammarPage[] = [
     ],
     uses: [
       { title: "Регулярність", body: "sempre і normalmente позначають високу або типову регулярність.", examples: [ex("Ela sempre chega cedo.", "Вона завжди приходить рано.")] },
-      { title: "Нерегулярна повторюваність", body: "às vezes та de vez em quando позначають періодичні, але не постійні випадки.", examples: [ex("Às vezes trabalho de casa.", "Іноді я працюю з дому.")] },
+      { title: "Нерегулярна повторюваність", body: "às vezes та de vez em quando позначають періодичні, але не постійні випадки.", examples: [ex("Às vezes trabalho em casa.", "Іноді я працюю з дому.")] },
       { title: "Низька частотність", body: "raramente та quase nunca позначають рідкісні події.", examples: [ex("Ele raramente cozinha.", "Він рідко готує.")] },
       { title: "Нульова частотність", body: "nunca позначає відсутність випадків і взаємодіє з полярністю речення.", examples: [ex("Nunca fumo.", "Я ніколи не курю.")] }
     ],
@@ -293,40 +314,31 @@ export const pages: GrammarPage[] = [
 
   page({
     id: "compound-adjectives", slug: "compound-adjectives", category: "adjectives",
-    titleUk: "Складні прикметники",
-    titlePt: "Adjetivos compostos",
-    titleEn: "Compound adjectives",
-    summary: "Як кілька основ утворюють одну прикметникову одиницю.",
+    titleUk: "Складні прикметники", titlePt: "Adjetivos compostos", titleEn: "Compound adjectives",
+    summary: "Структура складених прикметників, їхнє узгодження, написання через дефіс і лексикалізація.",
     aliases: ["складні прикметники", "compound adjectives", "adjetivos compostos"],
-    related: ["word-formation-affixes", "adjective-agreement", "hyphenation", "adjective-substantivisation"],
+    related: ["word-formation-affixes", "adjective-agreement", "adjective-position", "adjective-substantivisation"],
     status: "draft", origin: "handwritten", depth: "high", ukrainianContrast: "high",
-    intro: "Складний прикметник формується з кількох морфологічних або лексичних компонентів, які функціонують як одна характеристика. Не кожна послідовність двох прикметників є складним словом: треба розрізняти словотвір, вільне словосполучення, лексикалізацію та графічне оформлення.",
-    definition: "Складний прикметник — прикметникова одиниця, утворена з двох або більше компонентів, які разом формують лексикалізовану характеристику.",
-    formulas: [
-      { pattern: "base + base → Adj", note: "Компоненти можуть формувати одну лексичну одиницю." },
-      { pattern: "Adj + Adj", note: "Послідовність двох прикметників не автоматично є складним словом." },
-      { pattern: "component + hyphen + component", note: "Дефіс залежить від конкретної орфографічної моделі, а не від абстрактного правила «два слова = дефіс»." }
-    ],
+    intro: "Складений прикметник утворює одну лексичну або описову одиницю з двох чи більше компонентів. Компоненти можуть бути прикметниковими, іменниковими або іншими основами; написання разом, через дефіс чи окремо залежить від типу утворення та орфографічної конвенції. Не кожне сусідство двох прикметників є складним словом: uma casa grande e bonita — звичайна координація, а luso-brasileiro — складений прикметник.",
+    definition: "Складений прикметник — прикметникова одиниця, утворена поєднанням кількох основ або лексичних компонентів, що функціонують як одна характеристика.",
+    formation: "Розрізняйте координовані прикметники (claro e objetivo), лексикалізовані складення (luso-brasileiro) та колірні сполуки (azul-escuro, verde-garrafa). Узгодження не зводиться до правила «змінюються обидві частини»: воно залежить від внутрішньої структури й того, чи є другий компонент прикметником, іменником або невідмінюваною основою. У сумнівних випадках перевіряйте словникову фіксацію та чинні орфографічні правила.",
     uses: [
-      { title: "Лексикалізована характеристика", body: "Комбінація компонентів може мати спеціалізоване значення, яке не дорівнює простій сумі.", examples: [ex("azul-escuro", "темно-синій")] },
-      { title: "Складена характеристика", body: "Компоненти можуть утворювати назву кольору, властивості або класифікації.", examples: [ex("luso-brasileiro", "лузобразильський / португало-бразильський")] },
-      { title: "Відмежування від словосполучення", body: "Форма без дефіса або з окремим узгодженням може бути звичайною синтаксичною послідовністю.", examples: [ex("uma solução simples e eficaz", "просте й ефективне рішення")] }
+      { title: "Складення з двома прикметниковими компонентами", body: "У низці прозорих сполук обидва компоненти можуть узгоджуватися, але конкретну модель слід перевіряти для лексеми.", examples: [ex("acordo luso-brasileiro / relações luso-brasileiras","португальсько-бразильська угода / португальсько-бразильські відносини"),ex("criança surda-muda / crianças surdas-mudas","глухоніма дитина / глухонімі діти")] },
+      { title: "Колірні сполуки", body: "У складених назвах кольорів морфологічна поведінка залежить від структури: другий компонент може бути іменниковим і не змінюватися.", examples: [ex("tecido azul-escuro / tecidos azul-escuros","темно-синя тканина / темно-сині тканини"),ex("sapatos verde-garrafa","взуття пляшково-зеленого кольору")] },
+      { title: "Лексикалізовані та невідмінювані компоненти", body: "Окремі складені назви кольорів і термінологічні одиниці зберігають невідмінюваний компонент; не переносіть одну модель на всі сполуки.", examples: [ex("uma camisola cor-de-rosa / camisolas cor-de-rosa","рожева кофта / рожеві кофти")] },
+      { title: "Складення проти координації", body: "Координація з'єднує два самостійні прикметники; складений прикметник є однією лексичною одиницею та може мати дефіс.", examples: [ex("um relatório claro e objetivo","зрозумілий і чіткий звіт"),ex("um estudo luso-brasileiro","португальсько-бразильське дослідження")] }
     ],
-    examples: [
-      ex("azul-escuro", "темно-синій", { purpose: "production" }),
-      ex("uma tradição luso-brasileira", "португало-бразильська традиція", { purpose: "comprehension" }),
-      ex("uma solução simples e eficaz", "просте й ефективне рішення", { purpose: "contrast" })
-    ],
+    examples: [ex("um acordo luso-brasileiro","португальсько-бразильська угода"),ex("duas crianças surdas-mudas","дві глухонімі дитини"),ex("tecidos azul-escuros","темно-сині тканини"),ex("flores cor-de-rosa","рожеві квіти")],
     mistakes: [
-      mistake("ставити дефіс між будь-якими двома прикметниками", "визначати, чи є одиниця лексикалізованою складною формою", "Координовані прикметники не стають складним словом лише через сусідство."),
-      mistake("вважати дефіс достатнім критерієм складності", "аналізувати морфологічну та лексичну структуру", "Графіка є сигналом, але не повним визначенням словотвірного статусу."),
-      mistake("автоматично переносити українське написання складних прикметників", "перевіряти португальську орфографічну норму конкретної одиниці", "Словотвірні й графічні правила двох мов не збігаються повністю.")
+      mistake("писати кожне поєднання прикметників через дефіс","відрізняти координацію від лексикалізованого складення","um livro claro e útil — координація, luso-brasileiro — складений прикметник."),
+      mistake("автоматично змінювати обидва компоненти кожного складеного прикметника","перевіряти структуру та словникову модель конкретної сполуки","Іменниковий компонент у назві кольору часто не відмінюється."),
+      mistake("вважати всі назви кольорів однаково відмінюваними","розрізняти azul-escuro та cor-de-rosa / verde-garrafa","Морфологічна поведінка залежить від структури.")
     ],
-    ukrainian: "Українська також має складні прикметники та дефісні моделі, тому поняття знайоме. Небезпека — переносити українське правило дефіса на португальську без перевірки конкретної лексеми.",
-    regional: "Лексикалізовані складні прикметники можуть мати різну частотність і графічні уподобання в жанрах. Орфографічну форму слід перевіряти за актуальною нормою.",
-    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. I", url: G1 }, { label: "Camões — Referencial Camões PLE", url: CAMOES }]
+    ukrainian: "Українські складні прикметники мають власні моделі написання й узгодження. Не переносіть автоматично українське написання через дефіс на португальську; визначайте, чи це координація, словотвірне складення або стійка назва кольору.",
+    brPt: "Загальні принципи складення спільні для PT-BR і PT-PT, але орфографічну форму та продуктивність окремих сполук слід звіряти з актуальним словником і нормою.",
+    regional: "Приклади ілюструють типи структур, а не вичерпний список. Для рідкісних і термінологічних форм словникова перевірка обов'язкова.",
+    sources: [{ label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. I", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-i/" }, { label: "Acordo Ortográfico da Língua Portuguesa — Base XV", url: "https://www.portaldalinguaportuguesa.org/acordo.php?action=acordo&version=1990" }]
   }),
-
   page({
     id: "adjective-substantivisation", slug: "adjective-substantivisation", category: "adjectives",
     titleUk: "Субстантивація прикметників",

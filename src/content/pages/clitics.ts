@@ -54,7 +54,7 @@ export const pages: GrammarPage[] = [
 
 \`você\` граматично третя особа. У писемній нормі об'єкт від \`você\` — \`o/a\` або \`lhe\`. У розмовному PT-BR із \`você\` дуже часто стоїть \`te\`: *Você sabe que eu te amo*. Це змішана, але масова система, а не «помилка початківця». У PT-PT \`tu\` бере \`te\`, \`você\` — \`o/a\` і \`lhe\`.
 
-Множина \`vós\` і клитик \`vos\` у живому мовленні майже зникли; їх заступили \`vocês\` + \`vos\` (Португалія, письмо й частина мовлення) або \`vocês\` + \`te/vocês\` як повна форма (Бразилія).`,
+У сучасному PT-PT \`vocês\` зазвичай поєднується з дієсловом і рефлексивним клитиком 3-ї особи множини (*vocês levantam-se*), але об'єктні форми мають окрему історію: \`vos\` (2pl) зберігається в традиційній моделі й у частині регіонального вжитку, тоді як \`os/as\`, \`lhes\` (3pl) відбивають вирівнювання за \`vocês\`. Описи нормативного статусу цих форм не цілком одностайні, тому не подавайте їх як вільні взаємозамінники без урахування норми та регіону. У PT-BR для множини \`vocês\` у ролі об'єкта часто використовують повну форму (*vi vocês*, *dei o livro a vocês*); розподіл клитиків залежить від регіону й регістру. Див. [Lara Bermejo (2017)](https://doi.org/10.5209/RFRM.55627) та [Selph (2021)](https://repositorio.ulisboa.pt/entities/publication/d4b6a63b-821a-4b1f-a815-fa02add21a0d/full).`,
     uses: [
       {
         title: "Прямий додаток: me, te, o/a, nos, vos, os/as",
@@ -160,7 +160,7 @@ export const pages: GrammarPage[] = [
           ["elas", "as (las, nas)", "lhes", "se", "elas / si"],
           ["vocês", "os/as або vos", "lhes або vos", "se", "vocês"],
         ],
-        note: "Аломорфи lo/la після -r/-s/-z; no/na після носового закінчення. Connosco — PT-PT, conosco — PT-BR.",
+        note: "Аломорфи lo/la після -r/-s/-z; no/na після носового закінчення. Connosco — PT-PT, conosco — PT-BR. У PT-PT `vocês` може поєднуватися з `vos` (2pl) або з `os/as`, `lhes` (3pl): це варіативність узгодження, норми й регіону, а не вільна заміна; див. Lara Bermejo (2017) та Selph (2021).",
         scroll: true,
       },
       {
@@ -279,16 +279,17 @@ export const pages: GrammarPage[] = [
     ],
     formation: `У стандартному написанні дефіс уживається в енклізі та мезоклізі: \`disse-me\`, \`dir-me-á\`. У проклізі клитик пишеться окремо: \`me disse\`, \`não te vi\`.
 
-У складених часах і перифразах клитик може «піднятися» на допоміжне (*tenho-o visto*, *vou-te dizer*) або лишитися на повнозначному (*tenho visto-o* — рідко; *vou dizer-te*). Обидві моделі існують; вибір залежить від різновиду, регістру й того, чи є лівий тригер.`,
+У складених часах клитик стоїть перед допоміжним дієсловом або приєднується до нього: *tenho-o visto*; за наявності тригера проклізи — *não o tenho visto*. Він **не** приєднується до дієприкметника: *tenho visto-o* — неграматично. У перифразах з інфінітивом клитик може піднятися до скінченного дієслова або лишитися при інфінітиві: *vou-te dizer / vou dizer-te*. Вибір позиції залежить від конструкції, тригерів, різновиду й регістру.`,
     uses: [
       {
         title: "Спочатку знайти тригер проклізи",
-        body: `Практичний алгоритм один для обох норм у писемному стандарті: якщо ліворуч від дієслова стоїть заперечення, сполучник \`que\`, відносний чи питальний елемент, неозначений займенник на кшталт \`tudo/alguém\` або прислівник на кшталт \`já/ainda/sempre/também/talvez\` — клитик іде **перед** дієсловом. Тригер пояснює проклізу не списком винятків, а синтаксичним притяганням до оператора.`,
+        body: `Практичний алгоритм для PT-PT: перевірте, чи перед дієслівним комплексом є тригер проклізи — заперечення, сполучник que, відносний або питальний елемент, певна кванторна чи фокусна група (alguém, ninguém, todos, só ele) або відповідний прислівник (já/ainda/sempre/também/talvez). У таких середовищах клитик зазвичай стоїть **перед** дієсловом. У PT-BR прокліза значно ширша й не обмежується тим самим набором тригерів.`,
         examples: [
           ex("Não me telefonou.", "Він мені не зателефонував."),
           ex("O filme que te recomendei esgotou.", "Фільм, який я тобі радив, уже не йде."),
           ex("Quem nos avisou?", "Хто нас попередив?"),
           ex("Já se sabe o resultado.", "Результат уже відомий."),
+          ex("Só ele a entende.", "Лише він її розуміє.", { purpose: "contrast", variety: "PT" }),
         ],
       },
       {
@@ -991,6 +992,29 @@ PT-PT письмо: у цих контекстах *Ele chamou-me*, *Chama-me de
     mistakes: [mistake("Não diz-me isso.", "Não me digas isso. / Não me diga isso.", "Заперечний імператив вимагає проклізи та форми кон'юнктива."), mistake("Diz me a verdade.", "Diz-me a verdade. / Me diz a verdade (BR, розмовне).", "Енкліза потребує дефіса; бразильська прокліза пишеться без нього.")],
     ukrainian: "У перекладі «скажи мені» / «не кажи мені» займенник однаковий, але португальська змінює його позицію: diz-me ↔ não me digas.",
     brPt: "Для PT-BR варто окремо вивчити живу модель Me diz / Me espera / Me ajuda.",
+    sources: [
+      {
+        label: "Martins, A.-M. (2013). A posição dos pronomes pessoais clíticos. In Gramática do Português, vol. II.",
+        note: "Основне довідкове джерело для системи проклізи, енклізи та мезоклізи в PT-PT.",
+      },
+      {
+        label: "Galves, C. & Sandalo, F. (2012). From intonational phrase to syntactic phase: The grammaticalization of enclisis in the history of Portuguese. Lingua 122(8), 952–974.",
+        url: "https://doi.org/10.1016/j.lingua.2012.03.005",
+      },
+      {
+        label: "Costa, J., Fiéis, A. & Lobo, M. (2015). Input variability and late acquisition: clitic misplacement in European Portuguese. Lingua 161, 10–26.",
+        url: "https://doi.org/10.1016/j.lingua.2014.05.009",
+      },
+      {
+        label: "Andrade, A. L. & Carneiro, Z. O. N. (2015). A posição e a colocação de clíticos em predicados complexos: o português brasileiro visto a partir de duas vertentes.",
+        url: "https://doi.org/10.11606/issn.2176-9419.v16ispep125-161",
+      },
+      {
+        label: "Sheehan, M. (2024). Clitic placement in European Portuguese: an anti-V2 requirement.",
+        url: "https://www.dgfs2024.ruhr-uni-bochum.de/dgfs/mam/ag8_sheehan.pdf",
+        note: "Додатковий огляд тригерів проклізи; конференційна доповідь, не нормативний довідник.",
+      },
+    ],
   }),
 
   page({

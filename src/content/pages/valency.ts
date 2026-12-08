@@ -44,10 +44,11 @@ export const pages: GrammarPage[] = [
     titleUk: "Аргумент чи обставина?", titlePt: "Complemento ou modificador?", titleEn: "Argument vs adjunct",
     summary: "Як не називати всі прийменникові групи «обставинами».",
     aliases: ["аргумент","обставина","adjunct","complemento","modificador"],
-    related: ["valency-overview","government-overview","word-order"],
+    related: ["valency-overview","government-overview","oblique-complements","word-order"],
+    sources: [{ label: "Ciberdúvidas — Modificador e complemento oblíquo (2011)", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/modificador-e-complemento-obliquo/29622", note: "Розмежування аргументних облічних компонентів і модифікаторів, зокрема рамки з pôr." }],
     intro: "Не кожна група після дієслова є вільною обставиною. O João mora em Lisboa і O João trabalhou em Lisboa обидва мають місце, але локативний компонент у першому випадку тісніше пов'язаний із предикатом.",
     uses: [
-      { title: "Компонент, пов'язаний із предикатом", body: "Якщо прибрати компонент, структура або значення предиката істотно змінюється.", examples: [ex("A Ana pôs o livro na mesa.","Ана поклала книжку на стіл."),ex("A Ana pôs o livro.","Форма можлива лише в спеціальному контексті.")] },
+      { title: "Компонент, пов'язаний із предикатом", body: "Якщо прибрати компонент, структура або значення предиката істотно змінюється. У звичайному локативному значенні pôr вибирає місце призначення; без вираженого PP рамка зазвичай неповна. Якщо місце залишається невираженим у конкретному контексті, воно відновлюється з контексту, а не стає вільною обставиною.", examples: [ex("A Ana pôs o livro na mesa.","Ана поклала книжку на стіл."),ex("A Ana pôs o livro.","Ана поклала книжку.", { note: "Без PP місця ця форма зазвичай неповна в базовій локативній рамці; можливе контекстне відновлення не перетворює вибраний локативний аргумент на вільну обставину." })] },
       { title: "Вільний модифікатор", body: "Час, спосіб або місце часто можна додати до широкого класу предикатів.", examples: [ex("A Ana trabalhou ontem.","Ана працювала вчора."),ex("A Ana trabalhou em Lisboa ontem.","Ана працювала в Лісабоні вчора.")] },
     ],
     ukrainian: "Українська шкільна традиція часто групує такі компоненти як обставини. Для довідника корисніше окремо показувати, що вибирає дієслово, а що додає мовець.",
@@ -183,5 +184,293 @@ export const pages: GrammarPage[] = [
     ukrainian: "Український переклад може бути однаковим для різних португальських рамок. Саме тому для навчання важливо фіксувати значення, аргументи, прийменник і різновид разом.",
     regional: "Особливо обережно ставтеся до контрастів BR/PT: якщо приклад є типовим для одного різновиду, не подавайте його як універсальну норму всієї португаломовної спільноти.",
     learnerQuestions: ["Яке значення дієслова активне?", "Які аргументи воно вибирає в цьому значенні?", "Чи змінився прийменник або тип доповнення?", "Чи форма маркована різновидом або регістром?", "Чи альтернативна рамка справді синонімічна?"],
+  },
+  {
+id: "oblique-complements",
+slug: "oblique-complements",
+category: "valency",
+titleUk: "Облічні (прийменникові) комплементи",
+titlePt: "Complementos oblíquos",
+titleEn: "Oblique complements",
+summary: "Як відрізнити вибраний прийменниковий аргумент від вільної обставини й об'єктних комплементів.",
+aliases: [
+      "oblique complement",
+      "complemento oblíquo",
+      "прийменниковий аргумент"
+    ],
+related: [
+      "verb-complement-types",
+      "government-overview",
+      "argument-vs-adjunct",
+      "null-oblique-objects",
+      "verb-valency-frames"
+    ],
+status: "draft",
+depth: "high",
+ukrainianContrast: "high",
+intro: "**Oblique complement** (`complemento oblíquo`) — прийменниковий компонент, який у конкретному значенні предиката заповнює вибрану ним позицію. Він не тотожний прямому об'єкту, дативному непрямому об'єкту або будь-якій вільній обставині. Назви й межі функцій у граматиках можуть відрізнятися; для навчання показуйте селекцію предиката та форму реалізації.",
+uses: [
+      {
+title: "Вибраний прийменниковий компонент",
+body: "Предикат відкриває локативну, тематичну або іншу PP-позицію.",
+examples: [
+          {
+pt: "A Ana mora em Lisboa.",
+uk: "Ана живе в Лісабоні."
+          },
+          {
+pt: "O Rui gosta de música.",
+uk: "Руї любить музику."
+          },
+          {
+pt: "Preciso de ajuda.",
+uk: "Мені потрібна допомога."
+          }
+        ]
+      },
+      {
+title: "Контраст із вільною обставиною",
+body: "Час або спосіб часто додається незалежно від валентності конкретного дієслова.",
+examples: [
+          {
+pt: "A Ana trabalhou ontem.",
+uk: "Ана працювала вчора."
+          },
+          {
+pt: "A Ana trabalhou em Lisboa ontem.",
+uk: "Ана працювала в Лісабоні вчора."
+          }
+        ]
+      },
+      {
+title: "PP не завжди є облічним комплементом",
+body: "PP може залежати від іменника/прикметника або бути вільним модифікатором.",
+examples: [
+          {
+pt: "Tenho orgulho de ti.",
+uk: "Я пишаюся тобою."
+          },
+          {
+pt: "O livro na mesa é meu.",
+uk: "Книжка на столі — моя."
+          }
+        ]
+      }
+    ],
+examples: [
+      {
+pt: "Ele depende dos pais.",
+uk: "Він залежить від батьків."
+      },
+      {
+pt: "A Ana pôs o livro na mesa.",
+uk: "Ана поклала книжку на стіл."
+      }
+    ],
+exceptions: "Не визначайте аргумент лише за обов'язковістю: аргументи можуть опускатися в контексті, а деякі обставини потрібні для природної інтерпретації. Використовуйте разом селекцію, значення й контрастні рамки.",
+mistakes: [
+      {
+wrong: "вважати кожну PP після дієслова обставиною",
+right: "перевіряти, чи вибирає її конкретне значення предиката",
+why: "Лексична валентність може вимагати прийменникового аргументу."
+      },
+      {
+wrong: "вважати кожну PP аргументом",
+right: "перевіряти, чи це вільний модифікатор або залежний іншої вершини",
+why: "PP може модифікувати іменник, прикметник або всю клаузу."
+      }
+    ],
+ukrainian: "Українська часто кодує аналогічні відношення відмінком (`залежати від`, `пишатися кимось`), а португальська — прийменником і лексичною моделлю.",
+brPt: "Термінологія й окремі рамки можуть різнитися між PT-BR та PT-PT; не створюйте універсальної таблиці з одного різновиду.",
+regional: "Приклади ілюструють типи; конкретні лексичні рамки перевіряйте за словниками й корпусами.",
+sources: [
+      {
+label: "VISL Portuguese Syntax — Syntax manual",
+url: "https://edu.visl.dk/visl/pt/info/syntaxmanual_2.html",
+note: "Clause constituents, valency and argument/adjunct distinction."
+      },
+      {
+label: "Ciberdúvidas — Complemento indireto e complemento oblíquo",
+url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/complemento-indireto-e-complemento-obliquo/30590",
+note: "Критерії розрізнення непрямого додатка й облічного комплемента."
+      }
+    ],
+formulas: [
+      {
+label: "Типова рамка",
+pattern: "V + P + NP / clause",
+note: "Прийменник може бути частиною лексичної моделі: gostar de, precisar de, morar em."
+      }
+    ],
+markers: [
+      "complemento oblíquo",
+      "regência",
+      "preposição",
+      "argumento",
+      "adjunto"
+    ]
+  },
+  {
+id: "predicative-complements",
+    slug: "predicative-complements",
+    category: "valency",
+    titleUk: "Предикативний комплемент",
+    titlePt: "Complemento predicativo",
+    titleEn: "Predicative complements",
+    summary: "Предикація про підмет або прямий додаток: форми, дієслівні рамки та діагностика.",
+    aliases: ["predicative complement", "complemento predicativo", "subject predicative", "object predicative"],
+    related: ["predicate-structure", "verb-complement-types", "predicative-adjectives", "complex-predicates", "verb-valency-frames"],
+    status: "draft",
+    depth: "high",
+    ukrainianContrast: "high",
+    intro: "**Предикативний комплемент** (complemento predicativo) не називає просто ще одного учасника дії, а приписує властивість, стан, ідентифікацію або характеристику підмету чи прямому додатку. Порівняйте A Ana está cansada — cansada характеризує підмет — і Considero a Ana competente — competente характеризує прямий додаток a Ana. Для аналізу важливо встановити, до якого саме компонента належить предикація.",
+    definition: "У традиційній португальській шкільній термінології розрізняють predicativo do sujeito, який уживається з дієсловом-копулою, і predicativo do complemento direto, який вибирає дієслово transitivo-predicativo разом із прямим додатком. Обидва компоненти є частиною предиката й установлюють відношення предикації, але відрізняються тим, про який саме аргумент висловлюється властивість.",
+    uses: [
+      {
+        title: "Predicativo do sujeito — характеристика підмета",
+        body: "Verbo copulativo (ser, estar, ficar, parecer, permanecer, continuar та ін.) пов'язує підмет із предикативним компонентом. Він може бути групою іменника, прикметника, прийменника або прислівника. Список дієслів не механічний: деякі з них мають і повнозначні, не копульні вживання.",
+        examples: [
+          { pt: "A Maria é professora.", uk: "Марія — викладачка.", note: "Група іменника: професія/ідентифікація підмета." },
+          { pt: "A Ana está cansada.", uk: "Ана втомлена.", note: "Група прикметника: стан підмета." },
+          { pt: "As calças são de ganga.", uk: "Штани з деніму.", note: "Група прийменника: характеристика підмета." },
+          { pt: "O doente está mal.", uk: "Хворому зле.", note: "Група прислівника в традиційному функційному описі." },
+        ],
+      },
+      {
+        title: "Predicativo do complemento direto — характеристика об'єкта",
+        body: "Verbo transitivo-predicativo вибирає прямий додаток і додатковий предикативний компонент, який характеризує саме цей додаток. Типові дієслова: considerar, achar, julgar, declarar, nomear, eleger, apelidar. Не ототожнюйте предикатив із самим прямим додатком.",
+        examples: [
+          { pt: "Considero a Ana competente.", uk: "Вважаю Ану компетентною.", note: "a Ana — прямий додаток; competente — predicativo do complemento direto." },
+          { pt: "Nomearam o Rui diretor.", uk: "Руї призначили директором.", note: "o Rui — прямий додаток; diretor приписує йому статус." },
+          { pt: "Acharam o livro sem interesse nenhum.", uk: "Вони визнали книжку зовсім нецікавою.", note: "Прийменникова група характеризує прямий додаток." },
+          { pt: "Trataram a vizinha por avó.", uk: "До сусідки зверталися як до бабусі.", note: "Прийменниковий предикатив після дієслова tratar." },
+        ],
+      },
+      {
+        title: "Діагностика прямого додатка та предикатива",
+        body: "У Considero a Ana competente групу a Ana можна замінити прямим об'єктним клітиком: Considero-a competente. Клітик замінює прямий додаток, а competente залишається й далі характеризує його. Це корисна діагностика (substituição por clítico), але не універсальний тест для всіх рамок. У копульній конструкції A Ana está cansada такого прямого додатка немає: предикатив приписує стан підмету.",
+        examples: [
+          { pt: "Considero a Ana competente. → Considero-a competente.", uk: "Вважаю Ану компетентною. → Вважаю її компетентною.", note: "Заміна прямого додатка клітиком не усуває предикатив." },
+          { pt: "A Ana está cansada.", uk: "Ана втомлена.", note: "Предикатив стосується підмета, а не прямого додатка." },
+        ],
+      },
+      {
+        title: "Предикатив чи обставина способу",
+        body: "Порівняйте характеристику учасника зі способом виконання дії. cansada у A Ana chegou cansada характеризує стан Ани; rapidamente у A Ana chegou rapidamente описує спосіб прибуття. Водночас прикметник у chegou cansada може аналізуватися як вторинна предикація або як обставинний компонент у різних граматичних рамках; не використовуйте цей приклад як єдиний тест.",
+        examples: [
+          { pt: "A Ana chegou cansada.", uk: "Ана приїхала втомлена.", note: "Вторинна предикація про стан підмета; синтаксичний аналіз залежить від рамки." },
+          { pt: "A Ana chegou rapidamente.", uk: "Ана приїхала швидко.", note: "Прислівник способу описує дію, а не властивість учасника." },
+        ],
+      },
+      {
+        title: "Форма дієслова не визначає функцію сама по собі",
+        body: "Дієслова ser, estar, ficar, andar і continuar можуть мати різні функції залежно від значення та конструкції. Continuamos silenciosos має копульне прочитання, а Continuamos a marcha — повнозначне дієслово з прямим додатком. Аналізуйте конкретне речення, а не лише словниковий список дієслів.",
+        examples: [
+          { pt: "Continuamos silenciosos.", uk: "Ми залишалися мовчазними.", note: "Continuar пов'язує підмет із предикативом." },
+          { pt: "Continuamos a marcha.", uk: "Ми продовжили марш.", note: "Continuar ужито як повнозначне дієслово." },
+        ],
+      },
+    ],
+    examples: [
+      { pt: "Os alunos parecem preparados.", uk: "Учні здаються підготовленими." },
+      { pt: "Declararam a sessão aberta.", uk: "Засідання оголосили відкритим." },
+      { pt: "Considero-a competente.", uk: "Вважаю її компетентною." },
+    ],
+    exceptions: "Не кожен прикметник після дієслова має однаковий аналіз: chegou cansada може трактуватися як вторинна предикація або обставинний компонент залежно від рамки й теорії. Деякі дієслова (estar, ficar, andar, continuar) можуть функціонувати як копульні або як повнозначні; вирішальними є значення та синтаксична рамка.",
+    mistakes: [
+      { wrong: "вважати cansada в A Ana está cansada прямим додатком", right: "визначити, що cansada характеризує підмет", why: "Копульна конструкція поєднує підмет із predicativo do sujeito." },
+      { wrong: "вважати a Ana та competente двома прямими додатками", right: "розрізнити прямий додаток і predicativo do complemento direto", why: "competente приписує властивість a Ana, а не називає другого учасника." },
+      { wrong: "ототожнювати predicativo з прислівником способу", right: "перевіряти, чи описано стан учасника або спосіб дії", why: "competente характеризує Ana; rapidamente описує дію." },
+      { wrong: "класифікувати estar, ficar або continuar лише за списком", right: "аналізувати значення дієслова в конкретній конструкції", why: "Те саме дієслово може мати копульне й повнозначне вживання." },
+    ],
+    ukrainian: "Український складений іменний присудок і конструкції «вважаю її компетентною» дають близькі паралелі. В обох мовах важливо розрізняти учасника, якого характеризують, і сам предикативний компонент; однак синтаксичні назви й критерії шкільних граматик можуть відрізнятися.",
+    brPt: "Наведені функційні розрізнення подано як базовий синтаксичний опис, а не як контраст PT-BR/PT-PT. Не переносіть приклади й термінологію одного шкільного стандарту на всі різновиди без окремих джерел.",
+    regional: "Португальські граматичні школи можуть по-різному аналізувати приклади вторинної предикації та локативні групи після ser/estar. У довіднику такі випадки позначено як залежні від рамки, а не подано як беззаперечні.",
+    sources: [
+      { label: "Ciberdúvidas — Predicativo do sujeito ‘vs.’ complementos", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/predicativo-do-sujeito-vs-complementos/17832", note: "Subject predicative vs direct/indirect complements; predication relation and constituent forms." },
+      { label: "Direção-Geral da Educação — GTA 16: Constituintes da frase e funções sintáticas, p. 8", url: "https://estudoautonomo.dge.mec.pt/sites/default/files/2025-02/GTA%2016_Portugu%C3%AAs.%C2%BA%20ano_tema%204_Constituintes%20da%20frase%20e%20fun%C3%A7oes%20sintaticas.pdf#page=8", note: "Subject and direct-object predicatives, verb classes and constituent groups." },
+      { label: "Dicionário Terminológico — Predicativo do sujeito e verbos copulativos", url: "https://area.dge.mec.pt/gramatica/DT_2008.pdf#page=79", note: "Formal definitions and group types for subject predicatives." },
+      { label: "Ciberdúvidas — Sobre os verbos copulativos (ou predicativos)", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/sobre-os-verbos-copulativos-ou-predicativos/34417", note: "Context-sensitive distinction between copular and transitive-predicative uses." },
+    ],
+    formulas: [
+      { label: "Predicativo do sujeito", pattern: "SUBJECT + COPULAR VERB + PREDICATIVE", note: "ser/estar/ficar/parecer + group nominal, adjectival, prepositional or adverbial." },
+      { label: "Predicativo do complemento direto", pattern: "TRANSITIVE-PREDICATIVE VERB + DIRECT OBJECT + PREDICATIVE", note: "The predicative attributes a property/state to the direct object." },
+    ],
+    markers: [
+      "predicativo do sujeito",
+      "predicativo do complemento direto",
+      "verbo copulativo",
+      "verbo transitivo-predicativo",
+      "predicação",
+      "grupo nominal",
+      "grupo adjetival",
+      "grupo preposicional",
+      "grupo adverbial",
+    ]
+  },
+  {
+    id: "nominal-government", slug: "nominal-government", category: "valency",
+    titleUk: "Керування іменників, прикметників і прислівників",
+    titlePt: "Regência nominal",
+    titleEn: "Nominal government",
+    summary: "Як іменні слова вибирають прийменникове доповнення та чому їхні рамки не завжди повторюють дієслівні.",
+    aliases: ["іменне керування", "regência nominal", "noun government", "nominal government", "керування іменників"],
+    related: ["government-overview", "adjective-government", "noun-complements", "prepositions-overview", "preposition-meaning-contrasts"],
+    status: "draft", depth: "high",
+    intro: "Керування стосується не лише дієслів. Іменник, прикметник або прислівник може вимагати доповнення, яке вводиться певним прийменником: necessidade de ajuda, confiança em alguém, fiel a alguém, perto de casa. Такий зв'язок називають regência nominal. Важливо не плутати його з будь-якою групою de після іменника: у livro de Maria de Maria може позначати власника/відношення, а в necessidade de ajuda група заповнює змістову позицію іменника necessidade.",
+    definition: "Іменне керування — залежність, за якої іменник, прикметник або прислівник ліцензує доповнення, зазвичай прийменникову групу. Прийменник належить до моделі конкретного керівного слова й іноді варіює залежно від значення, типу комплемента, регістру та різновиду.",
+    formulas: [
+      { label: "Іменник + прийменниковий комплемент", pattern: "N + de / a / em / com / por + NP ou infinitivo", note: "necessidade de ajuda; confiança em alguém; respeito pelas regras." },
+      { label: "Прикметник + комплемент", pattern: "ADJ + a / de / em / com / por + NP ou infinitivo", note: "fiel a alguém; capaz de resolver; interessado em música; contente com o resultado." },
+      { label: "Прислівник + комплемент", pattern: "ADV + de / a + NP", note: "perto de casa; relativamente a este tema." }
+    ],
+    uses: [
+      { title: "Керування іменника", body: "Абстрактні іменники часто відкривають позицію для змісту, адресата, об'єкта або джерела почуття/стану. Прийменник треба вивчати з іменником, а не виводити лише з українського відмінка.", examples: [
+        ex("A necessidade de ajuda é evidente.", "Потреба в допомозі очевидна."),
+        ex("Tenho confiança no projeto.", "Я маю довіру до проєкту."),
+        ex("O respeito pelas regras é importante.", "Повага до правил важлива."),
+        ex("A admiração por aquela autora é conhecida.", "Захоплення тією авторкою відоме.")
+      ] },
+      { title: "Керування прикметника", body: "Прикметники також вибирають прийменникові комплементи: capaz de, fiel a, interessado em, contente com. Схожий переклад українською не гарантує однакового прийменника.", examples: [
+        ex("Ela é capaz de resolver o problema.", "Вона здатна розв'язати проблему."),
+        ex("Ele é fiel aos amigos.", "Він відданий друзям."),
+        ex("Estou interessado em linguística.", "Я цікавлюся лінгвістикою."),
+        ex("Ficámos contentes com o resultado.", "Ми були задоволені результатом.")
+      ] },
+      { title: "Керування прислівника", body: "Деякі прислівники та прислівникові вирази також відкривають прийменникову позицію: perto de, longe de, relativamente a. Відрізняйте таке доповнення від вільної обставини місця, якщо структура та значення цього вимагають.", examples: [
+        ex("A estação fica perto do centro.", "Станція розташована поблизу центру."),
+        ex("Relativamente a este assunto, não tenho comentários.", "Щодо цього питання я не маю коментарів.")
+      ] },
+      { title: "Рамка може відрізнятися від спорідненого дієслова", body: "Не припускайте, що іменник автоматично зберігає прийменник дієслова. Порівняйте поважати когось і мати повагу до когось: у португальській verb respeitar може мати прямий додаток, тоді як substantivo respeito часто вводить комплемент через a/por/com тощо залежно від рамки й контексту.", examples: [
+        ex("Respeito as regras.", "Я поважаю правила."),
+        ex("Tenho respeito pelas regras.", "Я маю повагу до правил.")
+      ] },
+      { title: "Керування з варіантністю", body: "Деякі іменні слова допускають більше ніж один прийменник, але це не означає довільного вибору. Необхідний для іменника комплемент може мати різні моделі з іменною групою та інфінітивом; значення і контекст уточнюють вибір.", examples: [
+        ex("Os dados são necessários à análise.", "Дані необхідні для аналізу."),
+        ex("O equipamento é necessário para analisar os resultados.", "Обладнання потрібне, щоб проаналізувати результати."),
+        ex("Tenho dificuldade em aprender esta língua.", "Мені важко вивчати цю мову.")
+      ] }
+    ],
+    examples: [
+      ex("A confiança nos dados é essencial.", "Довіра до даних є необхідною."),
+      ex("Ela está habituada a trabalhar cedo.", "Вона звикла рано працювати."),
+      ex("O documento é referente ao projeto.", "Документ стосується проєкту.")
+    ],
+    mistakes: [
+      mistake("fiel dos amigos", "fiel aos amigos", "У цьому значенні типовою моделлю прикметника fiel є a."),
+      mistake("interessado por música як автоматична заміна interessado em", "interessado em música", "Для значення «зацікавлений у» звичною є рамка interessado em."),
+      mistake("вважати livro de Maria і necessidade de ajuda однаковим типом доповнення", "розрізняти відношення/модифікацію та комплемент, вибраний іменником", "Не кожна прийменникова група після іменника є regência nominal."),
+      mistake("переносити прийменник із спорідненого дієслова на іменник", "перевіряти керування кожної лексеми окремо", "Іменник і дієслово можуть мати різні валентні рамки.")
+    ],
+    ukrainian: "Українські конструкції «потреба в», «довіра до», «відданий комусь», «зацікавлений у» допомагають зрозуміти відношення, але не задають португальський прийменник. Записуйте лексему разом із комплементом: necessidade de, confiança em, fiel a, interessado em.",
+    brPt: "Поняття іменного керування спільне, але окремі моделі й нормативні переваги можуть різнитися. Не маркуйте загальну конструкцію як виключно PT-PT або PT-BR без окремих словникових чи корпусних доказів.",
+    regional: "Приклади демонструють моделі, а не вичерпний список усіх можливих прийменників. Для іменних слів із варіантним керуванням треба звіряти значення та тип комплемента за словником/корпусом.",
+    sources: [
+      { label: "Ciberdúvidas — Regência nominal", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/regencia-nominal/7819", note: "Приклади керування іменників і прикметників, зокрема confidence, respeito, semelhante." },
+      { label: "Ciberdúvidas — O uso das preposições nas regências nominais", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/o-uso-das-preposicoes-nas-regencias-nominais/24570", note: "Варіантність прийменників і залежність від лексеми/типу комплемента." },
+      { label: "Linguagem.pt — Agreement and government", url: "https://linguagem.pt/en/gramatica/concordancia-e-regencia/", note: "Огляд verbal, nominal and adjectival government для PT-PT." },
+      { label: "Ciberdúvidas — A regência de necessário", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/a-regencia-de-necessario/25934", note: "Різні моделі necessário a/para з іменною групою та інфінітивом." },
+      { label: "CESAD/UFS — Introdução à Sintaxe: A Regência", url: "https://cesad.ufs.br/ORBI/public/uploadCatalago/13201528042015Lingua_Portuguesa_I_Aula_7.pdf#page=5", note: "Розрізнення regência nominal і verbal та приклади." }
+    ]
   },
 ];

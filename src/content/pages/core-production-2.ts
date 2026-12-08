@@ -11,13 +11,13 @@ export const pages: GrammarPage[] = [
     titleEn: "Definiteness and specificity",
     summary: "Чому означеність і специфічність — не те саме.",
     aliases: ["specificity","definitude","специфічність","означеність"],
-    related: ["articles-definite","articles-indefinite","articles-definite","generic-reference-articles"],
+    related: ["articles-definite","articles-indefinite","generic-reference-articles"],
     status: "draft", origin: "handwritten", depth: "high", ukrainianContrast: "high",
     intro: "Означеність відповідає на питання, чи референт ідентифікований у дискурсі; специфічність — чи мовець має на увазі певний конкретний референт. Не кожна специфічна іменна група є означеною, і переклад українською часто не показує цієї різниці.",
     definition: "Специфічність — властивість іменної групи стосуватися певного конкретного референта з погляду мовця; означеність стосується способу ідентифікації референта в дискурсі.",
     uses: [
-      { title: "Означений референт", body: "O livro pode вказувати на книгу, яку співрозмовники можуть ідентифікувати.", examples: [ex("O livro está na mesa.", "Книжка на столі.")] },
-      { title: "Специфічний, але не обов'язково означений", body: "Um livro може бути конкретною книжкою в думці мовця, хоча слухач ще не знає, яка саме.", examples: [ex("Procuro um livro que comprei ontem.", "Я шукаю книжку, яку купив/купила вчора.")] }
+      { title: "Означений референт", body: "Форма *o livro* може вказувати на книжку, яку співрозмовники здатні ідентифікувати.", examples: [ex("O livro está na mesa.", "Книжка на столі.")] },
+      { title: "Специфічний, але не обов'язково означений", body: "Форма *um livro* може позначати конкретну книжку, яку має на увазі мовець, хоча слухач ще не знає, про яку саме книжку йдеться.", examples: [ex("Procuro um livro que comprei ontem.", "Я шукаю книжку, яку купив/купила вчора.")] }
     ],
     examples: [ex("Quero comprar um carro.", "Я хочу купити автомобіль."), ex("O carro que comprámos é azul.", "Автомобіль, який ми купили, синій.")],
     mistakes: [mistake("вважати um = неспецифічний, а o = специфічний","розрізняти тип референції та спосіб ідентифікації","Артикль не кодує специфічність як просту бінарну ознаку.","predicted-l1-transfer","high")],
@@ -44,7 +44,8 @@ export const pages: GrammarPage[] = [
     definition: "Lhe — клітична форма третьої особи для типових непрямих додатків; o, a, os, as — форми прямого додатка.",
     uses: [
       { title: "Непрямий додаток", body: "Lhe відповідає аргументу, який у відповідній дієслівній рамці є непрямим.", examples: [ex("Dei-lhe o livro.", "Я дав/дала йому/їй книжку.")] },
-      { title: "Прямий додаток", body: "O/a замінює прямий додаток.", examples: [ex("Vi-o ontem.", "Я бачив/бачила його вчора.", { variety: "PT" })] }
+      { title: "Прямий додаток", body: "O/a замінює прямий додаток у стандартній парадигмі третьої особи.", examples: [ex("Vi-o ontem.", "Я бачив/бачила його вчора.", { variety: "PT" })] },
+      { title: "Варіантне lhe як прямий додаток у PT-BR", body: "У частині бразильських різновидів lhe може позначати адресата você як прямий додаток: це не канонічне датівне вживання, а варіантна перебудова системи звертання. Вона не поширена однаково в усій Бразилії.", examples: [ex("Eu lhe vi ontem.", "Я бачив/бачила вас учора.", { variety: "BR", register: "colloquial", note: "Варіант accusative lhe, засвідчений у частині різновидів PT-BR; не узагальнюйте на всю Бразилію." })] }
     ],
     examples: [ex("Expliquei-lhe o problema.", "Я пояснив/пояснила йому/їй проблему."), ex("Conheço-o bem.", "Я добре його знаю.", { variety: "PT" })],
     mistakes: [mistake("замінювати будь-яке «йому/його» одним португальським займенником","визначати синтаксичну роль аргумента та керування дієслова","Український відмінок не є прямою таблицею португальських клітик.","predicted-l1-transfer","high")],
@@ -52,9 +53,10 @@ export const pages: GrammarPage[] = [
     sources: [
       { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. I", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-i/" },
       { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-ii/" },
-      { label: "Camões — Referencial Camões PLE", url: "https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple" }
+      { label: "Camões — Referencial Camões PLE", url: "https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple" },
+      { label: "Thiago Laurentino de Oliveira (2020) — O processamento dos clíticos te e lhe no português brasileiro", url: "https://doi.org/10.5935/2079-312X.20200016" }
     ],
-    regional: "У PT-BR система об'єктних займенників у живому мовленні відрізняється від консервативних письмових моделей; не змішуйте нормативну форму клітики з розмовними займенниковими стратегіями.",
+    regional: "У базовій європейській нормі lhe/lhes — непрямі клітики, а o/a/os/as — прямі. У частині різновидів PT-BR, однак, lhe може функціонувати і як прямий додаток 2-ї особи (наприклад, Eu lhe vi), паралельно з te та você. Це регіонально й соціолінгвістично варіативне вживання, а не універсальна бразильська модель і не нейтральна заміна o/a в усіх контекстах.",
   }),
   page({
     id: "personal-infinitive-choice",
@@ -181,7 +183,7 @@ export const pages: GrammarPage[] = [
     intro: "Опущення артикля не завжди означає нульовий артикль і не завжди є помилкою. У португальській є конструкції, де іменна група закономірно з'являється без детермінатора, а є випадки, де артикль очікується. Для україномовного студента важливо не переносити українське правило «іменник може стояти сам» на всі контексти.",
     definition: "Опущення артикля — поверхневе явище; граматично треба розрізняти нульову детермінацію, еліптичну структуру та випадки, де артикль не реалізований через властивості конструкції.",
     uses: [
-      { title: "Нуль у сталих моделях", body: "У деяких предикативних та прийменникових моделях голий іменник є частиною звичної конструкції.", examples: [ex("Estou com fome.", "Я голодний/голодна."), ex("Vou a casa.", "Я йду додому.")] },
+      { title: "Нуль у сталих моделях", body: "У деяких предикативних та прийменникових моделях голий іменник є частиною звичної конструкції.", examples: [ex("Estou com fome.", "Я голодний/голодна."), ex("Vou a casa.", "Я йду додому.", { variety: "PT", note: "Це звична європейська модель; у PT-BR зазвичай кажуть vou para casa." })] },
       { title: "Власна назва без артикля", body: "Частина власних назв, зокрема багато міст і деякі країни, функціонує без артикля.", examples: [ex("Moro em Lisboa.", "Я живу в Лісабоні."), ex("Vivo em Portugal.", "Я живу в Португалії.")] },
       { title: "Не плутати з помилковим пропуском", body: "Коли референт уже ідентифікований і конструкція вимагає детермінатора, українська звичка до голого іменника може привести до ненормативної форми.", examples: [ex("Vi o livro ontem.", "Я бачив/бачила книжку вчора.")] }
     ],
@@ -232,7 +234,7 @@ export const pages: GrammarPage[] = [
     titleEn: "Articles with abstract nouns",
     summary: "Як відрізняти абстрактне поняття як тему від конкретного випадку або вияву.",
     aliases: ["абстрактні іменники", "abstract nouns", "nomes abstratos", "артикль з абстракціями"],
-    related: ["zero-article", "articles-definite", "generic-reference-articles", "specificity"],
+    related: ["abstract-nouns", "zero-article", "articles-definite", "generic-reference-articles", "specificity"],
     status: "draft", origin: "handwritten", depth: "high", ukrainianContrast: "high",
     intro: "Абстрактність сама по собі не визначає артикль. Такі іменники, як medo, amor, liberdade або paciência, можуть стояти без артикля в одних конструкціях і з означеним чи неозначеним — в інших. Вирішальними є референція, конструкція, кількісна інтерпретація та контекст.",
     definition: "Вибір детермінатора з абстрактним іменником залежить не від ознаки «абстрактний» як такої, а від того, як мовець структурує референт іменної групи.",
@@ -294,17 +296,19 @@ export const pages: GrammarPage[] = [
     definition: "Детермінативна система має власні правила сумісності: артикль, вказівний, присвійний, квантор або неозначений детермінатив можуть займати різні структурні позиції або конкурувати в одній.",
     uses: [
       { title: "Артикль + присвійний", body: "У багатьох стандартних моделях означений артикль і присвійний детермінатив поєднуються.", examples: [ex("o meu livro", "моя книжка"), ex("a nossa casa", "наш будинок")] },
-      { title: "Вказівний + іменна група", body: "Вказівні вже виконують детермінативну функцію, тому не можна механічно додавати ще один конкуруючий детермінатор.", examples: [ex("este livro", "ця книжка"), ex("aquele problema", "та проблема")] },
+      { title: "Вказівний + присвійний", body: "Вказівний не поєднується з артиклем у тій самій позиції (*o este livro*, *este o meu livro*), але може поєднуватися з препозитивним присвійним: *este meu livro*. Постпозиційний присвійний також можливий: *este livro meu*; його інтерпретація та інформаційний фокус можуть відрізнятися.", examples: [ex("este livro", "ця книжка"), ex("este meu livro", "ця моя книжка"), ex("este livro meu", "ця книжка моя / ця книжка з-поміж моїх", { note: "Постпозиція присвійного має окремі референційні та фокусні властивості." })] },
       { title: "Квантор як окрема модель", body: "todo, cada, algum, nenhum та інші елементи мають власну сумісність; вона залежить від лексеми, числа та структури.", examples: [ex("todos os livros", "усі книжки"), ex("cada livro", "кожна книжка"), ex("alguns livros", "деякі книжки")] }
     ],
-    examples: [ex("O meu livro está aqui.", "Моя книжка тут."), ex("Estes livros são novos.", "Ці книжки нові."), ex("Todos os alunos chegaram.", "Усі студенти прийшли.")],
+    examples: [ex("O meu livro está aqui.", "Моя книжка тут."), ex("Meu livro está aqui.", "Моя книжка тут.", { variety: "BR", note: "У PT-BR означений артикль перед препозитивним присвійним часто факультативний." }), ex("Estes livros são novos.", "Ці книжки нові."), ex("Todos os meus livros chegaram.", "Усі мої книжки прийшли."), ex("Todos os alunos chegaram.", "Усі студенти прийшли.")],
     mistakes: [mistake("додавати артикль перед кожним детермінативом або прибирати його перед усіма присвійними", "визначати тип детермінатива та його структурну позицію", "Сумісність не виводиться з українського порядку слів.", "predicted-l1-transfer", "high")],
     ukrainian: "Українська також має обмеження в поєднанні вказівних, присвійних і кількісних слів, але не має португальської артиклевої системи. Порівнювати треба структуру, а не окремі переклади.",
     sources: [
       { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. I", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-i/" },
       { label: "Fundação Calouste Gulbenkian — Gramática do Português, Vol. II", url: "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-ii/" },
-      { label: "Camões — Referencial Camões PLE", url: "https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple" }
+      { label: "Camões — Referencial Camões PLE", url: "https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple" },
+      { label: "Ana Castro (2006) — Sobre possessivos simples em português", url: "https://apl.pt/wp-content/uploads/2018/01/ana_castro_2_2006.pdf" },
+      { label: "Associação Portuguesa de Linguística (2000) — Os possessivos em português europeu e português brasileiro", url: "https://apl.pt/wp-content/uploads/2017/12/2000-48.pdf" }
     ],
-    regional: "Сумісність окремих детермінативів може залежати від конструкції та різновиду; конкретні варіанти варто фіксувати лише з джерелом."
+    regional: "У PT-PT препозитивний присвійний зазвичай уживається з означеним артиклем (o meu livro); у PT-BR артикль перед таким присвійним часто факультативний (meu livro / o meu livro). Комбінації вказівного з препозитивним присвійним, як este meu livro, засвідчені; не поширюйте заборону o este livro на всі поєднання вказівного й присвійного."
   }),
 ];

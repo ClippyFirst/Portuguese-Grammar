@@ -102,7 +102,7 @@ export const pages: GrammarPage[] = [
       ),
     ],
     ukrainian:
-      "Українська майже не має живого морфологічного кон'юнктива в підрядних (`що він прийде` / `щоб він прийшов` — це інший розподіл: `що` vs `щоб`, а не зміна способу того самого сполучника). Португальське `que` одне, а спосіб на дієслові міняється.\n\nНе шукайте «український умовний» як переклад кон'юнктива: `Penso que venha` якраз *не* норма, на відміну від інтуїції «це ж неточно». Навпаки, думка як твердження — індикатив.",
+      "Українська майже не має живого морфологічного кон'юнктива в підрядних (`що він прийде` / `щоб він прийшов` — це інший розподіл: `що` vs `щоб`, а не зміна способу того самого сполучника). Португальське `que` одне, а спосіб на дієслові міняється.\n\nНе шукайте «український умовний» як переклад кон'юнктива. У нейтральній стандартній моделі афірмативне `penso que` зазвичай поєднується з індикативом (`Penso que ele vem`); `Penso que venha` не слід подавати як базовий відповідник українського «думаю, що він прийде». Водночас вибір способу залежить від значення предиката й контексту, тому не перетворюйте цю тенденцію на абсолютну заборону.",
     brPt:
       "Логіка способу спільна. Терміни: PT-PT *conjuntivo*, PT-BR *subjuntivo*. Частотність `não acho que` + conj. висока в обох. У дуже розмовному PT-BR інколи чути індикатив там, де норма очікує кон'юнктив (`quero que você vem`) — це не стандарт.",
     regional:
@@ -249,11 +249,11 @@ export const pages: GrammarPage[] = [
       },
     ],
     formation:
-      "Регулярне правило: взяти 1-шу особу однини *presente do indicativo*, відкинути `-o`, додати закінчення «протилежної» дієвідміни.\n\n`-ar`: `fale, fales, fale, falemos, faleis, falem`\n`-er` / `-ir`: `coma, comas, coma, comamos, comais, comam`; `parta, partas, parta, partamos, partais, partam`\n\nТому `ouço` → `ouça`, `peço` → `peça`, `meço` → `meça`, `perco` → `perca`: основа вже чергується в індикативі.\n\nОрфографія: `ficar` → `fique`; `pagar` → `pague`; `começar` → `comece`; `averiguar` → `averigue`.\n\nСуплетивні / особливі основи треба знати як список: `ser` → `seja`; `estar` → `esteja`; `ir` → `vá`; `haver` → `haja`; `saber` → `saiba`; `dar` → `dê`; `querer` → `queira`; `poder` → `possa`; `ver` → `veja`; `vir` → `venha`; `ter` → `tenha`; `pôr` → `ponha`; `fazer` → `faça`; `dizer` → `diga`; `trazer` → `traga`; `caber` → `caiba`.\n\n`ir` у множині: `vamos, vades, vão`. `dar`: `dê, dês, dê, demos, deis, dêem`.",
+      "Регулярне правило: взяти 1-шу особу однини *presente do indicativo*, відкинути `-o`, додати закінчення «протилежної» дієвідміни.\n\n`-ar`: `fale, fales, fale, falemos, faleis, falem`\n`-er` / `-ir`: `coma, comas, coma, comamos, comais, comam`; `parta, partas, parta, partamos, partais, partam`\n\nТому `ouço` → `ouça`, `peço` → `peça`, `meço` → `meça`, `perco` → `perca`: основа вже чергується в індикативі.\n\nОрфографія: `ficar` → `fique`; `pagar` → `pague`; `começar` → `comece`; `averiguar` → `averigue`.\n\nСуплетивні / особливі основи треба знати як список: `ser` → `seja`; `estar` → `esteja`; `ir` → `vá`; `haver` → `haja`; `saber` → `saiba`; `dar` → `dê`; `querer` → `queira`; `poder` → `possa`; `ver` → `veja`; `vir` → `venha`; `ter` → `tenha`; `pôr` → `ponha`; `fazer` → `faça`; `dizer` → `diga`; `trazer` → `traga`; `caber` → `caiba`.\n\n`ir` у множині: `vamos, vades, vão`. `dar`: `dê, dês, dê, demos, deis, deem`.",
     uses: [
       {
         title: "Воля, прохання, заборона",
-        body: "`querer que`, `pedir que`, `exigir que`, `proibir que`, `sugerir que`, `recomendrar que`, `deixar que`.",
+        body: "`querer que`, `pedir que`, `exigir que`, `proibir que`, `sugerir que`, `recomendar que`, `deixar que`.",
         examples: [
           ex("Peço que esperes um pouco.", "Прошу тебе трохи зачекати."),
           ex("Não quero que saias sozinha.", "Не хочу, щоб ти виходила сама."),
@@ -357,7 +357,7 @@ export const pages: GrammarPage[] = [
           ["ir", "vá", "vás", "vamos", "vão"],
           ["haver", "haja", "hajas", "hajamos", "hajam"],
           ["saber", "saiba", "saibas", "saibamos", "saibam"],
-          ["dar", "dê", "dês", "demos", "dêem"],
+          ["dar", "dê", "dês", "demos", "deem"],
           ["fazer", "faça", "faças", "façamos", "façam"],
           ["dizer", "diga", "digas", "digamos", "digam"],
           ["ter", "tenha", "tenhas", "tenhamos", "tenham"],
@@ -534,9 +534,9 @@ export const pages: GrammarPage[] = [
         title: "quando + майбутня відкрита подія",
         body: "Це не звичне «коли» індикатива. `Quando chego, ligo` — звичка, кожен раз. `Quando chegar, ligo` — один (або конкретний) майбутній приїзд, момент ще не настав.\n\nГоловне речення — майбутнє будь-якої форми: просте `ligarei`, перифраза `vou ligar`, теперішній зі значенням майбутнього `ligo`, наказ `liga`. Не ставте в підрядному індикативне майбутнє: `*quando eu chegarei`.",
         examples: [
-          ex("Quando eu chegar a casa, ligo-te.", "Коли я добереться додому, зателефоную."),
+          ex("Quando eu chegar a casa, ligo-te.", "Коли я дістануся додому, зателефоную тобі."),
           ex("Quando fores a Kyiv, visita a Sofia.", "Коли будеш у Києві, відвідай Софію."),
-          ex("Quando formos vizinhos, vemos-nos mais.", "Коли станемо сусідами, бачитимемось частіше."),
+          ex("Quando formos vizinhos, vemo-nos mais.", "Коли станемо сусідами, бачитимемось частіше.", { variety: "PT" }),
           ex("Quando o vir, digo-lhe.", "Коли його побачу, скажу."),
           ex("Quando ele vier, começamos.", "Коли він прийде, почнемо."),
         ],
@@ -760,6 +760,34 @@ export const pages: GrammarPage[] = [
           ["гіпотеза / контрфакт", "imperfeito do conjuntivo", "Se chovesse, ficava em casa."],
           ["минулий контрфакт", "m.-q.-perf. do conjuntivo", "Se tivesse chovido, teríamos ficado."],
         ],
+      },
+    ],
+    sources: [
+      {
+        label: "Ciberdúvidas — Regra para distinguir o futuro do conjuntivo do infinitivo pessoal",
+        url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/regra-para-distinguir-o-futuro-do-conjuntivo-do-infinitivo-pessoal/13081",
+        note: "Порівнює правильні й неправильні парадигми та синтаксичні контексти.",
+      },
+      {
+        label: "Ciberdúvidas — Verbo ir: «fosse»",
+        url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/verbo-ir-fosse/7580",
+        note: "Пояснює суплетивні форми ser/ir, зокрема futuro do conjuntivo for/formos/forem.",
+      },
+      {
+        label: "Infopédia — conjugação de VER",
+        url: "https://www.infopedia.pt/dicionarios/verbos-portugueses/VER",
+      },
+      {
+        label: "Infopédia — conjugação de VIR",
+        url: "https://www.infopedia.pt/dicionarios/verbos-portugueses/VIR",
+      },
+      {
+        label: "Ciberdúvidas — Damos-vos (elision of final -s in 1pl before enclitic nos)",
+        url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/damos-vos/12339",
+      },
+      {
+        label: "Raposo et al. (2013), Gramática do Português, vol. II, Fundação Calouste Gulbenkian.",
+        note: "Довідкове академічне джерело для системи способів і часових форм португальської.",
       },
     ],
   },
@@ -1545,4 +1573,113 @@ export const pages: GrammarPage[] = [
       },
     ],
   },
+  {
+    id: "indicative-overview",
+    slug: "indicative-overview",
+    category: "moods",
+    titleUk: "Indicativo: огляд дійсного способу",
+    titlePt: "Indicativo: visão geral",
+    titleEn: "Indicative mood overview",
+    summary: "Функція індикатива, система простих і складених часів та взаємодія з контекстом.",
+    aliases: ["індикатив", "дійсний спосіб", "indicativo", "indicative mood", "tempos do indicativo"],
+    related: ["indicative-vs-subjunctive", "presente", "preterito-perfeito", "preterito-imperfeito", "mais-que-perfeito", "futuro", "condicional", "compound-tenses", "tense-aspect", "sequence-of-tenses"],
+    status: "draft",
+    origin: "handwritten",
+    depth: "high",
+    ukrainianContrast: "high",
+    intro: "Indicativo — спосіб, за допомогою якого мовець зазвичай подає пропозицію як твердження або як зміст, прийнятий у поточній перспективі. Це не синонім абсолютної істини чи впевненості: індикатив уживається в повідомленнях про минуле, теперішнє й майбутнє, у прогнозах, припущеннях і деяких епістемічних прочитаннях. Для аналізу розділяйте три питання: який спосіб обрано, який час локалізує ситуацію та який аспект/контекст задає спосіб її подання. Англійське assertion (ствердження) тут означає мовленнєву операцію, а не гарантію фактичної істинності.",
+    definition: "Дійсний спосіб (indicativo) — система особових дієслівних форм, що в типових уживаннях подають пропозицію як стверджуваний або прийнятий зміст. Його часові форми локалізують ситуацію відносно моменту мовлення чи контекстної точки відліку.",
+    formation: "До ядра системи належать presente do indicativo (presente), pretérito perfeito simples, pretérito imperfeito, pretérito mais-que-perfeito, futuro do indicativo та складені форми з ter + particípio. У багатьох граматиках condicional / futuro do pretérito описується поруч з індикативом як часова форма, в інших — як окрема модальна категорія; термінологічна класифікація не цілком однакова. PT-PT переважно використовує назву condicional, PT-BR — futuro do pretérito, але в описах трапляються обидва терміни.",
+    formulas: [
+      { label: "Твердження / подання як прийнятого змісту", pattern: "V + indicativo", note: "Sei que ela trabalha aqui; Acho que ele tem razão." },
+      { label: "Минула завершена подія", pattern: "pretérito perfeito simples", note: "Ontem comprei o livro." },
+      { label: "Фон, стан або звичка в минулому", pattern: "pretérito imperfeito", note: "Quando era criança, lia muito." },
+      { label: "Подія перед минулою точкою", pattern: "tinha + particípio", note: "Quando cheguei, ela já tinha saído." },
+      { label: "Майбутнє та припущення", pattern: "futuro do indicativo", note: "Amanhã estudarei; Será verdade?" },
+    ],
+    uses: [
+      {
+        title: "Indicativo як спосіб твердження",
+        body: "Після предикатів знання, повідомлення або афірмативної думки мовець часто подає підрядну пропозицію як прийнятий зміст. Це не означає, що кожне речення з індикативом обов'язково істинне: йдеться про спосіб представлення пропозиції.",
+        examples: [ex("Sei que ela trabalha aqui.", "Я знаю, що вона тут працює."), ex("Acho que ele tem razão.", "Думаю, він має рацію."), ex("Disseram que o comboio chegou.", "Сказали, що потяг прибув.", { variety: "PT" })],
+      },
+      {
+        title: "Основні прості часові форми",
+        body: "Presente може описувати актуальність, звичку, загальний факт або контекстне майбутнє. Pretérito perfeito подає завершену подію; imperfeito — фон, стан, звичку або процес у минулому; mais-que-perfeito розміщує подію перед іншою минулою точкою; futuro do indicativo локалізує майбутнє й може мати епістемічне (epistémico) значення.",
+        examples: [
+          ex("Trabalho em casa.", "Я працюю вдома."),
+          ex("Ontem comprei um livro.", "Учора я купив/купила книжку."),
+          ex("Quando era criança, lia muito.", "Коли я був/була дитиною, я багато читав/читала."),
+          ex("Quando cheguei, ela já saíra.", "Коли я прийшов/прийшла, вона вже пішла.", { note: "Синтетичний mais-que-perfeito має формальніший/книжний відтінок у сучасному вжитку." }),
+          ex("Amanhã estudarei.", "Завтра я навчатимусь."),
+        ],
+      },
+      {
+        title: "Складені часові форми",
+        body: "Допоміжне ter + particípio утворює різні часові конструкції. Не переносіть значення однієї форми на всі інші: tenho estudado часто описує повторювану або тривалу ситуацію в періоді до теперішнього моменту; tinha estudado — передування минулій точці; terei estudado — завершення до майбутньої точки або припущення про минуле.",
+        examples: [
+          ex("Tenho estudado muito.", "Останнім часом я багато навчаюся."),
+          ex("Quando chegaste, eu já tinha terminado.", "Коли ти прийшов/прийшла, я вже закінчив/закінчила.", { variety: "PT" }),
+          ex("Até amanhã, teremos terminado.", "До завтра ми вже закінчимо."),
+        ],
+      },
+      {
+        title: "Майбутнє й епістемічне припущення",
+        body: "Futuro та condicional можуть мати не лише часову, а й епістемічну або дистанційну інтерпретацію. У Será que ele vem? форма майбутнього ставить питання; Ele estará em casa може означати припущення про теперішнє; Ele teria cerca de vinte anos — приблизну оцінку. Не визначайте значення форми без контексту.",
+        examples: [
+          ex("Será que ele vem hoje?", "Цікаво, чи він сьогодні прийде."),
+          ex("Ele estará em casa a esta hora.", "Він, мабуть, зараз удома."),
+          ex("Nessa altura, ela teria vinte anos.", "Тоді їй, мабуть, було двадцять років."),
+        ],
+      },
+      {
+        title: "Взаємодія з conjuntivo/subjuntivo",
+        body: "Вибір способу залежить від того, як головна конструкція подає підрядну пропозицію, а не від механічного правила про сполучник que. Порівняйте Sei que ele está em casa з Quero que ele esteja em casa. У стандартному вживанні PT-PT та PT-BR ці моделі є базовими; у розмовному PT-BR трапляються варіантні індикативні форми в окремих середовищах, але їх не слід подавати як нейтральну письмову норму.",
+        examples: [
+          ex("Sei que ele está em casa.", "Я знаю, що він удома."),
+          ex("Quero que ele esteja em casa.", "Я хочу, щоб він був удома."),
+          ex("Não acho que ela tenha razão.", "Не думаю, що вона має рацію."),
+        ],
+      },
+    ],
+    examples: [
+      ex("A Ana trabalha aqui todos os dias.", "Ана працює тут щодня."),
+      ex("Quando cheguei, a Ana já tinha saído.", "Коли я прийшов/прийшла, Ана вже пішла."),
+      ex("Será verdade?", "Чи це, мабуть, правда?"),
+    ],
+    mistakes: [
+      mistake("вважати indicativo синонімом абсолютної істини або впевненості", "аналізувати, чи мовець стверджує пропозицію, і окремо визначати її фактичність", "Майбутні та умовні форми можуть виражати припущення."),
+      mistake("змішувати спосіб із часом або видом", "спершу визначити modo, потім часову локалізацію й аспектуальний погляд", "Indicativo не є назвою часу; один спосіб містить кілька часових форм."),
+      mistake("вважати condicional беззаперечно частиною одного й того самого списку часів у всіх граматиках", "позначати термінологічну й теоретичну варіантність", "Різні граматичні традиції класифікують condicional / futuro do pretérito не однаково."),
+    ],
+    ukrainian: "Український дійсний спосіб є корисною функціональною аналогією, але система часових форм та їхні аспектуальні значення не збігаються. Особливо не ототожнюйте українське «зробив» із pretérito perfeito в кожному контексті й не вважайте майбутню форму обов'язково прогнозом.",
+    brPt: "Термінологія різниться: PT-PT — conjuntivo та зазвичай condicional; PT-BR — subjuntivo та часто futuro do pretérito. У розмовному PT-BR можливі варіантні форми індикатива в окремих підрядних контекстах, але розподіл залежить від лексичного предиката, прагматики, регістру й мовця.",
+    regional: "Основна система indicativo спільна для PT-PT і PT-BR, але окремі форми мають різну частотність та функціональний розподіл. Зокрема, синтетичний imperfeito у прогресивних прочитаннях, складені часи й майбутні/умовні форми слід розглядати разом із різновидом і регістром.",
+    tables: [
+      {
+        caption: "Карта часових форм індикатива",
+        headers: ["Форма", "Типова перспектива", "Приклад"],
+        rows: [
+          ["Presente do indicativo", "Актуальність, звичка, загальний факт або контекстне майбутнє", "Trabalho aqui."],
+          ["Pretérito perfeito simples", "Завершена подія в минулому", "Ontem trabalhei."],
+          ["Pretérito imperfeito", "Фон, стан, звичка або процес у минулому", "Quando era criança, lia muito."],
+          ["Pretérito mais-que-perfeito simples", "Передування минулій точці; книжніший/формальніший ужиток", "Quando cheguei, ela já saíra."],
+          ["Futuro do indicativo", "Майбутня подія або епістемічне припущення", "Amanhã estudarei; estará em casa."],
+          ["Pretérito perfeito composto", "Часто повторювана або тривала ситуація в періоді до теперішнього моменту", "Tenho estudado muito."],
+          ["Mais-que-perfeito composto", "Подія перед іншою минулою подією", "Já tinha terminado."],
+          ["Futuro composto", "Завершення до майбутньої точки або припущення про минуле", "Terei terminado."],
+          ["Condicional / futuro do pretérito", "Гіпотеза, дистанція або майбутнє щодо минулого", "Disse que viria."],
+          ["Condicional composto", "Гіпотетичний або припущений минулий результат", "Teria terminado."],
+        ],
+      },
+    ],
+    sources: [
+      { label: "Rui Marques — A unitary account of indicative/subjunctive mood choice (Probus, 2024)", url: "https://doi.org/10.1515/probus-2024-2007" },
+      { label: "Rui Marques — Conversation and mood in European Portuguese (SemDial)", url: "https://www.semdial.org/anthology/Z22-Marques_semdial_0022.pdf" },
+      { label: "M. Ferreira — On the indexicality of Portuguese past tenses", url: "https://mferreira.fflch.usp.br/sites/linguistica.fflch.usp.br/files/inline-files/On%20the%20indexicality%20of%20portuguese%20past%20tenses.pdf" },
+      { label: "Vésela Chérgova — Particularidades do sistema verbal português no indicativo (2009)", url: "http://hdl.handle.net/11222.digilib/114840" },
+      { label: "Portuguese: A Reference Manual — Verb Moods and Tenses", url: "https://acmprofessional.com/wp-content/uploads/2025/05/05-Portuguese-A-Reference-Manual-1.pdf" },
+    ],
+  },
+
 ];

@@ -36,10 +36,19 @@ export const pages: GrammarPage[] = [
     intro: "Одна лексема може мати кілька рамок. Альтернація не означає автоматичну взаємозамінність: перевіряйте значення, аргументи, різновид і регістр.",
     definition: "Альтернація керування — систематична відмінність у способі реалізації аргумента певної лексеми.",
     uses: [],
-    examples: [{"pt":"Lembro-me do nome.","uk":"Я пам'ятаю ім'я.","variety":"PT"},{"pt":"Esqueci o nome.","uk":"Я забув/забула ім'я."}],
+    examples: [
+      {"pt":"Lembro o nome.","uk":"Я пам'ятаю ім'я.","note":"Непрономінальне lembrar із прямим додатком."},
+      {"pt":"Lembro-me do nome.","uk":"Я пам'ятаю ім'я.","variety":"PT","note":"Pronominal lembrar-se з прийменниковим комплементом de."},
+      {"pt":"Eu lembro do nome.","uk":"Я пам'ятаю ім'я.","variety":"BR","register":"colloquial","note":"У розмовному PT-BR також засвідчене непрономінальне lembrar de; не переносіть його автоматично на всі різновиди й регістри."}
+    ],
     mistakes: [mistake("вважати всі рамки вільними синонімами","перевіряти значення та лексичну модель","se або прийменник можуть бути частиною окремої лексико-синтаксичної моделі.","editorial","high")],
     ukrainian: "Одна українська форма може відповідати кільком португальським рамкам, тому переклад недостатній для вибору.",
-    regional: "Потрібні окремі докази для конкретних BR/PT альтернатив.",
+    regional: "Потрібні окремі докази для конкретних BR/PT альтернатив. Для lembrar/lembrar-se засвідчені непрономінальна рамка з прямим додатком і прономінальна рамка з de; у PT-BR додатково трапляється непрономінальне lembrar de у розмовному вжитку.",
+    sources: [
+      { label: "Ciberdúvidas — O verbo lembrar-se é, ou não, reflexo? (2011)", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/o-verbo-lembrar-se-e-ou-nao-reflexo/30189" },
+      { label: "Ciberdúvidas — O emprego do verbo lembrar (2008)", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/o-emprego-do-verbo-lembrar/25040" },
+      { label: "Estudos Linguísticos (2021) — Os verbos lembrar(-se) e esquecer(-se)", url: "https://revistas.gel.org.br/estudos-linguisticos/article/download/3081/1988/12387" }
+    ],
     brPt: "",
   }),
 ];

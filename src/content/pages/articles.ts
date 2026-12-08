@@ -1041,4 +1041,43 @@ export const pages: GrammarPage[] = [
       },
     ],
   },
+
+  {
+    id: "article-prepositions-fixed-expressions", slug: "prepositions-and-fixed-expressions", category: "articles",
+    titleUk: "Артикль після прийменника й у сталих виразах", titlePt: "Artigo depois de preposição e em expressões fixas", titleEn: "Articles after prepositions and in fixed expressions",
+    summary: "Обов'язкові злиття прийменника з означеним артиклем, винятки в інфінітивних конструкціях і лексикалізовані вирази з артиклем або без нього.",
+    aliases: ["артикль після прийменника", "сталі вирази", "contrações", "artigo e preposição", "fixed expressions"],
+    related: ["articles-definite", "zero-article", "article-omission", "de-article", "em-article", "a-article", "por-article", "prepositions-overview", "crase"],
+    intro: "У звичайній іменній групі означений артикль після прийменників de, em, a та por зливається з прийменником: de + o = do, em + a = na, a + a = à, por + os = pelos. Це не факультативна стилістична компресія: форми do/da, no/na, ao/à, pelo/pela є стандартними.\n\nВодночас не кожна послідовність прийменника й форми o/a є контракцією з артиклем: у деяких інфінітивних підрядних конструкціях окрема форма може бути підметом інфінітива (antes de o João chegar). Окремо запам'ятовуйте сталі прийменникові вирази, де артикль лексично відсутній або входить до фіксованої форми.",
+    formulas: [
+      { label: "de + артикль", pattern: "do / da / dos / das", note: "Походження, належність, матеріал, тема: o livro do aluno." },
+      { label: "em + артикль", pattern: "no / na / nos / nas", note: "Місце, час, середовище: na escola, no verão." },
+      { label: "a + артикль", pattern: "ao / à / aos / às", note: "Напрямок, адресат, час: ao mercado, à noite." },
+      { label: "por + артикль", pattern: "pelo / pela / pelos / pelas", note: "Шлях, засіб, причина: pela ponte, pelos alunos." },
+    ],
+    formation: "Утворюйте контракцію після того, як визначили, що наступний елемент справді є артиклем перед іменною групою: de + o livro → do livro; em + a escola → na escola; a + as oito → às oito; por + os caminhos → pelos caminhos. Контракція з жіночим артиклем a після прийменника a пишеться з grave accent: à/às; це орфографічний показник crase.\n\nНе змішуйте артикль із демонстративом: de + este = deste, em + aquela = naquela, a + aquilo = àquilo. Ці форми теж зливаються, але морфологічно містять демонстратив, а не означений артикль.\n\nУ конструкціях із підметом інфінітива можливе незлиття, коли прийменник вводить клаузу, а артикль належить іменній групі-підмету: antes de o João chegar; apesar de a reunião começar tarde. Порівняйте звичайну іменну групу: antes do jantar. Не застосовуйте правило механічно без синтаксичного аналізу.",
+    uses: [
+      { title: "Контракція перед іменною групою", body: "Якщо прийменник безпосередньо керує означеною іменною групою, стандартно вживається злиття.", examples: [ex("O livro está na mesa e a chave ficou no carro.", "em + a = na; em + o = no."), ex("Falámos do projeto e da reunião.", "de + o = do; de + a = da."), ex("Chegámos ao teatro às oito.", "a + o = ao; a + as = às.")] },
+      { title: "Crase та графічний наголос", body: "Форма à поєднує прийменник a та жіночий означений артикль a; grave accent не позначає наголос слова.", examples: [ex("Vou à universidade e volto às seis.", "a + a = à; a + as = às."), ex("Entreguei o relatório à diretora.", "Прийменник a вводить адресата, артикль a узгоджується з diretora.")] },
+      { title: "Підмет інфінітива", body: "Окрема форма артикля може зберігатися, якщо іменна група є підметом інфінітивної клаузи.", examples: [ex("Antes de o João chegar, liguei à Ana.", "de o João — прийменник вводить клаузу; o João є підметом chegar."), ex("Apesar de a reunião começar tarde, todos chegaram.", "Окрема форма допомагає побачити підмет інфінітива.")] },
+      { title: "Сталі вирази з нульовим або наявним артиклем", body: "Артикль залежить від лексикалізованої конструкції, а не лише від того, чи іменник абстрактний або конкретний.", examples: [ex("Estou em casa, vou a pé e trabalho de manhã.", "Типові вирази без артикля."), ex("À noite leio; ao mesmo tempo, preparo o jantar.", "Усталені вирази з контракцією та артиклем."), ex("Tenho fome, mas estou com pressa.", "Ter fome і com pressa — типові безартиклеві рамки.")] },
+    ],
+    examples: [ex("Vim do Porto, passei pela ponte e cheguei à escola.", "Три різні контракції в одному реченні."), ex("Ficamos em casa durante o inverno.", "em casa без артикля; durante o inverno з артиклем."), ex("Antes de o filme começar, comprámos bilhetes.", "Окрема форма артикля через підмет інфінітивної клаузи.")],
+    markers: ["contração", "crase", "do", "na", "ao", "à", "pelo", "em casa", "a pé", "de manhã"],
+    exceptions: "Контракції з означеним артиклем у звичайних іменних групах нормативні й регулярні. Не зливайте прийменник із демонстративом так, ніби це артикль; не зливайте також у випадках, де форма артикля є частиною підмета інфінітивної клаузи. У сталих виразах наявність артикля часто лексикалізована: порівняйте em casa та na casa da Ana.",
+    mistakes: [
+      mistake("de o livro, em a casa у звичайній іменній групі", "do livro, na casa", "Після de/em/a/por перед означеним артиклем стандартна контракція."),
+      mistake("писати a noite, коли мається на увазі «вночі»", "à noite", "Тут прийменник a зливається з жіночим артиклем a."),
+      mistake("зливати antes de o João chegar у antes do João chegar без аналізу", "розпізнати o João як підмет інфінітива", "У такій конструкції незлиття може зберігати межу клаузи."),
+      mistake("вставляти артикль у em casa або a pé за аналогією з na casa", "вивчати сталі прийменникові рамки як лексичні одиниці", "Артикль залежить від конкретного виразу та його значення."),
+    ],
+    ukrainian: "Українська не має артиклів, тому контракції не перекладаються окремими словами. Передавайте прийменникове значення, а визначеність відновлюйте з контексту. Окремо запам'ятовуйте вирази em casa, a pé, de manhã та à noite, оскільки український відповідник не підказує наявність артикля.",
+    brPt: "Основні контракції спільні для PT-BR та PT-PT. Відмінності частіше стосуються частотності артикля в окремих фіксованих виразах, артикля перед власними іменами та аналітичних форм з неозначеним артиклем; не переносіть варіантність на обов'язкові контракції з означеним артиклем.",
+    regional: "Приклади сталих виразів і власних назв можуть відрізнятися за регіоном; словникова фіксація та реальний узус важливіші за механічне правило.",
+    sources: [
+      { label: "Linguagem.pt — Articles and contractions", url: "https://linguagem.pt/en/gramatica/artigos-e-contracoes/", note: "Таблиці обов'язкових контракцій і фіксованих виразів без артикля." },
+      { label: "Linguagem.pt — Agreement and government", url: "https://linguagem.pt/en/gramatica/concordancia-e-regencia/", note: "Синтаксичні відношення та керування." },
+      { label: "Ciberdúvidas — Portuguese grammar reference", url: "https://ciberduvidas.iscte-iul.pt/", note: "Довідковий портал для перевірки конструкцій із прийменником та підметом інфінітива." },
+    ],
+  },
 ];
