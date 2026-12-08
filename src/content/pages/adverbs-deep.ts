@@ -180,7 +180,7 @@ export const pages: GrammarPage[] = [
     ],
     uses: [
       { title: "Спосіб дії", body: "Прислівник може описувати спосіб виконання дії.", examples: [ex("Ela explicou claramente o problema.", "Вона чітко пояснила проблему.")] },
-      { title: "Оцінка висловлення", body: "Деякі форми на -mente мають широку область дії.", examples: [ex("Felizmente, chegámos cedo.", "На щастя, ми прийшли рано.")] },
+      { title: "Оцінка висловлення", body: "Деякі форми на -mente мають широку область дії.", examples: [ex("Felizmente, chegaram cedo.", "На щастя, вони прийшли рано.")] },
       { title: "Незмінність", body: "Готовий прислівник не узгоджується з підметом чи іменником.", examples: [ex("Eles falaram claramente.", "Вони говорили чітко.")] },
     ],
     examples: [
