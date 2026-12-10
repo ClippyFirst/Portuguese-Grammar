@@ -3,125 +3,375 @@ import { ex, mistake } from "../helpers";
 
 export const pages: GrammarPage[] = [
   {
-    id: "indicative-vs-subjunctive",
-    slug: "indicative-vs-subjunctive",
-    category: "moods",
-    titleUk: "Indicativo vs conjuntivo",
-    titlePt: "Indicativo vs conjuntivo",
-    titleEn: "Indicative vs subjunctive",
-    summary: "Ствердження пропозиції, модальність і контекст: indicativo vs conjuntivo.",
-    aliases: [
+    "id": "indicative-vs-subjunctive",
+    "slug": "indicative-vs-subjunctive",
+    "category": "moods",
+    "titleUk": "Indicativo vs conjuntivo: як обрати спосіб",
+    "titlePt": "Indicativo vs conjuntivo",
+    "titleEn": "Indicative vs subjunctive",
+    "summary": "Поглиблений контраст indicativo та conjuntivo: ствердження, модальність, заперечення, відносні й часові підрядні та різновиди португальської.",
+    "aliases": [
       "індикатив кон'юнктив",
       "subjuntivo",
       "indicativo vs conjuntivo",
       "indicativo vs subjuntivo",
       "дійсний спосіб",
+      "вибір способу"
     ],
-    related: ["subjunctive-overview", "subjunctive-logic", "subjunctive-triggers", "subjunctive-not"],
-    intro:
-      "Португальське дієслово в особовій формі стоїть в одному зі способів (*modos*). Два головні в підрядному реченні — *indicativo* (дійсний спосіб) і *conjuntivo* / *subjuntivo* (кон'юнктив).\n\nЦе не «впевненість vs невпевненість» у побутовому сенсі. Індикатив **стверджує пропозицію як частину реальності** (або подає її так). Кон'юнктив зазвичай не подає її як просте твердження; він може оформлювати бажання, оцінку, можливість, необхідність, сумнів, умову та інші модальні значення.\n\n`Sei que ele está em casa` — я подаю «він удома» як факт. `Quero que ele esteja em casa` — я не кажу, що він удома; я хочу цього. Один і той самий зміст «він удома» змінює спосіб, бо змінюється *мовленнєва операція*.",
-    formulas: [
+    "related": [
+      "subjunctive-overview",
+      "subjunctive-logic",
+      "subjunctive-triggers",
+      "subjunctive-not"
+    ],
+    "intro": "У португальській indicativo і conjuntivo (у PT-BR також звично subjuntivo) — це не просто «факт проти сумніву». Спосіб показує, як мовець оформлює пропозицію: стверджує її, подає як відому, бажає, оцінює, ставить під сумнів, задає мету або розглядає як можливу чи ще не здійснену.\n\nПорівняйте: Sei que ele está em casa — я подаю «він удома» як факт; Quero que ele esteja em casa — я хочу цього, але не стверджую його присутність. У É pena que ele esteja tão longe ситуація може бути цілком реальною: conjuntivo зумовлений оцінкою, а не неправдивістю.\n\nТермінологія різниться: у Португалії частіше кажуть conjuntivo, у Бразилії — subjuntivo. Граматичний принцип спільний, але розмовні частотності й окремі регіональні реалізації не завжди однакові.",
+    "formulas": [
       {
-        label: "Індикатив: пропозиція як факт",
-        pattern: "Vfact + que + Vind",
-        note: "sei / vejo / é verdade / noto + que + indicativo",
+        "label": "Пропозицію стверджують",
+        "pattern": "Vfact + que + Vind",
+        "note": "sei que, vejo que, é verdade que + indicativo."
       },
       {
-        label: "Кон'юнктив: пропозиція не стверджується",
-        pattern: "Vvolition/eval/doubt + que + Vconj",
-        note: "quero / é pena / duvido / não creio + que + conjuntivo",
+        "label": "Пропозиція залежить від волі або оцінки",
+        "pattern": "Vvolition/eval/doubt + que + Vconj",
+        "note": "quero que, é pena que, duvido que + conjuntivo."
       },
-    ],
-    formation:
-      "Спосіб вибирається не «за списком слів», а за тим, що головне речення *робить* із підрядною пропозицією. Те саме `que ele vem / que ele venha` можливе після різних предикатів.\n\nАфірмативне `achar que`, `pensar que`, `acreditar que` в португальській зазвичай беруть **індикатив**: мовець подає думку як свій варіант реальності. Заперечення (`não acho que`) часто перемикає на кон'юнктив, бо пропозиція більше не стверджується.\n\nІспанська тут агресивніша до суб'юнктива; не переносьте іспанські тригери один до одного.",
-    uses: [
       {
-        title: "Факт vs воля",
-        body: "Мінімальна пара, з якої варто починати.",
-        examples: [
-          ex("Vejo que estás cansado.", "Бачу, що ти стомлений. (факт сприйняття)"),
-          ex("Quero que estejas descansado amanhã.", "Хочу, щоб завтра ти був відпочилий. (воля)"),
+        "label": "Умова або майбутня часова перспектива",
+        "pattern": "se / quando + futuro do conjuntivo",
+        "note": "se vier, quando tiver tempo — окрема майбутня форма, не presente do conjuntivo."
+      }
+    ],
+    "formation": "Вибір способу починається з аналізу головної конструкції, а не з механічного списку слів. Стверджувальне achar que, pensar que, acreditar que зазвичай поєднується з indicativo; заперечене não acho que часто вводить conjuntivo, бо пропозиція вже не подається як прийняте твердження.\n\nНе переносіть іспанську модель на португальську: іспанське no creo que venga і португальське não acho que venha схожі, але в ствердженні португальське acho que vem зазвичай зберігає indicativo.\n\nВідрізняйте presente do conjuntivo (espero que venha) від futuro do conjuntivo (quando vier, se vier). Обидві форми належать до conjuntivo, але працюють у різних синтаксичних середовищах.",
+    "uses": [
+      {
+        "title": "Знання й воля: факт проти бажаної ситуації",
+        "body": "Мінімальна пара. Зміст підрядної частини близький, але головне речення виконує різну мовленнєву дію.",
+        "examples": [
+          {
+            "pt": "Sei que ele está em casa.",
+            "uk": "Я знаю, що він удома."
+          },
+          {
+            "pt": "Quero que ele esteja em casa.",
+            "uk": "Я хочу, щоб він був удома."
+          },
+          {
+            "pt": "Sabemos que a reunião começa às nove.",
+            "uk": "Ми знаємо, що зустріч починається о дев'ятій."
+          },
+          {
+            "pt": "Espero que a reunião comece às nove.",
+            "uk": "Сподіваюся, що зустріч почнеться о дев'ятій."
+          }
+        ]
+      },
+      {
+        "title": "Сприйняття й повідомлення",
+        "body": "Ver, notar, ouvir і dizer у стверджувальних конструкціях часто подають зміст як спостережувану або повідомлену інформацію.",
+        "examples": [
+          {
+            "pt": "Vejo que estás cansado.",
+            "uk": "Бачу, що ти втомився.",
+            "variety": "PT"
+          },
+          {
+            "pt": "Nota-se que a situação mudou.",
+            "uk": "Помітно, що ситуація змінилася."
+          },
+          {
+            "pt": "Disseram-me que o comboio chega às seis.",
+            "uk": "Мені сказали, що потяг прибуває о шостій.",
+            "variety": "PT"
+          }
+        ]
+      },
+      {
+        "title": "Стверджувана думка й заперечена думка",
+        "body": "Афірмативні achar que, pensar que, acreditar que зазвичай беруть indicativo. Заперечення часто знімає ствердження пропозиції й сприяє conjuntivo.",
+        "examples": [
+          {
+            "pt": "Acho que ela tem razão.",
+            "uk": "Думаю, вона має рацію."
+          },
+          {
+            "pt": "Não acho que ela tenha razão.",
+            "uk": "Не думаю, що вона має рацію."
+          },
+          {
+            "pt": "Penso que o plano funciona.",
+            "uk": "Вважаю, що план працює."
+          },
+          {
+            "pt": "Não penso que o plano funcione.",
+            "uk": "Не вважаю, що план працює."
+          }
+        ]
+      },
+      {
+        "title": "Оцінка й емоція",
+        "body": "Conjuntivo можливий навіть тоді, коли ситуація відома й реальна: головна частина оцінює її, а не стверджує її як новий факт.",
+        "examples": [
+          {
+            "pt": "É verdade que ele mora aqui.",
+            "uk": "Правда, що він тут живе."
+          },
+          {
+            "pt": "É pena que ele more tão longe.",
+            "uk": "Шкода, що він живе так далеко."
+          },
+          {
+            "pt": "Fico contente que tenhas vindo.",
+            "uk": "Я радий, що ти прийшов.",
+            "variety": "PT"
+          },
+          {
+            "pt": "É importante que todos participem.",
+            "uk": "Важливо, щоб усі взяли участь."
+          }
+        ]
+      },
+      {
+        "title": "Сумнів і можливість",
+        "body": "Сумнів, заперечена впевненість і деякі безособові оцінки типово вводять conjuntivo. Не кожне слово зі значенням можливості має однакове керування.",
+        "examples": [
+          {
+            "pt": "Duvido que ele saiba a resposta.",
+            "uk": "Сумніваюся, що він знає відповідь."
+          },
+          {
+            "pt": "É possível que chova amanhã.",
+            "uk": "Можливо, завтра буде дощ."
+          },
+          {
+            "pt": "Não é certo que eles possam vir.",
+            "uk": "Не певно, що вони зможуть прийти."
+          }
+        ]
+      },
+      {
+        "title": "Відносні речення: ідентифікований об'єкт чи пошук",
+        "body": "Indicativo типовий, коли мовець описує конкретний референт. Conjuntivo природний, коли об'єкт шукають за умовою або його існування не стверджується. Це діагностика, а не механічна заборона інших форм.",
+        "examples": [
+          {
+            "pt": "Procuro o livro que está na mesa.",
+            "uk": "Шукаю конкретну книжку, яка лежить на столі."
+          },
+          {
+            "pt": "Procuro um livro que esteja em ucraniano.",
+            "uk": "Шукаю книжку, яка була б українською."
+          },
+          {
+            "pt": "Conheço alguém que fala japonês.",
+            "uk": "Я знаю людину, яка розмовляє японською."
+          },
+          {
+            "pt": "Preciso de alguém que fale japonês.",
+            "uk": "Мені потрібна людина, яка розмовляла б японською."
+          }
+        ]
+      },
+      {
+        "title": "Часові підрядні й майбутня перспектива",
+        "body": "Після quando і assim que вибір залежить від звичного/встановленого сценарію або від очікуваної майбутньої події. У відкритих майбутніх умовах після se вживається futuro do conjuntivo.",
+        "examples": [
+          {
+            "pt": "Quando tenho tempo, leio.",
+            "uk": "Коли маю час, читаю."
+          },
+          {
+            "pt": "Quando tiver tempo, leio o relatório.",
+            "uk": "Коли матиму час, прочитаю звіт."
+          },
+          {
+            "pt": "Ligo-te assim que chegar.",
+            "uk": "Я тобі зателефоную, щойно прибуду.",
+            "variety": "PT"
+          },
+          {
+            "pt": "Se vieres cedo, jantamos juntos.",
+            "uk": "Якщо прийдеш рано, повечеряємо разом.",
+            "variety": "PT"
+          }
+        ]
+      },
+      {
+        "title": "Мета й умова",
+        "body": "Para que вводить мету з conjuntivo; за однакового підмета зазвичай використовується para + infinitivo. Умова se має власні часові моделі.",
+        "examples": [
+          {
+            "pt": "Explico devagar para que todos entendam.",
+            "uk": "Пояснюю повільно, щоб усі зрозуміли."
+          },
+          {
+            "pt": "Estudo para passar no exame.",
+            "uk": "Я навчаюся, щоб скласти іспит."
+          },
+          {
+            "pt": "Se chover, ficamos em casa.",
+            "uk": "Якщо піде дощ, залишимося вдома."
+          },
+          {
+            "pt": "Se chover amanhã, ficaremos em casa.",
+            "uk": "Якщо завтра піде дощ, ми залишимося вдома."
+          }
+        ]
+      },
+      {
+        "title": "Поступка: embora",
+        "body": "Embora нормативно поєднується з conjuntivo. Відрізняйте його від іспанського aunque, де вибір способу має інший розподіл.",
+        "examples": [
+          {
+            "pt": "Embora esteja cansado, vou trabalhar.",
+            "uk": "Хоча я втомився, піду працювати."
+          },
+          {
+            "pt": "Embora chova, o evento realiza-se.",
+            "uk": "Хоч і дощитиме, захід відбудеться.",
+            "variety": "PT"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "pt": "É claro que precisas de ajuda.",
+        "uk": "Ясно, що тобі потрібна допомога.",
+        "variety": "PT"
+      },
+      {
+        "pt": "É melhor que peças ajuda.",
+        "uk": "Краще тобі попросити допомоги.",
+        "variety": "PT"
+      },
+      {
+        "pt": "Talvez ele venha mais tarde.",
+        "uk": "Можливо, він прийде пізніше."
+      },
+      {
+        "pt": "Não acredito que seja verdade.",
+        "uk": "Не вірю, що це правда."
+      },
+      {
+        "pt": "Quando souber, digo-te.",
+        "uk": "Коли дізнаюся, скажу тобі.",
+        "variety": "PT"
+      }
+    ],
+    "markers": [
+      "sei que + indicativo",
+      "é verdade que + indicativo",
+      "acho que + indicativo",
+      "não acho que + conjuntivo",
+      "quero que + conjuntivo",
+      "é pena que + conjuntivo",
+      "talvez + conjuntivo",
+      "quando / se + futuro do conjuntivo"
+    ],
+    "exceptions": "Talvez зазвичай поєднується з conjuntivo (talvez venha); indicativo можливий у певних контекстах, коли мовець подає припущення майже як твердження, але це не базова модель.\n\nSe у відкритій майбутній умові: Se vier, falamos — futuro do conjuntivo, не presente do conjuntivo. Не плутайте це з умовою нереального/контрфактичного типу: Se viesse, falaríamos.\n\nПісля embora в стандартній моделі — conjuntivo. Не переносіть сюди варіанти іспанського aunque. У відносних реченнях вибір залежить від того, чи референт конкретний і стверджений, чи шуканий/неідентифікований.",
+    "mistakes": [
+      {
+        "wrong": "Quero que tu vens.",
+        "right": "Quero que tu venhas.",
+        "why": "Querer que виражає волю щодо окремої ситуації й типово вимагає conjuntivo."
+      },
+      {
+        "wrong": "Sei que ele esteja doente.",
+        "right": "Sei que ele está doente.",
+        "why": "Saber que у ствердженні подає пропозицію як відомий факт, тому очікуваний indicativo."
+      },
+      {
+        "wrong": "Acho que seja tarde. (як нейтральне ствердження)",
+        "right": "Acho que é tarde.",
+        "why": "Афірмативне achar que зазвичай поєднується з indicativo. Не копіюйте іспанське creo que-керування механічно."
+      },
+      {
+        "wrong": "Quando terei tempo, telefono-te. (звичайна майбутня часова підрядна)",
+        "right": "Quando tiver tempo, telefono-te.",
+        "why": "У часовій підрядній про очікувану майбутню подію використовується futuro do conjuntivo."
+      },
+      {
+        "wrong": "Embora está cansado, continua a trabalhar.",
+        "right": "Embora esteja cansado, continua a trabalhar.",
+        "why": "Embora у стандартній португальській керує conjuntivo."
+      }
+    ],
+    "ukrainian": "Українська не має такого самого продуктивного морфологічного розподілу способів у підрядних реченнях. Часто переклад розрізняє що і щоб, тоді як у португальській той самий que може вводити indicativo або conjuntivo: Sei que vem / Quero que venha.\n\nНе шукайте прямого відповідника в українському умовному способі. Спочатку визначте, чи португальська конструкція стверджує пропозицію, виражає волю/оцінку, вводить мету, час або умову. Окремо пам'ятайте, що quando tiver і se vier — futuro do conjuntivo, а не український умовний.",
+    "brPt": "Терміни: PT-PT — conjuntivo; PT-BR — subjuntivo. Базова граматична опозиція спільна. У Бразилії в розмовному мовленні можуть траплятися форми indicativo там, де стандарт очікує subjuntivo, але їхній статус залежить від регіону, соціального середовища й регістру. Не подавайте одиничні розмовні приклади як загальну норму.",
+    "regional": "Писемні стандарти Португалії та Бразилії мають спільний базовий розподіл indicativo / conjuntivo. Розрізняються насамперед термінологія, окремі частотності та розмовні реалізації. Ангольські й мозамбіцькі норми також не слід автоматично зводити до PT-BR: для регіональних тверджень потрібні окремі джерела.",
+    "tables": [
+      {
+        "caption": "Що робить головне речення з пропозицією",
+        "headers": [
+          "Операція",
+          "Типовий спосіб",
+          "Приклад"
         ],
+        "rows": [
+          [
+            "стверджує як факт",
+            "indicativo",
+            "sei que está"
+          ],
+          [
+            "сприймає / повідомляє",
+            "indicativo",
+            "vejo que chove"
+          ],
+          [
+            "хоче / вимагає",
+            "conjuntivo",
+            "quero que esteja"
+          ],
+          [
+            "оцінює / викликає емоцію",
+            "conjuntivo",
+            "é pena que venha"
+          ],
+          [
+            "сумнівається",
+            "conjuntivo",
+            "duvido que saiba"
+          ],
+          [
+            "шукає невизначений референт",
+            "conjuntivo",
+            "procuro alguém que fale"
+          ]
+        ]
       },
       {
-        title: "Знання vs оцінка",
-        body: "`É verdade que` стверджує. `É pena que` оцінює вже відоме або гіпотетичне, не стверджуючи його як нову інформацію в індикативі — типовий кон'юнктив оцінки.",
-        examples: [
-          ex("É verdade que ele mora aqui.", "Правда, що він тут живе."),
-          ex("É pena que ele more tão longe.", "Шкода, що він живе так далеко."),
+        "caption": "Presente чи futuro do conjuntivo",
+        "headers": [
+          "Контекст",
+          "Форма",
+          "Приклад"
         ],
-      },
-      {
-        title: "Афірмативна vs заперечена думка",
-        body: "Позитивне `penso que` / `acho que` — індикатив. `Não penso que` — часто кон'юнктив. Це не «я менш розумний», а зняття твердження.",
-        examples: [
-          ex("Acho que ela tem razão.", "Думаю, вона має рацію."),
-          ex("Não acho que ela tenha razão.", "Не думаю, що вона має рацію."),
-        ],
-      },
-      {
-        title: "Реальний vs не-факт у відносних",
-        body: "Відносне речення з конкретним ідентифікованим референтом часто має індикатив; коли референт шукають, не ідентифікують або описують як можливий, кон'юнктив стає природним. Це сильна діагностика, але не механічне правило: вибір залежить від значення всієї конструкції.",
-        examples: [
-          ex("Procuro o livro que está na mesa.", "Шукаю книжку, яка (конкретно) лежить на столі."),
-          ex("Procuro um livro que esteja em ucraniano.", "Шукаю (яку-небудь) книжку, яка була б українською."),
-        ],
-      },
-    ],
-    examples: [
-      ex("Sabemos que o comboio chega às seis.", "Знаємо, що потяг прибуває о шостій.", { variety: "PT" }),
-      ex("Esperamos que o comboio chegue às seis.", "Сподіваємося, що потяг прибуде о шостій."),
-      ex("É claro que precisas de ajuda.", "Ясно, що тобі потрібна допомога."),
-      ex("É melhor que peças ajuda.", "Краще тобі попросити допомоги."),
-    ],
-    markers: [
-      "sei que + ind.",
-      "é verdade que + ind.",
-      "quero que + conj.",
-      "é pena que + conj.",
-      "não acho que + conj.",
-      "acho que + ind.",
-    ],
-    exceptions:
-      "Деякі предикати допускають обидва способи зі зміною смислу: `Embora seja / embora é` — друге нестандартне. `Talvez` зазвичай кон'юнктив, але `talvez` + індикатив трапляється, коли мовець майже стверджує.\n\n`Se` умовне майбутнє — не presente do conjuntivo, а **futuro do conjuntivo**: `se vier`. Іспанське `si viene` (індикатив) тут теж не копіюється один в один: португальське відкрите майбутнє — `se vier`.",
-    mistakes: [
-      mistake(
-        "Quero que tu vens.",
-        "Quero que tu venhas.",
-        "Воля не стверджує прихід як факт — потрібен кон'юнктив.",
-      ),
-      mistake(
-        "Sei que ele esteja doente.",
-        "Sei que ele está doente.",
-        "`sei que` типовим чином вводить пропозицію, яку мовець подає як факт, тому в нейтральній моделі очікуваний індикатив. Інші способи можуть з'являтися при зміні значення або конструкції.",
-      ),
-      mistake(
-        "Acho que seja tarde.",
-        "Acho que é tarde.",
-        "Афірмативне `achar que` часто поєднується з індикативом, коли мовець подає пропозицію як прийняту / стверджувану; вибір способу залежить від значення й контексту. Не переносіть автоматично іспанську модель `creo que sea`.",
-      ),
-    ],
-    ukrainian:
-      "Українська майже не має живого морфологічного кон'юнктива в підрядних (`що він прийде` / `щоб він прийшов` — це інший розподіл: `що` vs `щоб`, а не зміна способу того самого сполучника). Португальське `que` одне, а спосіб на дієслові міняється.\n\nНе шукайте «український умовний» як переклад кон'юнктива: `Penso que venha` якраз *не* норма, на відміну від інтуїції «це ж неточно». Навпаки, думка як твердження — індикатив.",
-    brPt:
-      "Логіка способу спільна. Терміни: PT-PT *conjuntivo*, PT-BR *subjuntivo*. Частотність `não acho que` + conj. висока в обох. У дуже розмовному PT-BR інколи чути індикатив там, де норма очікує кон'юнктив (`quero que você vem`) — це не стандарт.",
-    regional:
-      "Писемні норми Анголи й Мозамбіку використовують той самий базовий поділ indicativo / conjuntivo. Усне вживання може мати власні національні та контактні особливості; їх не слід автоматично пояснювати впливом PT-BR.",
-    tables: [
-      {
-        caption: "Що робить головне речення з пропозицією",
-        headers: ["Операція", "Спосіб", "Приклад"],
-        rows: [
-          ["стверджує як факт", "indicativo", "sei que está"],
-          ["сприймає як факт", "indicativo", "vejo que chove"],
-          ["хоче / вимагає", "conjuntivo", "quero que esteja"],
-          ["оцінює", "conjuntivo", "é bom que venhas"],
-          ["сумнівається / заперечує факт", "conjuntivo", "duvido que saiba"],
-          ["шукає невизначений референт", "conjuntivo", "quero uma casa que tenha jardim"],
-        ],
-      },
-    ],
-  },
+        "rows": [
+          [
+            "Бажання / оцінка тепер або майбутнє",
+            "presente",
+            "Espero que venha."
+          ],
+          [
+            "Відкрита майбутня умова",
+            "futuro",
+            "Se vier, aviso."
+          ],
+          [
+            "Майбутня часова підрядна",
+            "futuro",
+            "Quando chegar, telefono."
+          ],
+          [
+            "Нереальна умова теперішнього",
+            "imperfeito",
+            "Se viesse, falaria."
+          ]
+        ]
+      }
+    ]
+  },,
   {
     id: "subjunctive-overview",
     slug: "subjunctive",
