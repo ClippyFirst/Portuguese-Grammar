@@ -299,6 +299,19 @@ export const pages: GrammarPage[] = [
     "ukrainian": "Українська не має такого самого продуктивного морфологічного розподілу способів у підрядних реченнях. Часто переклад розрізняє що і щоб, тоді як у португальській той самий que може вводити indicativo або conjuntivo: Sei que vem / Quero que venha.\n\nНе шукайте прямого відповідника в українському умовному способі. Спочатку визначте, чи португальська конструкція стверджує пропозицію, виражає волю/оцінку, вводить мету, час або умову. Окремо пам'ятайте, що quando tiver і se vier — futuro do conjuntivo, а не український умовний.",
     "brPt": "Терміни: PT-PT — conjuntivo; PT-BR — subjuntivo. Базова граматична опозиція спільна. У Бразилії в розмовному мовленні можуть траплятися форми indicativo там, де стандарт очікує subjuntivo, але їхній статус залежить від регіону, соціального середовища й регістру. Не подавайте одиничні розмовні приклади як загальну норму.",
     "regional": "Писемні стандарти Португалії та Бразилії мають спільний базовий розподіл indicativo / conjuntivo. Розрізняються насамперед термінологія, окремі частотності та розмовні реалізації. Ангольські й мозамбіцькі норми також не слід автоматично зводити до PT-BR: для регіональних тверджень потрібні окремі джерела.",
+    "depth": "high",
+    "sources": [
+      {
+        "label": "Rui Marques (2024) — A unitary account of indicative/subjunctive mood choice",
+        "url": "https://www.degruyterbrill.com/document/doi/10.1515/probus-2024-2007/html",
+        "note": "Академічний аналіз семантичного вибору способу в європейській португальській і варіантності в інших різновидах."
+      },
+      {
+        "label": "Portuguese: An Essential Grammar, 2nd ed. — Future subjunctive",
+        "url": "https://faculdadeplus.edu.br/site/wp-content/uploads/2020/04/Portuguese-Essential-Grammar.pdf",
+        "note": "Парадигма та типові контексти futuro do conjuntivo після se, quando, enquanto, logo que й assim que."
+      }
+    ],
     "tables": [
       {
         "caption": "Що робить головне речення з пропозицією",
