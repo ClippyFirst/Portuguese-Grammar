@@ -414,8 +414,7 @@ export const pages: GrammarPage[] = [
       "infinitivo flexionado vs impessoal",
     ],
     related: ["personal-infinitive", "impersonal-infinitive", "infinitive-vs-subjunctive"],
-    intro:
-      "Вибір між особовим і безособовим інфінітивом — це питання *чи треба кодувати підмет інфінітива окремо*. Якщо підмет уже стоїть на головному дієслові й збігається з виконавцем інфінітива, флексія зайва. Якщо виконавець інший, множинний, контрастивний або інакше неочевидний — флексія (або повне речення) потрібна.\n\nЦе не правило «у складних реченнях ставте особовий». Коротке `saí sem dizer nada` правильне. Довге `é importante que todos nós, depois da reunião, falar` — ні: тут особа вже не випливає сама, потрібне `falarmos` або `que falemos`.",
+    intro: "Коротко: безособовий інфінітив не виражає окремого граматичного підмета; особовий має закінчення, які показують, хто виконує дію. Особовий інфінітив особливо корисний, коли підмет інфінітивної дії відрізняється від підмета головного дієслова або його потрібно назвати явно.\n\nВибір між особовим і безособовим інфінітивом — це питання *чи треба кодувати підмет інфінітива окремо*. Якщо підмет уже стоїть на головному дієслові й збігається з виконавцем інфінітива, флексія зайва. Якщо виконавець інший, множинний, контрастивний або інакше неочевидний — флексія (або повне речення) потрібна.\n\nЦе не правило «у складних реченнях ставте особовий». Коротке `saí sem dizer nada` правильне. Довге `é importante que todos nós, depois da reunião, falar` — ні: тут особа вже не випливає сама, потрібне `falarmos` або `que falemos`.",
     formulas: [
       {
         label: "Той самий підмет",
@@ -507,6 +506,21 @@ export const pages: GrammarPage[] = [
           ["Оцінка з особою", "pessoal", "é preciso esperarmos"],
         ],
       },
+    ],
+    depth: "high",
+    status: "review",
+    reviewedAt: "2026-12-10",
+    sources: [
+      {
+        "label": "Raposo et al. (orgs.), Gramática do Português, Vol. II (2013)",
+        "url": "https://gulbenkian.pt/publications/gramatica-do-portugues-vol-ii/",
+        "note": "Академічний опис нефінітних речень, інфінітивних підметів і особових форм."
+      },
+      {
+        "label": "Hutchinson, Lloyd & Sousa, Portuguese: An Essential Grammar, 3rd ed. (2019), chapter 7",
+        "url": "https://www.routledge.com/Portuguese-An-Essential-Grammar/Sousa-Hutchinson-Lloyd/p/book/9781138234345",
+        "note": "Утворення та вживання особового й безособового інфінітива."
+      }
     ],
   },
   {
