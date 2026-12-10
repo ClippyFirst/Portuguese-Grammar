@@ -54,6 +54,7 @@ export function GrammarArticle({ page }: { page: GrammarPage }) {
   if (page.ukrainian) toc.push({ id: "ukrainian", label: "Українська" });
   if (page.brPt) toc.push({ id: "brpt", label: "PT-BR / PT-PT" });
   if (page.regional) toc.push({ id: "regional", label: "Регіони" });
+  if (page.sources?.length) toc.push({ id: "sources", label: "Джерела" });
 
   return (
     <article>
@@ -195,6 +196,26 @@ export function GrammarArticle({ page }: { page: GrammarPage }) {
         <section className="my-8" id="regional">
           <h2 className="mb-3 font-display text-xl text-ink">Регіональні відмінності</h2>
           <Prose html={page.regional} />
+        </section>
+      ) : null}
+
+      {page.sources?.length ? (
+        <section className="my-8" id="sources">
+          <h2 className="mb-3 font-display text-xl text-ink">Джерела й примітки</h2>
+          <ul className="flex flex-col gap-3">
+            {page.sources.map((source, i) => (
+              <li key={i}>
+                {source.url ? (
+                  <a href={source.url} target="_blank" rel="noreferrer" className="font-medium text-azulejo underline decoration-azulejo/40 underline-offset-2 hover:decoration-azulejo">
+                    {source.label}
+                  </a>
+                ) : (
+                  <span className="font-medium text-ink">{source.label}</span>
+                )}
+                {source.note ? <p className="mt-1 text-sm text-muted">{source.note}</p> : null}
+              </li>
+            ))}
+          </ul>
         </section>
       ) : null}
 
