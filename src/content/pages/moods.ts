@@ -371,7 +371,7 @@ export const pages: GrammarPage[] = [
         ]
       }
     ]
-  },,
+  },
   {
     id: "subjunctive-overview",
     slug: "subjunctive",
