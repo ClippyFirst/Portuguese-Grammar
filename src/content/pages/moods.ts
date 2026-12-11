@@ -1174,7 +1174,7 @@ export const pages: GrammarPage[] = [
     ],
     related: ["subjunctive-not", "subjunctive-logic", "purpose-clauses", "presente-subjuntivo"],
     intro:
-      "Списки «після цих слів ставте кон'юнктив» корисні як пам’ятка й шкідливі як теорія. Той самий сполучник змінює спосіб, коли змінюється операція. `quando` бере індикатив у звичці й минулому, майбутній кон'юнктив — у відкритому майбутньому. `que` бере індикатив після `sei` і кон'юнктив після `quero`.\n\nНижче — **семантичні класи**, всередині яких кон'юнктив очікуваний, плюс типові лексеми. Якщо клас не підходить, дивіться сторінку «коли кон'юнктив не ставиться».",
+      "Списки «після цих слів ставте кон'юнктив» корисні як пам’ятка й шкідливі як повна теорія. Той самий сполучник або предикат може допускати різні способи, коли змінюється значення, позиція чи ступінь зобов'язання мовця щодо істинності пропозиції. `quando` бере indicativo для звички або факту, а futuro do conjuntivo — для відкритої майбутньої події. `que` бере indicativo після фактичного `sei`, але conjuntivo після волевиявлення `quero`.\n\nНижче — **семантичні класи**, в яких conjuntivo типовий, а не механічний список слів. Для кожного предиката перевіряйте, чи мовець стверджує зміст, бажає його, оцінює або залишає його відкритим.",
     formulas: [
       {
         label: "Не-факт у підрядному з que",
@@ -1202,7 +1202,7 @@ export const pages: GrammarPage[] = [
       },
       {
         title: "Необхідність, можливість, ймовірність як оцінка",
-        body: "`é preciso que, é necessário que, é possível que, é impossível que, é provável que, pode ser que, talvez, oxalá`. `é certo que` / `é verdade que` навпаки — індикатив.",
+        body: "`é preciso que, é necessário que, é possível que, é impossível que, é provável que, pode ser que, talvez, oxalá`. `é certo que` / `é verdade que` за фактичного ствердження зазвичай беруть indicativo.\n\nЗ `talvez` важлива позиція: на початку речення або перед дієсловом типовий conjuntivo (`Talvez ele venha`). У деяких конструкціях із поствербальним `talvez` можливий indicativo (`Ele estará talvez interessado`). Не зводьте вибір до одного слова поза синтаксисом.",
         examples: [
           ex("É preciso que alguém fique.", "Треба, щоб хтось лишився."),
           ex("É possível que esteja doente.", "Можливо, він хворий."),
@@ -1210,7 +1210,7 @@ export const pages: GrammarPage[] = [
       },
       {
         title: "Сумнів і заперечене знання / думка",
-        body: "`duvidar que, não crer que, não pensar que, não achar que, não imaginar que, negar que, não é verdade que`. Афірмативні `achar/pensar/acreditar que` — індикатив.",
+        body: "`duvidar que, não crer que, não pensar que, não achar que, não imaginar que, negar que, não é verdade que` типово вводять conjuntivo. Стверджувальні предикати переконання `achar, pensar, acreditar, crer` часто беруть indicativo, коли мовець подає пропозицію як правдиву; conjuntivo також можливий, коли він не бере на себе такого зобов'язання або подає зміст як сумнівний. Це не проста опозиція «ствердження = indicativo, заперечення = conjuntivo» для всіх контекстів.",
         examples: [
           ex("Não penso que seja tarde.", "Не думаю, що пізно."),
           ex("Nega que conheça o rapaz.", "Він заперечує, що знає хлопця."),
@@ -1218,7 +1218,7 @@ export const pages: GrammarPage[] = [
       },
       {
         title: "Мета, допустовість, обмеження",
-        body: "`para que, a fim de que, embora, ainda que, mesmo que, apesar de que, por mais que, sem que, a não ser que, a menos que, desde que` (за умови), `contanto que`.",
+        body: "`para que, a fim de que, embora, ainda que, mesmo que, apesar de que, por mais que, sem que, a não ser que, a menos que, desde que` (за умови), `contanto que`. Зверніть увагу: `desde que` у значенні «за умови, що» бере conjuntivo (`Desde que voltes cedo, podemos sair`), а в часовому значенні «відтоді як» може мати indicativo (`Desde que cheguei, tudo mudou`).",
         examples: [
           ex("Fica embora estejas cansado.", "Залишайся, хоч ти й стомлений."),
           ex("Podes ir desde que voltes cedo.", "Можеш іти, якщо повернешся рано."),
@@ -1226,7 +1226,7 @@ export const pages: GrammarPage[] = [
       },
       {
         title: "Час: ще не сталося",
-        body: "`antes que`; `até que` коли межа ще попереду; `quando` / `assim que` / `logo que` у майбутньому — **futuro do conjuntivo**. `depois que` як факт — індикатив.",
+        body: "`antes que`; `até que` коли межа ще попереду; `quando` / `assim que` / `logo que` у майбутньому — **futuro do conjuntivo**. `depois que` із завершеною фактичною подією — indicativo; з майбутньою подією можливий futuro do conjuntivo. Після `quando` у деяких формальних або юридичних контекстах трапляється presente do conjuntivo з узагальненим eventuality-прочитанням, але це не базова повсякденна модель.",
         examples: [
           ex("Telefono antes que eles saiam.", "Зателефоную, поки вони не вийшли."),
           ex("Quando saírem, fecha a porta.", "Коли вийдуть, зачини двері."),
@@ -1277,9 +1277,44 @@ export const pages: GrammarPage[] = [
     ukrainian:
       "Українські сполучники `щоб`, `хоч`, `перш ніж`, `може` частково підказують клас, але португальське `que` саме по собі нічого не вирішує. Дивіться предикат зліва від `que`.",
     brPt:
-      "Набір тригерів спільний. PT-BR частіше скаже `talvez ele venha` і `espero que você venha`; PT-PT — `talvez venha`, з пропуском підмета. `apesar de que` + conj. живе в обох, поряд із `apesar de` + інфінітив.",
+      "Базові семантичні класи спільні, але вибір між indicativo та conjuntivo в додаткових реченнях може варіювати. Дослідження описують alternância після предикатів переконання й бажання, зокрема в PT-BR; вона залежить від значення предиката, контексту та того, наскільки мовець стверджує пропозицію. Не подавайте кожен лексичний тригер як безвинятковий у всіх різновидах.\n\nPT-BR часто використовує явне `você` у `espero que você venha`; у PT-PT підмет може бути опущений, якщо його зрозуміло з форми дієслова.",
     regional:
-      "`oxalá` частотніше в PT-PT і PALOP; у BR живе, але поступається `tomara que`.",
+      "`oxalá` і `tomara que` можуть виражати побажання; їхня частотність і стилістичне забарвлення різняться між спільнотами. Не встановлюйте жорсткої межі «одне слово — одна країна» без корпусних даних для конкретного регіону.",
+    depth: "high",
+    status: "review",
+    reviewedAt: "2026-12-11",
+    sources: [
+      {
+        label: "Marques (2024) — A unitary account of indicative/subjunctive mood choice",
+        url: "https://doi.org/10.1515/probus-2024-2007",
+        note: "Семантичний аналіз вибору indicativo/conjuntivo в PT-PT і розмовної варіантності в комплементних реченнях PT-BR.",
+      },
+      {
+        label: "Araújo & Gonçalves (2023) — Verbal mood distribution in Brazilian Portuguese",
+        url: "https://doi.org/10.13102/cl.v24i2.9643",
+        note: "Описує розподіл способів після епістемічних, директивних, бажальних і предикатів переконання.",
+      },
+      {
+        label: "Ciberdúvidas — Presente do conjuntivo: talvez esteja",
+        url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/null/39213",
+        note: "Пояснює, як позиція talvez впливає на вибір conjuntivo або indicativo.",
+      },
+      {
+        label: "Ciberdúvidas — Verbo crer e modo verbal",
+        url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/verbo-crer-e-modo-verbal-creio-que-ouca-fantamas/37336",
+        note: "Показує, як після предикатів переконання indicativo або conjuntivo відображають ступінь зобов'язання мовця щодо істинності пропозиції.",
+      },
+      {
+        label: "Ciberdúvidas — Quando e se seguidos do presente do conjuntivo",
+        url: "https://ciberduvidas-ql.iscte-iul.pt/consultorio/perguntas/quando-e-se-seguidos-do-presente-do-conjuntivo/37488",
+        note: "Уточнює співвідношення presente та futuro do conjuntivo в часових і умовних підрядних.",
+      },
+      {
+        label: "Ciberdúvidas — Se + indicativo",
+        url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/null/36856",
+        note: "Розрізняє фактичні, гіпотетичні й контрфактичні умовні речення.",
+      },
+    ],
     tables: [
       {
         caption: "Класи, не «магічні слова»",
