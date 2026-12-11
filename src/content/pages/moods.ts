@@ -1278,7 +1278,7 @@ export const pages: GrammarPage[] = [
     titleUk: "Коли кон'юнктив НЕ ставиться",
     titlePt: "Quando não usar",
     titleEn: "When not to use subjunctive",
-    summary: "Факти, знання, після того як, реальні відносні.",
+    summary: "Коли мовець стверджує факт: знання, сприйняття, звичні події та конкретні референти; де проходять межі цього правила.",
     aliases: [
       "не кон'юнктив",
       "indicativo",
@@ -1287,7 +1287,7 @@ export const pages: GrammarPage[] = [
     ],
     related: ["subjunctive-triggers", "indicative-vs-subjunctive", "subjunctive-logic"],
     intro:
-      "Кон'юнктив не ставиться, коли мовець **стверджує** пропозицію, подає її як відому реальність, як сприйнятий факт або як звичку. Помилка «скрізь, де є `que`, ставте кон'юнктив» ламає ядро граматики.\n\nЯкщо українською природно сказати `що` + індикатив (`знаю, що він тут`), португальською майже напевно теж індикатив.",
+      "У стандартній нейтральній моделі **indicativo** вживається, коли мовець подає підрядну пропозицію як факт, знання, сприйняту реальність або звичну подію. Саме слово `que` не вимагає conjuntivo: спосіб залежить від значення головного предиката, часової перспективи та того, чи мовець стверджує зміст.\n\nНе визначайте спосіб лише за українським перекладом. Перевірте, чи мовець бере на себе відповідальність за істинність підрядної пропозиції, чи подає її як бажану, шукану, сумнівну або ще не реалізовану.",
     formulas: [
       {
         label: "Факт",
@@ -1299,7 +1299,7 @@ export const pages: GrammarPage[] = [
     uses: [
       {
         title: "Знання, сприйняття, доказ",
-        body: "`saber, notar, perceber, ver, ouvir, sentir` (фізично), `observar, provar, demonstrar, ser verdade, ser certo, ser óbvio, estar claro`.",
+        body: "Коли мовець стверджує результат знання або сприйняття: `saber, notar, perceber, ver, ouvir, sentir` (фізично), `observar, provar, demonstrar, ser verdade, ser certo, ser óbvio, estar claro`. Вирішальне значення має фактичне прочитання, а не сам список дієслів.",
         examples: [
           ex("Sei que estás aí.", "Знаю, що ти тут."),
           ex("Vi que a porta estava aberta.", "Побачив, що двері були відчинені."),
@@ -1308,7 +1308,7 @@ export const pages: GrammarPage[] = [
       },
       {
         title: "Афірмативна думка",
-        body: "`achar que, pensar que, acreditar que, imaginar que, supor que` у ствердженні — індикатив. Заперечення часто перемикає спосіб.",
+        body: "Коли стверджувальне `achar que, pensar que, acreditar que` подає думку як власне твердження, типовий вибір — indicativo: `Acho que ele tem razão.` Якщо заперечується сам матричний предикат, часто з'являється conjuntivo: `Não acho que ele tenha razão.` Але `Acho que ele não tem razão` має indicativo, бо заперечення міститься всередині підрядної пропозиції.",
         examples: [
           ex("Penso que ela tem razão.", "Думаю, вона має рацію."),
           ex("Acredito que isto vai funcionar.", "Вірю, що це спрацює."),
@@ -1316,7 +1316,7 @@ export const pages: GrammarPage[] = [
       },
       {
         title: "Причина як факт",
-        body: "`porque, pois, já que, como` (причинове на початку) — індикатив. Це не мета й не не-факт.",
+        body: "Коли причина подається як факт, типові `porque, pois, já que, como` + indicativo: `Fico em casa porque está a chover.` Якщо мовець заперечує саме причинне пояснення або подає його як нестверджуване, можливий conjuntivo; не перетворюйте правило «причина = indicativo» на абсолют.",
         examples: [
           ex("Fico em casa porque está a chover.", "Сиджу вдома, бо дощить.", { variety: "PT" }),
           ex("Já que vieste, entra.", "Раз уже прийшов, заходь."),
@@ -1324,7 +1324,7 @@ export const pages: GrammarPage[] = [
       },
       {
         title: "Час як факт: минуле й звичка; depois que",
-        body: "`quando` + минуле / теперішня звичка — індикатив. `depois que` / `depois de` як здійснене — індикатив / інфінітив. `enquanto` як одночасний факт — індикатив.",
+        body: "`quando` + минуле або теперішня звичка — indicativo; майбутня ще не реалізована подія — futuro do conjuntivo (`Quando chegar, telefono.`). `Depois que` з уже здійсненою подією — indicativo (`Depois que ele saiu, liguei`), але з майбутньою — futuro do conjuntivo (`Depois que ele sair, ligaremos`). `Enquanto` як одночасний факт — indicativo.",
         examples: [
           ex("Quando era miúdo, morava no Porto.", "Коли я був малий, жив у Порту."),
           ex("Depois que ele saiu, ligámos.", "Після того як він вийшов, ми зателефонували."),
@@ -1333,7 +1333,7 @@ export const pages: GrammarPage[] = [
       },
       {
         title: "Відносні з конкретним референтом",
-        body: "Відома людина / річ: індикатив. Кон'юнктив з’явиться, якщо референт шуканий або заперечений.",
+        body: "Конкретний і відомий референт — indicativo: мовець ідентифікує людину або річ. Якщо референт шукають, не знають, чи він існує, або заперечують його існування, типовий вибір — conjuntivo.",
         examples: [
           ex("O médico que me tratou era excelente.", "Лікар, який мене лікував, був чудовий."),
           ex("Tenho um amigo que vive em Coimbra.", "У мене є друг, який живе в Коїмбрі."),
@@ -1341,7 +1341,7 @@ export const pages: GrammarPage[] = [
       },
       {
         title: "Реальна умова-звичай",
-        body: "`Se chove, o trânsito piora` — загальна істина, індикатив. Майбутня відкрита — `se chover`. Не ставте кон'юнктив у «якщо»-звичку.",
+        body: "`Se chove, o trânsito piora` — загальна закономірність, indicativo. `Se chover, telefono` — відкрита умова щодо майбутнього, futuro do conjuntivo. Не плутайте звичний факт із ще не реалізованою майбутньою умовою.",
         examples: [
           ex("Se misturas azul com amarelo, dá verde.", "Якщо змішати синій із жовтим, виходить зелений."),
         ],
@@ -1384,9 +1384,24 @@ export const pages: GrammarPage[] = [
     ukrainian:
       "Найпевніший тест: чи можна підрядне винести як окреме твердження, яке ви готові захищати? `Він хворий` після `знаю, що` — так → індикатив. Після `хочу, щоб` окреме твердження «ти виходиш» ви якраз *не* робите → кон'юнктив.",
     brPt:
-      "Межі способу спільні. У розмовному PT-BR індикатив інколи заходить на територію кон'юнктива; навпаки (кон'юнктив після `sei que`) — майже завжди помилка учня, не варіант.",
+      "У PT-BR описано варіантність indicativo/conjuntivo в окремих підрядних додаткових реченнях. Marques (2024) відзначає, зокрема, розмовний indicativo після `querer` — предиката, який у стандартній моделі керує conjuntivo. Araújo та Gonçalves (2023) показують, що розподіл залежить від типу предиката й контексту: від епістемічних предикатів, які схиляють до indicativo, до директивних, які схиляють до conjuntivo. Це не означає, що будь-яка заміна способу прийнятна в будь-якому регістрі. Для фактичного `Sei que ele está doente` indicativo залишається базовою моделлю.",
     regional:
-      "Норма PALOP збігається з європейською в цій точці: факт — індикатив.",
+      "Не переносіть висновки про PT-PT або PT-BR автоматично на Анголу, Мозамбік, Кабо-Верде та інші португаломовні спільноти. Для регіонального опису потрібні окремі корпусні або соціолінгвістичні дані; ця сторінка подає базову навчальну модель і окремо позначає засвідчену варіантність PT-BR.",
+    depth: "high",
+    status: "review",
+    reviewedAt: "2026-12-11",
+    sources: [
+      {
+        label: "Marques (2024) — A unitary account of indicative/subjunctive mood choice",
+        url: "https://doi.org/10.1515/probus-2024-2007",
+        note: "Peer-reviewed analysis of indicative/subjunctive choice in European Portuguese and documented colloquial indicative in complement clauses of querer in Brazilian Portuguese.",
+      },
+      {
+        label: "Araújo & Gonçalves (2023) — Verbal mood distribution in Brazilian Portuguese",
+        url: "https://doi.org/10.13102/cl.v24i2.9643",
+        note: "Describes mood distribution in BP complement clauses, distinguishing epistemic, directive, belief and desiderative predicates and contexts of alternation.",
+      },
+    ],
     tables: [
       {
         caption: "Так / ні",
@@ -1399,6 +1414,7 @@ export const pages: GrammarPage[] = [
           ["porque", "indicativo", "причина-факт"],
           ["para que", "conjuntivo", "мета"],
           ["depois que (факт)", "indicativo", "подія подана як сталася"],
+          ["depois que (майбутнє)", "fut. conjuntivo", "подія ще не реалізована"],
           ["antes que", "conjuntivo", "ще не сталося"],
           ["quando (звичай)", "indicativo", "факт звички"],
           ["quando (майбутня рамка)", "fut. conjuntivo", "відкрите майбутнє"],
