@@ -1581,6 +1581,7 @@ export const pages: GrammarPage[] = [
         rows: [
           ["Sei que está doente", "висока", "так", "indicativo"],
           ["Acho que está doente", "нижча", "так", "indicativo"],
+          ["Acredito que esteja doente", "не повна", "ні (модальне прочитання)", "conjuntivo"],
           ["É pena que esteja doente", "висока", "ні (оцінка)", "conjuntivo"],
           ["Quero que esteja em casa", "байдуже", "ні (воля)", "conjuntivo"],
           ["Se estiver doente, fica", "відкрито", "ні (рамка)", "fut. conj."],
