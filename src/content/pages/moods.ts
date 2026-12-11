@@ -1124,7 +1124,7 @@ export const pages: GrammarPage[] = [
     ],
     markers: ["tenha + P.P.", "tivesse + P.P.", "tiver + P.P.", "haja + P.P."],
     exceptions:
-      "Не калькуйте іспанське `espero que haya hecho` механічно. У португальській `Espero que venha` подає прихід як бажану майбутню дію, а `Espero que tenha vindo` — як дію, що мала вже відбутися до точки відліку.\n\nЗ допоміжним `ter` або `haver` дієприкметник не узгоджується: `tenha feito as malas`, `tenham escrito as cartas`. Не плутайте це з пасивом, де дієприкметник узгоджується: `As cartas foram escritas`.",
+      "Не калькуйте іспанське `espero que haya hecho` механічно. У португальській `Espero que venha` подає прихід як бажану майбутню дію, а `Espero que tenha vindo` — як дію, що мала вже відбутися до точки відліку.\n\nЗ допоміжним `ter` або `haver` дієприкметник не узгоджується: `tenha feito as malas`, `tenham escrito as cartas`. Не плутайте це з пасивом, де дієприкметник узгоджується: `As cartas foram escritas`. Вибір між `tenha feito` та `tivesse feito` не зводиться до часу головного дієслова: перша форма може позначати завершення до теперішньої або майбутньої межі, друга пов'язує завершення з минулою точкою відліку.",
     mistakes: [
       mistake(
         "Espero que ele chegou bem.",
@@ -1162,10 +1162,6 @@ export const pages: GrammarPage[] = [
         url: "https://ciberduvidas.iscte-iul.pt/consultorio/campos/25/pagina/4",
         note: "Додаткові приклади та відповіді про часову інтерпретацію складених форм.",
       },
-    ],
-    notes: [
-      "Вибір між `tenha feito` та `tivesse feito` не зводиться до «теперішнє проти минулого» за головним дієсловом. `Tenha feito` може позначати завершену дію до теперішньої або майбутньої межі; `tivesse feito` пов'язує завершення з минулою точкою відліку.",
-      "Порівняйте: `Espero que tenha terminado quando eu chegar` (завершення до майбутнього приходу) та `Esperava que tivesse terminado` (завершення до минулої точки очікування).",
     ],
     tables: [
       {
