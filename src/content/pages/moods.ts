@@ -1218,7 +1218,7 @@ export const pages: GrammarPage[] = [
       },
       {
         title: "Мета, допустовість, обмеження",
-        body: "`para que, a fim de que, embora, ainda que, mesmo que, apesar de que, por mais que, sem que, a não ser que, a menos que, desde que` (за умови), `contanto que`.",
+        body: "`para que, a fim de que, embora, ainda que, mesmo que, apesar de que, por mais que, sem que, a não ser que, a menos que, desde que` (за умови), `contanto que`. Зверніть увагу: `desde que` у значенні «за умови, що» бере conjuntivo (`Desde que voltes cedo, podemos sair`), а в часовому значенні «відтоді як» може мати indicativo (`Desde que cheguei, tudo mudou`).",
         examples: [
           ex("Fica embora estejas cansado.", "Залишайся, хоч ти й стомлений."),
           ex("Podes ir desde que voltes cedo.", "Можеш іти, якщо повернешся рано."),
@@ -1295,9 +1295,14 @@ export const pages: GrammarPage[] = [
         note: "Описує розподіл способів після епістемічних, директивних, бажальних і предикатів переконання.",
       },
       {
-        label: "Ciberdúvidas — O tempo e o modo do verbo depois de talvez",
-        url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/o-tempo-e-o-modo-do-verbo-depois-de-talvez/32383",
-        note: "Пояснює типову вимогу conjuntivo після talvez та її позиційні умови.",
+        label: "Ciberdúvidas — Presente do conjuntivo: talvez esteja",
+        url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/null/39213",
+        note: "Пояснює, як позиція talvez впливає на вибір conjuntivo або indicativo.",
+      },
+      {
+        label: "Ciberdúvidas — Verbo crer e modo verbal",
+        url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/verbo-crer-e-modo-verbal-creio-que-ouca-fantamas/37336",
+        note: "Показує, як після предикатів переконання indicativo або conjuntivo відображають ступінь зобов'язання мовця щодо істинності пропозиції.",
       },
       {
         label: "Ciberdúvidas — Quando e se seguidos do presente do conjuntivo",
