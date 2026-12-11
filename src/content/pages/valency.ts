@@ -73,6 +73,7 @@ export const pages: GrammarPage[] = [
       { label: "Ciberdúvidas — Regência do verbo assistir", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/regencia-do-verbo-assistir/19132", note: "Описує поширене в PT-BR пряме доповнення поряд із нормативною моделлю assistir a." },
       { label: "Ciberdúvidas — Regências e orações relativas", url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/regencias-e-oracoes-relativas/37964", note: "Показує, як прийменник керування зберігається перед відносним займенником і де в усному мовленні є варіантність." },
     ],
+  },
 
   {
     id: "argument-vs-adjunct", slug: "argument-vs-adjunct", category: "valency",
