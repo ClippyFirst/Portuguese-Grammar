@@ -799,9 +799,9 @@ export const pages: GrammarPage[] = [
         title: "quando + майбутня відкрита подія",
         body: "Це не звичне «коли» індикатива. `Quando chego, ligo` — звичка, кожен раз. `Quando chegar, ligo` — один (або конкретний) майбутній приїзд, момент ще не настав.\n\nГоловне речення — майбутнє будь-якої форми: просте `ligarei`, перифраза `vou ligar`, теперішній зі значенням майбутнього `ligo`, наказ `liga`. Не ставте в підрядному індикативне майбутнє: `*quando eu chegarei`.",
         examples: [
-          ex("Quando eu chegar a casa, ligo-te.", "Коли я добереться додому, зателефоную."),
+          ex("Quando eu chegar a casa, ligo-te.", "Коли я доберуся додому, зателефоную."),
           ex("Quando fores a Kyiv, visita a Sofia.", "Коли будеш у Києві, відвідай Софію."),
-          ex("Quando formos vizinhos, vemos-nos mais.", "Коли станемо сусідами, бачитимемось частіше."),
+          ex("Quando formos vizinhos, vemo-nos mais.", "Коли станемо сусідами, бачитимемось частіше."),
           ex("Quando o vir, digo-lhe.", "Коли його побачу, скажу."),
           ex("Quando ele vier, começamos.", "Коли він прийде, почнемо."),
         ],
@@ -966,9 +966,34 @@ export const pages: GrammarPage[] = [
     ukrainian:
       "Українське майбутнє після `коли` і `якщо` стоїть в індикативі: `коли прийду`, `якщо буде час`. Португальська в цьому місці змінює *спосіб*, не лише час: не `quando chegarei` і не `quando chego` (це звичка), а `quando chegar`.\n\nДоконаний вид українського майбутнього (`прийду`, `зроблю`, `побачу`) **не** дорівнює майбутньому кон'юнктиву. Він лише часто *трапляється в тих самих реченнях*, бо українська кодує подію як цілісну. Португальська кодує відкритість рамки. Недоконане `коли буду йти` може бути `quando eu estiver a ir` / `quando estiver indo`, уже зі складеним `estiver`.\n\n`Якщо` має два головні португальські переклади:\nвідкрите майбутнє — `se` + fut. conj. (`якщо прийде` → `se vier`)\nконтрфакт — `se` + imp. conj. (`якби прийшов` → `se viesse`)\n\nНе ставте український умовний `-би` у відкрите `se chover`.\n\nПара `побачу` / `прийду` граматично важлива: `коли побачу` → `quando vir`; `коли прийду` → `quando vier`.",
     brPt:
-      "Форма жива в **обох** нормах. Бразильські підручники називають її *futuro do subjuntivo*; європейські — *futuro do conjuntivo*. Парадигма ідентична.\n\nУ розмовному PT-BR `se eu for` / `quando eu chegar` звучать щодня. Спрощення інколи йде в узгодженні особи (`se você for`, `se vocês for` замість `forem`) — друге ненормативне.\n\nPT-PT зберігає `tu` (`se fores`, `quando chegares`) у неформальному мовленні більшості регіонів. У формальному PT-PT з `você` / `o senhor`: `se for`, `quando chegar`.\n\nІспанська інтерференція однаково небезпечна для тих, хто вчив іспанську незалежно від цільового різновиду португальської.",
+      "Форма продуктивна в PT-PT та PT-BR. У Бразилії частіше кажуть *futuro do subjuntivo*, у Португалії — *futuro do conjuntivo*; парадигма та базові часові значення спільні.\n\nУ PT-BR природні `se eu for` і `quando eu chegar`; стандартне узгодження з `vocês` — `se vocês forem`. У розмовному мовленні можливі відхилення в узгодженні, але їхня поширеність залежить від регіону й ситуації.\n\nУ PT-PT модель із `tu` має форми `se fores`, `quando chegares`; з `você`, `o senhor` або `a senhora` — `se for`, `quando chegar`. Природність займенників звертання варіює за регіонами та соціальним контекстом.\n\nНе переносіть іспанське `si llueve` на португальське `se chover`: португальська зберігає продуктивний майбутній conjuntivo.",
     regional:
-      "Форма нормативна в Анголі, Мозамбіку, Кабо-Верде (стандарт). У креольському впливі її можуть замінювати на теперішній індикатив; у шкільному стандарті PALOP майбутній кон'юнктив викладають як у PT-PT.\n\n`vós`-форми `fordes`, `tiverdes` практично лише в літургійному стилі.",
+      "У формальних стандартах португальської за межами Європи й Бразилії також описується майбутній conjuntivo/subjuntivo, але конкретні усні моделі не слід узагальнювати без окремих регіональних даних. Ця стаття докладно зіставляє PT-PT та PT-BR; вона не претендує на повну соціолінгвістичну карту Анголи, Мозамбіку, Кабо-Верде та інших спільнот.\n\nФорми з `vós` (`fordes`, `tiverdes`) належать до рідкісного або стилістично маркованого вжитку, а не до звичайного повсякденного звертання.",
+    depth: "high",
+    status: "review",
+    reviewedAt: "2026-12-11",
+    sources: [
+      {
+        label: "Ciberdúvidas — Como reconhecer o futuro do conjuntivo",
+        url: "https://ciberduvidas-ql.iscte-iul.pt/consultorio/perguntas/como-reconhecer-o-futuro-do-conjuntivo/34179",
+        note: "Пояснює збіг правильних форм майбутнього conjuntivo з особовим інфінітивом і розрізнення неправильних форм.",
+      },
+      {
+        label: "Ciberdúvidas — Futuro do conjuntivo e do futuro perfeito do conjuntivo",
+        url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/futuro-do-conjuntivo-e-do-futuro-perfeito-do-conjuntivo/37305",
+        note: "Пояснює просту й складену форми та їхню часову інтерпретацію.",
+      },
+      {
+        label: "Polášek (2009) — Algumas observações sobre o futuro do modo conjuntivo",
+        url: "https://journals.phil.muni.cz/erb/article/view/25988",
+        note: "Академічний опис майбутньої eventualidade в часових, умовних та відносних підрядних конструкціях.",
+      },
+      {
+        label: "Ciberdúvidas — Quando e se seguidos do presente do conjuntivo",
+        url: "https://ciberduvidas-ql.iscte-iul.pt/consultorio/perguntas/quando-e-se-seguidos-do-presente-do-conjuntivo/37488",
+        note: "Уточнює розподіл futuro do conjuntivo та presente do conjuntivo після quando і se.",
+      },
+    ],
     tables: [
       {
         caption: "Правильні: збіг з особовим інфінітивом",
