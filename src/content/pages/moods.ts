@@ -1070,7 +1070,7 @@ export const pages: GrammarPage[] = [
     ],
     related: ["futuro-subjuntivo", "compound-tenses", "imperfeito-subjuntivo", "perfeito-composto"],
     intro:
-      "Складений кон'юнктив — `ter` (у відповідному часі кон'юнктива) + дієприкметник. Він додає **передування** до не-факту: не просто «щоб він зробив», а «щоб він (уже) зробив»; не «якщо зробить», а «якщо вже зробить / зробить до того моменту».\n\nТри ядра:\n`tenha feito` — передування відносно теперішнього / майбутнього головного\n`tivesse feito` — передування в минулому; минулий контрфакт\n`tiver feito` — передування в відкритому майбутньому",
+      "Складений conjuntivo — `ter` (у відповідному часі conjuntivo) + дієприкметник. Він показує **завершеність і передування** відносно точки відліку; сам по собі не означає, що подія неправдива. Подія може бути реальною, але поданою як бажана, оцінювана, сумнівна або умовна.\n\nТри основні форми:\n`tenha feito` — завершена дія до теперішньої або майбутньої точки відліку\n`tivesse feito` — завершена дія до минулої точки відліку; також контрфактичне минуле\n`tiver feito` — дія буде завершена до майбутньої точки відліку",
     formulas: [
       {
         label: "Perfeito do conjuntivo",
@@ -1102,9 +1102,9 @@ export const pages: GrammarPage[] = [
       },
       {
         title: "tivesse feito: минулий контрфакт і передування в минулому",
-        body: "`Se eu tivesse sabido, não vinha.` `Tinha pedido que eles tivessem acabado antes das seis.`",
+        body: "`Se eu tivesse sabido, não teria vindo.` `Tinha pedido que eles tivessem acabado antes das seis.`",
         examples: [
-          ex("Se eu tivesse sabido, avisava-te.", "Якби я (тоді) знав, я б тебе попередив."),
+          ex("Se eu tivesse sabido, teria avisado.", "Якби я (тоді) знав, я б тебе попередив."),
           ex("Queria que tivesses dito a verdade.", "Я хотів, щоб ти сказав правду (раніше)."),
         ],
       },
@@ -1124,7 +1124,7 @@ export const pages: GrammarPage[] = [
     ],
     markers: ["tenha + P.P.", "tivesse + P.P.", "tiver + P.P.", "haja + P.P."],
     exceptions:
-      "Не калькуйте іспанське `espero que haya hecho` туди, де португальська поставить простий кон'юнктив. `Espero que venha` (прихід ще буде), `espero que tenha vindo` (мав би вже прийти).\n\nДієприкметник не узгоджується: `*tenha feitas as malas` у цій перифрази — архаїчне / дуже марковане; норма `tenha feito as malas`.",
+      "Не калькуйте іспанське `espero que haya hecho` механічно. У португальській `Espero que venha` подає прихід як бажану майбутню дію, а `Espero que tenha vindo` — як дію, що мала вже відбутися до точки відліку.\n\nЗ допоміжним `ter` або `haver` дієприкметник не узгоджується: `tenha feito as malas`, `tenham escrito as cartas`. Не плутайте це з пасивом, де дієприкметник узгоджується: `As cartas foram escritas`.",
     mistakes: [
       mistake(
         "Espero que ele chegou bem.",
@@ -1140,9 +1140,33 @@ export const pages: GrammarPage[] = [
     ukrainian:
       "`Сподіваюся, він уже приїхав` → `espero que tenha chegado` (не факт, тому не `espero que chegou`).\n`Якби я тоді знав` → `se tivesse sabido`.\n`Коли закінчу` → `quando tiver acabado` / `quando acabar` (простіший варіант без явного передування).",
     brPt:
-      "Форми спільні. `haver` як допоміжний книжніший у обох нормах; жива мова ставить `ter`.",
+      "Форми `tenha feito`, `tivesse feito` і `tiver feito` спільні для PT-PT та PT-BR; у Бразилії частіше кажуть *subjuntivo*, у Португалії — *conjuntivo*. Допоміжне `haver` має книжніше забарвлення; у звичайному вжитку переважає `ter`.",
     regional:
       "Складений кон'юнктив — частина спільного стандарту. У неформальному мовленні його часто обходять простішою формою (`quando eu acabar` замість `quando eu tiver acabado`), що граматично теж правильно, лише без акценту на передуванні.",
+    depth: "high",
+    status: "review",
+    reviewedAt: "2026-12-11",
+    sources: [
+      {
+        label: "Ciberdúvidas — Conjuntivo/subjuntivo: pretérito perfeito vs. pretérito mais-que-perfeito",
+        url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/conjuntivosubjuntivo-preterito-perfeito-vs-preterito-mais-que-perfeito/36576",
+        note: "Розрізняє завершену дію відносно теперішньої/майбутньої точки відліку та дію, що передує минулій точці.",
+      },
+      {
+        label: "Ciberdúvidas — Futuro do conjuntivo e futuro perfeito do conjuntivo",
+        url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/futuro-do-conjuntivo-e-futuro-do-perfeito-do-conjuntivo/37305",
+        note: "Пояснює складену майбутню форму й завершення до майбутньої межі.",
+      },
+      {
+        label: "Ciberdúvidas — Gramática do Português: tempos compostos do conjuntivo",
+        url: "https://ciberduvidas.iscte-iul.pt/consultorio/campos/25/pagina/4",
+        note: "Додаткові приклади та відповіді про часову інтерпретацію складених форм.",
+      },
+    ],
+    notes: [
+      "Вибір між `tenha feito` та `tivesse feito` не зводиться до «теперішнє проти минулого» за головним дієсловом. `Tenha feito` може позначати завершену дію до теперішньої або майбутньої межі; `tivesse feito` пов'язує завершення з минулою точкою відліку.",
+      "Порівняйте: `Espero que tenha terminado quando eu chegar` (завершення до майбутнього приходу) та `Esperava que tivesse terminado` (завершення до минулої точки очікування).",
+    ],
     tables: [
       {
         caption: "Парадигма ter + feito",
