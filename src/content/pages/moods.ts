@@ -1070,7 +1070,7 @@ export const pages: GrammarPage[] = [
     ],
     related: ["futuro-subjuntivo", "compound-tenses", "imperfeito-subjuntivo", "perfeito-composto"],
     intro:
-      "Складений conjuntivo — `ter` (у відповідному часі conjuntivo) + дієприкметник. Він показує **завершеність і передування** відносно точки відліку; сам по собі не означає, що подія неправдива. Подія може бути реальною, але поданою як бажана, оцінювана, сумнівна або умовна.\n\nТри основні форми:\n`tenha feito` — завершена дія до теперішньої або майбутньої точки відліку\n`tivesse feito` — завершена дія до минулої точки відліку; також контрфактичне минуле\n`tiver feito` — дія буде завершена до майбутньої точки відліку",
+      "Складений conjuntivo — `ter` (у відповідному часі conjuntivo) + дієприкметник. Він показує **завершеність і передування** відносно точки відліку; сам по собі не означає, що подія неправдива. Подія може бути реальною, але поданою як бажана, оцінювана, сумнівна або умовна.\n\nТри основні форми:\n`tenha feito` — завершена дія до теперішньої або майбутньої межі; іноді також завершена дія, оцінювана з теперішньої точки після головного дієслова в минулому\n`tivesse feito` — завершена дія до окремої минулої точки відліку; також контрфактичне минуле\n`tiver feito` — дія буде завершена до майбутньої точки відліку",
     formulas: [
       {
         label: "Perfeito do conjuntivo",
@@ -1124,7 +1124,7 @@ export const pages: GrammarPage[] = [
     ],
     markers: ["tenha + P.P.", "tivesse + P.P.", "tiver + P.P.", "haja + P.P."],
     exceptions:
-      "Не калькуйте іспанське `espero que haya hecho` механічно. У португальській `Espero que venha` подає прихід як бажану майбутню дію, а `Espero que tenha vindo` — як дію, що мала вже відбутися до точки відліку.\n\nЗ допоміжним `ter` або `haver` дієприкметник не узгоджується: `tenha feito as malas`, `tenham escrito as cartas`. Не плутайте це з пасивом, де дієприкметник узгоджується: `As cartas foram escritas`. Вибір між `tenha feito` та `tivesse feito` не зводиться до часу головного дієслова: перша форма може позначати завершення до теперішньої або майбутньої межі, друга пов'язує завершення з минулою точкою відліку.",
+      "Не калькуйте іспанське `espero que haya hecho` механічно. У португальській `Espero que venha` подає прихід як бажану майбутню дію, а `Espero que tenha vindo` — як дію, що мала вже відбутися до точки відліку.\n\nЗ допоміжним `ter` або `haver` дієприкметник не узгоджується: `tenha feito as malas`, `tenham escrito as cartas`. Не плутайте це з пасивом, де дієприкметник узгоджується: `As cartas foram escritas`. `Fiquei triste que não tenha ido ao meu aniversário` показує, що `tenha feito` можливе й після головного дієслова в минулому, якщо завершену подію оцінюють відносно моменту мовлення. Натомість `Esperava que já tivesse terminado` пов'язує завершення з окремою минулою точкою відліку. Вибір між `tenha feito` та `tivesse feito` залежить від часової точки, з якою пов'язано завершення, а не просто від часу головного дієслова.",
     mistakes: [
       mistake(
         "Espero que ele chegou bem.",
@@ -1154,7 +1154,7 @@ export const pages: GrammarPage[] = [
       },
       {
         label: "Ciberdúvidas — Futuro do conjuntivo e futuro perfeito do conjuntivo",
-        url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/futuro-do-conjuntivo-e-futuro-do-perfeito-do-conjuntivo/37305",
+        url: "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/futuro-do-conjuntivo-e-do-futuro-perfeito-do-conjuntivo/37305",
         note: "Пояснює складену майбутню форму й завершення до майбутньої межі.",
       },
       {
